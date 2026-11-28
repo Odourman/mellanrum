@@ -1,0 +1,52 @@
+name: TEST TOOL LAB source-built Stella
+on:
+  push:
+    branches: [testlab/pr62-deterministic-replay-20261128]
+    paths:
+      - 'diagnostics/test_tool_lab_i/**'
+      - '.github/workflows/test-tool-lab-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact stock and experimental core
+        shell: bash
+        run: |
+          set -euxo pipefail
+          sudo apt-get update
+          sudo apt-get install -y g++-14 gcc-14 libssl-dev unzip
+          mkdir -p "$RUNNER_TEMP/lab" "$GITHUB_WORKSPACE/lab-output"
+          git clone https://github.com/stella-emu/stella.git "$RUNNER_TEMP/lab/upstream"
+          git -C "$RUNNER_TEMP/lab/upstream" checkout 8dd560091d22f9867cd9192880aa28570ed4d6db
+          git -C "$RUNNER_TEMP/lab/upstream" submodule update --init --recursive
+          git -C "$RUNNER_TEMP/lab/upstream" rev-parse HEAD | tee lab-output/upstream.txt
+          g++-14 --version | tee lab-output/compiler.txt
+          make -C "$RUNNER_TEMP/lab/upstream/src/os/libretro" -j2 CXX=g++-14 CC=gcc-14 LTO= 2>&1 | tee lab-output/stock-build.log
+          cp "$RUNNER_TEMP/lab/upstream/src/os/libretro/stella_libretro.so" lab-output/stock.so
+          python3 diagnostics/test_tool_lab_i/source_patch.py "$RUNNER_TEMP/lab/upstream"
+          git -C "$RUNNER_TEMP/lab/upstream" diff > lab-output/source.patch
+          make -C "$RUNNER_TEMP/lab/upstream/src/os/libretro" clean
+          make -C "$RUNNER_TEMP/lab/upstream/src/os/libretro" -j2 CXX=g++-14 CC=gcc-14 LTO= 2>&1 | tee lab-output/patched-build.log
+          cp "$RUNNER_TEMP/lab/upstream/src/os/libretro/stella_libretro.so" lab-output/patched.so
+          sha256sum lab-output/*.so | tee lab-output/core.sha256
+      - name: Replay exact PR62 positive and negative controls
+        shell: bash
+        run: |
+          set -euxo pipefail
+          echo '52db7af2066964e36cb5a7a511ba7641ca1ca8a8b9c3dddbf022927d934b010d  diagnostics/test_tool_lab_i/REPLAY_TOOLS.zip' | sha256sum -c -
+          unzip diagnostics/test_tool_lab_i/REPLAY_TOOLS.zip -d "$RUNNER_TEMP/lab/tools"
+          ROM="$GITHUB_WORKSPACE/experiments/global_hold_final_polish_ii/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          echo "4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace  $ROM" | sha256sum -c -
+          cc -O2 -Wno-deprecated-declarations "$RUNNER_TEMP/lab/tools/src/native_replay.c" -ldl -lcrypto -o lab-output/native_replay
+          python3 diagnostics/test_tool_lab_i/validate_source.py lab-output/native_replay lab-output/stock.so lab-output/patched.so "$ROM" "$RUNNER_TEMP/lab/tools/profiles" lab-output/validation
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stella-source-build-and-controls
+          path: lab-output/
+          retention-days: 14
