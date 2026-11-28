@@ -1,0 +1,12 @@
+# Root cause investigation: functional f364 one-frame input dropout
+**PACHINKO diagnostic-only**, 2026-11-28. Exact PR62 commit `c983df385fef2181b5bde09e92e34090b97bf520`, 16384B F6 NTSC SHA256 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`. PR61 `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`, PR58 `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`.
+
+[Complete own raw evidence, 10 detailed reports, 4 full real TIA WAVs, binaries, native scripts (Google Drive)](https://drive.google.com/file/d/1-Wfbw2P4DPjH4eIy-WEvdfxkLZSjBfwj/view) — 22,730,785 B; SHA256 `bbb4bb78b55201e018458391c72c9f7d0d4f1fbcab3a3c668b0519a3be09611c`; 283 ZIP entries, CRC PASS, 282/282 own file hashes independently checked on uploaded readback.
+
+In historical Verification paced run0, 128 RAM bytes at f363 equal run1; held Right callback=1 both. At f364 run0 has moveDir FF,moveWait 00 whereas run1 has 00,01; at f365 cursorX 3 vs 2. PR62 ReadStick reads active-low Right via SWCHA bit7; StickChosen writes moveDir FF and moveWait0 if no direction.
+
+Our own independent cold Stella **drop only frontend f363** produces exact archived anomalous full RAM + framebuffer sequence **390/390**. A negative-control sweep drops f361,362,363,364,365 separately; only f363 gives this entire match. PNG at f365 shows 62 original pixel differences in bbox x34..63, y102..108, no simulated artwork. One untouched Right baseline reproduces normal behavior at f364, but only 386/390 RAM and 389/390 pixels compared to original normal archived run1 (other transient differences exist); don't claim full normal run1 parity.
+
+20 new independent paced PR62 all reproducible; 12 new random PR62 with same seed/callback and 8 PR61 with same seed/callback are not reproducible across cold processes. Therefore a real input/emulator testchain reproducibility issue exists; **ROOT_CAUSE_INCONCLUSIVE** among internal Stella sampling/cache, adapter, initialization and ROM timing. The historic anomalous Stella CPU SWCHA read was not observed. Strong equivalence does not prove the input was actually missing at the CPU in the old run.
+
+Raw original and controlled traces, complete callbacks and 1x PNG provided in ZIP.
