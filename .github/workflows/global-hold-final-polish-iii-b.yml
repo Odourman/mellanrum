@@ -1,0 +1,37 @@
+name: GLOBAL HOLD final polish III-B native recovery
+on:
+  push:
+    branches: [romdev/pr64-regression-recovery-20261128]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3; do sudo apt-get update && sudo apt-get install -y dasm && break; done
+          command -v dasm
+      - name: Rebuild immutable references
+        run: |
+          for dir in experiments/global_hold_final_polish_ii experiments/global_hold_final_polish_iii; do
+            (cd "$dir" && python3 rom/f6/build_f6.py --out build_fp3b_ref && cmp build_fp3b_ref/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin)
+          done
+      - working-directory: experiments/global_hold_final_polish_iii_b
+        run: |
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          python3 audit_shadow.py
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo '59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: final-polish-iii-b-native
+          path: |
+            experiments/global_hold_final_polish_iii_b/build1/
+            experiments/global_hold_final_polish_iii_b/build2/
+            experiments/global_hold_final_polish_ii/build_fp3b_ref/
+            experiments/global_hold_final_polish_iii/build_fp3b_ref/
