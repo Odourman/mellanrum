@@ -1,0 +1,39 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: TEST_MATRIX.csv>
+index,id,test,result,evidence
+0,G0_SOURCE,Exact GitHub head / source blobs,PASS,git source and parent docs
+1,G0_BUILD_1,fresh native DASM build clean1,PASS,BUILD/clean1
+2,G0_BUILD_2,fresh native DASM build clean2,PASS,BUILD/clean2
+3,G0_CI,native CI two 16kiB actual binaries,PASS,PROVENANCE/CI
+4,G0_FORMAT,F6 vectors bank hashes 16kiB,PASS,PROVENANCE/identities.json
+5,G0_DEVZIP,developer 684/684 manifest CRC,PASS,PROVENANCE/archive_intake.json
+6,G1_GRAPHICS,PR64 248 unintended fixed full campaign,PASS_BOUNDED,EVIDENCE/STELLA_CAMPAIGN
+7,G1_FLY,737 intended split frames preserved,PASS_BOUNDED,EVIDENCE/STELLA_CAMPAIGN
+8,G1_AA,PR65 repeat 18714 no input/ram/frame/PCM diffs,PASS,EVIDENCE/STELLA_CAMPAIGN
+9,G1_SHADOW,130 meaningful shadow read slots equal PR62,PASS_BOUNDED,ANALYSIS/shadow_130_original_rom_bytes.json
+10,A0_FRI0,phase0 12000 raw PCM equal,PASS_BOUNDED,EVIDENCE/FRI_AUDIO_WAV
+11,A0_FRI1,phase1 12000 raw PCM equal,PASS_BOUNDED,EVIDENCE/FRI_AUDIO_WAV
+12,A0_FRI2,phase2 12000 raw PCM equal,PASS_BOUNDED,EVIDENCE/FRI_AUDIO_WAV
+13,A0_FRI3,phase3 1667094 int16 different,FAIL,EVIDENCE/FRI_AUDIO_WAV
+14,A0_FRI3_REPEAT,same ROM repeat PCM hashes exact both,PASS,EVIDENCE/FRI_TRACE
+15,A0_FRI_TIA,7 actual AUD writes 15cl earlier at frame34,FAIL,EVIDENCE/TIA_AUDIO_BUS
+16,A0_FRI_NEG,remove fire f33/34 yields no TIA mismatch,PASS,EVIDENCE/NEGATIVE_CONTROL
+17,A0_FRI_CAUSE,first source instruction causing 5cy,INCONCLUSIVE,05_AUDIO_REGRESSION_ANALYSIS.md
+18,A0_PR58,PR58 inherited sound cause,INCONCLUSIVE,05_AUDIO_REGRESSION_ANALYSIS.md
+19,A0_CAMPAIGN_PCM,PR62-PR65 3320 changed batchhash causal,INCONCLUSIVE,EVIDENCE/STELLA_CAMPAIGN
+20,B0_RAMLAYOUT,pfbuf32 scratch16 total118,PASS,PROVENANCE/identities.json
+21,B0_RAM_LIVENESS,all paths scratch write-before-read,INCONCLUSIVE,06_RAM_STACK_AND_LIVENESS.md
+22,B0_STACK,global all-path max4 nested jsr dynamic,INCONCLUSIVE,06_RAM_STACK_AND_LIVENESS.md
+23,B0_SCORE_BYTES,fresh all 11520 score data bytes PR58/PR62/PR65 same,PASS,ANALYSIS/score_11520_direct_rom_bytes.json
+24,T0_FULL_RASTER,new Gopher 18713 complete 262,PASS_BOUNDED,EVIDENCE/GOPHER_FULL
+25,T0_ALL_DEADLINE,all valid CPU TIA beams,INCONCLUSIVE,07_CPU_TIA_RIOT_TIMING.md
+26,T0_X9,targeted combined x9 presence input,NOT_RUN,07_CPU_TIA_RIOT_TIMING.md
+27,P1_STELLA,new Stella primary 15/15+title/coda,PASS_BOUNDED,EVIDENCE/STELLA_CAMPAIGN
+28,P1_GOPHER,new Gopher primary 15/15+title/coda,PASS_BOUNDED,EVIDENCE/GOPHER_FULL
+29,P1_IDLE,12000 last room idle no auto-win,PASS_BOUNDED,EVIDENCE/IDLE
+30,P1_COUNTER,15 natural causal omitted actions new,NOT_RUN,08_GAMEPLAY_VERIFICATION.md
+31,P1_ALTERNATES,all alternative solutions recovery new,NOT_RUN,08_GAMEPLAY_VERIFICATION.md
+32,P1_U3,12 natural masks/4 cursor matched scene new,NOT_RUN,04_GRAPHICS_REGRESSION_VERIFICATION.md
+33,P1_VIDEO,authentic full gameplay H264 TIA audio,PASS_BOUNDED,EVIDENCE/VIDEO
+34,P2_LONG_STRESS,"Pachinko 3240000 idle,1000000 active",NOT_RUN,11_PACHINKO_HANDOFF.md
+35,HUMAN,"original Atari/RetroN77, human coldplay art audio",NOT_RUN,12_RELEASE_GATE_MATRIX.md
