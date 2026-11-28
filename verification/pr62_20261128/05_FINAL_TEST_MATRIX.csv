@@ -1,0 +1,34 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: MELLANRUM_PR62_VERIFY_PUBLISH_05_FINAL_TEST_MATRIX.csv>
+index,test_id,rom,status,scope,raw_evidence,caveat
+0,G0_SHA,PR62,PASS,16KiB SHA and Git blob,PROVENANCE/identities.json,
+1,G0_PR61_PR58,PR61/PR58,PASS,Original archive ROM SHA and Git blobs,PROVENANCE/identities.json,
+2,G0_ZIP,PR62,PASS,1484/1483 SHA manifest and CRC intake,PROVENANCE/developer_intake.json,
+3,G0_BUILD_C,PR62,PASS,native DASM exact byte rebuild 1,BUILD/PR62_C/ROM_16K_BUILD.json,
+4,G0_BUILD_D,PR62,PASS,native DASM exact byte rebuild 2,BUILD/PR62_D/ROM_16K_BUILD.json,
+5,G0_INVALID_SOURCE_A_B,PR61,FAIL_HARNESS_CORRECTED,"SOURCE/POLISH initially incorrectly chosen; matches PR61, not PR62",BUILD/INVALID_SOURCE_SELECTION_A/ROM_16K_BUILD.json,
+6,P0_I01_20_COLD,PR62,INCONCLUSIVE,"20 cold, 15 divergent RAM; callbacks identical",EVIDENCE/REPLAY_I01/20_runs_summary.json,Actual divergent Stella CPU port reads unavailable
+7,P0_I01_10_COLD,PR61,INCONCLUSIVE,"10 cold, symptom inherited",EVIDENCE/REPLAY_I01_PR61,First exact SWCHA bus-read mismatch not captured
+8,P0_I01_NO_INPUT,PR62,PASS_BOUNDED,8 repeated no-new-input controls,EVIDENCE/REPLAY_IDLE,
+9,P0_I01_PACED,PR62,INCONCLUSIVE,Paced f364 moveWait decrement differs,EVIDENCE/REPLAY_PACED,
+10,P0_GOPHER_REPLAY_PAIR,PR62,PASS_BOUNDED,"2 same-input native Gopher, 1337 frames each; 28 sampled raster points",EVIDENCE/GOPHER_I01,
+11,P0_CPU_3_FRAMES,PR62,PASS_BOUNDED,14275 instruction starts / 3 frames 262 each,EVIDENCE/GOPHER_CPU_INPUT,
+12,P0_EXACT_STELLA_BUS,PR62,NOT_RUN,Actual 6507 reads in diverging libretro core not instrumented,02_CONTROL_REPRODUCIBILITY_RCA.md,
+13,P0_STACK_CFG,PR62,PASS_CONDITIONAL,2833 CFG states 4 JSRS max,EVIDENCE/STATIC/static_report.json,
+14,P0_STEM13,PR62,PASS_CONDITIONAL,75 of 76 cycles ordinary row valid indices,EVIDENCE/STATIC/static_report.json,
+15,P0_BANK1_FORCED,PR62,PASS_BOUNDED,Native Gopher FF90→FF99 forced act2 262 lines,EVIDENCE/GOPHER_BANK_DIAG/result.json,FORCED_RAM_DIAGNOSTIC not natural
+16,P0_SCORE_ORIGINAL,PR62/PR61/PR58,PASS,11520 score data bytes identical,PROVENANCE/identities.json,
+17,P0_GLOBAL_TIMING,PR62,INCONCLUSIVE,All reachable paths and TIA latch deadlines not proven,04_CPU_RASTER_RAM_STACK_BANK_REPORT.md,
+18,P1_STELLA_FULL_CAMPAIGN,PR62,PASS_BOUNDED,18714 Stella callbacks 15/15 coda/title,EVIDENCE/CAMPAIGN_STELLA/result.json,
+19,P1_GOPHER_FULL_CAMPAIGN,PR62,NOT_COMPLETED,Native Gopher run timeout before room15,EVIDENCE/CAMPAIGN_GOPHER,
+20,P1_FRI_60,PR62/PR61/PR58,PASS_BOUNDED,4 phases x 5 cold processes per ROM x240 frames,EVIDENCE/FRI_COLD/analysis.json,
+21,P1_FRI_PCM_SHORT_61_62,PR61/PR62,PASS_BOUNDED,4 matched phase PCM equal 250472 int16 each,EVIDENCE/FRI_COLD/PCM_4PHASES.json,
+22,P1_FRI_PCM_SHORT_58,PR58/PR61/PR62,FAIL_STRICT_PCM,Diffs 22/33334/28390/52128 inherited from PR61,EVIDENCE/FRI_COLD/PCM_4PHASES.json,
+23,P1_FRI_LONG,PR62/PR61/PR58,PASS_BOUNDED,Five cold 12000f phase1 each,EVIDENCE/FRI,Other long phases NOT_COMPLETED; PCM causality uncertain
+24,P1_FRI_LONG_ALL_PHASES,PR62/PR61/PR58,NOT_COMPLETED,Multiple long phase batches hit environment timeout,EVIDENCE/FRI,
+25,P1_PULSE_PR61,PR61,PASS_BOUNDED,18714 callback native pulse >10000 changes 509,EVIDENCE/PULSE_FULL/PR61/result.json,
+26,P1_PULSE_PR62,PR62,PASS_BOUNDED,18714 callback native pulse >10000 changes 4,EVIDENCE/PULSE_FULL/PR62/result.json,
+27,P1_NATURAL_FOUR_MARKERS,PR62,NOT_RUN,Full natural 4-state marker A/B matrix not independently captured,01_INDEPENDENT_VERIFICATION_REPORT.md,
+28,P1_U3_12_CROPS,PR62,NOT_RUN,Independent 12 U3 original natural crops not run,01_INDEPENDENT_VERIFICATION_REPORT.md,
+29,P2_PFREPAIR,PFREPAIR,NOT_RUN,"Diagnostic only, no independent ROM tests",07_ROM_DEVELOPMENT_RECOMMENDATIONS.md,
+30,P2_HUMAN_PHYSICAL,PR62,NOT_RUN,"Human CRT/art/audio, RetroN77 and original Atari not run",01_INDEPENDENT_VERIFICATION_REPORT.md,
