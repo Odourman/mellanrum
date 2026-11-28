@@ -1,0 +1,8 @@
+# MELLANRUM PR62 – oberoende verifiering, 2026-11-28
+
+**Roll:** oberoende VERIFICATION. **Status:** `INDEPENDENT_VERIFICATION_INCONCLUSIVE`, med flera `PASS_BOUNDED`, två rena `BUILD_PASS` och inga bekräftade nya PR62-specifika releaseblockerande ROM-fel inom utfört scope. Inte en releaseattest.
+
+Exakt PR62 Draft-HEAD: `c983df385fef2181b5bde09e92e34090b97bf520`, ROM `SHA256 4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`, 16384 B NTSC F6, Git blob `333661a74384397cc9442a299fccc45b56ba21d6`. PR61 commit `cc549ee106be4fe1ec801eedeb00c677ec5c37e1`, ROM `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`. PR58 commit `c4ca55d6a2ed8e6dc6f7790b0e5ced998011e28a`, ROM `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`. PR62 open/draft/unmerged vid LIVE-kontroll. Inga produktändringar.
+## Separat rekommendation, INTE utförd Pachinko-order
+
+Primärt: En naturlig I01 controllerprofil som producerar f179 eller paced f364-divergens med faktisk CPU-bussread `SWCHA`, `INPT4`, `SWCHB`, RAM-före/efter `prevFire`/`moveWait`, och relevant `INTIM`, `WSYNC` / framephase, matchade på PR61/PR62 i Stella och Gopher. Utgå från exakt bipackade input-spår; kör negativa kontroller som visar att verktyget upptäcker byte- och fasförskjutningar. Sekundärt: riktad kritisk x9/pending/Presence, naturlig scorebank- och bankreturn mellan VBLANK-/overscan, långa FRI-fasers strict PCM. Tredje: grafiskt markörsöverlapptest och stens/pilens kontrast i II/III. Ingen automatisk ny körning, inga miljontals meningslösa frames.
