@@ -1,0 +1,27 @@
+{
+  "bank_order_0_1_2": [
+    {
+      "bank": 0,
+      "length": 3840,
+      "PR65_vs_PR62_mismatches": 0,
+      "PR65_vs_PR58_mismatches": 0,
+      "sha256": "ee1ff213eb7976e0e816524bc2949d07c19a1060347a23d7137437f3b558d12e"
+    },
+    {
+      "bank": 1,
+      "length": 3840,
+      "PR65_vs_PR62_mismatches": 0,
+      "PR65_vs_PR58_mismatches": 0,
+      "sha256": "32356e23028966405eebda456e4a577f8626bb9f5ec3a306cd75d33c34d0081e"
+    },
+    {
+      "bank": 2,
+      "length": 3840,
+      "PR65_vs_PR62_mismatches": 0,
+      "PR65_vs_PR58_mismatches": 0,
+      "sha256": "dbb5d8a2b209323ca5706b3db8a56ff3c727d6d0488aeb8f233f84e8a5760de2"
+    }
+  ],
+  "total_original_score_bytes": 11520,
+  "all_byteidentical": true
+}
