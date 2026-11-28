@@ -1,0 +1,246 @@
+{
+  "PR62_events": 551,
+  "PR65_events": 551,
+  "PR64_events": 551,
+  "changed_PR65_vs_PR62": 7,
+  "records": [
+    {
+      "event": 244,
+      "frame": 34,
+      "register": "AUDF0",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 103,
+        "reg": "AUDF0",
+        "addr": "17",
+        "val": "1e",
+        "PC": "ff27"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 88,
+        "reg": "AUDF0",
+        "addr": "17",
+        "val": "1e",
+        "PC": "ff27"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 88,
+        "reg": "AUDF0",
+        "addr": "17",
+        "val": "1e",
+        "PC": "ff27"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 245,
+      "frame": 34,
+      "register": "AUDV0",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 148,
+        "reg": "AUDV0",
+        "addr": "19",
+        "val": "03",
+        "PC": "ff2f"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 133,
+        "reg": "AUDV0",
+        "addr": "19",
+        "val": "03",
+        "PC": "ff2f"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 21,
+        "clock_relative": 133,
+        "reg": "AUDV0",
+        "addr": "19",
+        "val": "03",
+        "PC": "ff2f"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 246,
+      "frame": 34,
+      "register": "AUDC1",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": -29,
+        "reg": "AUDC1",
+        "addr": "16",
+        "val": "04",
+        "PC": "ff38"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": -44,
+        "reg": "AUDC1",
+        "addr": "16",
+        "val": "04",
+        "PC": "ff38"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": -44,
+        "reg": "AUDC1",
+        "addr": "16",
+        "val": "04",
+        "PC": "ff38"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 247,
+      "frame": 34,
+      "register": "AUDC0",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 10,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "0c",
+        "PC": "ff3f"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": -5,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "0c",
+        "PC": "ff3f"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": -5,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "0c",
+        "PC": "ff3f"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 248,
+      "frame": 34,
+      "register": "AUDF1",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 61,
+        "reg": "AUDF1",
+        "addr": "18",
+        "val": "1a",
+        "PC": "ff48"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 46,
+        "reg": "AUDF1",
+        "addr": "18",
+        "val": "1a",
+        "PC": "ff48"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 46,
+        "reg": "AUDF1",
+        "addr": "18",
+        "val": "1a",
+        "PC": "ff48"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 249,
+      "frame": 34,
+      "register": "AUDV1",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 106,
+        "reg": "AUDV1",
+        "addr": "1a",
+        "val": "00",
+        "PC": "ff50"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 91,
+        "reg": "AUDV1",
+        "addr": "1a",
+        "val": "00",
+        "PC": "ff50"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 22,
+        "clock_relative": 91,
+        "reg": "AUDV1",
+        "addr": "1a",
+        "val": "00",
+        "PC": "ff50"
+      },
+      "delta_colorclocks": -15
+    },
+    {
+      "event": 250,
+      "frame": 34,
+      "register": "AUDC0",
+      "same_value": true,
+      "PR62": {
+        "frame": 34,
+        "scanline": 23,
+        "clock_relative": 73,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "08",
+        "PC": "ffdf"
+      },
+      "PR65": {
+        "frame": 34,
+        "scanline": 23,
+        "clock_relative": 58,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "08",
+        "PC": "ffdf"
+      },
+      "PR64": {
+        "frame": 34,
+        "scanline": 23,
+        "clock_relative": 58,
+        "reg": "AUDC0",
+        "addr": "15",
+        "val": "08",
+        "PC": "ffdf"
+      },
+      "delta_colorclocks": -15
+    }
+  ]
+}
