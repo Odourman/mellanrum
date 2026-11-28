@@ -1,0 +1,10 @@
+# MELLANRUM PR62 – oberoende verifiering, 2026-11-28
+
+**Roll:** oberoende VERIFICATION. **Status:** `INDEPENDENT_VERIFICATION_INCONCLUSIVE`, med flera `PASS_BOUNDED`, två rena `BUILD_PASS` och inga bekräftade nya PR62-specifika releaseblockerande ROM-fel inom utfört scope. Inte en releaseattest.
+
+Exakt PR62 Draft-HEAD: `c983df385fef2181b5bde09e92e34090b97bf520`, ROM `SHA256 4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`, 16384 B NTSC F6, Git blob `333661a74384397cc9442a299fccc45b56ba21d6`. PR61 commit `cc549ee106be4fe1ec801eedeb00c677ec5c37e1`, ROM `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`. PR58 commit `c4ca55d6a2ed8e6dc6f7790b0e5ced998011e28a`, ROM `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`. PR62 open/draft/unmerged vid LIVE-kontroll. Inga produktändringar.
+## Fyra faser, korta kalla kontroller
+
+Egen källa `EVIDENCE/FRI_COLD/analysis.json` och `PCM_4PHASES.json`, plus samtliga autentiska råa PCM och inputloggar i ZIP. 4 faser×3 original ROM×5 rena processer×240 callbacks = 60 färdigställda körningar. PR62 och PR61 hade bitidentisk PCM i fyra representativa A/B-faspar; PR58 avvek med respektive **22 / 33334 / 28390 / 52128** int16-värden av **250472** per fas, exakt samma differens mot PR61. Detta stöder att skillnaden mot PR58 redan fanns i PR61. `PCM_SHA` från varje körning i `FRI_COLD/*/summary.json`. PR61 fas2 en avvikande same-ROM-körning av fem; ingen odokumenterad justering eller tyst align.
+
+Egen selektiv 12000-frame fas1 har fem kompletta körningar per kandidat och referens, utan vald spelstatus/bildskillnad; andra långfaser avbröts och är NOT_COMPLETED. Utvecklarens separata lång-fönster jämför 50299808 raw int16 och anger 11681972 / 12155154 PR62 vs PR58 olika. Detta stannar en numerisk FAIL för strict full-payload parity. Den korta deterministiska faspariteten *ersätter inte* långt ljud-/inputorsaksbevis. Ingen faktisk mänsklig ljudlyssning, ingen fysisk TIA. Bitidentiska korta samples kräver inte bitidentiska framtida scorefaser.
