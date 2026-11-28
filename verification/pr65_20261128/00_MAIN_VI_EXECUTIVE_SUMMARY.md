@@ -1,0 +1,21 @@
+# MELLANRUM: SKOGEN SOM LYSSNAR — PR65, FINAL POLISH III-B
+
+**Roll:** Oberoende VERIFICATION | **Datum:** 2026-11-28 | **Slutstatus:** `PR65_INDEPENDENT_VERIFICATION_PARTIAL_WITH_OPEN_BLOCKERS`.
+
+**Exakt testobjekt:** PR65 HEAD `06f705d98a8411178816fa2c9c80e8d23a7cff64`, 16 384 byte NTSC F6, ROM SHA-256 `59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498`. Referenser: PR62 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`, PR64 `2110c9b62d5ff2faeb3ef56862b5d4f6c641e5da6db4682d1f3c2d91c4a4a2b7`, PR58 `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`. Alla identiteter bibehålls separat. PR65 var Draft/open/unmerged vid intaget.
+
+**Evidensregel:** Bara nya verkligt utförda kommandon/loggar räknas som nya oberoende prov. Utvecklarens egna körningar är historisk referens och inte automatiskt PASS. Test-only apparater och emulatorer ändrar inte produkten. Diagnostik utan naturlig controller märks separat. Alla bilder här är autentiska emulatorkällor och inga renderade konceptbilder. Fysisk konsol, RetroN77 och mänsklig bedömning NOT_RUN.
+
+## Beslutsrelevant slutsats
+
+**Byggintegritet PASS.** Två nya rena native DASM-byggen, utvecklarens två CI-ROM:ar, Drive-ROM och GitHub-ROM har exakt samma 16 384 byte och SHA. Fyra bankhashar, bankvektorer och standard F6 är kontrollerade.
+
+**Grafikfix PASS_BOUNDED.** Tre nya egna 18 714-call Stella-processer PR62/64/65 visar exakt PR62→PR64 985, PR62→PR65 737 och PR64→PR65 248 full-frame hashskillnader. Ny kall PR65-A2 är pixel-/PCM-/RAM-identisk med PR65-A. Alla 130 versionsbundna ShadowCrown/Stem-read-slot värden jämfördes direkt från två nya ROM-byggen och är identiska. Ingen ytterligare oavsiktlig bildskillnad i den profilen. Den avsiktliga förbättringen till fyra vertikala flygpositioner finns kvar inom den återfunna 737-framebildskillnaden, men det är inte ett mänskligt acceptanstest.
+
+**FRI-ljudet har en REPRODUCERAD AVVIKELSE.** Stock Stella libretro, rå PCM från fyra ×12 000-rutorsprofiler: fas0/1/2 0 int16-skillnader; **fas3 1 667 094/12 574 952 int16-skillnader**, 2 527 förändrade PCM-framehashar. Ny PR65/PR62 samma-ROM-kallomkörning av fas3 reproducerar respektive output exakt. Native Gopher2600 visar **sju faktiska TIA AUD-registerskrivningar 15 colorclocks tidigare i PR65 (likaså PR64) på frame34**, lika registervärden. Separat negativ kontroll: utan FIRE just frame33–34 försvinner alla tidsskillnader i 550 jämförda naturliga AUD-skrivningar. **FAIL i strikt PCM-/TIA-write-timing-paritet i detta korrekt avgränsade stock/natural-case; hörbar skada INCONCLUSIVE.** Developer FAST-latched 0/4 är en separat teknik med annat capture-/inputkontrakt och upphäver inte stock-fyndet.
+
+**Spelkampanj PASS_BOUNDED:** Egen Stella 18 714 callbacks, 15/15 rum och coda/titel, ingen POKE. Egen Gopher2600 18 714 TV FRAME-kommandon, 172 speltillståndsobservationer, alla 15 vinster; 18 713 faktiska fullständiga 262-linjers observationer + 1 partiell uppstartsframe på 20 linjer. En ny korrekt synlig 640×456 H264-video med autentiskt fångat TIA-ljud finns i bevispaketet. 12 000 frames idle från naturligt nådd rum15-start gav ingen passiv vinst (bounded).
+
+**Öppna kritiska grindar:** fullständig 6507/TIA-busstimingsäkerhet för alla giltiga branchkombinationer, fullständigt RAM read-before-write/livstid och stack/F6-highwater, oberoende alla alternativa/kausala lösningar och x9/RESET/SELECT-matris, mänsklig ljudbedömning och fysisk hårdvara. Ingen global `INDEPENDENT_VERIFICATION_PASS` för kandidatens release.
+
+**Rekommendation till MAIN VI:** PR65 är en stark **visuell och spelbar jämförelsekandidat**, men bör **inte promoveras till ersättare för PR62 eller release** innan FIRE-utlösta FRI-fas3-TIA-timingen och dess icke-identiska stock PCM har en explicit riskdisposition. Om strikt ljudparitet är bindande krävs separat ROM DEVELOPMENT-fixorder, ny SHA och målverifiering. Ingen sådan kodändring, merge eller specialiststart utförs här. Bevara PR62 som stabil jämförelsereferens.
