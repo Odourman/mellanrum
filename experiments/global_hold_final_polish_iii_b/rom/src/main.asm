@@ -940,11 +940,14 @@ FieldDone:
 
 BeatTick:
         jsr V6CosmeticPhase
-        jsr MoveOwl
+        ; FRI only. Banked phase helper costs 11 cycles more than PFRT.
+        ; MoveOwl/PassableCandidate do not read usedFire or beat.
+        ; Tail-call saves 9 cycles, skip redundant LDA #0 saves 2.
         lda #0
         sta usedFire
         inc beat
-        rts
+        jmp MoveOwlZero
+        nop                 ; preserve all following PCs
 
 ToggleTree:
 ; Inline DecodeKey to remove one live JSR frame. Six NOPs replace the
@@ -987,6 +990,7 @@ DecodedKeyInline:
 
 MoveOwl:
         lda #0
+MoveOwlZero:
         sta attempt
 TryOwlDirection:
         ldx attempt
