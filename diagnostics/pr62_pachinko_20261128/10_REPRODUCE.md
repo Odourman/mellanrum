@@ -1,0 +1,12 @@
+# Reproduction from pinned archived scripts
+**PACHINKO diagnostic-only**, 2026-11-28. Exact PR62 commit `c983df385fef2181b5bde09e92e34090b97bf520`, 16384B F6 NTSC SHA256 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`. PR61 `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`, PR58 `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`.
+
+[Complete own raw evidence, 10 detailed reports, 4 full real TIA WAVs, binaries, native scripts (Google Drive)](https://drive.google.com/file/d/1-Wfbw2P4DPjH4eIy-WEvdfxkLZSjBfwj/view) — 22,730,785 B; SHA256 `bbb4bb78b55201e018458391c72c9f7d0d4f1fbcab3a3c668b0519a3be09611c`; 283 ZIP entries, CRC PASS, 282/282 own file hashes independently checked on uploaded readback.
+
+Download ZIP and verify `SHA256SUMS.txt` (282 entries) + ZIP CRC; archive includes original 3 full ROMs, actual four-bank DASM build, original source and exact native Stella/Gopher/DASM binaries, original 128B RAM/callback/FB traces, 4 genuine untruncated WAVs, 1x PNGs, and reference Verification run0/run1 **separately labeled as references**.
+
+The exact executed test source is **inside the evidence ZIP** under `CODE/` and `local/`; the GitHub tools below are a supplementary quick checker. For f364: compare `REFERENCE/VERIFICATION_PACED/run_0/trace.json.zlib` to `EVIDENCE/INPUT/drop_363/trace.json.zlib`: frames 0..389 full 128B RAM and framebuffer hash equal 390/390. For native Gopher, replay `EVIDENCE/GOPHER/gopher_baseline/commands.txt` and `gopher_drop363/commands.txt` with exact PR62 ROM; parser-free raw logs show SWCHA 7F vs FF and related moveDir/moveWait. Paths embedded in original scripts may require rewriting only diagnostic paths, NOT ROM/source or controller inputs.
+
+To build original PR62 source: `PATH=<path-to-DASM>:$PATH python rom/f6/build_f6.py --out build/pachinko` from the extracted `SOURCE/PR62_ORIGINAL_SOURCE.zip` root; exact result SHA256 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`. For FRI untruncated capture: `CODE/pachinko_fri_fullpcm.py` in its extracted expected directory, `--phase 1 --frames 3000`; the complete callback and WAV sampleframes must both equal 1571476. Do not use prior report 12000 frames/2400-frame WAV as if it were a complete 200s audio capture.
+
+Downloaded original evidence is more detailed than these GitHub summary documents. All test code there is unchanged and cross-referenced.
