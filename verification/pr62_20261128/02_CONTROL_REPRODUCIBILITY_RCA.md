@@ -1,0 +1,12 @@
+# MELLANRUM PR62 – oberoende verifiering, 2026-11-28
+
+**Roll:** oberoende VERIFICATION. **Status:** `INDEPENDENT_VERIFICATION_INCONCLUSIVE`, med flera `PASS_BOUNDED`, två rena `BUILD_PASS` och inga bekräftade nya PR62-specifika releaseblockerande ROM-fel inom utfört scope. Inte en releaseattest.
+
+Exakt PR62 Draft-HEAD: `c983df385fef2181b5bde09e92e34090b97bf520`, ROM `SHA256 4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`, 16384 B NTSC F6, Git blob `333661a74384397cc9442a299fccc45b56ba21d6`. PR61 commit `cc549ee106be4fe1ec801eedeb00c677ec5c37e1`, ROM `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`. PR58 commit `c4ca55d6a2ed8e6dc6f7790b0e5ced998011e28a`, ROM `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`. PR62 open/draft/unmerged vid LIVE-kontroll. Inga produktändringar.
+## Original och egen reproduktion
+
+Developer originally saw random controller/model differences I01 at f356 (`ackFrames`, `prevFire`) and f797 (`cursorX`,`prevFire`); 319 controller inputs shared. Egen källa `EVIDENCE/REPLAY_I01/20_runs_summary.json` demonstrerar 15/20 RAM-differenser mellan kalla separata Stella-processer på 1337-frame identiskt controller-RLE och konstant emulatorhash. Fält i `input_state` frontend-logg var byteidentiska mellan samtliga 20, men detta är inte samma sak som riktiga 6507-bussreads av SWCHA/INPT4. Tio PR61-kallstarter och paced-profile gav samma slags problem, medan no-input fallet och native Gopher2/2 var deterministiska.
+
+Möjliga förklaringar: (a) Stella libretro `retro_run`-callback hittills inte stark fas-orakel för ReadInput; (b) skillnader i emulatorns interna state/init eller körfas; (c) 6507-input timing som skiljer trots samma frontend-callback; (d) verkligt ROM-/RIOT-beroende. **Inget av dessa antas bevisat** utan samtidig CPU-bussread och TIA/RIOT/scanline i den avvikande Stella-körningen. `moveWait` 2→0 vs 2→1 vid paced f364 med `beatFrames` 78→77 är vårt starkaste begränsade reproduktionsvittne; man kan inte likställa denna observation med exakt första CPU-read avvikelse.
+
+**Åtgärdsplan till MAIN**: instrumentera SWCHA/INPT4 faktiska CPU-read i samma Stella-kärna och kör två fasta kalla replay med första diff-stat f179 eller f364, logga PC/bank/frame/timer/beam/register-data; om de är lika följs första write till `prevFire`/`moveWait`; om olika spåras input sample/poll och RIOT. Dokumentera negativ kontroll med en avsiktligt injicerad annan controlleredge i testharness; ingen spelkodändring. Teststatus ROOT_CAUSE=INCONCLUSIVE.
