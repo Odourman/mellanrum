@@ -1,0 +1,8 @@
+# PR62 cold test reliability, partial idle and random
+**PACHINKO diagnostic-only**, 2026-11-28. Exact PR62 commit `c983df385fef2181b5bde09e92e34090b97bf520`, 16384B F6 NTSC SHA256 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`. PR61 `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`, PR58 `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`.
+
+[Complete own raw evidence, 10 detailed reports, 4 full real TIA WAVs, binaries, native scripts (Google Drive)](https://drive.google.com/file/d/1-Wfbw2P4DPjH4eIy-WEvdfxkLZSjBfwj/view) — 22,730,785 B; SHA256 `bbb4bb78b55201e018458391c72c9f7d0d4f1fbcab3a3c668b0519a3be09611c`; 283 ZIP entries, CRC PASS, 282/282 own file hashes independently checked on uploaded readback.
+
+20 paced PR62 cold 410-frame runs: **one** unique RAM, framebuffer and callback series. 12 seeded random PR62 900-frame runs (seed 62001): 9 distinct RAM series and7 distinct framebuffers but 1 identical frontend-callback series, first difference vs run0 f460–543. 8 PR61 random 900-frame runs same profile:5 RAM/3 framebuffers and1 callback sequence. PR62 same cold idle profile three times 1500 frames: all identical, 1463 post-title no-input campaignframes each, no unexpected room win. Two additional 700-frame cold idle completed; unfinished extra long batch was NOT_RUN after environment timeout.
+
+**Do not claim all 15 rooms** or the requested 15×216000, 1M random active gameplay, softlock recovery and 15-room replay PASS. Explicitly NOT_RUN because the prerequisite reliable random-input CPU bus mechanism remains unsettled. Full per-run 128B RAM/callback/FB hashes and input RLE are embedded in Drive ZIP.
