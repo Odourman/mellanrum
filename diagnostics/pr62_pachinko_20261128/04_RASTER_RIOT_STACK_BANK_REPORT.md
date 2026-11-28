@@ -1,0 +1,6 @@
+# Gopher 262-line and bounded F6/stack trace
+**PACHINKO diagnostic-only**, 2026-11-28. Exact PR62 commit `c983df385fef2181b5bde09e92e34090b97bf520`, 16384B F6 NTSC SHA256 `4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace`. PR61 `ef23e846b6b5ed9ba120ffbced01670d1bd29cf7b8cb2d0dcce841820bb81bf8`, PR58 `4d14a6c8a886962f0ab5def14e69309676bc5dacb805c7aeca2ab1ff225cf7d5`.
+
+[Complete own raw evidence, 10 detailed reports, 4 full real TIA WAVs, binaries, native scripts (Google Drive)](https://drive.google.com/file/d/1-Wfbw2P4DPjH4eIy-WEvdfxkLZSjBfwj/view) — 22,730,785 B; SHA256 `bbb4bb78b55201e018458391c72c9f7d0d4f1fbcab3a3c668b0519a3be09611c`; 283 ZIP entries, CRC PASS, 282/282 own file hashes independently checked on uploaded readback.
+
+Native Gopher executable ELF SHA `7b12dff57fcb73154122d2477f35d9c8ae8b344649bc0faa8ff6f5663c70470b`, original exact PR62 ROM. 3 × 375 genuine headless frame commands, 12 selected complete TV FRAME raster samples all 262 scanlines, 0 parser errors. One natural 16-frame F6 TRACE window with 16 reads FFF6 +16 reads FFF9, zero reads/writes at 01F6/01F7/01F8; only bank0/3 path. This does NOT prove full standard F6 bank1/2, 8-byte stack max, hardware RIOT aliases, 76 CPU cycles per scanline all-path, actual TIA-write deadlines or physical Atari. All global properties INCONCLUSIVE / NOT_RUN.
