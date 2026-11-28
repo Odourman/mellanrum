@@ -1,0 +1,75 @@
+{
+  "pr65_rom_sha256": "59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498",
+  "pr62_rom_sha256": "4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace",
+  "rows": [
+    {
+      "label": "ShadowCrownOr",
+      "count": 33,
+      "candidate_addr": "0xfe00",
+      "reference_addr": "0xfe50",
+      "cand_first_last": [
+        "0x0",
+        "0xff"
+      ],
+      "ref_first_last": [
+        "0x0",
+        "0xff"
+      ],
+      "same_values": true,
+      "candidate_crosses_page": false,
+      "mismatch_indexes": []
+    },
+    {
+      "label": "ShadowCrownAnd",
+      "count": 33,
+      "candidate_addr": "0xfe18",
+      "reference_addr": "0xfe68",
+      "cand_first_last": [
+        "0xff",
+        "0x0"
+      ],
+      "ref_first_last": [
+        "0xff",
+        "0x0"
+      ],
+      "same_values": true,
+      "candidate_crosses_page": false,
+      "mismatch_indexes": []
+    },
+    {
+      "label": "ShadowStemOr",
+      "count": 32,
+      "candidate_addr": "0xfe30",
+      "reference_addr": "0xfe80",
+      "cand_first_last": [
+        "0x0",
+        "0xff"
+      ],
+      "ref_first_last": [
+        "0x0",
+        "0xff"
+      ],
+      "same_values": true,
+      "candidate_crosses_page": false,
+      "mismatch_indexes": []
+    },
+    {
+      "label": "ShadowStemAnd",
+      "count": 32,
+      "candidate_addr": "0xfe48",
+      "reference_addr": "0xfe98",
+      "cand_first_last": [
+        "0xff",
+        "0x18"
+      ],
+      "ref_first_last": [
+        "0xff",
+        "0x18"
+      ],
+      "same_values": true,
+      "candidate_crosses_page": false,
+      "mismatch_indexes": []
+    }
+  ],
+  "number_of_compared_valid_read_slots": 130
+}
