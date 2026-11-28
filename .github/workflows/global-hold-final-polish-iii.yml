@@ -1,0 +1,26 @@
+name: GLOBAL HOLD final polish III native F6
+on:
+  push:
+    branches: [romdev/pr62-final-polish-iii-20261128]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for i in 1 2 3; do sudo apt-get update && sudo apt-get install -y dasm && break; done
+          command -v dasm
+      - working-directory: experiments/global_hold_final_polish_iii
+        run: |
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo '2110c9b62d5ff2faeb3ef56862b5d4f6c641e5da6db4682d1f3c2d91c4a4a2b7  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-polish-iii-native
+          path: experiments/global_hold_final_polish_iii/build1/
