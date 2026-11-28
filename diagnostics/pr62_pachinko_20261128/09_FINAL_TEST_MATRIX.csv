@@ -1,0 +1,20 @@
+family,completed,frames_or_items,status
+PR62 clean DASM and actual CI parity,1,16384 bytes,PASS
+Developer archive manifest,1483,0,PASS
+Verification archive manifest,643,0,PASS
+PR62 paced two adapters,20,8200,PASS_BOUNDED
+PR62 random same callback cold,12,10800,FAIL_REPRODUCIBILITY
+PR61 random same callback cold,8,7200,FAIL_REPRODUCIBILITY
+PR62 cold I01 idle after title,3,4389,PASS_BOUNDED
+PR62 cold short idle pilot,2,1400,PASS_BOUNDED
+One frame negative input sweep,5,1950,PASS_BOUNDED
+Two original screenshot comparator runs,2,780,PASS_BOUNDED
+Gopher genuine SWCHA and F6 traces,3,1125,PASS_BOUNDED
+Four complete FRI audio captures,4,12000,PASS_BOUNDED
+FRI PR62 vs PR61 exact PCM,1,3000,PASS_BOUNDED
+FRI PR62 vs PR58 inherited mismatch,1,3000,FAIL_STRICT_INHERITED
+Stella actual anomalous CPU bus read,0,0,INCONCLUSIVE
+Global allpath 76cycle and stack/bank1/2,0,0,INCONCLUSIVE
+PFREPAIR static diff and SHA,1,16384 bytes,INCONCLUSIVE_FUNCTIONAL
+15x216000 idle and one million random gameplay,0,0,NOT_RUN
+Physical hardware and human assessment,0,0,NOT_RUN
