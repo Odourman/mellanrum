@@ -1,0 +1,415 @@
+{
+  "rom_identity": {
+    "PR65": "59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498",
+    "PR62": "4d48a19e81f4d50e86fbda406deacd081b6fb72e0f7a7da9cc9e547c3f7d1ace"
+  },
+  "campaign": {
+    "P62_P64": {
+      "frames": 18714,
+      "fb_differences": 985,
+      "PCM_batch_differences": 3320,
+      "RAM_128byte_differences": 18713
+    },
+    "P62_P65": {
+      "frames": 18714,
+      "fb_differences": 737,
+      "PCM_batch_differences": 3320,
+      "RAM_128byte_differences": 18713
+    },
+    "P64_P65": {
+      "frames": 18714,
+      "fb_differences": 248,
+      "PCM_batch_differences": 0,
+      "RAM_128byte_differences": 18680
+    },
+    "P65_P65_repeat": {
+      "frames": 18714,
+      "fb_differences": 0,
+      "PCM_batch_differences": 0,
+      "RAM_128byte_differences": 0
+    }
+  },
+  "fri": {
+    "phase0": {
+      "callbacks": 12000,
+      "framebuffers_different": 0,
+      "PCM_batch_hashes_different": 0,
+      "PCM_raw_int16_differences": 0,
+      "first_PCM_int16_diff_index": null,
+      "int16_per_ROM": 12574952,
+      "WAV_PR62_sha256": "e4ab24a8a2855e9c00e4ab1eaf2718cf9d539364781574e2b7e0d9edf042b53c",
+      "WAV_PR65_sha256": "e4ab24a8a2855e9c00e4ab1eaf2718cf9d539364781574e2b7e0d9edf042b53c",
+      "same_input_mask": true,
+      "audio_n_mismatches": 0
+    },
+    "phase1": {
+      "callbacks": 12000,
+      "framebuffers_different": 0,
+      "PCM_batch_hashes_different": 0,
+      "PCM_raw_int16_differences": 0,
+      "first_PCM_int16_diff_index": null,
+      "int16_per_ROM": 12574952,
+      "WAV_PR62_sha256": "7aed27f8de9736e79b8a0630a4d8a2d5093ccdea969f3ab17460ccdc0a1ff2d4",
+      "WAV_PR65_sha256": "7aed27f8de9736e79b8a0630a4d8a2d5093ccdea969f3ab17460ccdc0a1ff2d4",
+      "same_input_mask": true,
+      "audio_n_mismatches": 0
+    },
+    "phase2": {
+      "callbacks": 12000,
+      "framebuffers_different": 0,
+      "PCM_batch_hashes_different": 0,
+      "PCM_raw_int16_differences": 0,
+      "first_PCM_int16_diff_index": null,
+      "int16_per_ROM": 12574952,
+      "WAV_PR62_sha256": "12a3392c76f18c9c1137c02652f6edf40e2e69f1b1a29bc80d3b36dd0e52ee8f",
+      "WAV_PR65_sha256": "12a3392c76f18c9c1137c02652f6edf40e2e69f1b1a29bc80d3b36dd0e52ee8f",
+      "same_input_mask": true,
+      "audio_n_mismatches": 0
+    },
+    "phase3": {
+      "callbacks": 12000,
+      "framebuffers_different": 0,
+      "PCM_batch_hashes_different": 2527,
+      "PCM_raw_int16_differences": 1667094,
+      "first_PCM_int16_diff_index": 44118,
+      "int16_per_ROM": 12574952,
+      "WAV_PR62_sha256": "3be31450970f0707af200ffc843677c96649ac946085949a2d1b2fca5defcc9e",
+      "WAV_PR65_sha256": "046a03c50d68aa88ca162940456e21180f5559540741fcf9a2c9437f90a0a7cb",
+      "same_input_mask": true,
+      "audio_n_mismatches": 0
+    }
+  },
+  "fri3_repeat": {
+    "P62": {
+      "callbacks": 12000,
+      "pcm_framehash_mismatches": 0,
+      "fb_mismatches": 0,
+      "input_mask_mismatches": 0
+    },
+    "P65": {
+      "callbacks": 12000,
+      "pcm_framehash_mismatches": 0,
+      "fb_mismatches": 0,
+      "input_mask_mismatches": 0
+    }
+  },
+  "TIA_audio_real_bus": {
+    "PR62_events": 551,
+    "PR65_events": 551,
+    "PR64_events": 551,
+    "changed_PR65_vs_PR62": 7,
+    "records": [
+      {
+        "event": 244,
+        "frame": 34,
+        "register": "AUDF0",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 103,
+          "reg": "AUDF0",
+          "addr": "17",
+          "val": "1e",
+          "PC": "ff27"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 88,
+          "reg": "AUDF0",
+          "addr": "17",
+          "val": "1e",
+          "PC": "ff27"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 88,
+          "reg": "AUDF0",
+          "addr": "17",
+          "val": "1e",
+          "PC": "ff27"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 245,
+        "frame": 34,
+        "register": "AUDV0",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 148,
+          "reg": "AUDV0",
+          "addr": "19",
+          "val": "03",
+          "PC": "ff2f"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 133,
+          "reg": "AUDV0",
+          "addr": "19",
+          "val": "03",
+          "PC": "ff2f"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 21,
+          "clock_relative": 133,
+          "reg": "AUDV0",
+          "addr": "19",
+          "val": "03",
+          "PC": "ff2f"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 246,
+        "frame": 34,
+        "register": "AUDC1",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": -29,
+          "reg": "AUDC1",
+          "addr": "16",
+          "val": "04",
+          "PC": "ff38"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": -44,
+          "reg": "AUDC1",
+          "addr": "16",
+          "val": "04",
+          "PC": "ff38"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": -44,
+          "reg": "AUDC1",
+          "addr": "16",
+          "val": "04",
+          "PC": "ff38"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 247,
+        "frame": 34,
+        "register": "AUDC0",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 10,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "0c",
+          "PC": "ff3f"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": -5,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "0c",
+          "PC": "ff3f"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": -5,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "0c",
+          "PC": "ff3f"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 248,
+        "frame": 34,
+        "register": "AUDF1",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 61,
+          "reg": "AUDF1",
+          "addr": "18",
+          "val": "1a",
+          "PC": "ff48"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 46,
+          "reg": "AUDF1",
+          "addr": "18",
+          "val": "1a",
+          "PC": "ff48"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 46,
+          "reg": "AUDF1",
+          "addr": "18",
+          "val": "1a",
+          "PC": "ff48"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 249,
+        "frame": 34,
+        "register": "AUDV1",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 106,
+          "reg": "AUDV1",
+          "addr": "1a",
+          "val": "00",
+          "PC": "ff50"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 91,
+          "reg": "AUDV1",
+          "addr": "1a",
+          "val": "00",
+          "PC": "ff50"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 22,
+          "clock_relative": 91,
+          "reg": "AUDV1",
+          "addr": "1a",
+          "val": "00",
+          "PC": "ff50"
+        },
+        "delta_colorclocks": -15
+      },
+      {
+        "event": 250,
+        "frame": 34,
+        "register": "AUDC0",
+        "same_value": true,
+        "PR62": {
+          "frame": 34,
+          "scanline": 23,
+          "clock_relative": 73,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "08",
+          "PC": "ffdf"
+        },
+        "PR65": {
+          "frame": 34,
+          "scanline": 23,
+          "clock_relative": 58,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "08",
+          "PC": "ffdf"
+        },
+        "PR64": {
+          "frame": 34,
+          "scanline": 23,
+          "clock_relative": 58,
+          "reg": "AUDC0",
+          "addr": "15",
+          "val": "08",
+          "PC": "ffdf"
+        },
+        "delta_colorclocks": -15
+      }
+    ]
+  },
+  "negative_control": {
+    "original": {
+      "event_count_PR62": 551,
+      "event_count_PR65": 551,
+      "diff_event_count": 7
+    },
+    "without_fire_33_34": {
+      "event_count_PR62": 550,
+      "event_count_PR65": 550,
+      "diff_event_count": 0
+    }
+  },
+  "independent_video": {
+    "origin": "new_real_stella_8.0pre_independent_capture",
+    "rom_sha256": "59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498",
+    "core_sha256": "2130ed1153cef66ef3f34bf9063f675f1f3342bc18320eb9ae5101743e3042df",
+    "frames": 18714,
+    "width": 160,
+    "height": 228,
+    "audio_sampleframes": 9805612,
+    "audio_rate": 31440,
+    "raw_video_sha256": "dba6097aa5cc4598b80fc8640c2e7f8f4038f97a0ee96171da12945252ae58cc",
+    "tia_audio_sha256": "78856d7fe01e81f7f452218ebb7959665593d3688b47477d7edb1361e1615552",
+    "shots": [
+      "frame_0000000.png",
+      "frame_0000034.png",
+      "frame_0000729.png",
+      "frame_0011727.png",
+      "frame_0011728.png",
+      "frame_0017985.png",
+      "frame_0018448.png",
+      "frame_0018449.png",
+      "frame_0018705.png",
+      "frame_0018713.png"
+    ],
+    "elapsed_seconds": 15.6
+  },
+  "gopher_full": {
+    "rom_sha256": "59d5f48aff316794d10f6c80813c62e5dd1ef45b6bd1ba3ead4cb89f61f0b498",
+    "source_guided_input_provenance": "developer_original/DATA/gopher2/commands.txt; new independent 6507 Gopher CPU execution",
+    "gopher_sha256": "7b12dff57fcb73154122d2477f35d9c8ae8b344649bc0faa8ff6f5663c70470b",
+    "log_sha256": "d787e19bcc653f2fcd5aa0380b0399c76ee087ecc82add916651637a7c839645",
+    "exit": 0,
+    "tv_samples": 18714,
+    "full_262": 18713,
+    "initial_partial_count": 1,
+    "other_totals": [
+      [
+        0,
+        20
+      ]
+    ],
+    "b8_count": 173,
+    "won_rooms": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "final_mode": 0,
+    "expected_wins_match": true
+  }
+}
