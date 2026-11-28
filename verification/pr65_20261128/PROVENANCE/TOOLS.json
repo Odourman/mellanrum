@@ -1,0 +1,18 @@
+{
+  "dasm": {
+    "version": "2.20.14.1",
+    "sha256": "cfb23732297a4fe1c8d4a78d44206037d97733aedb2772503bbf029a4aa91291"
+  },
+  "gopher2600": {
+    "source_commit": "74c544203378c1448a33c29bc8b4586079b050f4",
+    "elf_sha256": "7b12dff57fcb73154122d2477f35d9c8ae8b344649bc0faa8ff6f5663c70470b"
+  },
+  "stella_core": {
+    "source_commit": "8dd5600",
+    "elf_sha256": "2130ed1153cef66ef3f34bf9063f675f1f3342bc18320eb9ae5101743e3042df",
+    "mode": "stock libretro, no binary instrumented hooks"
+  },
+  "ffmpeg": {
+    "mode": "H264 640x456 @60fps, AAC audio at 32kHz encoded from actual 31.44kHz PCM"
+  }
+}
