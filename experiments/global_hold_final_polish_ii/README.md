@@ -1,0 +1,1 @@
+PR61-based Final Polish II candidate. Stable active campaign backdrop, differentiated act palette, local accepted/denied masks, Presence warning volume. Original 11520 score bytes, main.asm, all room maps and U3 unchanged. FRI strict PCM and vertical interpolation still open; no release. Build: python3 rom/f6/build_f6.py --out build
