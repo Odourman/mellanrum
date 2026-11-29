@@ -348,7 +348,7 @@ StickActive:
         cmp moveDir
         beq StickHeld
         sta moveDir
-        lda #3             ; campaign repeat 4 frames
+        lda #11            ; campaign first repeat after 12 frames, held repeat 4
         ldx mode
         cpx #4
         bne SaveRepeat

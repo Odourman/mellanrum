@@ -17,7 +17,7 @@ jobs:
           python3 rom/f6/build_f6.py --out build2
           cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
           cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
-          echo 'a92909865bed1a0fca4f63628b0baaf27985f5e20d1fd8e825b2fb40277e2f4a  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          echo '2d19e23034a434dfd8cc40de5ba0b8bce49ed542e465296403477548d8f1ebbf  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
       - uses: actions/upload-artifact@v4
         with:
           name: gameplay-recovery-i-native
