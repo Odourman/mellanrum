@@ -1,0 +1,5 @@
+# MIRROR FOREST GAMEPLAY RECOVERY II — EXPERIMENT ONLY
+
+Owner-authorized work order f1e4d8742b4c1417c92dc3ab06cb3ae6a2f178cc. Frozen PR66 parent 94433a6a03e56460f21d28365382e6f78b5cea55. Integrated candidate ROM 198a1ad69ae318e5a503808ecddb334480d03037172328bf6d40ec021d52d76f, 16384 bytes F6 NTSC. Two native local builds byte-identical; stock Stella model-guided natural controller route 15/15, 10227 callbacks, title return. Initial 1500 Gopher observations include one startup partial and 1499 complete 262-line frames after split-path correction. Model 56,371 states, zero deadlocks in one-edit-per-tick abstraction. Isolated diagnostic PoC ff212ae474e32bdf8903a8fce1f14b9f603ae4a84a39a6f5322941af7d7d2f31: both sides, 16 physical tree choices, 1097 full 262-line frames. Integrated renderer alters original crown and stem appearance; FRI/coda/Presence fidelity, complete pixel equivalence, all-path timing and stress, human acceptance remain open. Do not promote, merge or release.
+
+Build from this directory: python3 rom/f6/build_f6.py --out build1. See Drive delivery https://drive.google.com/drive/folders/1QBz_XPR4IpWY0RQNsnckGubdrYv60B5z.

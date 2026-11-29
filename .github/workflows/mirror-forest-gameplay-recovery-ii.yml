@@ -1,0 +1,33 @@
+name: MIRROR FOREST II native experiment build
+on:
+  push:
+    branches: [romdev/mirror-forest-gameplay-recovery-ii-20261129]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y dasm
+      - working-directory: experiments/mirror_forest_gameplay_recovery_ii
+        run: |
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo '198a1ad69ae318e5a503808ecddb334480d03037172328bf6d40ec021d52d76f  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          dasm poc/mirror.asm -f3 -opoc/bank3.bin -lpoc/mirror.lst -spoc/mirror.sym
+          cat build1/bank0.bin build1/bank1.bin build1/bank2.bin poc/bank3.bin > poc/rebuilt.bin
+          cmp poc/rebuilt.bin poc/MIRROR_FOREST_POC.bin
+          echo 'ff212ae474e32bdf8903a8fce1f14b9f603ae4a84a39a6f5322941af7d7d2f31  poc/rebuilt.bin' | sha256sum -c
+          python3 model/mirror_model.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mirror-forest-ii-native-experiment
+          path: |
+            experiments/mirror_forest_gameplay_recovery_ii/build1/
+            experiments/mirror_forest_gameplay_recovery_ii/poc/
+            experiments/mirror_forest_gameplay_recovery_ii/model/audit.json
