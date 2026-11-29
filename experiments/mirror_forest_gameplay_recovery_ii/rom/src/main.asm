@@ -1426,11 +1426,9 @@ CommonMask:
         lda pfbuf+1,y
         ldx shadowOn
         beq CommonShadowDone
-        ldx workY
-        txa
-        and #7
-        tax
-        lda pfbuf+1,y
+        ; workY is initial multiple of eight plus rowIndex.
+        ; A already holds pfbuf+1,y, unchanged by LDX/BEQ.
+        ldx rowIndex
         and CompactShadow,x
 CommonShadowDone:
         sta candidateD
