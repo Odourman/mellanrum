@@ -104,80 +104,51 @@ EventSound:
         lda mode
         cmp #1
         bne EventSoundEnd
-        lda presence
-        bne PresenceSound
-        lda ackFrames
-        beq AutoMoveAccent
-        ldx ackType
-        cpx #2
-        beq DenialSound
-        bne AutoAccent
-AutoMoveAccent:
-        lda beatFrames
-        cmp #30
-        bcc AutoStateSound
-AutoAccent:
-        ldx usedFire
-        cpx #3
-        bne AccentSound
-        lda slot1Key
-        bmi AutoStateSound
-        ldx #9
-AccentSound:
-        lda EventDivisor,x
-        sta AUDF1
-        lda #5
-        sta AUDV1
+        jmp CampaignEventEntry
 EventSoundEnd:
         rts
-DenialSound:
-        lda #11
-        sta AUDF1
-        lda #2
-        sta AUDV1
-        rts
-PresenceSound:
-        and #1
-        sta AUDV1
-        rts
-AutoStateSound:
-        lda polarity
-        asl
-        tax
+CampaignStonePulse:
+        sta attempt
+        lda ackFrames
+        beq PulseHold
+        lda ackType
+        cmp #1
+        bne PulseHold
+        lda fireX
+        cmp stoneX
+        bne PulseHold
+        lda fireY
+        cmp stoneY
+        beq PulseBright
+PulseHold:
         lda owlX
-        sec
-        sbc stoneX,x
-        bpl DistanceX
-        eor #$FF
-        adc #1
-DistanceX:
-        sta workX
+        cmp stoneX
+        bne PulseDone
         lda owlY
-        sec
-        sbc stoneY,x
-        bpl DistanceY
-        eor #$FF
-        adc #1
-DistanceY:
-        clc
-        adc workX
-        cmp #3
-        bcc DistanceClass
-        lda #3
-DistanceClass:
-        ldx polarity
-        beq DistanceRed
-        ora #4
-DistanceRed:
-        tax
-        lda StateDivisor,x
-        sta AUDF1
+        cmp stoneY
+        bne PulseDone
+        lda soundStep
+        and #$10
+        beq PulseDone
+PulseBright:
+        lda attempt
+        ora #$0E
+        sta attempt
+PulseDone:
+        jmp PlayScore
+PFLoadPad:
+        ldx #5
+PFLoadPadLoop:
+        dex
+        bne PFLoadPadLoop
+        nop
+        nop
         rts
-StateDivisor:
-        dc.b 28,26,23,20,12,15,18,21
-EventDivisor:
-        dc.b 31,19,12,31,29,25,15,31,7,23
-
+PresenceMask:
+        dc.b $FF,$FF,$3F,$1F,$3F,$FF,$FF,$FF
+        dc.b $FF,$FF,$1F,$3F,$1F,$FF,$FF,$FF
+        dc.b $FF,$FF,$1F,$07,$1F,$FF,$FF,$FF
+        ds $FD50-*, $EA
 NumberEntry:
         lda mode
         cmp #3

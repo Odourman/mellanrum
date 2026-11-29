@@ -155,9 +155,10 @@ Frame:
         jsr SetShadowVisibility
         jsr PrepareOwlFrame
         jsr PlaceObjects
-        lda slot0Key
-        bmi WaitVBlank
         jsr MirrorPrepare
+        bcs RenderFRI
+        nop
+        nop
 WaitVBlank:
         lda INTIM
         bne WaitVBlank
@@ -167,13 +168,14 @@ WaitVBlank:
         lda mode
         beq RenderTitle
         lda beat
-        sta pending
+        pha
         jsr RenderPlay
-        lda pending
+        pla
         sta beat
-        lda #0
-        sta pending
         jmp EndVisible
+RenderFRI:
+        jsr FRIEntry
+        jmp WaitOverscan
 RenderTitle:
         jsr DrawTitle
 EndVisible:
@@ -181,9 +183,11 @@ EndVisible:
         sta VBLANK
         lda #35
         sta TIM64T
-        lda slot0Key
-        bmi WaitOverscan
-        jsr MirrorRestoreMap
+        jsr FRIEntry         ; restore map and prefetch next ACT II controls in bank1
+        nop
+        nop
+        nop
+        nop
 WaitOverscan:
         lda INTIM
         bne WaitOverscan
@@ -968,6 +972,48 @@ BeatTick:
         jmp MoveOwlZero
         nop                 ; preserve all following PCs
 
+PassableCandidate:
+        lda candidateX
+        cmp stoneX
+        bne TryExitOverride
+        lda candidateY
+        cmp stoneY
+        beq PassYes
+TryExitOverride:
+        lda candidateX
+        cmp exitX
+        bne CheckTreeCell
+        lda candidateY
+        cmp exitY
+        beq PassYes
+CheckTreeCell:
+        lda candidateX
+        cmp #5
+        bcc CandidateLeft
+        eor #$FF
+        clc
+        adc #10
+CandidateLeft:
+        tax
+        ldy candidateY
+        lda mapRows,y
+        and BitMask,x
+        beq IsBaseClear
+        lda phase
+        bne PassYes
+        jmp PassNo
+IsBaseClear:
+        lda phase
+        beq PassYes
+        ; Issue #21: no invisible marker hover collision override.
+        ; Only a deliberate FIRE edit can open a mutable tree.
+PassNo:
+        clc
+        rts
+PassYes:
+        sec
+        rts
+
 MoveOwl:
         lda #0
 MoveOwlZero:
@@ -1048,48 +1094,6 @@ OwlTryNext:
         jmp TryOwlDirection
 OwlNoExit:
         rts
-PassableCandidate:
-        lda candidateX
-        cmp stoneX
-        bne TryExitOverride
-        lda candidateY
-        cmp stoneY
-        beq PassYes
-TryExitOverride:
-        lda candidateX
-        cmp exitX
-        bne CheckTreeCell
-        lda candidateY
-        cmp exitY
-        beq PassYes
-CheckTreeCell:
-        lda candidateX
-        cmp #5
-        bcc CandidateLeft
-        eor #$FF
-        clc
-        adc #10
-CandidateLeft:
-        tax
-        ldy candidateY
-        lda mapRows,y
-        and BitMask,x
-        beq IsBaseClear
-        lda phase
-        bne PassYes
-        jmp PassNo
-IsBaseClear:
-        lda phase
-        beq PassYes
-        ; Issue #21: no invisible marker hover collision override.
-        ; Only a deliberate FIRE edit can open a mutable tree.
-PassNo:
-        clc
-        rts
-PassYes:
-        sec
-        rts
-
 ; Coarse/fine horizontal TIA positioning in VBLANK, four genuine TIA objects.
 ; X is TIA index: 0=P0 U3 owl, 1=P1 both S3 sigils, 2=M0 cursor; BL spare.
 PlaceObjects:
@@ -1432,8 +1436,8 @@ CommonMask:
         beq CommonShadowDone
         ; workY is initial multiple of eight plus rowIndex.
         ; A already holds pfbuf+1,y, unchanged by LDX/BEQ.
-        ldx rowIndex
-        and CompactShadow,x
+        ldx candidateY
+        and PresenceMask,x
 CommonShadowDone:
         sta candidateD
 MaskReady:
@@ -1495,12 +1499,6 @@ GateExitLow:
         lda mapPtr+1
         and NarrowMask,x
         sta PF1,x
-        lda mode
-        cmp #4
-        bne GateExitDone
-        lda #<BlankSprite
-        sta pfPtr
-GateExitDone:
         ldy #5
         sta WSYNC
         ldx moveTemp
@@ -1652,6 +1650,7 @@ StemLastFast:
         beq AllRowsFinished
         lda beat
         sta PF1,x
+        inc candidateY       ; after final PF write: do not delay the beam
         jmp NextRow
 AllRowsFinished:
         ; bottom 16 status scanlines, polarity is encoded in a mirrored slash.
@@ -1877,7 +1876,16 @@ SplitIndex:
 ; mapRows borrowed only between MirrorPrepare and MirrorRestoreMap.
 ; mapPtr: crown left/right; pendingKey/beat: stem left/right; moveTemp: affected PF register.
 MirrorPrepare:
+        lda moveTemp
+        sta candidateY
+        lda mode
+        cmp #3
+        bcs MirrorPrepareDone
+        cmp #1
+        bcc MirrorPrepareDone
+        clc                 ; mode 1/2 with empty slot must not enter FRI
         lda slot0Key
+        bmi MirrorPrepareDone
         and #15
         tax
         lda MirrorX,x
@@ -1923,38 +1931,11 @@ MirrorOther:
         tay
         lda pfbuf,y
         sta mapRows+6
+        clc
+MirrorPrepareDone:
         rts
 ; restore immutable base map in overscan. No gameplay runs while borrowed.
-MirrorRestoreMap:
-        lda #$1F
-        sta mapRows
-        sta mapRows+7
-        lda room
-        asl
-        clc
-        adc room
-        tax
-        ldy #1
-MirrorRestoreLoop:
-        lda RoomData0,x
-        and #15
-        asl
-        ora #1
-        sta mapRows,y
-        iny
-        lda RoomData0,x
-        lsr
-        lsr
-        lsr
-        lsr
-        asl
-        ora #1
-        sta mapRows,y
-        iny
-        inx
-        cpy #7
-        bne MirrorRestoreLoop
-        rts
+        ds $FBFE-*, $EA       ; preserve immutable data addresses
         include "rom/src/data.inc"
 
 ; Issue48: SELECT must not leave mode=2 (room won) after resetting the room.
@@ -2037,17 +2018,16 @@ FieldPulse:
         ldx mode
         cpx #1
         bne FieldPulseStore
+        jmp CampaignStonePulse
 FieldPulseStore:
         sta attempt
         jmp PlayScore
-PFLoadPad:
-        ldx #5
-PFLoadPadLoop:
-        dex
-        bne PFLoadPadLoop
+        ORG $FF70
+CampaignEventEntry:
+        lda $FFF7
         nop
         nop
-        rts
+        nop
         ORG $FF78
         ; Every bank has the 6507 trampoline at the exact SAME address.
         ; $FFF6+X selects F6 bank 0..2, then execution falls into the selected
@@ -2068,6 +2048,12 @@ Position15:
         sta RESP0,x
         rts
 
+        ORG $FF8A
+FRIEntry:
+        lda $FFF7
+        nop
+        nop
+        nop
         ORG $FF90
 F6ScoreTrampoline:
         lda $FFF6,x

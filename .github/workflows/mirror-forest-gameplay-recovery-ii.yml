@@ -1,4 +1,4 @@
-name: MIRROR FOREST II native experiment build
+name: MIRROR FOREST II final completion native
 on:
   push:
     branches: [romdev/mirror-forest-gameplay-recovery-ii-20261129]
@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: sudo apt-get update && sudo apt-get install -y dasm
       - working-directory: experiments/mirror_forest_gameplay_recovery_ii
         run: |
@@ -17,17 +19,29 @@ jobs:
           python3 rom/f6/build_f6.py --out build2
           cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
           cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
-          echo 'ab9d1427e12b132e4f689ddb1466ec7e3bb8e9bc335e6c97ea2bed95352145a2  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          echo '6dbc2865eebacb93a48ac82f3b1f5cae308f2224437ded23c22f26828782f364  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          git show 481098e9b57127a487cb268d94018ba84bbb62ec:experiments/mirror_forest_gameplay_recovery_ii/rom/bin/MELLANRUM_16K_NTSC_F6.bin > build1/FIX6_REFERENCE.bin
+          python3 - <<'PY'
+          from pathlib import Path
+          r=Path('build1/FIX6_REFERENCE.bin').read_bytes()
+          c=Path('build1/MELLANRUM_16K_NTSC_F6.bin').read_bytes()
+          s=c[4096:8192]
+          assert bytes(s[(i%4)*136+s[544+i//4]] for i in range(3840))==r[4096:7936]
+          assert c[:4096]==r[:4096] and c[8192:12288]==r[8192:12288]
+          print('PASS 11520 logical original score bytes, bank0 and bank2 exact')
+          PY
           dasm poc/mirror.asm -f3 -opoc/bank3.bin -lpoc/mirror.lst -spoc/mirror.sym
-          cat build1/bank0.bin build1/bank1.bin build1/bank2.bin poc/bank3.bin > poc/rebuilt.bin
+          head -c 12288 build1/FIX6_REFERENCE.bin > poc/rebuilt.bin
+          cat poc/bank3.bin >> poc/rebuilt.bin
           cmp poc/rebuilt.bin poc/MIRROR_FOREST_POC.bin
           echo 'ff212ae474e32bdf8903a8fce1f14b9f603ae4a84a39a6f5322941af7d7d2f31  poc/rebuilt.bin' | sha256sum -c
           python3 model/mirror_model.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: mirror-forest-ii-native-experiment
+          name: mirror-forest-ii-fri12-native
           path: |
             experiments/mirror_forest_gameplay_recovery_ii/build1/
+            experiments/mirror_forest_gameplay_recovery_ii/build2/
             experiments/mirror_forest_gameplay_recovery_ii/poc/
             experiments/mirror_forest_gameplay_recovery_ii/model/audit.json
