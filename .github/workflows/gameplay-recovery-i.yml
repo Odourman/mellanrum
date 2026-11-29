@@ -1,0 +1,24 @@
+name: GAMEPLAY RECOVERY I native F6
+on:
+  push:
+    branches: [romdev/pr65-gameplay-recovery-20261129]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y dasm
+      - working-directory: experiments/gameplay_recovery_i
+        run: |
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo 'a92909865bed1a0fca4f63628b0baaf27985f5e20d1fd8e825b2fb40277e2f4a  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gameplay-recovery-i-native
+          path: experiments/gameplay_recovery_i/build1/
