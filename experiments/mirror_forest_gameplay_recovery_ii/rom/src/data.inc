@@ -15,16 +15,8 @@ TurnOffset:
         dc.b $00,$01,$03,$02
 BitMask:
         dc.b $01,$02,$04,$08,$10
-GroupBase:
-        dc.b $00,$05,$0A,$0F,$14,$19,$1E,$23
-PFBase:
-        dc.b $00,$04,$08,$0C,$10,$14,$18,$1C
 UpperPFOffset:
         dc.b $00,$00,$00,$01,$01
-LowerPFOffset:
-        dc.b $02,$02,$02,$03,$03
-LowerToggle:
-        dc.b $20,$40,$04,$02,$20 ; slender trunk
 PresenceHUD:
         dc.b $00,$04,$0A,$01
 PaletteBG:
@@ -241,6 +233,18 @@ KeepPresenceStatus:
         jmp Top16
 MoveGlyph:
         dc.b 0,0,0,0,$18,$66,$24,0,0,0
+TitleLeftPF0:
+        dc.b $00,$40,$C0,$C0,$40,$40,$00
+TitleRightPF0:
+        dc.b $00,$40,$D0,$D0,$D0,$50,$00
+NumberRows:
+        dc.b $E4,$AC,$A4,$A4,$EE,$EE,$A2,$AE,$A8,$EE,$EE,$A2,$AE,$A2,$EE,$EA,$AA,$AE,$A2,$E2,$EE,$A8,$AE,$A2,$EE,$EE,$A8,$AE,$AA,$EE,$EE,$A2,$A2,$A2,$E2,$EE,$AA,$AE,$AA,$EE,$EE,$AA,$AE,$A2,$EE,$4E,$CA,$4A,$4A,$EE,$44,$CC,$44,$44,$EE,$4E,$C2,$4E,$48,$EE,$4E,$C2,$4E,$42,$EE,$4A,$CA,$4E,$42,$E2,$4E,$C8,$4E,$42,$EE
+OwlFrameLo:
+        dc.b <OwlB0,<OwlDown0,<OwlB0,<OwlUp0
+        dc.b <OwlB1,<OwlDown1,<OwlB1,<OwlUp1
+        dc.b <OwlB2,<OwlDown2,<OwlB2,<OwlUp2
+OwlReflect:
+        dc.b $00,$00,$08,$00
 BlankSprite:
         dc.b $00,$00,$00,$00,$00,$00,$00,$00,$00
 ; U3 mirrored horizontally with vertical beak; user-approved B0/B1/B2.
@@ -263,36 +267,10 @@ OwlUp1:
 OwlUp2:
         dc.b $3E,$7E,$5F,$FE,$E6,$5F,$7E,$3E,$00
 ; FP3B: retain all U3 ROM masks and their page. Repack only trailing data.
-OwlFrameLo:
-        dc.b <OwlB0,<OwlDown0,<OwlB0,<OwlUp0
-        dc.b <OwlB1,<OwlDown1,<OwlB1,<OwlUp1
-        dc.b <OwlB2,<OwlDown2,<OwlB2,<OwlUp2
-OwlReflect:
-        dc.b $00,$00,$08,$00
-NumberRows:
-        dc.b $E4,$AC,$A4,$A4,$EE,$EE,$A2,$AE,$A8,$EE,$EE,$A2,$AE,$A2,$EE,$EA,$AA,$AE,$A2,$E2,$EE,$A8,$AE,$A2,$EE,$EE,$A8,$AE,$AA,$EE,$EE,$A2,$A2,$A2,$E2,$EE,$AA,$AE,$AA,$EE,$EE,$AA,$AE,$A2,$EE,$4E,$CA,$4A,$4A,$EE,$44,$CC,$44,$44,$EE,$4E,$C2,$4E,$48,$EE,$4E,$C2,$4E,$42,$EE,$4A,$CA,$4E,$42,$E2,$4E,$C8,$4E,$42,$EE
-TitleLeftPF0:
-        dc.b $00,$40,$C0,$C0,$40,$40,$00
-TitleRightPF0:
-        dc.b $00,$40,$D0,$D0,$D0,$50,$00
-TitleLeftPF1:
-        dc.b $00,$BA,$A2,$B2,$A2,$BB,$00
-TitleRightPF1:
-        dc.b $00,$B2,$AA,$B2,$AA,$AB,$00
-TitleLeftPF2:
-        dc.b $00,$84,$44,$C4,$44,$5D,$00
-TitleRightPF2:
-        dc.b $00,$15,$1D,$1D,$15,$15,$00
-GlyphB:
-        dc.b $08,$0C,$0E,$FF,$FF,$0E,$0C,$08,$00
-CursorSpriteLo:
-        dc.b <CursorIdle,<CursorAck,<CursorDenied,<CursorIntercept
-; Explicit shared immutable shadow streams. Crown domain 0..32, stem 0..31.
-; Continuation aliases are intentional legacy visual values, not unrelated reads.
-; The assembler and native ROM audit both enforce the layout and all tail bytes.
 GlyphA:
         dc.b $24,$5A,$24,$18,$24,$42,$24,$18,$00
-; Preserve same-page HUD low pointers; play cursor uses explicit hi/lo tables.
+GlyphB:
+        dc.b $08,$0C,$0E,$FF,$FF,$0E,$0C,$08,$00
 CursorPlayNeutral:
         dc.b $00,$06,$06,$06,$06,$06,$06,$00 ; two clear brackets
 CursorPlayAccepted:
@@ -301,10 +279,23 @@ CursorPlayDenied:
         dc.b $06,$00,$00,$06,$06,$00,$00,$06 ; blocked ends
 CursorPlayIntercept:
         dc.b $02,$00,$04,$00,$04,$00,$02,$00 ; broken Presence
+        IF >BlankSprite != >(CursorPlayIntercept+7)
+        ERR
+        ENDIF
+TitleLeftPF1:
+        dc.b $00,$BA,$A2,$B2,$A2,$BB,$00
+TitleRightPF1:
+        dc.b $00,$B2,$AA,$B2,$AA,$AB,$00
+TitleLeftPF2:
+        dc.b $00,$84,$44,$C4,$44,$5D,$00
+TitleRightPF2:
+        dc.b $00,$15,$1D,$1D,$15,$15,$00
+; Explicit shared immutable shadow streams. Crown domain 0..32, stem 0..31.
+; Continuation aliases are intentional legacy visual values, not unrelated reads.
+; The assembler and native ROM audit both enforce the layout and all tail bytes.
+; Preserve same-page HUD low pointers; play cursor uses explicit hi/lo tables.
 CursorPlayLo:
         dc.b <CursorPlayNeutral,<CursorPlayAccepted,<CursorPlayDenied,<CursorPlayIntercept
-CursorPlayHi:
-        dc.b >CursorPlayNeutral,>CursorPlayAccepted,>CursorPlayDenied,>CursorPlayIntercept
 CursorIdle:
         dc.b $00,$3C,$42,$81,$81,$42,$3C,$00 ; open circle
 CursorAck:

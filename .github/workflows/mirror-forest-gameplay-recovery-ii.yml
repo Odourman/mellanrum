@@ -17,7 +17,7 @@ jobs:
           python3 rom/f6/build_f6.py --out build2
           cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
           cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
-          echo '8cf8bdc65493991636ce1e446f9991c97a7d55dbeefd67149868d11ef5f5d62d  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          echo 'ab9d1427e12b132e4f689ddb1466ec7e3bb8e9bc335e6c97ea2bed95352145a2  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
           dasm poc/mirror.asm -f3 -opoc/bank3.bin -lpoc/mirror.lst -spoc/mirror.sym
           cat build1/bank0.bin build1/bank1.bin build1/bank2.bin poc/bank3.bin > poc/rebuilt.bin
           cmp poc/rebuilt.bin poc/MIRROR_FOREST_POC.bin

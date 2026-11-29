@@ -1191,8 +1191,6 @@ MarkerAtNewCell:
 MarkerStyleChosen:
         lda CursorPlayLo,x
         sta candidateX       ; reuses non-kernel scratch, no new RIOT bytes
-        lda CursorPlayHi,x
-        sta candidateY
         sta WSYNC
         sta HMOVE
 NoObjects:
@@ -1207,7 +1205,6 @@ NumDelay:
         dec pfIndex
         lda pfIndex
         jmp NumberTail
-        ds 2,$EA
 
 
 ; Issue32: eight evolving 256-frame pages = 34.1-second aural envelope.
@@ -1388,18 +1385,22 @@ NumberContinue:
         lda #0
         sta rowIndex
         sta pfIndex
-        lda moveTemp
-        sta workY
+        lda #>BlankSprite
+        sta sprite1Ptr+1
+        sta pfPtr+1
+        sta markerPtr+1
+        lda #$60
+        sta PF0
 NextRow:
         sta WSYNC
-        lda #0
-        sta PF1
-        sta PF2
         lda slot0Key
         bmi CommonMask
         lda mapRows+5
         cmp rowIndex
         bne CommonMask
+        lda #0
+        sta PF1
+        sta PF2
         lda mapRows
         sta mapPtr
         lda mapRows+1
@@ -1415,12 +1416,15 @@ NextRow:
         jmp MaskReady
 CommonMask:
         ldy pfIndex
+        lda pfbuf+2,y
+        sta PF1
+        sta pendingKey
+        sta beat
+        lda pfbuf+3,y
+        sta PF2
         lda pfbuf,y
         sta mapPtr
         sta mapPtr+1
-        lda pfbuf+2,y
-        sta pendingKey
-        sta beat
         lda #0
         sta moveTemp
         lda pfbuf+1,y
@@ -1440,104 +1444,132 @@ MaskReady:
         eor #1
         tax
         lda candidateD
-        sta PF1,x
+        and NarrowMask,x
+        sta workY
         lda rowIndex
         ora #8
         jsr SelectOwlBand
         ldy #7
         sta WSYNC
+        lda workY
+        sta PF1,x
         ldx moveTemp
         lda mapPtr
+        and NarrowMask,x
         sta PF1,x
         lda (sprite0Ptr),y
         sta GRP0
+        bit pfbuf
+        bit pfbuf
+        bit pfbuf
+        lda mapPtr+1
+        and NarrowMask,x
+        sta PF1,x
         lda rowIndex
         cmp stoneY
-        bne GateBlank0
-        ldy #<GlyphA
-        lda #>GlyphA
-        bne GateStore0
-GateBlank0:
-        ldy #<BlankSprite
-        lda #>BlankSprite
-        nop
-GateStore0:
-        sty sprite1Ptr
-        sta sprite1Ptr+1
-        ldx moveTemp
-        nop
-        lda mapPtr+1
-        sta PF1,x
+        bne GateStoneBlank
+        lda #<GlyphA
+        bne GateStoneLow
+GateStoneBlank:
+        lda #<BlankSprite
+GateStoneLow:
+        sta sprite1Ptr
         ldy #6
         sta WSYNC
         ldx moveTemp
         lda mapPtr
+        and NarrowMask,x
         sta PF1,x
         lda (sprite0Ptr),y
         sta GRP0
         lda rowIndex
         cmp exitY
-        bne GateBlank1
-        ldy #<GlyphB
-        lda #>GlyphB
-        bne GateStore1
-GateBlank1:
-        ldy #<BlankSprite
-        lda #>BlankSprite
+        bne GateExitBlank
+        lda #<GlyphB
+        bne GateExitLow
+GateExitBlank:
+        lda #<BlankSprite
         nop
-GateStore1:
-        sty pfPtr
-        sta pfPtr+1
-        ldx moveTemp
-        nop
+GateExitLow:
+        sta pfPtr
         lda mapPtr+1
+        and NarrowMask,x
         sta PF1,x
+        lda mode
+        cmp #4
+        bne GateExitDone
+        lda #<BlankSprite
+        sta pfPtr
+GateExitDone:
         ldy #5
         sta WSYNC
         ldx moveTemp
         lda mapPtr
+        and NarrowMask,x
         sta PF1,x
         lda (sprite0Ptr),y
         sta GRP0
         lda rowIndex
         cmp cursorY
-        bne GateBlank2
-        ldy candidateX
-        lda candidateY
-        bne GateStore2
-GateBlank2:
-        ldy #<BlankSprite
-        lda #>BlankSprite
-        nop
-        nop
-GateStore2:
-        sty markerPtr
-        sta markerPtr+1
-        ldx moveTemp
+        bne GateMarkerBlank
+        lda candidateX
+        bne GateMarkerLow
+GateMarkerBlank:
+        lda #<BlankSprite
+        bit pfbuf
+GateMarkerLow:
+        sta markerPtr
         lda mapPtr+1
+        and NarrowMask,x
         sta PF1,x
         ldy #4
+        sta WSYNC
+        ldx moveTemp
+        lda mapPtr
+        and NarrowMask,x
+        sta PF1,x
+        lda (sprite0Ptr),y
+        sta GRP0
+        ldx #2
+NarrowDelay:
+        dex
+        bne NarrowDelay
+        ldx moveTemp
+        nop
+        lda mapPtr+1
+        and NarrowMask,x
+        sta PF1,x
+        txa
+        eor #1
+        tax
+        ldy #3
 CrownLine:
         sta WSYNC
+        lda candidateD
+        sta PF1,x
+        ldx moveTemp
         lda mapPtr
         sta PF1,x
         lda (sprite0Ptr),y
         sta GRP0
-        ldx #4
-CrownDelay:
+        ldx #2
+WideDelay:
         dex
-        bne CrownDelay
+        bne WideDelay
         ldx moveTemp
-        nop
-        nop
+        bit pfbuf
         lda mapPtr+1
         sta PF1,x
         dey
-        bpl CrownLine
-        lda moveTemp
+        bmi CrownDone
+        txa
         eor #1
-        clc
-        adc pfIndex
+        tax
+        bpl CrownLine
+CrownDone:
+        txa
+        eor #1
+        ora pfIndex
         tay
         lda pfbuf+2,y
         sta candidateD
@@ -1615,15 +1647,12 @@ StemLastFast:
         adc #4
         sta pfIndex
         inc rowIndex
-        inc workY
         lda rowIndex
         cmp #8
         beq AllRowsFinished
         lda beat
         sta PF1,x
         jmp NextRow
-CompactShadow:
-        dc.b $FF,$FF,$3F,$1F,$3F,$FF,$FF,$FF
 AllRowsFinished:
         ; bottom 16 status scanlines, polarity is encoded in a mirrored slash.
         lda #0
@@ -1798,6 +1827,18 @@ AutoWingIndex:
         tax
         jmp OwlFrameReady
 OldWings:
+        ; Hide the owl late in the coda before entering the raster kernel.
+        ; Nonnegative sentinel never matches a crown or stem row.
+        lda mode
+        cmp #3
+        bne LegacyWingIndex
+        lda codaHi
+        bne LegacyWingIndex
+        lda codaLo
+        bmi LegacyWingIndex
+        lda #$10
+        sta slot1Due
+LegacyWingIndex:
         lda beatFrames
         ldx #0
         cmp #55
@@ -1883,8 +1924,6 @@ MirrorOther:
         lda pfbuf,y
         sta mapRows+6
         rts
-MirrorClear:
-        dc.b $FF,$0F,$F0,$F0,$0F
 ; restore immutable base map in overscan. No gameplay runs while borrowed.
 MirrorRestoreMap:
         lda #$1F
@@ -1975,19 +2014,10 @@ AutoVertical:
 MoveEventDone:
         rts
 SelectOwlBand:
-        ldx slot1Due
+        bit slot1Due
         bmi SelectSplitBand
         cmp slot1Due
         bne NoOwlOnRow
-        lda mode
-        cmp #3
-        bne OwlPresent
-        lda codaHi
-        bne OwlPresent
-        lda codaLo
-        cmp #128
-        bcc NoOwlOnRow
-OwlPresent:
         lda workX
         bne SetOwlPtr
 NoOwlOnRow:
@@ -1996,15 +2026,11 @@ SetOwlPtr:
         sta sprite0Ptr
         lda #>BlankSprite
         sta sprite0Ptr+1
-        lda #0
         rts
-SplitStemPtr:
-        lda #<owlRenderScratch+6
 SplitPtr:
         sta sprite0Ptr
         lda #0
         sta sprite0Ptr+1
-        lda owlRenderScratch+15
         rts
 ; Restore the eight-cycle legacy FRI score-dispatch phase without the obsolete local field pulse.
 FieldPulse:
@@ -2015,7 +2041,7 @@ FieldPulseStore:
         sta attempt
         jmp PlayScore
 PFLoadPad:
-        ldx #6
+        ldx #5
 PFLoadPadLoop:
         dex
         bne PFLoadPadLoop
@@ -2069,15 +2095,17 @@ SelectSplitBand:
         bne NoOwlOnRow
         lda #<owlRenderScratch
         bne SplitPtr
+MirrorClear:
+        dc.b $FF,$0F,$F0,$F0,$0F
         ORG $FFB0
 V6CosmeticPhase:
         lda $FFF6
 VerticalPrepBank:
         lda $FFF7
-SplitPtrLogic:
-        beq SplitStemPtr
-        lda #<owlRenderScratch
-        bne SplitPtr
+NarrowMask:
+        dc.b $7D,$3E
+CompactShadow:
+        dc.b $FF,$FF,$3F,$1F,$3F,$FF,$FF,$FF
         ORG $FFC3
 ; A three-stage coda: the forest darkens and finally disappears.
 ; U3 vanishes late while the glowing S3 stone is still readable.
@@ -2091,6 +2119,8 @@ RegrowEvent:
         sta usedFire
 RegrowReturn:
         jmp V6TurnDone
+CursorSpriteLo:
+        dc.b <CursorIdle,<CursorAck,<CursorDenied,<CursorIntercept
         ORG $FFDA
 CodaPalette:
         ; Compact: never execute from F6 bank-switch hotspots $FFF6-$FFF9.
