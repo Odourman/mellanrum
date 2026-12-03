@@ -1,0 +1,27 @@
+name: TONAL DRONE AUDIO LAB I native
+on:
+  push:
+    branches: [romdev/tonal-drone-audio-lab-i-20261203]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y dasm
+      - working-directory: experiments/tonal_drone_audio_lab_i
+        run: |
+          for v in A B C; do
+            (cd "$v"; python3 rom/f6/build_f6.py --out build1; python3 rom/f6/build_f6.py --out build2; cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin; cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin; test $(wc -c < build1/MELLANRUM_16K_NTSC_F6.bin) -eq 16384) || exit 1
+          done
+          echo "64183d5cc9fe052d81e234f995f0ea70b2adf59be567e5ebbf3f31550dbf6db1  A/build1/MELLANRUM_16K_NTSC_F6.bin" | sha256sum -c
+          echo "8772d76fdd25dee155da9de49dcc4f7e52edfb7a830489781de5d28a943227a9  B/build1/MELLANRUM_16K_NTSC_F6.bin" | sha256sum -c
+          echo "24d9724cf23d7a9da603224d46a739d20c1c9ba7a3b4045584b41ad7d9fa4534  C/build1/MELLANRUM_16K_NTSC_F6.bin" | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tonal-drone-audio-lab-i-native
+          path: |
+            experiments/tonal_drone_audio_lab_i/*/build1/
+            experiments/tonal_drone_audio_lab_i/*/build2/
