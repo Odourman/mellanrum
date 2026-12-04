@@ -1,0 +1,7 @@
+# FRI SKOG, protected PR69 music and PR70 renderer – bounded diagnostics
+
+PR70 and protected PR69 original Drive ROM verified. PR70 bank0 and bank2 byte-identical; bank1 changes7 bytes, bank3 changes2920. Music source composition protected.
+Cold (no savestate) real Stella PR70/69 four 2400-frame FRI variants, extra PR70 rerun (21600 frames), selected statuses and genuine audio callbacks: variants0,2,3 parity for actual FB and PCM; variant1 framebuffer differs but the same-ROM six repetitions have PR70 4 distinct FB histories and PR69 6, whereas PCM remains identical. No PR70-specific strict all-profile FRI FAIL justified without actual matched core bus and reproducible graphics.
+Three additional native actual bus-capture 800frame FRI profile0 PR70/PR69/PR70 repeated had identical FB and PCM; 20-run PR70 same-callback profiling caught f618 and f621 CPU SWCHA differences (see 01). 4 ×50k normal FRI per ROM NOT_RUN.
+Real continuous long idle four216000 frames, genuine 16 TIA WAV snippets near 0/65536/131072/196608, no observed illogical phase reset in sampled RAM. Full two-channel register-phase exact HF-Q01 math, subjective musical perception, full long raw WAV NOT_RUN.
+Actual Gopher 330frame input trace, 164 sampled complete 262 NTSC rasters, F6 hotspots, 5512 longer attempt NOT_COMPLETED after approximately1417; global 76cycles allpaths, P0 asymmetric crown75/76 TIA deadlines, all four bank/stack RIOT writes not proven. Physical Atari NOT_RUN.
