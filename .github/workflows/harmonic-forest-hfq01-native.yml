@@ -1,0 +1,44 @@
+name: Harmonic Forest HF-Q01 native phase fix
+on:
+  push:
+    branches: [romdev/harmonic-forest-music-phase-fix-20261204]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y dasm
+      - working-directory: experiments/harmonic_forest_music_phase_fix/
+        run: |
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo '7f3d5b5b1f9a3dbe23ad8e144350204175f74b07b66286c6f7335e878ad82068  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          orig=Path('../tonal_drone_audio_lab_i/B/rom/bin/MELLANRUM_16K_NTSC_F6.bin').read_bytes()
+          fix=Path('build1/MELLANRUM_16K_NTSC_F6.bin').read_bytes()
+          assert hashlib.sha256(orig).hexdigest()=='8772d76fdd25dee155da9de49dcc4f7e52edfb7a830489781de5d28a943227a9'
+          assert len(fix)==16384 and fix[8192:12288]==orig[8192:12288]
+          assert Path('composition.json').read_bytes()==Path('../tonal_drone_audio_lab_i/B/composition.json').read_bytes()
+          sym={x.split()[0]:int(x.split()[1],16)-0xf000 for x in Path('build1/bank0.sym').read_text().splitlines() if len(x.split())>=2 and all(z in '0123456789abcdefABCDEF' for z in x.split()[1])}
+          for n,size in [('BassNotes',64),('BassVolume',64),('NoteControl',15),('NoteDivisor',15),('HighBeat',256),('HighRem',256),('LowBeat',256),('LowRem',256)]:
+              a=sym[n];assert fix[a:a+size]==orig[a:a+size],n
+          for i in range(25*256):
+              h,l=divmod(i,256);r=fix[sym['HighRem']+h]+fix[sym['LowRem']+l]
+              b=(fix[sym['HighBeat']+h]+fix[sym['LowBeat']+l]+(r>=50))&63
+              assert (b,r%50)==((i//50)%64,i%50)
+          print('PASS frozen composition, bank2 and all 6400 mathematical phase states')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harmonic-forest-hfq01-native
+          path: |
+            experiments/harmonic_forest_music_phase_fix/build1/
+            experiments/harmonic_forest_music_phase_fix/build2/
