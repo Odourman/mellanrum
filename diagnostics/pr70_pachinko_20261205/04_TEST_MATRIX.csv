@@ -1,0 +1,16 @@
+test,completed_cases,real_frames,status,notes
+native_DASM_exact_PR70,2,0,PASS,byte-identical and four 4096-byte banks
+real_ROM_plan_flights,900,692978,PASS_BOUNDED,13390 ROM owl ticks and 869 correct recall; source-guided savestates no POKE
+real_ROM_RAIN,800,384000,PASS_BOUNDED,4 profiles 2 seed families; no monitored invariant failures
+real_ROM_idle,4,864000,PASS_BOUNDED,216000 each all 4 experiment rooms; RAM valid pixels invalid after unserialize
+cold_Stella_FRI,9,21600,PASS_BOUNDED,4 variants PR70 PR69; variant1 same-ROM framebuffer unreliable
+native_Stella_FRI_bus_20plusnegative,21,16800,FAIL_REPRO_INPUT,two spontaneous actual SWCHA differences same callbacks; one intentional negative control
+native_Stella_FRI_triplet,3,2400,PASS_BOUNDED,matched short PR70 PR69 profile0
+cold_Stella_gallery,1,5512,PASS_BOUNDED,26 true distinct original 1x screenshots
+cold_Stella_saved_replay_reliability,21,10080,INCONCLUSIVE_VISUAL,CPU RAM replay matches but retro_unserialize freezes framebuffer
+Gopher_controller_sample,1,330,PASS_BOUNDED,164 full raster 262 line samples only
+Gopher_full_5512,0,0,NOT_COMPLETED,raw partial 1417 frames timeout excluded
+allpath_TIA_75_of_76,0,0,INCONCLUSIVE,bus-write deadlines not measured
+full_FRI_4x50000_each_ROM,0,0,NOT_RUN,no fabricated full long comparisons
+real_physical_Atari2600,0,0,NOT_RUN,no hardware verification
+human_cold_play_and_listening,0,0,NOT_RUN,no acceptance claim
