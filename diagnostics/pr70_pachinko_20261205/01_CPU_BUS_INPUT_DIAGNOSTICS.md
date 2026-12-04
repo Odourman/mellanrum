@@ -1,0 +1,11 @@
+# PR70 native Stella SWCHA bus attribution – real CPU events
+
+**Classification:** CONFIRMED_DIFFERENT_CPU_SWCHA_UNDER_IDENTICAL_FRONTEND_CALLBACKS, root-source emulator-vs-controller-adapter STILL INCONCLUSIVE. Real original frozen PR70 CPU 6507, no POKE, no ROM changes.
+
+New independent repeated native instrumentation: 20 ×800 FRI profile0 cold processes of PR70, every requested mask and frontend callback trace equal across all runs. PCM series 1 unique; RAM 3 unique; framebuffer 2 unique.
+Run08 first actual instruction-bus SWCHA read divergence f618 CPU cycle12287230: reference $DF vs run08 $FF with frontend mask $0020 in both. First RAM difference f618: moveDir $01→$FF, moveWait $0B→$00. First pixel difference f619. Reference f618 controller post-stage had no new transition; run08 post-stage had an internal joystick-event transition despite unchanged mask.
+Run19 first actual SWCHA divergence f621 CPU cycle12346966: reference $DF vs run19 $FF with input mask $0000 in both. First RAM difference f621: moveDir $01→$FF and moveWait $08→$00, transient one frame only, no pixel or PCM difference. Reference post-stage f621 shows pending release events; run19 has none (release applied at different phase).
+Negative run99: deliberately drop Right ONLY on frontend f445. Actual native CPU SWCHA at f446 changes $7F→$FF, first RAM/pixel/PCM mismatch f446. This is a sensitive negative control, separately labelled NOT a product defect.
+Developer-origin instrumented capture_sync and C bus_hook bytes from the verified original developer archive are bundled with source. New execution and raw analysis by PACHINKO. Exact raw bus.tsv, poll.tsv, trace.tsv, audio_regs.tsv, input mask, emulator random seed and independently generated ROOT_CAUSE_ANALYSIS.json available in full Drive ZIP.
+
+**Do not call this definitive Stella emulator bug**: the adapter can influence the controller event scheduling despite identical callback return values. Native Gopher side-by-side exact profile and traced internal input queue are required to isolate ownership. Do not patch PR70 gameplay input logic from this alone.
