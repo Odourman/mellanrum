@@ -1,0 +1,612 @@
+[
+  {
+    "id": "01",
+    "rows": [
+      0,
+      14,
+      12,
+      8,
+      24,
+      16,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        3,
+        3
+      ]
+    ],
+    "ty": 2,
+    "ey": 3,
+    "heading": 1,
+    "seed": 2026120536,
+    "presence_row": null,
+    "echo": null,
+    "act": 1,
+    "title": "Den första spegeln",
+    "idea": "Öppna spegelpartnern, inte trädet du trycker på.",
+    "hybrid": []
+  },
+  {
+    "id": "02",
+    "rows": [
+      0,
+      16,
+      30,
+      16,
+      4,
+      10,
+      0,
+      0
+    ],
+    "pairs": [
+      [
+        1,
+        5
+      ]
+    ],
+    "ty": 6,
+    "ey": 4,
+    "heading": 0,
+    "seed": 2026130574,
+    "presence_row": null,
+    "echo": null,
+    "act": 1,
+    "title": "Höger hand",
+    "idea": "Observera rakt fram före högersväng och pröva två vägar.",
+    "hybrid": []
+  },
+  {
+    "id": "03",
+    "rows": [
+      0,
+      8,
+      16,
+      4,
+      8,
+      2,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "ty": 4,
+    "ey": 1,
+    "heading": 2,
+    "seed": 2026141076,
+    "presence_row": null,
+    "echo": null,
+    "act": 1,
+    "title": "Det andra trädet",
+    "idea": "Två par: öppningarnas kombination avgör om ugglan kommer till utgången.",
+    "hybrid": []
+  },
+  {
+    "id": "04",
+    "rows": [
+      0,
+      14,
+      4,
+      16,
+      0,
+      4,
+      8,
+      0
+    ],
+    "pairs": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "ty": 1,
+    "ey": 4,
+    "heading": 3,
+    "seed": 2026151088,
+    "presence_row": null,
+    "echo": null,
+    "act": 1,
+    "title": "En väg stängs",
+    "idea": "Uteslut det stängda alternativet; öppningarna är inte helt oberoende.",
+    "hybrid": []
+  },
+  {
+    "id": "05",
+    "rows": [
+      0,
+      0,
+      30,
+      18,
+      16,
+      24,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "ty": 1,
+    "ey": 4,
+    "heading": 3,
+    "seed": 2026160899,
+    "presence_row": null,
+    "echo": null,
+    "act": 1,
+    "title": "Tre svar",
+    "idea": "Tre par, välj en av två rumsliga korridorer.",
+    "hybrid": []
+  },
+  {
+    "id": "06",
+    "rows": [
+      0,
+      8,
+      16,
+      4,
+      0,
+      8,
+      22,
+      0
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ty": 1,
+    "ey": 4,
+    "heading": 3,
+    "seed": 2026170620,
+    "presence_row": null,
+    "echo": null,
+    "act": 2,
+    "title": "Den återkallade fågeln",
+    "idea": "Använd stenens provflygning som återkallbar hypotes, korrigera bara ett val.",
+    "hybrid": []
+  },
+  {
+    "id": "07",
+    "rows": [
+      0,
+      12,
+      4,
+      0,
+      12,
+      20,
+      24,
+      0
+    ],
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "ty": 1,
+    "ey": 3,
+    "heading": 1,
+    "seed": 2026180708,
+    "presence_row": null,
+    "echo": null,
+    "act": 2,
+    "title": "Tre portar",
+    "idea": "Tre öppningar måste samverka, den fjärde kan bidra eller stjälpa.",
+    "hybrid": []
+  },
+  {
+    "id": "08",
+    "rows": [
+      0,
+      0,
+      22,
+      30,
+      0,
+      10,
+      22,
+      0
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ty": 4,
+    "ey": 1,
+    "heading": 1,
+    "seed": 2026190959,
+    "presence_row": null,
+    "echo": null,
+    "act": 2,
+    "title": "Den nödvändiga skuggan",
+    "idea": "Ett visst trädpar måste förbli helt stängt: hinder är ett verktyg.",
+    "hybrid": []
+  },
+  {
+    "id": "09",
+    "rows": [
+      0,
+      24,
+      16,
+      28,
+      18,
+      2,
+      12,
+      0
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "ty": 6,
+    "ey": 3,
+    "heading": 3,
+    "seed": 2026201277,
+    "presence_row": null,
+    "echo": {
+      "row": 4,
+      "pair": 1
+    },
+    "act": 2,
+    "title": "Det som växer tillbaka",
+    "idea": "En passage växer tillbaka när ugglan korsar markerad rad; förutse den nya skogen.",
+    "hybrid": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "10",
+    "rows": [
+      0,
+      22,
+      12,
+      18,
+      0,
+      0,
+      30,
+      0
+    ],
+    "pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "ty": 2,
+    "ey": 5,
+    "heading": 2,
+    "seed": 2026211338,
+    "presence_row": null,
+    "echo": null,
+    "act": 2,
+    "title": "En gemensam riktning",
+    "idea": "Tre par måste väljas åt samma håll, två sekundära par får inte förstöra rutten.",
+    "hybrid": []
+  },
+  {
+    "id": "11",
+    "rows": [
+      0,
+      4,
+      6,
+      26,
+      24,
+      2,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    "ty": 2,
+    "ey": 1,
+    "heading": 2,
+    "seed": 2026220505,
+    "presence_row": 1,
+    "echo": null,
+    "act": 3,
+    "title": "Skogens vänstra hand",
+    "idea": "Närvaron vänder svängprioriteten efter en synlig tröskel; utan den saknas lösning.",
+    "hybrid": []
+  },
+  {
+    "id": "12",
+    "rows": [
+      0,
+      12,
+      12,
+      24,
+      24,
+      2,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "ty": 2,
+    "ey": 1,
+    "heading": 1,
+    "seed": 2026231716,
+    "presence_row": 1,
+    "echo": null,
+    "act": 3,
+    "title": "Den brutna symmetrin",
+    "idea": "Den nya vänsterregeln ger alternativa lösningsfamiljer som inte finns utan Närvaron.",
+    "hybrid": []
+  },
+  {
+    "id": "13",
+    "rows": [
+      0,
+      12,
+      0,
+      4,
+      24,
+      8,
+      8,
+      0
+    ],
+    "pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ty": 5,
+    "ey": 2,
+    "heading": 1,
+    "seed": 2026241807,
+    "presence_row": 3,
+    "echo": {
+      "row": 2,
+      "pair": 0
+    },
+    "act": 3,
+    "title": "Den bevarade barriären",
+    "idea": "En stängd barriär är nödvändig samtidigt som återväxt och Närvaro påverkar färden.",
+    "hybrid": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "14",
+    "rows": [
+      0,
+      6,
+      4,
+      6,
+      12,
+      28,
+      28,
+      0
+    ],
+    "pairs": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "ty": 2,
+    "ey": 6,
+    "heading": 1,
+    "seed": 2026250732,
+    "presence_row": 3,
+    "echo": null,
+    "act": 3,
+    "title": "Två tankesätt",
+    "idea": "Två olika lösningsfamiljer med starkt beroende mellan paren.",
+    "hybrid": []
+  },
+  {
+    "id": "15",
+    "rows": [
+      0,
+      12,
+      12,
+      4,
+      12,
+      22,
+      2,
+      0
+    ],
+    "pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "ty": 6,
+    "ey": 4,
+    "heading": 1,
+    "seed": 2026260621,
+    "presence_row": 5,
+    "echo": {
+      "row": 1,
+      "pair": 4
+    },
+    "act": 3,
+    "title": "Skogen tänker tillbaka",
+    "idea": "Kombinera flera par med tröskelstyrd återväxt och Närvarons nya svängregel.",
+    "hybrid": []
+  }
+]
