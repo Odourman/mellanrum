@@ -1,5 +1,39 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-05
+
+**Phase:** `PR72_G_FROZEN / PACHINKO_PASS_WITH_LIMITATIONS / AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS / HEALTH_VIII_HANDOFF_PENDING / DECODER_INTEGRATION_NOT_AUTHORIZED / NO_RELEASE`.
+
+**Läs först:** [samlad MAIN VI-granskning och nästa gate](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) ([Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit)). Detta är aktuell statusnavigering, inte ny canon eller implementationstillstånd. All historisk status nedanför är bevarad för spårbarhet, inte aktiv arbetsorder. Nyare uttryckliga användarbeslut inom rätt scope styr.
+
+### Låst kandidat
+- [Draft PR72](https://github.com/Odourman/mellanrum/pull/72) G: produktcommit `4721d749a7c703b0b3ef860f1651c8e8fafc196e`; CI-only head `06c60bf17497efb67dc13763044584862d1b1831`; 16384B standard NTSC F6 ROM SHA256 `660cb4b574ccc6ec4627457cf0033625514ff4f92a46e943ae5e95753ed29dd1`, blob `14add788232e4c6508c1168cabca20333e5d6184`.
+- Exakt källprefix `experiments/logical_forest_feasibility_lab_i/rom/`, inte äldre repo-root ROM. [Drive ROM](https://drive.google.com/file/d/1NR_xIl3wfqUiNlr7axIvm2yE91HeKad5/view). MAIN har jämfört faktiska GitHub/Drive-bytes (lika), läst CI [47530357192](https://github.com/Odourman/mellanrum/actions/runs/47530357192) native build SUCCESS (inte emulatortest), och bekräftat frozen PR67/68/69/70/72 open/draft/unmerged. Inga nya MAIN-byggen eller emulatortest.
+- Endast fyra PURE-rum 03/08/11/15 i G. Full 15-rumskampanj ännu ej implementerad. PR69 musikalisk referens, PR70 fyrarumsreserv.
+
+### Aktuella specialistevidens och öppna grindar
+- [ROM DEVELOPMENT VI](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7439836736): KERNEL_RESOURCE_INCONCLUSIVE. 900 planer, 31 vinster/869 recalls; crown exit 76→72 cykler, Foot PF1L 1→10 CC; inga säkert återvunna generella ROM/RAM-byte.
+- [RESEARCH](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7441567653): RESEARCH_ACTIONABLE_WITH_LIMITATIONS. C48 reflected PF2-seam enda korrekta testade tidpunkt i diagnostisk sweep på pinned Stella; ingen blind marginalökning. A408-byte diagnostik, bank1 raw539-byte gap ej certifierad; C147 vs A175 payload, ej net. Bank0 teoretiska 462 byte har indirekta läsare.
+- [PACHINKO III](https://github.com/Odourman/mellanrum/pull/72#issuecomment-7444810002): ROOT_CAUSE_CONFIRMED_BOUNDED / PACHINKO_PASS_WITH_LIMITATIONS. Hosttimer 500ms event-clear, fall718 fel precondition f69 före recall f703, 800000 nya FRI frames med 750ms startup settle; 400000 same-ROM par och 200000 PR70/G bild/PCM-par lika. Direct cross-instance restore FAIL, matched prefix PASS_BOUNDED. Ingen input/recall-patch motiverad.
+- [Oberoende ljud-VERIFICATION](https://github.com/Odourman/mellanrum/pull/72#issuecomment-7445550956): AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS. 648000 musikframes utan fas-/registerfel, 6400 faslägen, 24 negativa kontroller, 25292 Gopher/Stella ordnade ljudskrivningar och relativa intervall lika. Skydda musik B, CA/F0 modulo6400 och testade CH1/PCM-egenskaper. Full aligned Gopher PCM/legacy CH1/exhaustive event coverage/human/physical återstår.
+- HEALTH VIII: senaste arbetsorder FINAL BANK-AWARE LIVENESS, DECODER READINESS & LEGACY RESOURCE RECOVERY. Ingen slutleverans för MELLANRUM påträffad i aktuella Drive/GitHub-källor. Liknamnig THE SKRAUN-rapport är INTE MELLANRUM-evidens.
+- All-path RAM-liveness, säker bank1-gateway/stack/WCET, faktiska disponibla resurser, tidiga/sena TIA-fönster och full kampanj-fit öppna. Hårdvaru- och konstnärliga grindar öppna.
+
+### Nästa åtgärd
+Slutför HEALTH VIII inom befintligt isolerat lab-scope. MAIN granskar faktisk handoff, bank1 A (539 raw/408 tidigare harness), RAM och stack, budget, 462 teoretiska legacy bytes, eventuella alternativa lösningar. Om A ryms säkert behöver 462-byte-vinst inte vara absolut blocker. Därefter separat uttrycklig auktorisation för ROM DEVELOPMENT VII – BANK1 DECODER INTEGRATION på ny avgränsad gren, först fyra rum. Full campaign/art restoration och slut-SHA Verification/Pachinko/physical/user acceptance senare separat. Ingen merge/tagg/release.
+
+**Testkontrakt:** [gemensam verktygskedja](https://drive.google.com/drive/folders/1Kk5e-WePyS9Abz8On0nRBGpcWVuBvh4F), kontrollera version, manifest, bootstrap/smokes; separat kvalificera projektinstrumentering. Kallstart med 750ms hostsettle före första emulerade frame, verifiera miljön; actual SWCHA/INPT4 och recall-precondition. Direct cross-instance restore ej kvalificerad för exakt replay. Normal och frame-latched input separeras. Bevara CA/F0, D8/D9, F6/F7 guard, F8–FF stack. 262×76; bevisa både tidig/sen PF-window. Ingen äldre SHA:s PASS överförs automatiskt.
+
+**MAIN review boundary:** huvudrapporter, live PR-heads, CI, status/källregister, Drive-mapp och riktad sökning kontrollerade. Historiska arkiv identifierade, men inte alla gamla arkiv/råloggar omverifierade. Lokalt containeråtkomstfel hindrade full arkivrekonstruktion, inga nya emulator- eller DASM-körningar. Specialisttesttal är rapporterad specialistbevisning, inte nya MAIN-test. Se fullrapport för källor och begränsningar.
+
+---
+
+# HISTORISK STATUS — originaltext 2026-11-23 och tidigare
+
+Nedanstående arkiveras oförändrat i denna fil för historisk spårbarhet. Påståenden om "current/latest/authorized" nedanför avser dåvarande snapshot. Den uttryckliga stoppinstruktionen den 23 november och senare scoped användarbeslut hindrar återanvändning av äldre mandat som generell implementationstillåtelse.
+
+# Mellanrum: aktuellt projektläge
+
 **Updated:** 2026-11-23 (MEL-056: user expressly authorizes NEW self-directed full 16KiB F6 game implementation after genuine video review; new Issue32 published; PR27 immutable; release blocked).
 **Phase:** **NEW_ISSUE32_FULL_POLISH_16K_F6_IMPLEMENTATION_AUTHORIZED_NOT_STARTED / PR27_EXISTING_DEVELOPER_STELLA_PASS_FROZEN / CURSOR_AND_DEPTH_ACCEPTANCE_UNSATISFIED / INDEPENDENT28_AND_PACHINKO29_OLD_SHA_ONLY / NO_RELEASE**.
 **Implementation:** Current new developer candidate [Draft PR #27](https://github.com/Odourman/mellanrum/pull/27), source HEAD **`178d915a5395e2b62857886a3c60dd254af858d2`**, actual **F6 standard 16,384-byte NTSC** ROM `rom/bin/MELLANRUM_16K_NTSC_F6.bin`, SHA256 **`7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446`**, Git blob **`958d7505e5e1af7fbf43cb2e1d8571aa9e12c6b5`**. Product validated by native DASM + real Stella developer CI. Earlier Draft PR23 4K `63e719...`, PR16 4K `45d342...` and PR4 E9EA remain separately frozen.
