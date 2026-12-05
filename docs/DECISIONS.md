@@ -1,5 +1,21 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-05 — statusreconciliation, inte ny canon
+
+Användaren bad MAIN att granska och uppdatera Google Drive och GitHub samt ange nästa steg. Detta är dokumentations-/samordningsmandat, inte produktimplementation. Se [aktuell status](CURRENT_PROJECT_STATE.md), [samlad intagsrapport](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) och [Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit). Registrera inte en ny MEL-canonregel för en specialistrekommendation.
+
+- Historiskt MEL-056 gav ett tidigare avgränsat implementationsmandat. Användarens efterföljande "Avbryt" 2026-11-23 stoppade fortsatt utveckling. Senare uttryckliga arbetsorder har varit scopebundna undantag, inte generell återaktivering av MEL-056.
+- Skydda PR67/68/69/70/72. G, PR72, är MAIN:s primära frysta fyrarumsutvecklingskandidat, inte godkänd release eller slutlig canon. PURE:s 15-rumsdesign har endast genomförbarhetsimplementation 03/08/11/15. Musik B och HF-Q01-fasen skyddas.
+- MAIN:s tekniska dispositionsintag (inte nya användarbeslut): RESEARCH_ACTIONABLE_WITH_LIMITATIONS; PACHINKO_PASS_WITH_LIMITATIONS och ROOT_CAUSE_CONFIRMED_BOUNDED för reproducerade fall; AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS för exekverat ljudscope. Ingen universell fullmotor-PASS. Direct cross-instance restore fortsatt FAIL som exakt replayinstrument.
+- Nästa befintliga scoped uppdrag: HEALTH VIII isolerad liveness/bank1/legacy-resource-diagnostik, inte produktkod. Slutleverans ännu ej påträffad. ROM DEVELOPMENT VII bank1 integration, full campaign/art restoration, merge/tagg/release kräver separata uttryckliga användarbeslut. GitHub-dokumentation startar ingen specialistchatt.
+- Inga ändringar av tidigare godkända spelregler, original, art eller produktkällor i denna statusuppdatering. Tidigare beslut nedan återges oförändrade; läs dem i tids-/scopeordning.
+
+---
+
+# HISTORISKT BESLUTSREGISTER — bevarat original
+
+# Beslutsregister – Mellanrum
+
 Endast uttryckliga designägarbeslut ändrar canon. Registrera varje ändring med datum, källa, omfattning, status och `supersedes`. Tekniskt förslag är inte godkänd regel.
 
 | ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
