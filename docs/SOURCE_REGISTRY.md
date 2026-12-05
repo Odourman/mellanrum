@@ -1,5 +1,30 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI evidence routing, 2026-12-05
+
+Aktuell [status](CURRENT_PROJECT_STATE.md) och [daterad MAIN-intagsrapport](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) / [Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit). Detta register är navigation; user authority/design originals har företräde. Alla hashvärden nedan utom MAIN:s faktiska G-bytejämförelse härrör från versionsbundna specialistöverlämningar. Se granskningens täckning i statusrapport. Inga nya archive/ROM-verifieringspåståenden.
+
+| ID | Källa | Identitet / klass |
+|---|---|---|
+| M-VI-SRC-001 | [PURE original design ZIP](https://drive.google.com/file/d/1mPLAMhsMW8RYVCf5Sh1ClxrOF1-SvY/view) / [rapport](https://drive.google.com/file/d/13PxcakUb0WoH4pc_5KCtPcWjPwDefPcj/view) | 9110e7fb3827bf26b62d483f1198303de35ad413df0fda0dca244a03629bb7c4; föreslagen experimentell design, 15 maps, 55 par; ej ny fullspelcanon |
+| M-VI-SRC-002 | [PR69](https://github.com/Odourman/mellanrum/pull/69) / [HF-Q01](https://drive.google.com/file/d/1LKE5uCPOPvOWO7AwaQw06uhpVRH9-8/view) | 2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23 / 7f3d5b5b1f9a3dbe23ad8e144350204175f74b07b66286c6f7335e878ad82068; skyddad musikreferens |
+| M-VI-SRC-003 | [PR70](https://github.com/Odourman/mellanrum/pull/70) / [original handoff](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7415618605) | 8f832c50e37361b206acadeead17892875da171e / b30f68027f3b3c52686fd83526f1967ef6492a63b8aff7976d020f5e0b50bec7; fyrarumsreserv |
+| M-VI-SRC-004 | [PR72 G](https://github.com/Odourman/mellanrum/pull/72) / [Drive ROM](https://drive.google.com/file/d/1NR_xIl3wfqUiNlr7axIvm2yE91HeKad5/view) | product 4721d749a7c703b0b3ef860f1651c8e8fafc196e, CI-only 06c60bf17497efb67dc13763044584862d1b1831, SHA256 660cb4b574ccc6ec4627457cf0033625514ff4f92a46e943ae5e95753ed29dd1, blob 14add788232e4c6508c1168cabca20333e5d6184; 16384B; GitHub/Drive bytes equal MAIN |
+| M-VI-SRC-005 | [CI run 47530357192](https://github.com/Odourman/mellanrum/actions/runs/47530357192) | artifact15937023573, native identity SUCCESS only; no emulator claim |
+| M-VI-SRC-006 | [ROMDEV VI report](https://drive.google.com/file/d/1gwn6eMr8Fc9CJAUj_hFY6YmWOUx1FRLt/view) / [7-part index](https://drive.google.com/file/d/1nvgWcwO3-QJZyAdIdm8h0_cPKteofwyv/view) | 165052929B SHA eb7f067e2e1fe9726a6c6b9b5ef3533dc42f86776baa32179fb4f1add4f0d78c, 5035 payload manifest; KERNEL_RESOURCE_INCONCLUSIVE |
+| M-VI-SRC-007 | [HEALTH VII](https://github.com/Odourman/mellanrum/commit/20f8d01851944d113cbbfd1ab877d261d4e5087a) / [ZIP](https://drive.google.com/file/d/1fZ3wlyfLyZea4mJ6b3FNmr0UJ3Bt4MB2/view) | PR70 isolated timing experiment SHA 4a6caa65ad677cb73356424fa8f4de4028178818a1794151b4ee4bdc61f9c184, archive 56b1320fb42a2c4e4395fab71bf83f27ff339ab9157a9b07151aefc92ea743a7; not G tests |
+| M-VI-SRC-008 | [RESEARCH report](https://drive.google.com/file/d/1wyxzAG_6nhfhitiXA1M1UDQU3VksQQjQ/view) / [ZIP](https://drive.google.com/file/d/1l15I3N89SGXGm5K7ONcKqnw56ZUIkxlu/view) | archive SHA c1ccd4965c551e97d330dee6b93b595f2852f39aed9aeceff1c5f9a30afea004; 187 payload hashes; advisory |
+| M-VI-SRC-009 | [PACHINKO III report](https://drive.google.com/file/d/1DNnJH92j3Jt3eu0hUMXPw45UJlKQNjIe/view) / [index](https://drive.google.com/file/d/151P0c155-wOf1PZZX-yYF1fBfjdr04XX/view) / [diagnostics commit](https://github.com/Odourman/mellanrum/tree/d2aee21e222d7d5956fb49b387e56797ad638b54/diagnostics/pr72_pachinko_iii_20261205) | archive 39292832B SHA 0f65bb9726f657fdd867a4633e64a0c23861462a4565ff1bffa7b87ca7094e36; 139 outer/1526 nested; root cause and settled input PASS_BOUNDED, direct cross-instance FAIL |
+| M-VI-SRC-010 | [Independent audio report](https://github.com/Odourman/mellanrum/blob/25063c724178c6a65fecddfce2295cff7e97c9fa/verification/pr72-audio/REPORT_TO_MAIN_VI.md) / [Drive index](https://drive.google.com/file/d/19agQUkfMb3ZWWEzbjM-mcmCh9f1-LDcP/view) | archive 56916767B SHA 4b79ae3f388f4b97e8ada5e6f753e8e7315e70cb066a4cbab6e1486568f64b11, 237 entries; AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS |
+| M-VI-SRC-011 | [Shared toolchain](https://drive.google.com/drive/folders/1Kk5e-WePyS9Abz8On0nRBGpcWVuBvh4F) / [V1 binary archive](https://drive.google.com/file/d/1ynafxW-TcJlP6iwzGXKZRqyXzIQ43mb7/view) | observed V1 archive 13614509B, reported SHA b33c322b4671e0b8343373d859f60b34105e1941a2d64c29c8a41dd44e36794b; always recheck approved version, manifest, bootstrap, smoke |
+| M-VI-SRC-012 | [Stella pinned EventHandler source](https://github.com/stella-emu/stella/blob/8dd560091d22f9867cd9192880aa28570ed4d6db/src/emucore/EventHandler.cxx#L131-L146) | exact source revision 8dd560091d22f9867cd9192880aa28570ed4d6db; pinned core binary SHA 2130ed1153cef66ef3f34bf9063f675f1f3342bc18320eb9ae5101743e3042df; full bit-identical source rebuild not established |
+| M-VI-SRC-013 | HEALTH VIII final bank-aware liveness/resource closure work order (user chat 2026-12-05) | order delivered in chat; no matching MELLANRUM completed handoff located; no fabricated Drive/GitHub artifact link; no new product scope |
+
+### Historical source registry (preserved verbatim)
+The original entries below retain their original dated evidence boundary. They must not be used as current routing for PR72. Older design originals remain protected; no new canon is created here.
+
+# Source ID Registry – Mellanrum
+
 ## Auktoritativa ingångar
 | ID | Källa | Klass | Status |
 |---|---|---|---|
