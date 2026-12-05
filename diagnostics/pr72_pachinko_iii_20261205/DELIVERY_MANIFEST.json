@@ -1,0 +1,27 @@
+{
+  "archive": "MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip",
+  "bytes": 39292832,
+  "sha256": "0f65bb9726f657fdd867a4633e64a0c23861462a4565ff1bffa7b87ca7094e36",
+  "zip_crc": "PASS",
+  "outer_manifest_entries": 139,
+  "nested_raw_manifest_entries": 1526,
+  "readback": "both Drive parts downloaded and byte-identical; reconstructed archive SHA, CRC and every outer and nested SHA match",
+  "parts": [
+    {
+      "name": "MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip.part00.bin",
+      "bytes": 25000000,
+      "sha256": "ee43bfc8a20c9ab4c48831b5148c7f7eb9fad378e533df7b3aff44c5ba9014c4",
+      "url": "https://drive.google.com/file/d/1C3fXtYIFdeuPs_pR9OQtt6driH7opOiN/view"
+    },
+    {
+      "name": "MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip.part01.bin",
+      "bytes": 14292832,
+      "sha256": "3ca4baef34f8cfbf7016a9d2b33cf505f09d10e4a062fa98507fcfc1dedd454c",
+      "url": "https://drive.google.com/file/d/1RE1X8o4VsCarqoyMDb9H3pUuFWWDRpgz/view"
+    }
+  ],
+  "drive_manifest": "https://drive.google.com/file/d/151P0c155-wOf1PZZX-yYF1fBfjdr04XX/view",
+  "report": "https://drive.google.com/file/d/1DNnJH92j3Jt3eu0hUMXPw45UJlKQNjIe/view",
+  "matrix": "https://drive.google.com/file/d/1hUI8o_xsfRd0E3Mci0Jc2QFU4koYwmEB/view",
+  "reconstruct": "cat MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip.part00.bin MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip.part01.bin > MELLANRUM_PR72_PACHINKO_III_EVIDENCE.zip"
+}
