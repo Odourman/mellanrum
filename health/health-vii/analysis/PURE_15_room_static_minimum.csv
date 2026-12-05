@@ -1,0 +1,16 @@
+room_id,act,title,pair_count,map_rows,logical_cells,presence_row,echo_row
+01,1,Den första spegeln,1,8,80,,
+02,1,Höger hand,1,8,80,,
+03,1,Det andra trädet,2,8,80,,
+04,1,En väg stängs,2,8,80,,
+05,1,Tre svar,3,8,80,,
+06,2,Den återkallade fågeln,3,8,80,,
+07,2,Tre portar,4,8,80,,
+08,2,Den nödvändiga skuggan,4,8,80,,
+09,2,Det som växer tillbaka,4,8,80,,4
+10,2,En gemensam riktning,5,8,80,,
+11,3,Skogens vänstra hand,4,8,80,1,
+12,3,Den brutna symmetrin,5,8,80,1,
+13,3,Den bevarade barriären,5,8,80,3,2
+14,3,Två tankesätt,6,8,80,3,
+15,3,Skogen tänker tillbaka,6,8,80,5,1

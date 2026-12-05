@@ -1,0 +1,33 @@
+--- PR70_V6/main.asm
++++ HEALTH_VII_candidate/main.asm
+@@ -1550,9 +1550,11 @@
+         asl
+         asl
+         sta pfIndex
+-        lda #$22
++        ldx candidateD      ; dead throughout crown; preload for stem PF1
++        ldy #7
++LFCrownContinue:
++        lda LFCrownMask,y
+         sta workY
+-        ldy #7
+ LFCrown:
+         sta WSYNC
+         lda (sprite0Ptr),y
+@@ -1574,15 +1576,10 @@
+         and workY
+         sta PF1
+         dey
+-        bmi LFStemPrep
+-        lda LFCrownMask,y
+-        sta workY
+-        bpl LFCrown
+-LFStemPrep:
++        bpl LFCrownContinue
+         lda pending
+         sta sprite0Ptr
+         ldy #7
+-        ldx candidateD
+ LFStem:
+         sta WSYNC
+         lda moveTemp

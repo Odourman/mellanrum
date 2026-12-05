@@ -1,0 +1,31 @@
+number,technique,classification,PR70_current_path_and_HEALTH_VII_evidence
+1,Sprite Multiplexing,ALREADY_USED,P0 U3 owl + P1 doubled S3 symbols; no additional same-row actor needed. No new isolated test.
+2,Mid-scanline GRP Rewriting,ALREADY_USED,P1 symbol writes during row kernel. Present in candidate; not independently varied.
+3,Venetian Blinds,REJECTED_WITH_EVIDENCE,Would alter approved 8-line U3/S3 mask integrity; no new rendering need or test.
+4,Sprite Flickering,REJECTED_WITH_EVIDENCE,Intentionally omitted to preserve readable symbols and consistent wing animation; not a measured optimization.
+5,Dynamic Playfield Sprites,ALREADY_USED,"Presence/threshold graphical effects use dynamic PF state; candidate keeps same outputs in 5,512-frame trace."
+6,Mid-frame Sprite Resizing,NOT_APPLICABLE,No scale effect in canon; would alter approved silhouette.
+7,Asymmetric Playfield,ALREADY_USED,Campaign PF writes serve distinct left/right mirrored groups; actual candidate hctr recorded.
+8,Two-Line Kernel,NOT_APPLICABLE,Current 20-cell physical map and 3-band kernel require the existing line structure.
+9,VDEL / Delayed Graphics,PROPOSED_NOT_TESTED,No evidence VDEL saves useful cycles here; no isolated candidate.
+10,HMOVE Fine Positioning,ALREADY_USED,Placement registers remain in PR70; not changed or newly isolated in this lab.
+11,Late HMOVE,REJECTED_WITH_EVIDENCE,No measured need; revision-sensitive TIA raster risk with no demonstrated gain.
+12,Raster Color Changes,ALREADY_USED,Existing palette/raster updates retained; candidate PCM/video sampled but color-path not isolated.
+13,48-pixel / Six-Digit Score Kernel,NOT_APPLICABLE,No score display in the approved design; would consume raster area.
+14,Multiple Display Kernels,ALREADY_USED,"Distinct title, campaign, legacy FRI and coda kernels remain."
+15,NUSIZ Sprite Duplication,ALREADY_USED,NUSIZ1 used for doubled S3 glyphs; unchanged.
+16,Sprite Reflection REFP0/1,REJECTED_WITH_EVIDENCE,Approved U3 has directional beak; runtime reflection risks distorting approved pose; not tested.
+17,Missile and Ball Reuse,ALREADY_USED,M0 participates in marker/state graphics; ball not used; no new change.
+18,Playfield Score Mode,REJECTED_WITH_EVIDENCE,Would recolor PF as player score and conflict with stable forest palette; not measured.
+19,Playfield Priority Switching,PROPOSED_NOT_TESTED,Not useful to timing target yet; would risk owl/symbol occlusion. No experiment.
+20,Hardware Collision Latches,NOT_APPLICABLE,Grid semantics need logical cell checks; collision latches cannot identify paired tree/state interactions.
+21,RIOT Timer Scheduling,ALREADY_USED,TIM64T/INTIM and WSYNC schedule existing frame phases; lab did not alter timer paths.
+22,Stack / RAM Mirroring,PROPOSED_NOT_TESTED,No RAM aliasing proposed. Sample confirms $F8 minimum SP; cannot infer complete liveness from sample.
+23,Undocumented 6502 Opcodes,INCOMPATIBLE,Disallowed by common 6507 compatibility contract; no such opcodes added.
+24,Precomputed Tables / Cycle-exact Kernel,USEFUL_MEASURED,Candidate moves an X preload and places crown mask prefetch in same-page fall-through; 76→72 CC-summed transition and measured identical PF hctr; beam NOP control shifts all crown writes +6 CC.
+25,Stack-based TIA Register Writes,REJECTED_WITH_EVIDENCE,Stack budget is protected; indirect timing and return-PC behavior do not justify experiment.
+26,Timing-Based Horizontal Scrolling,NOT_APPLICABLE,Static 10x8 playfield; scrolling not needed for this isolated renderer optimization.
+27,SCABS Automatic Bank Switching,INCOMPATIBLE,Requires nonstandard mapper behavior; product contract is ordinary Atari F6.
+28,Extra Cartridge RAM / Superchip / Supercharger,INCOMPATIBLE,Hardware contract permits 128-byte RIOT RAM only.
+29,DPC Display Chip,INCOMPATIBLE,Additional display chip prohibited.
+30,DPC+ / CDF / ARM,INCOMPATIBLE,Extra coprocessor and nonstandard hardware prohibited.

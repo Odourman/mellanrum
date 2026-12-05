@@ -1,0 +1,129 @@
+address,owner_or_region,classification,evidence_boundary
+$80,pfbuf,allocated PR70 scratch/state; $80-$9F array is pfbuf (32B),dynamic liveness not proved globally; bounded controller-campaign sample only
+$81,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$82,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$83,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$84,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$85,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$86,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$87,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$88,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$89,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8A,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8B,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8C,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8D,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8E,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$8F,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$90,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$91,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$92,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$93,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$94,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$95,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$96,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$97,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$98,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$99,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9A,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9B,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9C,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9D,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9E,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$9F,pfbuf,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A0,owlRenderScratch,allocated PR70 scratch/state; $A0-$AF array is owlRenderScratch (16B),dynamic liveness not proved globally; bounded controller-campaign sample only
+$A1,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A2,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A3,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A4,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A5,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A6,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A7,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A8,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$A9,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AA,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AB,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AC,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AD,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AE,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$AF,owlRenderScratch,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B0,mapRows,allocated PR70 scratch/state; $B0-$B7 array is mapRows (8B),dynamic liveness not proved globally; bounded controller-campaign sample only
+$B1,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B2,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B3,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B4,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B5,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B6,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B7,mapRows,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B8,mode,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$B9,room,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BA,act,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BB,renderDir,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BC,owlX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BD,owlY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BE,owlDir,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$BF,stoneX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C0,stoneY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C1,exitX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C2,exitY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C3,polarity,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C4,phase,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C5,phaseAge,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C6,beat,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C7,beatFrames,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C8,introFrames,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$C9,waitFrames,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CA,musicPage,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CB,codaHi,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CC,cursorX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CD,cursorY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CE,moveDir,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$CF,moveWait,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D0,prevFire,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D1,prevSelect,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D2,pending,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D3,pendingKey,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D4,usedFire,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D5,ackFrames,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D6,ackType,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D7,slot0Key,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D8,slot0Due,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$D9,slot1Key,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DA,slot1Due,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DB,presence,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DC,presenceEnd,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DD,intercepted,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DE,candidateX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$DF,candidateY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E0,candidateD,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E1,attempt,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E2,workKey,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E3,workX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E4,workY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E5,pfIndex,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E6,rowIndex,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E7,sprite0Ptr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E8,sprite0Ptr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$E9,sprite1Ptr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$EA,sprite1Ptr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$EB,mapPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$EC,mapPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$ED,pfPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$EE,pfPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$EF,moveTemp,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F0,soundStep,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F1,shadowOn,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F2,fireX,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F3,fireY,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F4,markerPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F5,markerPtr,allocated PR70 scratch/state,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F6,Reserved F6/F7,protected reserve,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F7,Reserved F6/F7,protected reserve,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F8,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$F9,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FA,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FB,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FC,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FD,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FE,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only
+$FF,6502 stack / RIOT mirror,hardware stack,dynamic liveness not proved globally; bounded controller-campaign sample only

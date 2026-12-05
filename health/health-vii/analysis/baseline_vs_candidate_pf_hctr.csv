@@ -1,0 +1,13 @@
+band,playfield_write,baseline_pc_next,candidate_pc_next,baseline_hctr_CC,candidate_hctr_CC,baseline_pfdelay_CC,candidate_pfdelay_CC,baseline_nominal_margin_CC,candidate_nominal_margin_CC,baseline_observations,candidate_observations
+Crown,PF1L,f9a3,f9a6,51,51,2,2,31,31,287232,287232
+Crown,PF2L,f9a9,f9ac,78,78,2,2,36,36,287232,287232
+Crown,PF2R,f9b6,f9b9,144,144,2,2,2,2,287232,287232
+Crown,PF1R,f9bc,f9bf,171,171,2,2,7,7,287232,287232
+Stem,PF1L,f9d4,f9ce,18,18,2,2,64,64,287232,287232
+Stem,PF2L,f9da,f9d4,42,42,2,2,72,72,287232,287232
+Stem,PF2R,f9ee,f9e8,144,144,2,2,2,2,287232,287232
+Stem,PF1R,f9f0,f9ea,153,153,2,2,25,25,287232,287232
+Foot,PF1L,fa0f,fa09,81,81,2,2,1,1,35904,35904
+Foot,PF2L,fa15,fa0f,111,111,2,2,3,3,35904,35904
+Foot,PF2R,fa1c,fa16,144,144,2,2,2,2,35904,35904
+Foot,PF1R,fa22,fa1c,174,174,2,2,4,4,35904,35904
