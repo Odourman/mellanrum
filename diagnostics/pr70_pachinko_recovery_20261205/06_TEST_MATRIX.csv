@@ -1,0 +1,18 @@
+test_cases,status,executed_frames,notes
+PR70 native ROM build exact,BUILD_PASS,0,two native DASM builds; Git Drive CI compare
+Normal input CPU SWCHA 20x800,FAIL_REPRODUCIBILITY,16000,first actual SWCHA f448 diff despite same callbacks
+Frame-latched 20x800,PASS_DIAGNOSTIC,16000,semantically different from normal
+Host pacing 8+8 x800,PASS_BOUNDED,12800,no observed variability in this limited control
+C cold video 20x241,PASS_BOUNDED,4820,20/20 equal visible RAM PCM
+C cold vs save restore 2x241,PASS_BOUNDED,482,241 frame exact video and RAM
+Native C 900 red plan renders,PASS_BOUNDED,49530,900 maps/tree pixels; one original serial fail
+Room08 case25 fresh 20x38,PASS_BOUNDED,760,original batch failure preserved
+Boundary recall 48 natural,PASS_BOUNDED,7224,4 rooms 3 beats 4 offsets
+Full Gopher 5512,PASS_BOUNDED,5512,356 sampled 262 line totals
+Stella TIA bus 5512,PASS_BOUNDED,5512,real WSYNC PF etc but allpaths open
+Stella RIOT stack bus 5512,PASS_BOUNDED,5512,guard zero writes postboot
+Long normal FRI 16x50000,PASS_BOUNDED,800000,same-ROM repeat and PR70 vs PR69 equal visible PCM
+Model 4000 random plan search,MODEL_ONLY,0,prior 900 real ROM win outcomes reused
+Allpath 75cycle crown deadline,INCONCLUSIVE,0,not inferred from line totals
+Near owl echo regrowth paired edge,NOT_RUN,0,48 recall not all rare simultaneous states
+Physical Atari and human judgement,NOT_RUN,0,no hardware test
