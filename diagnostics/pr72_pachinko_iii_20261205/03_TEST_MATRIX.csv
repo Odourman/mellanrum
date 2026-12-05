@@ -1,0 +1,15 @@
+gate,status,scope,limitation
+ROM identity,PASS,G correct prefix 2 native builds exact PR72 product blob,CI-only head separate
+Normal input,PASS_BOUNDED,settled original cold core 750ms 16x50k,unsettled fast startup FAIL; no universal other core guarantee
+SWCHA,PASS_BOUNDED,actual bus historical f448 f618 f621 and 54 targeted trials,not every possible CPU path
+INPT4,PASS_BOUNDED,oracle and 718 actual CPU read + missed FIRE control,not physical hardware
+Event queue,PASS_BOUNDED,500ms clear causally reproduced and removed in bounded cases,source-level exhaustive enqueue/apply and mutex-synchronized snapshot not run
+FRI reproducibility,PASS_BOUNDED,800000 new callbacks; same ROM 400000 pairs; cross 200000 pairs 0 visible/PCM/nonstack diffs,126 full RAM differences only FC; earlier unsynchronized failures retained
+Recall precondition,PASS_BOUNDED,f69 and f77 plan map cursor mode checks; exit4 missing FIRE,case 718 and pinned ROM only
+Recall/relaunch,PASS_BOUNDED,5/5 each causal suppression/settle and cold controls; exit5 injected post-recall loss,not all possible gameplay states
+Same-instance restore,PASS_BOUNDED,648 immediate roundtrips across two 5512-frame runs,arbitrary rollback not proven
+Cross-instance restore,FAIL,17 direct checkpoints 457/1210 RAM/FB and 1210/1210 PCM mismatches,matched prefix 1210/1210 exact separate bounded method
+PCM,PASS_BOUNDED,normal FRI all pairs and matched-prefix restore exact,direct cross-instance strict PCM FAIL 1210/1210
+Instrumentation qualification,PASS_BOUNDED,buffered actual bus oracle on/off controls and injected negatives,full source rebuild and all enqueue/apply hooks NOT_RUN
+Gopher reference,PASS_BOUNDED,official v0.55.0 directions; archived unreleased oracle FIRE edges,official FIRE unobserved; full product FRI cross-emulator NOT_RUN
+All path TIA physical and formal verification,NOT_RUN,not this diagnostic scope,no release or integration
