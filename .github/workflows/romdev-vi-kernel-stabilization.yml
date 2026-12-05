@@ -1,0 +1,51 @@
+name: ROM Development VI exact G native builds
+on:
+  push:
+    branches: [romdev/kernel-stabilization-resource-recovery-20261205]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  identity-native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4721d749a7c703b0b3ef860f1651c8e8fafc196e
+      - run: |
+          test "$(git rev-parse HEAD)" = "4721d749a7c703b0b3ef860f1651c8e8fafc196e"
+          sudo apt-get update
+          sudo apt-get install -y dasm
+          command -v dasm
+          sha256sum "$(command -v dasm)"
+          dpkg-query -W dasm
+      - working-directory: experiments/logical_forest_feasibility_lab_i
+        run: |
+          set -euo pipefail
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin rom/bin/MELLANRUM_16K_NTSC_F6.bin
+          echo '660cb4b574ccc6ec4627457cf0033625514ff4f92a46e943ae5e95753ed29dd1  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          python3 - <<'PY'
+          import hashlib,sys
+          from pathlib import Path
+          sys.path.insert(0,'design/MODEL')
+          import logical
+          b=Path('build1/MELLANRUM_16K_NTSC_F6.bin').read_bytes()
+          assert len(b)==16384
+          expected=['bbfebdd2258ca77c7506fac1ffa236edfbe7a14ffed220c8410a21bd1a063e59','b1bbb7173b70dea55a509d245e215a4ff6f9ce9be43fed8a063ef13acc9946ee','055899cc48b35dfc1c935b5b1f9ef3f4db5261002cb03d630f19c18789c96757','2fc2e7c9e3afecaff49d48c2cbf1fb2e933329ae6c559d06e7f3a0a0877e25f4']
+          assert [hashlib.sha256(b[i:i+4096]).hexdigest() for i in range(0,16384,4096)]==expected
+          rooms=[r for r in logical.load('campaign.json') if r['id'] in ['03','08','11','15']]
+          sym={line.split()[0]:int(line.split()[1],16) for line in Path('build1/bank3.sym').read_text().splitlines() if line.startswith('LFBase ')}
+          start=12288+sym['LFBase']-0xf000
+          maps=bytes(255 if y in (0,7) else sum(1<<(x-1) for x in range(1,9) if logical.base(r,x,y)) for r in rooms for y in range(8))
+          assert b[start:start+32]==maps
+          print('PASS native identity, exact maps, preserved bank hashes; emulator NOT_RUN in this job')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: romdev-vi-G-native-4721d749
+          path: |
+            experiments/logical_forest_feasibility_lab_i/build1/
+            experiments/logical_forest_feasibility_lab_i/build2/
