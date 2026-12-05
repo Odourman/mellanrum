@@ -1550,9 +1550,11 @@ LFMarkerBlank:
         asl
         asl
         sta pfIndex
-        lda #$22
-        sta workY
+        ldx candidateD      ; dead throughout crown; preload for stem PF1
         ldy #7
+LFCrownContinue:
+        lda LFCrownMask,y
+        sta workY
 LFCrown:
         sta WSYNC
         lda (sprite0Ptr),y
@@ -1574,15 +1576,10 @@ LFCrown:
         and workY
         sta PF1
         dey
-        bmi LFStemPrep
-        lda LFCrownMask,y
-        sta workY
-        bpl LFCrown
-LFStemPrep:
+        bpl LFCrownContinue
         lda pending
         sta sprite0Ptr
         ldy #7
-        ldx candidateD
 LFStem:
         sta WSYNC
         lda moveTemp
@@ -1597,7 +1594,7 @@ LFStem:
         lda (sprite0Ptr),y
         sta GRP0
         lda candidateY
-        bit pfbuf
+        nop
         bit pfbuf
         sta PF2
         stx PF1
@@ -1609,15 +1606,15 @@ LFStem:
         bpl LFStem
 LFFoot:
         sta WSYNC
-        lda #0
-        sta GRP0
-        sta GRP1
-        sta ENAM0
-        sta ENABL
+        ldy #0             ; Y is dead after final stem iteration
+        sty GRP0
+        sty ENAM0
+        sty ENABL
         ldx pfIndex
         lda mapPtr
         and pfbuf,x
         sta PF1
+        sty GRP1           ; P1 stone/exit positioned well to the right
         lda mapPtr+1
         and pfbuf+1,x
         sta PF2
