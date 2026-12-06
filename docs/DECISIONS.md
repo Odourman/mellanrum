@@ -1,5 +1,15 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-06 — oberoende C4 GO
+
+[Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). MAIN accepterar `C4_ARCHITECTURE_QUALIFIED_FOR_CAMPAIGN_DEVELOPMENT_BOUNDED` inom verifierad domän. C4 blir föredragen fryst utvecklingsbas; C2/G skyddade reserver. Detta är inte ett nytt designägarbeslut, ny canon, slutlig teknisk acceptans eller implementationstillstånd. Rekommendera separat användarauktorisation av ROM DEVELOPMENT IX för full kampanj och godkänd konstnärlig återställning. Varje nytillkommet rum, ändrad path och resursåteranvändning måste kvalificeras. Inga påståenden om certifierade fria 336B eller universell 62-cycle slack. Ingen merge/tagg/release, ingen generell ny HEALTH-kampanj. Slutliga oberoende och mänskliga/fysiska grindar består.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-06 — C4 arkitekturintag
 
 [MAIN:s granskningsrapport](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut, inte ett nytt användarbeslut eller ändrad designcanon. C4:s verkliga dataarkitektur accepteras inom visad domän; C4 primärt kvalificeringsobjekt, C2/G frysta reserver. Full kampanj, full fit, global WCET, bankreachability och global liveness inte godkända. Rekommendera avgränsad oberoende C4-verifiering före separat ägarauktorisation av Full Campaign & Artistic Restoration. Ingen produktändring, merge eller release godkänns här.
