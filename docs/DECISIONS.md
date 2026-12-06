@@ -1,5 +1,15 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-06 — C4 arkitekturintag
+
+[MAIN:s granskningsrapport](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut, inte ett nytt användarbeslut eller ändrad designcanon. C4:s verkliga dataarkitektur accepteras inom visad domän; C4 primärt kvalificeringsobjekt, C2/G frysta reserver. Full kampanj, full fit, global WCET, bankreachability och global liveness inte godkända. Rekommendera avgränsad oberoende C4-verifiering före separat ägarauktorisation av Full Campaign & Artistic Restoration. Ingen produktändring, merge eller release godkänns här.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-06 — C2 oberoende verifiering
 
 [MAIN:s intag](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut och rekommendation, inte ny canon eller användarauktorisation.
