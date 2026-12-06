@@ -1,5 +1,19 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-06 — C4 oberoende kvalificering intagen
+
+**Phase:** `MAIN_C4_INDEPENDENT_QUALIFICATION_ACCEPTED_BOUNDED / GO_FOR_SEPARATE_ROM_DEVELOPMENT_IX_AUTHORIZATION / NO_RELEASE`.
+
+[MAIN:s faktiska intag](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). C4 PR74 source ed90a061acf97c95b8c73308774e673b2ddd6949, head 2f7197444cf018325a4add19ac2a36bef63ed41e, ROM SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1, 16KiB NTSC F6. C4 primär utvecklingsbas efter avgränsad independent GO, C2/G frysta reserver. PR72–74 oförändrade draft/unmerged.
+[Oberoende rapport](https://github.com/Odourman/mellanrum/blob/d8e5c3b6231d361dc063e485a26d78a8e83f9950/verification/c4-final-architecture/REPORT_TO_MAIN_VI.md). MAIN återhämtade 5/5 delar, full ZIP SHA 35b77ba5d23ca6a8d433dbc645d9792cb0cd3f750565056c579fa689c1b9eb15, CRC 968/968 manifest, exact C4 native/CI bytes. 92517 full raw trace periods19912, 4 paired traces exact, raw route/echo/FRI PCM exact. V0 PASS V1–V5 PASS_BOUNDED. Conditional current scope upper2627 vs earliest observed zero2689, 62 not guaranteed slack; worst actual2551/140 to zero. 336B conditional future potential not free. Full15 data fit, only four active rooms; new rooms and art must qualify independently on next candidate.
+**Nästa steg:** separat uttryckligt användarmandat för ROM DEVELOPMENT IX – FULL CAMPAIGN & ARTISTIC RESTORATION. Ingen ytterligare generell arkitekturetapp rekommenderas utan konkret blockerare. Ingen produktändring, release eller framtida full-fit godkänns i detta intag. Final-SHA independent Verification/Pachinko, full15, human/physical acceptance and release gates kvarstår.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-06 — C4 arkitekturintag
 
 **Phase:** `MAIN_C4_ARCHITECTURE_ACCEPTED_BOUNDED / AWAITING_TARGETED_INDEPENDENT_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
