@@ -1,5 +1,20 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-06 — C4 architecture readiness
+
+| ID | Källa | Identitet/scope |
+|---|---|---|
+| M-VI-SRC-022 | [C4 PR74](https://github.com/Odourman/mellanrum/pull/74) / [developer handoff](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7460242287) | product ed90a061acf97c95b8c73308774e673b2ddd6949, workflow c491a93615764ec2fb8e022fc17e2fc58437435a, head 2f7197444cf018325a4add19ac2a36bef63ed41e; SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1; 16KiB NTSC F6; bounded developer readiness |
+| M-VI-SRC-023 | [Drive report](https://docs.google.com/document/d/1TFyqCx9ktvK_sDQvbQPe1ThylbGOXNoR/edit) / [index](https://drive.google.com/file/d/1SFfYYT8dFWzi0MTxblIoSUlOednNlLad/view) / [ROM](https://drive.google.com/file/d/1MMDhlHqpOlDiDbJcQX6A22w0_sRPXlxk/view) / [video](https://drive.google.com/file/d/1s66K5jhQGxWC7HRb2H1Ygdv3dopy8ptM/view) | 185094049B archive SHA 735645a5c0bf2c8d94cc644184533c0fba3dc7833c2b0e13ed4a54f059b0c809; MAIN verified all10 parts CRC 3228 hashes; C4/rom actual source, SOURCE/rom C2 |
+| M-VI-SRC-024 | [Native CI](https://github.com/Odourman/mellanrum/actions/runs/47667542987) | job146138868114 artifact15994782737 SHA 32bdf80e9c73eca3264dae74a066f83639fbc5db1a2da5035f75c5deef91eabc; two native CI ROMs match Drive/archived C4; not emulator verification |
+| M-VI-SRC-025 | [MAIN C4 intake](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md) | bounded acceptance and targeted independent next gate; not user authorization |
+
+---
+
+# HISTORICAL REGISTRY — preserved
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-06 — independent C2 qualification
 
 [Aktuellt intag](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md); [aktuell status](CURRENT_PROJECT_STATE.md). Navigation, inte canon eller implementationstillstånd.
