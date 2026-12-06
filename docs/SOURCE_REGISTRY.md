@@ -1,5 +1,20 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-06 — independent C4 qualification
+
+| ID | Källa | Identitet/scope |
+|---|---|---|
+| M-VI-SRC-026 | [Independent C4 order](https://github.com/Odourman/mellanrum/blob/8f156feb273b0b274bf92ba93590f21822a22476/docs/MAIN_VI_TO_VERIFICATION_C4_FINAL_ARCHITECTURE_QUALIFICATION_2026-12-06.md) | exact order; no product authorization |
+| M-VI-SRC-027 | [Independent report](https://github.com/Odourman/mellanrum/blob/d8e5c3b6231d361dc063e485a26d78a8e83f9950/verification/c4-final-architecture/REPORT_TO_MAIN_VI.md), [PR74 handoff](https://github.com/Odourman/mellanrum/pull/74#issuecomment-7461253322) | V0 PASS V1–V5 PASS_BOUNDED; C4 SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1 |
+| M-VI-SRC-028 | [Drive evidence](https://drive.google.com/drive/folders/12P6oe0P7y4qWhwqun-e4bBe7r26xPY_u) / [index](https://drive.google.com/file/d/1Yb0DJcf3rozy4adFkUq74JDe5Rr0MFZC/view) | 95663891B SHA 35b77ba5d23ca6a8d433dbc645d9792cb0cd3f750565056c579fa689c1b9eb15, MAIN verified 5 parts CRC 968 payload hashes |
+| M-VI-SRC-029 | [MAIN independent intake](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md) | development-base GO, separate user mandate required; no release |
+
+---
+
+# HISTORICAL REGISTRY — preserved
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-06 — C4 architecture readiness
 
 | ID | Källa | Identitet/scope |
