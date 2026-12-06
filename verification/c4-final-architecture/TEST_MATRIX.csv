@@ -1,0 +1,16 @@
+Gate,Test,Disposition,Evidence,Limit
+V0,Native exact identity and official smoke,PASS,PROVENANCE + smoke.log,CI build only
+V1,All 15 data + native isolated harness,PASS_BOUNDED,DATA_ORACLE/independent_data.json,Not natural campaign
+V1,All legal plan/tick oracle,PASS_BOUNDED,DATA_ORACLE/logic_model.json,Instruction model only
+V1,Negative native diagnostics and forced echo guard,PASS_BOUNDED,DATA_ORACLE/negative_results.json + echo_guard.json,Experiment only
+V2,Direct and dummy cartridge read observer,PASS_BOUNDED,BANK_ACCESS + REGRESSIONS/live_audit.json,Conditional reachability and exact core
+V2,Current RAM stack reset guards,PASS_BOUNDED,RAM_STACK + REGRESSIONS/live_audit.json,Reset vector diagnostic not hardware pin
+V3,Actual frame/INTIM and exact calibrated model,PASS_BOUNDED,WCET + REGRESSIONS/live_audit.json,Current four rooms and FRI/coda
+V3,Nondecoder source upper envelope,PASS_BOUNDED,WCET/nondecoder_composed.json,Conditional source partitions not universal formal proof
+V3,Common route TIA positions/PF data,PASS_BOUNDED,REGRESSIONS/reference_audit.json,Physical seam NOT_RUN
+V4,New complete natural Stella/Gopher 4 rooms,PASS_BOUNDED,REGRESSIONS/C4_route + C4_extended + Gopher + Gopher_extended,Not 15 rooms
+V4,Paired C2/C4 raw traces + 409/718,PASS_BOUNDED,REGRESSIONS/reference_audit.json,Cold routes only
+V4,Audio CH0/CH1 and phase,PASS_BOUNDED,REGRESSIONS/audio,Legacy warning/blocked and full synced Gopher PCM NOT_RUN
+V5,Exact resource and plausible progression pathway,PASS_BOUNDED,RESOURCE/resource.json + report,No full fit guarantee or free byte certification
+V5,Native CI and inherited legacy failures,PASS_BOUNDED,PROVENANCE/CI_SCOPE.md,Legacy workflows FAIL on old scope
+Final,Physical and human acceptance; all-15 final-SHA Verification/Pachinko,NOT_RUN,Separate later gates,Not this scope
