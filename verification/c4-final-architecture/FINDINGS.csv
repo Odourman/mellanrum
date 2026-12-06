@@ -1,0 +1,10 @@
+ID,Severity,Finding,Disposition,Next
+C4-V-01,Margin,FRI load worst observed 2551 cycles gap140; conditional bound2627 vs earliest zero2689,PASS_BOUNDED,Retest any changed/current or new-room path; no guaranteed slack
+C4-V-02,Instrumentation,Direct mapped cartridge pages absent from old hook,PASS_BOUNDED,Exact-core qualified device hook; retest changed core
+C4-V-03,Resource,Several EA padding ranges have actual bus reads,NO_FREE_SPACE_ASSUMPTION,Reserve read ranges and prove candidate padding before reuse
+C4-V-04,Reference,Original echo409 invalid initial plan,PRECONDITION_FAIL,Corrected cold 3778 exact pair not a product bug
+C4-V-05,Tool,First opposite-direction expected mask did not match adapter normalization,ORACLE_CORRECTED,Preserve original; physical impossible combined input diagnostic only
+C4-V-06,Timing,Initial coarse static envelope exceeds deadline,MODEL_REFINED,Retain coarse results; conditional initialized source partitions not universal proof
+C4-V-07,CI,Three legacy workflows fail,LEGACY_FAIL,Scope native final exact SHA and repair CI separately
+C4-V-08,Gate,Future all-room and art fit not established,OUT_OF_SCOPE,Incremental source budget and actual exact-SHA tests before new cutover
+C4-V-09,Audio,Full Gopher PCM and unobserved warning/blocked NOT_RUN,DEFERRED,Final audio acceptance independent
