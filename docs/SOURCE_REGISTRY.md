@@ -1,5 +1,21 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-07 — Wordless F
+
+| ID | Källa | Identitet/scope |
+|---|---|---|
+| M-VI-SRC-035 | [Wordless order](https://github.com/Odourman/mellanrum/blob/f55140bdba0c245145793060197410a8299b0ac0/docs/MAIN_VI_TO_ROM_DEVELOPMENT_IX_WORDLESS_RULE_LEARNING_2026-12-06.md) | scoped user-authorized work |
+| M-VI-SRC-036 | [PR76](https://github.com/Odourman/mellanrum/pull/76), [report](https://github.com/Odourman/mellanrum/blob/765ced0c9a3d4a65965ef55f05b906ed5a9dc467/experiments/wordless_rule_learning_ix/REPORT_TO_MAIN_VI.md) | source a048fe6252dc3d48c56b699ee710b5113c23d18e; head765ced0c9a3d4a65965ef55f05b906ed5a9dc467; SHA256 0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac |
+| M-VI-SRC-037 | [Drive index](https://drive.google.com/file/d/1WaNshlvfKlt6uCzTNLJpk04A2Q98m35S/view), [ROM](https://drive.google.com/file/d/1lrI0V5LgGbXnER7WDHfXHPFW4VigmS-0/view), [film](https://drive.google.com/file/d/1W0VdvgslTC9DLqyXF3zz4uNsBuCKsf6W/view) | 143699918B archive SHA 820d070611e408838d1c4fe047d0490d1b9f9dac3af674c55b3a8e8018bf616d; 1626/1626 manifest verified MAIN |
+| M-VI-SRC-038 | [Native CI](https://github.com/Odourman/mellanrum/actions/runs/47711231956) | job146277128568 artifact16012588820 SHA d57802a5e485a7eaf557f1ee9aaa0132e89edac0f396103e8a764f92029b704c; two exact ROMs |
+| M-VI-SRC-039 | [MAIN intake](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md) | MAIN_PR76_WORDLESS_RULE_LEARNING_ACCEPTED_BOUNDED, remaining human/art/timing and independent gates |
+
+---
+
+# HISTORICAL REGISTRY — preserved
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-06 — PR75 full campaign
 
 | ID | Källa | Identitet/scope |
