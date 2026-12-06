@@ -1,5 +1,19 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-06 — PR75 full campaign recovery
+
+**Phase:** `MAIN_PR75_FULL_CAMPAIGN_CHECKPOINT_ACCEPTED_BOUNDED / ART_AND_TIMING_CLOSURE_OPEN / NO_RELEASE`.
+
+[MAIN:s faktiska intag](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md). [ROM DEVELOPMENT IX](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7464339451) har genomfört uttryckligt auktoriserad full kampanj. PR75 product 7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698; head 3a9b0d60ebfd0b16aa12619fe2fb0db66df83ae9; ROM SHA256 475df717e844b7ba4c7b10ea3cb36ecd8ba50c1fdf32b8afa2ed270a263cd447, 16384B standard NTSC F6. Primärt fryst fullkampanjobjekt, C4/C2/G skyddade reserver. PR72–75 oförändrade Draft/unmerged. Källprefix experiments/full_campaign_artistic_restoration_ix/rom/. MAIN 12/12 arkivdelar, 1520/1520 manifest, CRC/full ZIP SHA, 7/7 Git blobs, Drive/GitHub/CI/native ROM byteidentiska, 22148 kompletta råtraceperioder19912, summerade idle 3240000 frames/0 vinster, fyra FRI tracepairs exakta. Developer 15/15 full Stella/Gopher, 183/183 verkliga planfall, all2589 endast model; inga nya MAIN-byggen/emulatorprov. C4 GO är historiskt arkitekturbevis, inte final PR75-PASS.
+
+**Nästa steg:** riktad slutpolering av koniferläsbarhet (inte ännu en bred arkitekturetapp), markör/symbol/Presence/coda inom godkänd art, stäng timing-/FRI-bevisluckor. PR75 fryst; separata ändringar kräver användarens instruktion och child branch. F2 INCONCLUSIVE; conditional blue upper2680 vs earliest zero2689=9 cykler, inte garanterad slack. Tre FRI post-coda checkpoints avviker, source seed (soundStep&3)+10, fasorsak ej isolerad. Om ägaren accepterar nuvarande art, undvik onödig produktändring; kvarvarande tekniska/oberoende grindar består. Ingen ny implementation startad av MAIN, ingen merge/tagg/release.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-06 — C4 oberoende kvalificering intagen
 
 **Phase:** `MAIN_C4_INDEPENDENT_QUALIFICATION_ACCEPTED_BOUNDED / GO_FOR_SEPARATE_ROM_DEVELOPMENT_IX_AUTHORIZATION / NO_RELEASE`.
