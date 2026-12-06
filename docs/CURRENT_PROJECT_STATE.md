@@ -1,5 +1,21 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-06 — C4 arkitekturintag
+
+**Phase:** `MAIN_C4_ARCHITECTURE_ACCEPTED_BOUNDED / AWAITING_TARGETED_INDEPENDENT_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md). C4 PR74 Draft/unmerged, source ed90a061acf97c95b8c73308774e673b2ddd6949, head 2f7197444cf018325a4add19ac2a36bef63ed41e, ROM SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1, 16384B standard NTSC F6. C4 primärt fryst kvalificeringsobjekt; C2 PR73 och G PR72 fortsatt skyddade referenser.
+
+MAIN verifierade 10/10 Drive-delar, full ZIP SHA 735645a5c0bf2c8d94cc644184533c0fba3dc7833c2b0e13ed4a54f059b0c809, CRC, 3228/3228 manifest, C4/rom 7/7 Git blobs, Drive/CI/arkiv ROM, original PURE-filer. Faktisk binärdiff: endast bank3 692 ändrade positioner, -18 icke-FF, oförändrade övriga banker. 900/900 case records och 16959/16959 events byteidentiska C2/C4; 5512 route callbacks identiska i alla loggkolumner. Recomputed VBLANK first-read 2604→2376 på route, riktat max2528/161 observerade cykler till noll, inte garanterad slack. 45B maskdata+71B expander, 15-rumsmetadata/55 faktiska par, endast fyra rum aktiva. C4 diagnostic 2589 plans och 40424 ticks/105 wins model-only separata från produkt. Full art/progression fit och global WCET/liveness/bankreachability öppna; ingen ny independent/physical PASS. Inherited CI failures gäller äldre checks, inte bevisat C4-spelfel; native identity lyckad.
+
+Nästa rekommendation: en riktad oberoende C4-kvalificering av ändrad arkitektur och materiella kvarstående risker, utan produktändring eller bred upprepning av oförändrade tidigare tester. Kräv exakt SHA, SMOKE_PASS, originalfält, mask-/mirror-/echo-/domänkontrakt, verklig timing/stack/reset/bankåtkomst, riktad Stella/Gopher/FRI/PCM och verklig resursbudget. Tydligt go/no-go för separat Full Campaign & Artistic Restoration. Ingen ny etapp auktoriserad här. MAIN gjorde ingen ny emulatorkörning eller native build.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-06 — C2 oberoende verifiering intagen
 
 **Phase:** `MAIN_C2_INDEPENDENT_DECODER_ACCEPTED_BOUNDED / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
