@@ -1,0 +1,43 @@
+{
+  "archive": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip",
+  "size": 95663891,
+  "sha256": "35b77ba5d23ca6a8d433dbc645d9792cb0cd3f750565056c579fa689c1b9eb15",
+  "manifest_entries": 968,
+  "crc": "PASS",
+  "drive_readback": "PASS_BYTES_SHA_CRC_MANIFEST",
+  "folder": "https://drive.google.com/drive/folders/12P6oe0P7y4qWhwqun-e4bBe7r26xPY_u",
+  "drive_index": "https://drive.google.com/file/d/1Yb0DJcf3rozy4adFkUq74JDe5Rr0MFZC/view",
+  "parts": [
+    {
+      "name": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part00.bin",
+      "size": 20000000,
+      "sha256": "687d370baf2d32119e3a342e0f9da7d616bb17c0fc872bf50e7fdf1fb423ab62",
+      "drive_url": "https://drive.google.com/file/d/1s2UJli8tBBwKMkNNvsMw0PtaA44EER7u/view"
+    },
+    {
+      "name": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part01.bin",
+      "size": 20000000,
+      "sha256": "736b74670e2c54821f06c14d0d11fcd42378a87dc3565afffb298cd9756ed444",
+      "drive_url": "https://drive.google.com/file/d/15CfBXdAhYm5h0yXtTMgEdfyrN3luHcft/view"
+    },
+    {
+      "name": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part02.bin",
+      "size": 20000000,
+      "sha256": "55704464ead74794d9e9574d51109b60aa3865eee5b2a2da568f16f66ed0d78d",
+      "drive_url": "https://drive.google.com/file/d/1zCWhjIJh2UBYgnGDiv6WMYymUcHmdB7_/view"
+    },
+    {
+      "name": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part03.bin",
+      "size": 20000000,
+      "sha256": "6e8c188ebc5c12346e6e4fef792aa85a3115036e8cf437c2b32abd031708de17",
+      "drive_url": "https://drive.google.com/file/d/1lO0M1-Uibc4Vb593jPhu2V6JvlHWWTGQ/view"
+    },
+    {
+      "name": "MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part04.bin",
+      "size": 15663891,
+      "sha256": "ebf66ff6c4e44b751103ae2ff36c2bbf935eb3a102131c4fd0e135545613b9be",
+      "drive_url": "https://drive.google.com/file/d/1eHhJ-GqYALwBIZiLXVxFoPctBHd2k0Bs/view"
+    }
+  ],
+  "reconstruct": "cat MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip.part*.bin > MELLANRUM_C4_FINAL_ARCHITECTURE_VERIFICATION_2026-12-06.zip; verify size/SHA256 then unzip -t and sha256sum -c SHA256SUMS in extraction dir"
+}
