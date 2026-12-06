@@ -1,5 +1,15 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-07 — Wordless F
+
+[MAIN-intag](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md). MAIN accepterar WORDLESS_RULE_LEARNING_DEVELOPER_PASS_BOUNDED, PR76 primär fryst kandidat, PR75/C4/C2/G reserver. SELECT frivillig återställning, aldrig ett krav för lagligt pussel; ingen auktoriserad borttagning. Ord­lös kompass visar regler, inte lösning, men mänsklig begriplighet och sten/spegelträdens affordance är ännu öppna. Inga nya kartor, flygregler eller artcanon beslutade. Ingen produktändring av MAIN; separat mandat för ytterligare implementation, oberoende slutgrindar och release.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-06 — PR75 fullkampanjintag
 
 [MAIN:s intag](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md). MAIN accepterar `FULL_CAMPAIGN_CHECKPOINT_WITH_LIMITATIONS` som bevis för en avgränsat utvecklartestad fullkampanj. PR75 fryst primärt fullkampanjobjekt; C4/C2/G reserv. Inte ny designcanon, inte fullständig art/teknisk acceptans eller release. Användarens IX-mandat har använts; rekommendera riktad slutpolering med särskild konifergeometri och läsbar markör, tekniska risker avgränsade. Ingen ny bred arkitektur/HEALTH-kampanj. Bevara PURE, U3, två distinkta symboler, musik B, 16KiB F6. Ägaren beslutar om konstnärliga kompromisser; ingen ny produktimplementation av MAIN. Ny exakt final-SHA måste senare genomgå oberoende VERIFICATION/PACHINKO, mänsklig/fysisk acceptans, separat merge/release.
