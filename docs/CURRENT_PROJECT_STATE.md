@@ -1,5 +1,23 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-06 — C2 oberoende verifiering intagen
+
+**Phase:** `MAIN_C2_INDEPENDENT_DECODER_ACCEPTED_BOUNDED / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[Läs MAIN:s aktuella intag och nästa grind](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). Tidigare status nedan är historik. C2 PR73 (HEAD fb2106d2e733fec30c37b2405309ff8ac8f7d091, source 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370, ROM SHA b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751) och G PR72 (HEAD 06c60bf17497efb67dc13763044584862d1b1831) är LIVE-kontrollerat oförändrade, Draft/unmerged. C2 primär teknisk referens, G fallback.
+
+- [Oberoende VERIFICATION](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/REPORT_TO_MAIN_VI.md) och [bankanalys](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/BANK1_SOURCE_AUDIT.md): C2_TARGETED_VERIFICATION_PASS_WITH_LIMITATIONS / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE. 67935 nya kompletta frames, 452 gate calls, 9944 tillåtna decoder stores, 493970 bank events, 334906 faktiska inputläsningar, inga rapporterade auditfel. Ny 5512-callback G/C2-rutt med exakt RAM/FB/PCM/input/cykler. Gopher ny gemensam prefix 1707 frames, full route NOT_RUN (timeout). Modellprover separat.
+- Decoderlokal anropsdomän, RAM, gateway och timing accepteras avgränsat. Max load-to-first INTIM 2604 cykler, worst first-read→zero 91 observerade cykler, inte garanterad slack. Global legacy reachability, all-path WCET och RAM-liveness fortsatt INCONCLUSIVE. Ingen ny produktdefekt påvisad.
+- 930 FF-byte totalt är inte certifierat fritt utrymme. Naiv expansion av fem rumstabeller, padded pair lists och foot masks +539B före ny logik/art; full fit obevisad.
+- **Nästa rekommendation:** separat auktoriserat ROM DEVELOPMENT VIII – architecture/resource readiness, C2-baserad separat gren; konkret 15-rumsbudget, säker kompakt metadata-/maskpipeline och stängning av relevanta aktuella bank-/timer-/livenessrisker. Ingen ny bred oförändrad stresstestkampanj. Ingen blind patch. Aktivering av övriga 11 rum kräver nytt MAIN-intag och separat ägarbeslut. Slut-SHA oberoende Verification/Pachinko, full 15-rumstest, human/physical och release senare.
+- MAIN läste faktisk rapport/källanalys, live register och PR, Drive-mapp och tre nedladdningskvitton. Lokalt verktygsfel hindrade egen ny arkivrekonstruktion/hash/CRC och råloggsrevision; 475 manifest PASS är specialistens rapporterade resultat, inte egna nya MAIN-kontroller. Inga nya MAIN-byggen eller emulatortester.
+
+---
+
+# HISTORISK STATUS — bevarat original
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-06 — C2 intaget
 
 **Phase:** `MAIN_REVIEWED_C2_BOUNDED / DECODER_INTEGRATION_INCONCLUSIVE / C2_FROZEN_FOR_TARGETED_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
