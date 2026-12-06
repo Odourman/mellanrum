@@ -1,5 +1,19 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-06 — C2 oberoende verifiering
+
+[MAIN:s intag](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut och rekommendation, inte ny canon eller användarauktorisation.
+
+- C2:s ändrade decoderintegration accepteras inom verifierad domän. Global bank1-reachability, WCET, RAM-liveness och 15-rumsfit är inte godkända. C2 och G frysta; ingen release eller merge.
+- Rekommendera avgränsat architecture/resource readiness-uppdrag till ROM DEVELOPMENT VIII först efter separat användarauktorisation. Stäng konkreta säkerhets-/kapacitetsrisker; ändra inte spelregler eller godkända original. Full Campaign & Artistic Restoration får inte aktiveras genom detta dokument.
+- Ingen ny oberoende fullmotor-PASS, fysisk eller konstnärlig acceptans. Kvarvarande final-SHA-grindar består. Äldre status nedan är historik, bevarad ordagrant.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-06 — C2 mottagningsgranskning
 
 [Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) / [Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit). Detta är inte ett nytt designägarbeslut eller ändrad canon.
