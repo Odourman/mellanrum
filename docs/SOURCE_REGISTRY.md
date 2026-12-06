@@ -1,5 +1,21 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-06 — independent C2 qualification
+
+[Aktuellt intag](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md); [aktuell status](CURRENT_PROJECT_STATE.md). Navigation, inte canon eller implementationstillstånd.
+
+| ID | Källa | Identitet och scope |
+|---|---|---|
+| M-VI-SRC-019 | [Independent C2 verification](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/REPORT_TO_MAIN_VI.md) / [bank audit](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/BANK1_SOURCE_AUDIT.md) / [PR73 handoff](https://github.com/Odourman/mellanrum/pull/73#issuecomment-7458840440) | 38ec3ab15d220d4576f7957ca78e5f0b8725fe57; C2 source 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370; C2 ROM b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751; C2_TARGETED_VERIFICATION_PASS_WITH_LIMITATIONS / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE |
+| M-VI-SRC-020 | [Drive evidence folder](https://drive.google.com/drive/folders/1AsznGOXzrWu7hPSMEiJVxSm3uJzHotl9) / [part index](https://drive.google.com/file/d/1jmXdLyM-8nDusFLJSVeAEC0BNHUIt21M/view) | 47138540B SHA256 42e886959cc2e60529bb7a9a76dae01c6ebb51037e3ea1ffa7de2ea673613978, 3/3 parts CRC and 475/475 manifest PASS reported by VERIFICATION; MAIN checked download receipts, local reassembly blocked |
+| M-VI-SRC-021 | [MAIN intake](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md) | bounded acceptance and proposed architecture/resource readiness gate, no new implementation authorization |
+
+---
+
+# HISTORICAL REGISTRY — preserved
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-06 — C2 evidence routing
 
 [Aktuell MAIN-granskning](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) / [Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit). Statusnavigering, inte canon eller ny auktorisation. Tidigare poster nedan är historiska och skall inte tolkas som att HEALTH VIII fortfarande saknas.
