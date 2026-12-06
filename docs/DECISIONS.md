@@ -1,5 +1,15 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-06 — PR75 fullkampanjintag
+
+[MAIN:s intag](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md). MAIN accepterar `FULL_CAMPAIGN_CHECKPOINT_WITH_LIMITATIONS` som bevis för en avgränsat utvecklartestad fullkampanj. PR75 fryst primärt fullkampanjobjekt; C4/C2/G reserv. Inte ny designcanon, inte fullständig art/teknisk acceptans eller release. Användarens IX-mandat har använts; rekommendera riktad slutpolering med särskild konifergeometri och läsbar markör, tekniska risker avgränsade. Ingen ny bred arkitektur/HEALTH-kampanj. Bevara PURE, U3, två distinkta symboler, musik B, 16KiB F6. Ägaren beslutar om konstnärliga kompromisser; ingen ny produktimplementation av MAIN. Ny exakt final-SHA måste senare genomgå oberoende VERIFICATION/PACHINKO, mänsklig/fysisk acceptans, separat merge/release.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-06 — oberoende C4 GO
 
 [Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). MAIN accepterar `C4_ARCHITECTURE_QUALIFIED_FOR_CAMPAIGN_DEVELOPMENT_BOUNDED` inom verifierad domän. C4 blir föredragen fryst utvecklingsbas; C2/G skyddade reserver. Detta är inte ett nytt designägarbeslut, ny canon, slutlig teknisk acceptans eller implementationstillstånd. Rekommendera separat användarauktorisation av ROM DEVELOPMENT IX för full kampanj och godkänd konstnärlig återställning. Varje nytillkommet rum, ändrad path och resursåteranvändning måste kvalificeras. Inga påståenden om certifierade fria 336B eller universell 62-cycle slack. Ingen merge/tagg/release, ingen generell ny HEALTH-kampanj. Slutliga oberoende och mänskliga/fysiska grindar består.
