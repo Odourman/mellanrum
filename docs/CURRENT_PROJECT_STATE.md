@@ -1,5 +1,18 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-07 — Wordless F
+
+**Phase:** MAIN_PR76_WORDLESS_RULE_LEARNING_ACCEPTED_BOUNDED / HUMAN_LEARNING_AND_ART_TIMING_CLOSURE_OPEN / NO_RELEASE.
+
+[MAIN-intag](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md). PR76 product a048fe6252dc3d48c56b699ee710b5113c23d18e, actual head 765ced0c9a3d4a65965ef55f05b906ed5a9dc467, SHA256 0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac, 16384B NTSC F6. Primär fryst kandidat, PR75/C4/C2/G reserver. MAIN 8/8 parts, 1626/1626 hashes, full SHA CRC, live Git blobs/native/CI/Drive ROM exact, 2589 legal plans and all shortest recovery witnesses independently model checked,105 wins,max8 edits,0 SELECT needed. Actual PCM/timer parity and all eight FRI traces exact PR75; developer new HUD 8 states, 15/15 full routes, idle3240000; human learning not proven.
+**Next:** user/novice playtest, remaining tree/marker/stone/mutable-pair affordance and art closure, conditional WCET 9 cycles and cross-core FRI seed difference remain. No automatic new implementation. Final independent Verification/Pachinko, physical/human acceptance, separate release.
+
+---
+
+# HISTORICAL STATUS — preserved
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-06 — PR75 full campaign recovery
 
 **Phase:** `MAIN_PR75_FULL_CAMPAIGN_CHECKPOINT_ACCEPTED_BOUNDED / ART_AND_TIMING_CLOSURE_OPEN / NO_RELEASE`.
