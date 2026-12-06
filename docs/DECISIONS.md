@@ -1,5 +1,18 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI aktuell avgränsning, 2026-12-06 — C2 mottagningsgranskning
+
+[Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) / [Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit). Detta är inte ett nytt designägarbeslut eller ändrad canon.
+- HEALTH VIII:s specifika laboratorielösning har mottagits och tekniskt accepterats med reservationer för den avgränsade bank1-integration som användaren därefter auktoriserade. ROM DEVELOPMENT VII har levererat C2; `DECODER_INTEGRATION_INCONCLUSIVE` kvarstår. Tidigare 5-december S0-blockering är historik.
+- MAIN rekommenderar fryst C2 som nästa kvalificeringsobjekt, med G som fortsatt skyddad fallback. Inga produktändringar, merge/release eller full 15-rumsintegration auktoriseras här.
+- Nästa riktade tekniska kvalificering och eventuella korrigeringar ska ha uttryckligt avgränsat mandat. Full Campaign & Artistic Restoration kräver separat senare auktorisation. Tidigare oberoende tester gäller sina exakta SHA; C2:s oberoende tester återstår.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-05 — statusreconciliation, inte ny canon
 
 Användaren bad MAIN att granska och uppdatera Google Drive och GitHub samt ange nästa steg. Detta är dokumentations-/samordningsmandat, inte produktimplementation. Se [aktuell status](CURRENT_PROJECT_STATE.md), [samlad intagsrapport](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) och [Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit). Registrera inte en ny MEL-canonregel för en specialistrekommendation.
