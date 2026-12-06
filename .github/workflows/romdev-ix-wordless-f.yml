@@ -1,0 +1,53 @@
+name: ROM Development IX wordless F native identity
+on:
+  push:
+    branches: [romdev/wordless-rule-learning-ix-20261206]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  identity-native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a048fe6252dc3d48c56b699ee710b5113c23d18e
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "a048fe6252dc3d48c56b699ee710b5113c23d18e"
+          sudo apt-get update
+          sudo apt-get install -y dasm
+          command -v dasm
+          sha256sum "$(command -v dasm)"
+          dpkg-query -W dasm
+      - working-directory: experiments/wordless_rule_learning_ix
+        run: |
+          set -euo pipefail
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          echo '0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          test "$(wc -c < build1/MELLANRUM_16K_NTSC_F6.bin)" = 16384
+          test "$(git hash-object build1/MELLANRUM_16K_NTSC_F6.bin)" = 1f812999f5648368f89dbdba891e6cfa80bc6f6b
+          echo 'Native identity PASS; emulator NOT_RUN in this CI job.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: romdev-ix-wordless-F-native-a048fe62
+          path: |
+            experiments/wordless_rule_learning_ix/build1/
+            experiments/wordless_rule_learning_ix/build2/
+      - name: Publish only the hash-verified ROM to the wordless child branch
+        run: |
+          set -euo pipefail
+          cp "experiments/wordless_rule_learning_ix/build1/MELLANRUM_16K_NTSC_F6.bin" /tmp/wordless-F.bin
+          git fetch origin romdev/wordless-rule-learning-ix-20261206
+          git checkout --detach "origin/romdev/wordless-rule-learning-ix-20261206"
+          git diff --exit-code a048fe6252dc3d48c56b699ee710b5113c23d18e HEAD -- "experiments/wordless_rule_learning_ix/rom/f6" "experiments/wordless_rule_learning_ix/rom/src"
+          mkdir -p "experiments/wordless_rule_learning_ix/rom/bin"
+          cp /tmp/wordless-F.bin "experiments/wordless_rule_learning_ix/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          git add -f "experiments/wordless_rule_learning_ix/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          if ! git diff --cached --quiet; then
+            git -c user.name='ROMDEV IX CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Wordless F: publish native SHA-verified binary'
+            git push origin HEAD:refs/heads/romdev/wordless-rule-learning-ix-20261206
+          fi
