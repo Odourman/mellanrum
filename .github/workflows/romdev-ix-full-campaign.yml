@@ -1,0 +1,53 @@
+name: ROM Development IX pinned 15-room native identity
+on:
+  push:
+    branches: [romdev/full-campaign-artistic-restoration-ix-20261206]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  identity-native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698"
+          sudo apt-get update
+          sudo apt-get install -y dasm
+          command -v dasm
+          sha256sum "$(command -v dasm)"
+          dpkg-query -W dasm
+      - working-directory: experiments/full_campaign_artistic_restoration_ix
+        run: |
+          set -euo pipefail
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          echo '475df717e844b7ba4c7b10ea3cb36ecd8ba50c1fdf32b8afa2ed270a263cd447  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          test "$(wc -c < build1/MELLANRUM_16K_NTSC_F6.bin)" = 16384
+          test "$(git hash-object build1/MELLANRUM_16K_NTSC_F6.bin)" = d0c99dfd48441f6c5e6471eab9a6b0c2ccf3eb6c
+          echo 'Native identity PASS; emulator NOT_RUN in this CI job.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: romdev-ix-native-7faa7441
+          path: |
+            experiments/full_campaign_artistic_restoration_ix/build1/
+            experiments/full_campaign_artistic_restoration_ix/build2/
+      - name: Publish verified binary on the dedicated candidate branch only
+        run: |
+          set -euo pipefail
+          cp "experiments/full_campaign_artistic_restoration_ix/build1/MELLANRUM_16K_NTSC_F6.bin" /tmp/rdix.bin
+          git fetch origin romdev/full-campaign-artistic-restoration-ix-20261206
+          git checkout --detach "origin/romdev/full-campaign-artistic-restoration-ix-20261206"
+          git diff --exit-code 7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698 HEAD -- "experiments/full_campaign_artistic_restoration_ix/rom/f6" "experiments/full_campaign_artistic_restoration_ix/rom/src"
+          mkdir -p "experiments/full_campaign_artistic_restoration_ix/rom/bin"
+          cp /tmp/rdix.bin "experiments/full_campaign_artistic_restoration_ix/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          git add -f "experiments/full_campaign_artistic_restoration_ix/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          if ! git diff --cached --quiet; then
+            git -c user.name='ROMDEV IX CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'ROMDEV IX: publish SHA-verified full campaign native binary'
+            git push origin HEAD:refs/heads/romdev/full-campaign-artistic-restoration-ix-20261206
+          fi
