@@ -1,5 +1,23 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-06 — C2 evidence routing
+
+[Aktuell MAIN-granskning](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) / [Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit). Statusnavigering, inte canon eller ny auktorisation. Tidigare poster nedan är historiska och skall inte tolkas som att HEALTH VIII fortfarande saknas.
+
+| ID | Källa | Identitet och avgränsning |
+|---|---|---|
+| M-VI-SRC-014 | [HEALTH VIII handoff](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7449556617) / [labbarkiv](https://drive.google.com/file/d/1O06bupZm77d209v2JP4vDwX3P8yB4Cdr/view) | ZIP SHA 62f973f338568b705686194ab30c54cda6a4d44140034bd6fb962dd5c177c0eb; experiment-ROM 4af780d3416b7a230d82d7c7cd01d9a3250fbd66a86bfcbefabe9d2f7e19c095; labb, ej produkt |
+| M-VI-SRC-015 | [C2 Draft PR73](https://github.com/Odourman/mellanrum/pull/73) / [Drive ROM](https://drive.google.com/file/d/11jD7wTaReOMyNn5eMQzMSHUxgyxhl09M/view) | source 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370, workflow 5380ff9346e21d2096043869fc83991a858e4198, head fb2106d2e733fec30c37b2405309ff8ac8f7d091; ROM b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751; blob 6e56882a2b71ffc45a6a49d83602e6b6aa20a28a; 16384B NTSC F6 |
+| M-VI-SRC-016 | [C2 developer handoff](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7456828074) / [report](https://docs.google.com/document/d/19w3klJDTBHqLHARrY9TJT93h5pvBURYN/edit) / [index](https://drive.google.com/file/d/1_OKBpH6_sNU8KRUcdQOzPwhGXqTQx88P/view) | ZIP 171096650B SHA 84ed0ebe656f12b2d706ee065130e638a1045729aca5cd9c57eb5d6278bdb435; MAIN independently checked all nine parts, ZIP CRC, 4624 payload hashes; DECODER_INTEGRATION_INCONCLUSIVE |
+| M-VI-SRC-017 | [C2 native CI](https://github.com/Odourman/mellanrum/actions/runs/47643964127) | job146064510794 artifact15985680601; both actual downloaded builds equal Drive/GitHub/ZIP ROM; build provenance only |
+| M-VI-SRC-018 | [C2 actual video](https://drive.google.com/file/d/11Tu0FnXorzoNQqIVSEkBk7jj2SH1cddz/view) | developer capture; no new MAIN human artistic acceptance |
+
+---
+
+# Historical register (preserved)
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI evidence routing, 2026-12-05
 
 Aktuell [status](CURRENT_PROJECT_STATE.md) och [daterad MAIN-intagsrapport](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) / [Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit). Detta register är navigation; user authority/design originals har företräde. Alla hashvärden nedan utom MAIN:s faktiska G-bytejämförelse härrör från versionsbundna specialistöverlämningar. Se granskningens täckning i statusrapport. Inga nya archive/ROM-verifieringspåståenden.
