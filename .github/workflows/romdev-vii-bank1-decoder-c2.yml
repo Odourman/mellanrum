@@ -1,0 +1,53 @@
+name: ROM Development VII C2 pinned native identity
+on:
+  push:
+    branches: [romdev/bank1-decoder-integration-vii-20261206]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  identity-native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "14ed7b58eeae0a8acf08bd0e8b2215987b3eb370"
+          sudo apt-get update
+          sudo apt-get install -y dasm
+          command -v dasm
+          sha256sum "$(command -v dasm)"
+          dpkg-query -W dasm
+      - working-directory: experiments/bank1_decoder_integration_vii
+        run: |
+          set -euo pipefail
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          echo 'b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          test "$(wc -c < build1/MELLANRUM_16K_NTSC_F6.bin)" = 16384
+          test "$(git hash-object build1/MELLANRUM_16K_NTSC_F6.bin)" = 6e56882a2b71ffc45a6a49d83602e6b6aa20a28a
+          echo 'Native C2 identity PASS; emulator NOT_RUN in this CI job.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: romdev-vii-C2-native-14ed7b58
+          path: |
+            experiments/bank1_decoder_integration_vii/build1/
+            experiments/bank1_decoder_integration_vii/build2/
+      - name: Publish verified binary on the dedicated candidate branch only
+        run: |
+          set -euo pipefail
+          cp "experiments/bank1_decoder_integration_vii/build1/MELLANRUM_16K_NTSC_F6.bin" /tmp/rdvii-c2.bin
+          git fetch origin romdev/bank1-decoder-integration-vii-20261206
+          git checkout --detach "origin/romdev/bank1-decoder-integration-vii-20261206"
+          git diff --exit-code 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370 HEAD -- "experiments/bank1_decoder_integration_vii/rom/f6" "experiments/bank1_decoder_integration_vii/rom/src"
+          mkdir -p "experiments/bank1_decoder_integration_vii/rom/bin"
+          cp /tmp/rdvii-c2.bin "experiments/bank1_decoder_integration_vii/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          git add -f "experiments/bank1_decoder_integration_vii/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          if ! git diff --cached --quiet; then
+            git -c user.name='ROMDEV VII CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'ROMDEV VII C2: publish SHA-verified native binary'
+            git push origin HEAD:refs/heads/romdev/bank1-decoder-integration-vii-20261206
+          fi
