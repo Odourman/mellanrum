@@ -1,5 +1,25 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-06 — C2 intaget
+
+**Phase:** `MAIN_REVIEWED_C2_BOUNDED / DECODER_INTEGRATION_INCONCLUSIVE / C2_FROZEN_FOR_TARGETED_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[Läs samlad MAIN-granskning och nästa grind](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) ([Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit)). Detta är statusnavigering, inte ny canon eller implementationstillstånd. Statusen nedanför från 5 december och tidigare är historik. Senare uttryckliga användarbeslut inom rätt scope styr.
+
+- **C2:** [Draft PR73](https://github.com/Odourman/mellanrum/pull/73); produktcommit `14ed7b58eeae0a8acf08bd0e8b2215987b3eb370`; workflow `5380ff9346e21d2096043869fc83991a858e4198`; publicerad HEAD `fb2106d2e733fec30c37b2405309ff8ac8f7d091`; SHA256 `b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751`; Git blob `6e56882a2b71ffc45a6a49d83602e6b6aa20a28a`. 16384B standard NTSC F6. Rätt prefix `experiments/bank1_decoder_integration_vii/rom/`. [ROM](https://drive.google.com/file/d/11jD7wTaReOMyNn5eMQzMSHUxgyxhl09M/view). C2 är nästa kvalificeringsobjekt; G (PR72) fortsatt fryst fallback.
+- [HEALTH VIII](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7449556617) levererat och avgränsat tekniskt accepterat; tidigare S0-blockering undanröjd genom användarens auktorisation för ROM DEVELOPMENT VII. C2 använder direktprojektion i pre-render LFLoad/LFRecall, inte den fulla diagnostiska staginglösningen. Den dedikerade gatewayn eliminerar A4-dispatch; ingen ny permanent RAM.
+- [ROM DEVELOPMENT VII](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7456828074): DECODER_INTEGRATION_INCONCLUSIVE. Funktionell fyra-rumsintegration med omfattande avgränsade utvecklartest; 900 planer, 31 vinster/869 recalls, 864000 idle, 400 kalla stressfrön, 800000 FRI callbacks, 432000 ljudframes. Separata misslyckade restoreprofiler bevarade. Samtliga 15 kartor packade; endast rum 03/08/11/15 i progression, legacy par/Presence/echo/render-tabeller fortfarande levande.
+- MAIN:s egna kontroller: samtliga nio arkivdelar hämtade och hashkontrollerade; ZIP 171096650B SHA256 `84ed0ebe656f12b2d706ee065130e638a1045729aca5cd9c57eb5d6278bdb435`, CRC och 4624/4624 manifest PASS. GitHub/Drive/arkiv-ROM och båda faktiskt hämtade CI native ROMs byteidentiska; CI [47643964127](https://github.com/Odourman/mellanrum/actions/runs/47643964127), artifact15985680601. Faktisk binärdiff G/C2: 402 ändrade positioner, +297 non-FF bytes, bank0/2 lika. G/C2 levererade 5512 routecallbacks har lika RAM/FB/PCM/input/cykler. Egna nya emulator-/native builds NOT_RUN.
+- Kritiska öppna grindar: VBLANK first INTIM min2 vs G4; MAIN omräknade max load-to-first-read2604 vs2452 cykler, observerad worst frame3324. Två ticks nominellt128 cykler, inte garanterad slack. Bank1 span FCCB–FE05 (315B), full indirekt access/reachability, giltig room/mode i LFLoad/LFRecall (reject carry hanteras ej av caller), global current-scope WCET och stack/liveness. Ingen all-path TIA-sömgaranti. Full campaign-nettobudget öppen.
+- **Nästa rekommendation:** separat avgränsad oberoende C2-kvalificering, helst VERIFICATION, med bankmedveten reachability och faktisk current-scope WCET/timer/stack/TIA/adversarial tests. Använd redan verifierad evidens och 750ms settled normal input; verkliga SWCHA/INPT4 och korrekta restore-preconditions. Gemensam godkänd toolchain, obligatorisk X11-helper vid problem och faktisk SMOKE_PASS. HEALTH endast vid specifik lösningsfråga; produktkorrigering separat inom uttryckligt mandat. Inga nya breda repetitiva labkampanjer. Full 15-rumskampanj/artistic restoration kräver separat användarbeslut efter tillräcklig kvalificering. Final-SHA oberoende Verification/Pachinko, full aligned Gopher PCM, kvarvarande ljud-/konstnärliga/fysiska grindar, release separat.
+- MAIN har granskat faktisk kod, publicerade artefakter och utvalda råloggar, inte genomfört ny emulering, mänsklig acceptans eller full semantisk revision av varje logg. Ingen produktändring.
+
+---
+
+# HISTORIK — tidigare status bevarad
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-05
 
 **Phase:** `PR72_G_FROZEN / PACHINKO_PASS_WITH_LIMITATIONS / AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS / HEALTH_VIII_HANDOFF_PENDING / DECODER_INTEGRATION_NOT_AUTHORIZED / NO_RELEASE`.
