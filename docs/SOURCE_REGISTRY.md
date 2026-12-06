@@ -1,5 +1,21 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI, 2026-12-06 — PR75 full campaign
+
+| ID | Källa | Identitet/scope |
+|---|---|---|
+| M-VI-SRC-030 | [IX full campaign order](https://github.com/Odourman/mellanrum/blob/c2299eff50eb9e07af4d6c04f5965e03fe0549d7/docs/MAIN_VI_TO_ROM_DEVELOPMENT_IX_FULL_CAMPAIGN_ARTISTIC_RESTORATION_2026-12-06.md) | user-activated IX scope, no release |
+| M-VI-SRC-031 | [PR75](https://github.com/Odourman/mellanrum/pull/75), [developer handoff](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7464339451) | product 7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698, head 3a9b0d60ebfd0b16aa12619fe2fb0db66df83ae9; SHA 475df717e844b7ba4c7b10ea3cb36ecd8ba50c1fdf32b8afa2ed270a263cd447, 16384B F6, FULL_CAMPAIGN_CHECKPOINT_WITH_LIMITATIONS |
+| M-VI-SRC-032 | [Drive index](https://drive.google.com/file/d/19RCtP8r5fK7_Nv9p12eJjS2YVBpu6vUi/view), [report](https://docs.google.com/document/d/1hYwJN_pEZKGvV7fbfQMLhXmSQSgyKYFU/edit), [ROM](https://drive.google.com/file/d/1d9MaRrg3Uf9kUtcUqPfQvE5lbyGHnZ2m/view), [film](https://drive.google.com/file/d/1k4qKs4O-aJRQo2_knyV0jul46QH4YDu4/view) | 237514886B SHA 75dc3d2543f12282a2b4435acc36bb692320d1b9d0f4bdb810a988d352f500b7; MAIN verified 12 parts CRC 1520 payload hashes, film exact archive |
+| M-VI-SRC-033 | [Native CI](https://github.com/Odourman/mellanrum/actions/runs/47682555670) | job146186734226 artifact16001098498 SHA d6afe36382ecb2dadc6540a15b98632d7bfdb16eaefff5fcf5d96dfc598eba3b; MAIN both actual binaries identical to Drive |
+| M-VI-SRC-034 | [MAIN recovery intake](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md) | MAIN_PR75_FULL_CAMPAIGN_CHECKPOINT_ACCEPTED_BOUNDED, art/timing closure open; no release |
+
+---
+
+# HISTORICAL REGISTRY — preserved
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-06 — independent C4 qualification
 
 | ID | Källa | Identitet/scope |
