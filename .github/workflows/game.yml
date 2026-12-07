@@ -8,7 +8,8 @@ jobs:
   game-build-and-model:
     # Issue26 uses the strict real-F6 workflow; this historical job rebuilds
     # 4K Issue15 source and must not run against an unrelated 16K candidate.
-    if: ${{ !startsWith(github.ref, 'refs/heads/romdev/issue26-') && !startsWith(github.head_ref, 'romdev/issue26-') && !startsWith(github.ref, 'refs/heads/romdev/issue32-') && !startsWith(github.head_ref, 'romdev/issue32-') && !startsWith(github.ref, 'refs/heads/romdev/mainii-') && !startsWith(github.ref, 'refs/heads/romdev/issue43-') && !startsWith(github.head_ref, 'romdev/issue43-') && !startsWith(github.ref, 'refs/heads/romdev/issue46-') && !startsWith(github.head_ref, 'romdev/issue46-') && !startsWith(github.ref, 'refs/heads/romdev/issue48-') && !startsWith(github.head_ref, 'romdev/issue48-') }}
+    # IX uses its pinned 16 KiB native build and separate emulator evidence; preserve the historical 4 KiB check for its original scope.
+    if: ${{ !startsWith(github.ref, 'refs/heads/romdev/issue26-') && !startsWith(github.head_ref, 'romdev/issue26-') && !startsWith(github.ref, 'refs/heads/romdev/issue32-') && !startsWith(github.head_ref, 'romdev/issue32-') && !startsWith(github.ref, 'refs/heads/romdev/mainii-') && !startsWith(github.ref, 'refs/heads/romdev/issue43-') && !startsWith(github.head_ref, 'romdev/issue43-') && !startsWith(github.ref, 'refs/heads/romdev/issue46-') && !startsWith(github.head_ref, 'romdev/issue46-') && !startsWith(github.ref, 'refs/heads/romdev/issue48-') && !startsWith(github.head_ref, 'romdev/issue48-') && github.ref != 'refs/heads/romdev/global-balanced-final-integration-x-20261207' && github.head_ref != 'romdev/global-balanced-final-integration-x-20261207' }}
     runs-on: ubuntu-24.04
     permissions:
       contents: read
