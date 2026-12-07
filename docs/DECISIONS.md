@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## Användarbeslut 2026-12-07 — kompassfärg
+
+Användaren önskade först trädens färg för Wordless-kompassens pilar, men återkallade det uttryckligen: "Nej låt dem vara. Blåa och röda". Senaste beslut gäller. Bevara PR76:s röda/blå kompassfärg och fasformer. Tidigare färgorder bedfcfb59aee45c04189744b03c553491df5f899 är superseded i detta avseende. [Korrigerad slutpoleringsorder](https://github.com/Odourman/mellanrum/blob/4b02d7861dbc35e966bff38c8248bdeb93b9a640/docs/MAIN_VI_TO_ROM_DEVELOPMENT_X_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_2026-12-07.md). Ingen produktändring genom MAIN, ingen merge/release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI aktuell avgränsning, 2026-12-07 — Wordless F
 
 [MAIN-intag](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md). MAIN accepterar WORDLESS_RULE_LEARNING_DEVELOPER_PASS_BOUNDED, PR76 primär fryst kandidat, PR75/C4/C2/G reserver. SELECT frivillig återställning, aldrig ett krav för lagligt pussel; ingen auktoriserad borttagning. Ord­lös kompass visar regler, inte lösning, men mänsklig begriplighet och sten/spegelträdens affordance är ännu öppna. Inga nya kartor, flygregler eller artcanon beslutade. Ingen produktändring av MAIN; separat mandat för ytterligare implementation, oberoende slutgrindar och release.
