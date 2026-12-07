@@ -1,5 +1,18 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI 2026-12-07 — balanced research
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VI-SRC-040 | [Research report](https://github.com/Odourman/mellanrum/blob/3dfe1bbee3cf5bdb653337d8b5f82a305c5d8bbe/research/global-balanced-solution-lab-20261207/REPORT_TO_MAIN_VI.md), [implementation spec](https://github.com/Odourman/mellanrum/blob/3dfe1bbee3cf5bdb653337d8b5f82a305c5d8bbe/research/global-balanced-solution-lab-20261207/RD_X_IMPLEMENTATION_SPEC.md) | advisory, 45 G IDs, no production authority |
+| M-VI-SRC-041 | [Research ZIP](https://drive.google.com/file/d/1tyNbxlh2PKaU_43OW3KTFaS7LSO9s-An/view) | 11644382B SHA256 4bfb935451a359906be1f2c7e751a6c41d336132b86bc029be5f4702f211ebf8; MAIN 692/692 CRC/SHA PASS |
+| M-VI-SRC-042 | Recovered MELLANRUM_MATHEMATICAL_ART_AUDIT.zip (conversation attachment; [report](https://github.com/Odourman/mellanrum/blob/5ac9c79888dd4b4fd67e7e7d7c73c5ca3abc458f/docs/MAIN_VI_PR76_MATHEMATICAL_ART_OPTIMIZATION_2026-12-07.md)) | 3635421B SHA256 8d5fafd66bb3f5db5917ce18ec817f1fbf9ce637cf6ae773b708fe51d0fd1687; MAIN 510/510 CRC/SHA PASS; permanent Drive copy not established here |
+| M-VI-SRC-043 | [MAIN research intake/X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md) | bounded acceptance and integration gates, no automatic implementation or release |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI, 2026-12-07 — Wordless F
 
 | ID | Källa | Identitet/scope |
