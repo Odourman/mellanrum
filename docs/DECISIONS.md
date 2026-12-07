@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI researchintag 2026-12-07
+
+[MAIN intake and X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md). Research accepted as actionable advisory evidence, not production/canon acceptance. D, T2, B and F must be compared in actual 1x; no automatic D adoption. First qualify old code reuse and joint budget, then isolate palett/marker/affordance deltas and integrate only safe improvements. Existing X gates preserved incl 216000×15 idle (research's lower count does not replace them). Red/blue compass decision unchanged. PR76 remains frozen primary; no new product change or automatic activation, no release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## Användarbeslut 2026-12-07 — kompassfärg
 
 Användaren önskade först trädens färg för Wordless-kompassens pilar, men återkallade det uttryckligen: "Nej låt dem vara. Blåa och röda". Senaste beslut gäller. Bevara PR76:s röda/blå kompassfärg och fasformer. Tidigare färgorder bedfcfb59aee45c04189744b03c553491df5f899 är superseded i detta avseende. [Korrigerad slutpoleringsorder](https://github.com/Odourman/mellanrum/blob/4b02d7861dbc35e966bff38c8248bdeb93b9a640/docs/MAIN_VI_TO_ROM_DEVELOPMENT_X_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_2026-12-07.md). Ingen produktändring genom MAIN, ingen merge/release.
