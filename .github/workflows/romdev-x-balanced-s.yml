@@ -1,0 +1,53 @@
+name: ROM Development X balanced S native identity
+on:
+  push:
+    branches: [romdev/global-balanced-final-integration-x-20261207]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  identity-native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 005611f97d281e878cf3c53a9e96689ffb9c5545
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "005611f97d281e878cf3c53a9e96689ffb9c5545"
+          sudo apt-get update
+          sudo apt-get install -y dasm
+          command -v dasm
+          sha256sum "$(command -v dasm)"
+          dpkg-query -W dasm
+      - working-directory: experiments/global_balanced_final_x
+        run: |
+          set -euo pipefail
+          python3 rom/f6/build_f6.py --out build1
+          python3 rom/f6/build_f6.py --out build2
+          cmp build1/MELLANRUM_16K_NTSC_F6.bin build2/MELLANRUM_16K_NTSC_F6.bin
+          echo '808f1f9d8983e311c8d8bb6162bf77999f1c1dc7ca1943d9c2dc370edeb3a326  build1/MELLANRUM_16K_NTSC_F6.bin' | sha256sum -c
+          test "$(wc -c < build1/MELLANRUM_16K_NTSC_F6.bin)" = 16384
+          test "$(git hash-object build1/MELLANRUM_16K_NTSC_F6.bin)" = 92bca3a53f4e68a8fc873adc5f121ecf7e2e5a4b
+          echo 'Native identity PASS; emulator NOT_RUN in this CI job.'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: romdev-x-balanced-S-native-005611f9
+          path: |
+            experiments/global_balanced_final_x/build1/
+            experiments/global_balanced_final_x/build2/
+      - name: Publish only hash-verified ROM to the separate X branch
+        run: |
+          set -euo pipefail
+          cp "experiments/global_balanced_final_x/build1/MELLANRUM_16K_NTSC_F6.bin" /tmp/balanced-S.bin
+          git fetch origin romdev/global-balanced-final-integration-x-20261207
+          git checkout --detach "origin/romdev/global-balanced-final-integration-x-20261207"
+          git diff --exit-code 005611f97d281e878cf3c53a9e96689ffb9c5545 HEAD -- "experiments/global_balanced_final_x/rom/f6" "experiments/global_balanced_final_x/rom/src"
+          mkdir -p "experiments/global_balanced_final_x/rom/bin"
+          cp /tmp/balanced-S.bin "experiments/global_balanced_final_x/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          git add -f "experiments/global_balanced_final_x/rom/bin/MELLANRUM_16K_NTSC_F6.bin"
+          if ! git diff --cached --quiet; then
+            git -c user.name='ROMDEV X CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RDX S: publish native SHA-verified binary'
+            git push origin HEAD:refs/heads/romdev/global-balanced-final-integration-x-20261207
+          fi
