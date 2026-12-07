@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI, 2026-12-07 — balanced research intake
+
+**Phase:** MAIN_RESEARCH_ACCEPTED_ACTIONABLE_WITH_LIMITATIONS / FINAL_INTEGRATION_PREPARED / NO_RELEASE.
+
+[MAIN research intake and X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md). PR76 F remains frozen primary: product a048fe6252dc3d48c56b699ee710b5113c23d18e, HEAD 765ced0c9a3d4a65965ef55f05b906ed5a9dc467, SHA256 0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac, 16384B NTSC F6. Research commit 3dfe1bbee3cf5bdb653337d8b5f82a305c5d8bbe. MAIN verified new archive 692/692 and recovered old math archive 510/510 actual payload hashes and both CRC/SHA, all45 problem IDs,30 technique records, F exact, reran puzzle model with all4 JSON objects exact,35 reset-diagnostic ROM hashes and 1960/1960 actual raw sampled raster totals. D natural host-timed Stella15/15 with audio off, Gopher directstart only; D not final. D/T2 comparison, safe legacy region reuse, stale targets SelectSplitBand→FF52/FF5B, seam c47/c48, cue implementation and joint budget remain open. Next: owner activation of existing X order plus addendum, no new broad research, retain red/blue compass, PURE/U3/S3/music B and all reserves. Final independent/human/physical gates separate. No new ROM by MAIN or merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-07 — Wordless F
 
 **Phase:** MAIN_PR76_WORDLESS_RULE_LEARNING_ACCEPTED_BOUNDED / HUMAN_LEARNING_AND_ART_TIMING_CLOSURE_OPEN / NO_RELEASE.
