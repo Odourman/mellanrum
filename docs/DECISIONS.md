@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII R2-intag, 2026-12-08
+
+[MAIN VII review and prepared order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md). User's "Ok, fortsätt" authorizes the proposed MAIN R2 intake and preparation only. MAIN accepts R2 as reproducible bounded design evidence; recommends A as provisional working reference, B reserve, no final artistic acceptance. Readability risks trees/Presence, title proposal not owner-approved (MEL-032), smooth animation, real campaign row-fit and native music/timing remain open. No new canon, specialist activation, product implementation, cutover, merge or release. PUSSELDESIGN full campaign order prepared for separate user activation. PR80 preferred frozen technical base; PR79 reserve and F/S protected.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI technical intake 2026-12-08 — PR80
 
 [MAIN intake](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md). Accept row-dictionary renderer feasibility within tested domain; PR80 frozen preferred technical development reference, PR79 working fallback, F/S protected. No full arbitrary map/music B fit or global WCET claim. 51 unique row-vector limit for existing group, enforce compiler gate on actual future maps; no art/map degradation solely for compression. Recommend GRAPHICS/AUDIO design-only as next separately authorized stage; actual authored campaign and later exact-SHA technical proof needed. No new canon, automatic implementation, merge or release.
