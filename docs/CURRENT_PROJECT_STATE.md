@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI 2026-12-08 — Mellan skuggorna
+
+**Phase:** OWNER_APPROVED_NEW_DIRECTION / NATIVE_FEASIBILITY_AUTHORIZED / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH-order](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md). Användarens "Ja, fortsätt" auktoriserar separat teknisk prototyp, inte hela 15-rumskampanjen. SPELPROV HTML SHA256 b84d13e41b39161ddb8dc216ab77622f4aa21bfb19ffd6b937c2ab747e1e1b40, 9481B, V2 ZIP SHA256 1f1643cf3db89fd8bb7d23e91694aacc7aa64f498d128df67329074dc2a1ee5a,14764B, MAIN actual SHA/CRC/8 manifest + byteidentisk SPELA.html PASS. Issue78 design/model/browser bounded; HUMAN_NOT_RUN, ATARI_FIT_INCONCLUSIVE. PR77 S live draft head f40169ce036bf31d9f983941e613c3320cc46de8, reported product005611f97d281e878cf3c53a9e96689ffb9c5545 SHA808f1f9d8983e311c8d8bb6162bf77999f1c1dc7ca1943d9c2dc370edeb3a326, separate full MAIN intake not established; PR76 F HEAD765ced0c9a3d4a65965ef55f05b906ed5a9dc467 remains earlier accepted frozen reserve. Both and earlier references protected. Next actual HEALTH native prototype then MAIN review; GRAPHICS/AUDIO, campaign design/logik, product integration and independent acceptance require separate mandates. No new ROM by MAIN, no automatic chat activation, no merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI, 2026-12-07 — balanced research intake
 
 **Phase:** MAIN_RESEARCH_ACCEPTED_ACTIONABLE_WITH_LIMITATIONS / FINAL_INTEGRATION_PREPARED / NO_RELEASE.
