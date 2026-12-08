@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII R1 campaign intake, 2026-12-09
+
+[MAIN review and prepared PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md). Accept R1 bounded model evidence and controlled-browser reproduction as a frozen design candidate for further review, not owner final canon. Separate human pilot and PUSSEL LOGIK authorization required; early room02 recovery and room06 learning risk, art/title/FRI/coda/music remain open. No modifications to R1 or PR76/77/79/80, no native implementation, cutover, merge or release. No new specialist activated.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VII R2-intag, 2026-12-08
 
 [MAIN VII review and prepared order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md). User's "Ok, fortsätt" authorizes the proposed MAIN R2 intake and preparation only. MAIN accepts R2 as reproducible bounded design evidence; recommends A as provisional working reference, B reserve, no final artistic acceptance. Readability risks trees/Presence, title proposal not owner-approved (MEL-032), smooth animation, real campaign row-fit and native music/timing remain open. No new canon, specialist activation, product implementation, cutover, merge or release. PUSSELDESIGN full campaign order prepared for separate user activation. PR80 preferred frozen technical base; PR79 reserve and F/S protected.
