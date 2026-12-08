@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-08 — R2 art intake
+
+**Phase:** MAIN_R2_MODEL_ACCEPTED_BOUNDED / A_WORKING_REFERENCE_PROPOSED / ART_FINAL_OPEN / PUZZLE_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VII review and prepared next order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md). Actual R2 ZIP CRC/SHA and 39/39 manifest, four source archives exact, PR80 evidence 326/326, 36/36 regenerated files byte exact. Separate dictionary decoding, 4560 non-title phase-cell positions per A/B no occupancy errors/joins; U3 3/3 exact, 724/724 music table bytes and 6400/6400 act I model register rows checked. PR80 live unchanged draft head93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, 16384B F6. PR79 reserve; PR76/F and PR77/S protected. A recommended as provisional design reference, B reserve; art not finally accepted (tree silhouettes, Presence contrast/direction, title), native animation and music open. 51 row-vector limit; actual 15-room campaign absent. Next separate owner activation of PUSSELDESIGN complete campaign design, then separate logic and native qualification gates. No new ROM/build or emulator tests by MAIN, no new specialist activated, no merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI 2026-12-08 — PR80 targeted closure
 
 **Phase:** MAIN_RENDERER_FEASIBILITY_ACCEPTED_BOUNDED / ART_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
