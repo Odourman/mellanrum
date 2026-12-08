@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — campaign R1
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-003 | [R1 report](https://github.com/Odourman/mellanrum/blob/94503ab6075a3d90bdd7768c50da1d38d73f796d/design/mellan-skuggorna-campaign-r1-20261208/REPORT_TO_MAIN_VII.md), [ZIP](https://drive.google.com/file/d/11C17QaIeP5-YtKVuR_pytt5FA2u5F13Q/view) | design commit94503ab6075a3d90bdd7768c50da1d38d73f796d; 329489B SHA256 a7215704372d703f8727d6eb5577b7942da4c0dc62d3db3eb3a6c8928eee5d54; 72/72 manifest MAIN PASS; maps SHA e5f1aa86e7f30d7c606934fde475759f36f45bdbfe5ecfb87c3bc21ff74199a4 |
+| M-VII-SRC-004 | [R1 playable HTML](https://drive.google.com/file/d/1SuuijBp-9h-lhd4gP0QY1BQWx9HbaoVM/view) | 16526B SHA256 a3a615be2ce34f1561863f954766ec7ffa99b113c1e0bcaf97a2ce6951948695; exact archive/Drive/Git blob; older preview superseded |
+| M-VII-SRC-005 | [MAIN R1 intake and prepared gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md) | separate graph reconstruction exact, 13960 states/55840 edges/1404 shortest paths/90 mutants, two actual controlled-browser reruns 15/15 each, 43/51 game rows,48/51 with provisional title; no independent PUSSEL LOGIK, human or native acceptance |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-08 — R2 art intake
 
 | ID | Source | Identity and scope |
