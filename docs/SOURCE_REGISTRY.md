@@ -1,5 +1,16 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-08 — R2 art intake
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-001 | [R2 handoff](https://github.com/Odourman/mellanrum/blob/7c96d0d0fde51efac78f3987fb0b7dc77f4613f2/design/mellan-skuggorna-art-20261208/REPORT_TO_MAIN_VI.md), [R2 ZIP](https://drive.google.com/file/d/1st8zHURWogtpWWTi-4m56o5cOMWbrKpU/view) | 114169 B SHA256 d2d81834306eb8c1be2f7b5606116e6acb0c271b7eb938e34c47a8a1f914f199; MAIN 39/39 manifest, 36/36 regenerated outputs byte exact; report SHA aac1c2abc2474d1db212a9b95312e7e05dcbe371ff1a4c77376c0b6c9a020175; R1 superseded |
+| M-VII-SRC-002 | [MAIN VII intake and prepared PUSSELDESIGN order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md) | bounded model acceptance; separate decoder, U3 exact, 724 music bytes and 6400 model rows checked; native art/music, campaign fit and final artistic acceptance open; no activation/cutover/release |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI 2026-12-08 — PR80
 
 | ID | Source | Identity and scope |
