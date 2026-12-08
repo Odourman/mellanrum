@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI 2026-12-08 — PR79 native feasibility
+
+**Phase:** MAIN_NATIVE_FEASIBILITY_CORE_ACCEPTED_BOUNDED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and targeted closure](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md). PR79 frozen prototype source955cad2f286bf8fad64cd98e2ff4711594b321e9 HEAD6e0c253b8b8e4556e2f5cea99b3237d0a3b757a5 SHA256 94543bb68e6399109d86db9813acca8f159106a513fa7f80fb78c24e4a600adb 16384B standard F6. MAIN actual 327/327 manifest CRC/SHA, Git blobs ROM/source/evidence/report match, actual ROM/video Drive exact. Reran models/native instruction harness: 6840 incl54 terminal,27360 transitions,27067 restart, no required reset in model, actual archived Stella20/Gopher20 wins, 9964/9964 diagnostic raster totals262, idle8400 from POKE starts. No new MAIN native build/full emulator/human/physical. PR76/77 unchanged and protected. Core accepted bounded; final scalable renderer + music B budget (current 8 boards/group incl title), full timing/bank/stack/input and longer idle remain. Recommend targeted continuation of existing HEALTH scope before separate GRAPHICS/AUDIO mandate; no new authored maps or production integration. Prior F/S reserves preserved. No automatic chat activation, merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI 2026-12-08 — Mellan skuggorna
 
 **Phase:** OWNER_APPROVED_NEW_DIRECTION / NATIVE_FEASIBILITY_AUTHORIZED / NO_CUTOVER / NO_RELEASE.
