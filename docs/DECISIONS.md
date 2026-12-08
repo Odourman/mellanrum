@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## Användarbeslut 2026-12-08 — Mellan skuggorna
+
+Användaren: "Ja, fortsätt", som svar på MAIN VI:s förslag att godkänna Mellan skuggorna som ny utvecklingsinriktning utan slutligt byte av tidigare mekanik, och låta HEALTH kvalificera separat native Atari-prototyp. Godkänt scope: direkt glidriktning, konstruktiv rörlig Närvaro, exakt SPELPROV-baseline med 7 kartor och 5 rum per provomgång, fyra förhandskontrollerade kampanjkombinationer, lokal FIRE-omstart, ingen tidspress/poäng/sparfunktion. 15 rum/3 akter för framtida full produkt, inte auktoriserad i detta labb. Befintliga F/S och övriga ROM-versioner skyddas; tidigare beslut gäller de äldre mekanikerna. Inte slutlig canon/cutover eller release. [HEALTH-arbetsorder](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md).
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI researchintag 2026-12-07
 
 [MAIN intake and X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md). Research accepted as actionable advisory evidence, not production/canon acceptance. D, T2, B and F must be compared in actual 1x; no automatic D adoption. First qualify old code reuse and joint budget, then isolate palett/marker/affordance deltas and integrate only safe improvements. Existing X gates preserved incl 216000×15 idle (research's lower count does not replace them). Red/blue compass decision unchanged. PR76 remains frozen primary; no new product change or automatic activation, no release.
