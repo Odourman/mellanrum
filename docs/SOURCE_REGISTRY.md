@@ -1,5 +1,18 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI 2026-12-08 — Mellan skuggorna
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VI-SRC-044 | [Design Issue78](https://github.com/Odourman/mellanrum/issues/78), [critic V2](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7520927985), [design stop point](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7521060249) | advisory, HUMAN_NOT_RUN/ATARI_FIT_INCONCLUSIVE |
+| M-VI-SRC-045 | [SPELPROV](https://drive.google.com/file/d/1fw_8zlWclU6SrYq7I_zeN17XIu-j-_xn/view), [V2 ZIP](https://drive.google.com/file/d/1PrMYKmDKGKQP5bgPaqx_swDlaW62_TEI/view), [web video](https://drive.google.com/file/d/1Tm4xLcLVm_mDlI8tgeY1cfGP5VCvCZPU/view) | HTML9481B SHA b84d13e41b39161ddb8dc216ab77622f4aa21bfb19ffd6b937c2ab747e1e1b40; V2 14764B SHA 1f1643cf3db89fd8bb7d23e91694aacc7aa64f498d128df67329074dc2a1ee5a; actual SHA/CRC/8 payloads/HTML equality checked MAIN |
+| M-VI-SRC-046 | [PR77](https://github.com/Odourman/mellanrum/pull/77), [S ROM](https://drive.google.com/file/d/1zxyDlQLxwN7IG44pTluyWC3jyltqgUpC/view) | live head f40169ce036bf31d9f983941e613c3320cc46de8, reported source005611f97d281e878cf3c53a9e96689ffb9c5545, reported SHA808f1f9d8983e311c8d8bb6162bf77999f1c1dc7ca1943d9c2dc370edeb3a326; frozen newer reference, no full separate MAIN acceptance here |
+| M-VI-SRC-047 | [Owner-approved HEALTH-order](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md) | isolated native feasibility, no automatic cutover/full campaign/release |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI 2026-12-07 — balanced research
 
 | ID | Source | Identity and scope |
