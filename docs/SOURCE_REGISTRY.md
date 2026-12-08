@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI 2026-12-08 — PR79
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VI-SRC-048 | [PR79](https://github.com/Odourman/mellanrum/pull/79), [report](https://github.com/Odourman/mellanrum/blob/6e0c253b8b8e4556e2f5cea99b3237d0a3b757a5/experiments/mellan_skuggorna_native_lab_i/REPORT_TO_MAIN_VI.md) | source955cad2f286bf8fad64cd98e2ff4711594b321e9 HEAD6e0c253b8b8e4556e2f5cea99b3237d0a3b757a5 ROM SHA256 94543bb68e6399109d86db9813acca8f159106a513fa7f80fb78c24e4a600adb, 16384B F6 |
+| M-VI-SRC-049 | [Archive](https://drive.google.com/file/d/1f9ZmWqmMbLXcwU3JYb-sdbbi72cnjhb3/view), [ROM](https://drive.google.com/file/d/1aVZ4eQtGBmplXpbQ5VIG5Mq0IF04nIUT/view), [video](https://drive.google.com/file/d/10I0IZC-1lLEkfCzbH7CvctZiMRG64gq6/view) | 2490994B ZIP SHA9a96627401f14d18ab9b565691ba21b06bf61610e2997e7c90ee7ec4c1c14f33, MAIN327/327 CRC/SHA PASS; actual ROM and video exact archive |
+| M-VI-SRC-050 | [MAIN intake and targeted closure](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md) | bounded core accept; scalability and machine closure open, no new scope/cutover |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI 2026-12-08 — Mellan skuggorna
 
 | ID | Source | Identity and scope |
