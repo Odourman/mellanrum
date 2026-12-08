@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VI 2026-12-08 — PR80
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VI-SRC-051 | [PR80](https://github.com/Odourman/mellanrum/pull/80), [report](https://github.com/Odourman/mellanrum/blob/93cc894a14627c6efd0e5260ac5db9dbc394c0ae/experiments/mellan_skuggorna_targeted_closure_20261208/REPORT_TO_MAIN_VI.md) | HEAD93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b 16384B standard F6, bounded developer prototype |
+| M-VI-SRC-052 | [Evidence](https://drive.google.com/file/d/1wPgGpOIm1-65kIdr0pR_OaoT6Daqw_4U/view), [source](https://drive.google.com/file/d/1mX74Vt9P4ZHa5PAMyQ_ZarIE1-pM-_Jk/view), [ROM](https://drive.google.com/file/d/1xxGWN24QZDF7iF3CK2q16NiEHNHMLKt2/view), [video](https://drive.google.com/file/d/1VeIGyzmuUH8-imUzFPvLeQ5Ri9YVoO-W/view) | ZIP2435998B SHA256 a54087664103cb00d93ce6cd97e46c3a0537ce23a002d374d5f37e0314164eaa; MAIN326/326 CRC/SHA and live Git blobs exact, source/ROM/video exact archive |
+| M-VI-SRC-053 | [MAIN intake and proposed art design gate](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md) | bounded acceptance and proposed next design-only mandate, no automatic activation/cutover/release |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VI 2026-12-08 — PR79
 
 | ID | Source | Identity and scope |
