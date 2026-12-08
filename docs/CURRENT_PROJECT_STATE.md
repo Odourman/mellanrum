@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — campaign R1 intake
+
+**Phase:** MAIN_CAMPAIGN_MODEL_ACCEPTED_BOUNDED / HTML_CONTROLLED_BROWSER_REPRODUCED / ROW_COUNT_PASS / HUMAN_NOT_RUN / PUSSEL_LOGIK_GATE_PREPARED / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md). R1 design frozen as candidate at94503ab6075a3d90bdd7768c50da1d38d73f796d; ZIP SHA a7215704372d703f8727d6eb5577b7942da4c0dc62d3db3eb3a6c8928eee5d54, 72/72 manifest. 15 rooms/3 acts, 5 V2 exact +10 new, independently reconstructed MAIN graph 13960 states incl113 terminal,55840 actions,1404 shortest paths,134 minimal campaign moves,0 mandatory reset,90 priority mutants. Actual Chromium controlled reruns15/15 shortest and15/15 recovery,219 recovery moves,9000 controlled idle,15/15 canvas checks,0 page errors. 43/51 real game vectors,48/51 provisional title,1312 logical bytes, max239; full native fit unproven. Early learning risk room02/06, human pilot needed; art readability/FRI/coda/music pending. PR80 preferred frozen base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b 16384B F6; PR79 reserve,F/S protected. Next independent PUSSEL LOGIK review only after separate owner activation. No new native tests/builds or implementation, merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-08 — R2 art intake
 
 **Phase:** MAIN_R2_MODEL_ACCEPTED_BOUNDED / A_WORKING_REFERENCE_PROPOSED / ART_FINAL_OPEN / PUZZLE_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
