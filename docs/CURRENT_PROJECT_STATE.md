@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VI 2026-12-08 — PR80 targeted closure
+
+**Phase:** MAIN_RENDERER_FEASIBILITY_ACCEPTED_BOUNDED / ART_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and proposed art design gate](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md). PR80 frozen preferred technical reference head 93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, 16384B F6. MAIN actual 326/326 payload hashes CRC, Git blob identities, Drive ROM=archived builds, video exact, native logic/input reruns27360/27067/112 PASS, bank0–2 unchanged PR79,1200 original renderer bytes decoded exact, archived Stella/Gopher40 wins and9964 raster totals. 20-slot capacity with38/51 distinct row vectors uses repeated and synthetic maps; arbitrary final map fit not proven. 75/76 static visible path not slack, audio B runtime/PCM, long idle and all-path machine proof open. No new MAIN native build or emulator run. PR79 working fallback, PR76/77 protected. Recommend separately activated GRAPHICS/AUDIO design-only next, real campaign maps and row-count gate after, targeted machine qualification of actual integrated content; no automatic subsequent stage, cutover, merge or release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VI 2026-12-08 — PR79 native feasibility
 
 **Phase:** MAIN_NATIVE_FEASIBILITY_CORE_ACCEPTED_BOUNDED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
