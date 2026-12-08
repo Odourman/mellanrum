@@ -1,11 +1,11 @@
 # MELLANRUM: SKOGEN SOM LYSSNAR — Mellan skuggorna
-GRAPHICS/AUDIO → MAIN VI, 2026-12-08.
+GRAPHICS/AUDIO → MAIN VI, 2026-12-08, revision R2.
 **ART_DESIGN_MODEL_PASS_BOUNDED / MAIN_REVIEW_REQUIRED / NATIVE_INTEGRATION_NOT_RUN / NO_CUTOVER / NO_RELEASE.**
 
 ## Complete deliverable
-[Download complete original design archive (Google Drive)](https://drive.google.com/file/d/1c4SMZad-7p6_aizc2zbRFBbNd1vD_QlV/view).
-File: MELLAN_SKUGGORNA_GRAPHICS_AUDIO_DESIGN_2026-12-08.zip; 113854 bytes; SHA256 `efe787c17d4ab6b942ec29d9902c1513d9a05933a62a14b63c138b984c7b15b7`.
-39 payload files and MANIFEST.sha256. ZIP CRC and payload hashes verified locally. Full REPORT_TO_MAIN_VI.md in archive, SHA256 `816c5f614f8a29c35b02078297bd720816bf8128ecc797cfe75961afd3579ba1`. Includes reproducible offline Python model, ART_DATA.json, both PF dictionaries, music tables, 6400-frame model register trace, 160x192 original models, four animated GIFs, contact sheet, archived real PR80 image clearly separated, 30-technique review, results. No ROM or production code.
+[Download complete original design archive (Google Drive)](https://drive.google.com/file/d/1st8zHURWogtpWWTi-4m56o5cOMWbrKpU/view).
+File: MELLAN_SKUGGORNA_GRAPHICS_AUDIO_DESIGN_R2_2026-12-08.zip; 114169 bytes; SHA256 `d2d81834306eb8c1be2f7b5606116e6acb0c271b7eb938e34c47a8a1f914f199`.
+39 payload files and MANIFEST.sha256. ZIP CRC and payload hashes verified locally. Full REPORT_TO_MAIN_VI.md in archive, SHA256 `aac1c2abc2474d1db212a9b95312e7e05dcbe371ff1a4c77376c0b6c9a020175`. Includes reproducible offline Python model, ART_DATA.json, both PF dictionaries, music tables, 6400-frame model register trace, 160x192 original models, four animated GIFs, contact sheet, archived real PR80 image clearly separated, 30-technique review, results. No ROM or production code.
 
 ## Authority
 [MAIN order](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md).
@@ -22,3 +22,6 @@ Preserve Music B source note and volume tables: 1186→724 tonal bytes (462 save
 
 ## Decision request
 MAIN reviews design A vs reserve B and palette/cues. Then separately owner-authorized puzzle design and actual row-count gate; later exact-SHA technical integration and independent/human/physical verification. No change to PR80,79,77,76, F/S; no new diagnostic ROM, merge or release. Full native resource/timing/vertical interpolation, audio and final map fit INCONCLUSIVE/NOT_RUN. All technical claims scoped to offline model or explicitly named frozen evidence.
+
+## R2 correction and visual limits
+Initial ZIP superseded: final readback revealed stale generated artwork. Full model rerun from four original source archives, regenerated images and raw tables packaged together, 39/39 manifest entries checked. R2 ZIP and [full standalone report](https://drive.google.com/file/d/14WSKLECGQ4c3julj3vVviKp6eHeJnSR7/view) Drive SHA256 readback matches. Old ZIP retained as superseded, not approved for use. A is preferable but dense neighboring silhouettes can still be cross-like; Presence contrast in Act III remains a real artistic risk. Human/native legibility not accepted. No ROM changes.
