@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI technical intake 2026-12-08 — PR80
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md). Accept row-dictionary renderer feasibility within tested domain; PR80 frozen preferred technical development reference, PR79 working fallback, F/S protected. No full arbitrary map/music B fit or global WCET claim. 51 unique row-vector limit for existing group, enforce compiler gate on actual future maps; no art/map degradation solely for compression. Recommend GRAPHICS/AUDIO design-only as next separately authorized stage; actual authored campaign and later exact-SHA technical proof needed. No new canon, automatic implementation, merge or release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VI technical intake 2026-12-08 — PR79
 
 [MAIN intake](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md). Accept new-mechanic core feasibility within actual tested scope. PR79 frozen technical reserve, not final product/canon cutover. Recommend targeted completion of existing HEALTH feasibility: scalable rendering/memory/audio budget for full game, actual timing and machine safety; not additional design research or later-stage product integration. Owner's scope of 7 exact prototype maps, direct glide, constructive Presence, local restart unchanged. F/S protected. Separate GRAPHICS/AUDIO/campaign/production authority required. No merge/release.
