@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VI technical intake 2026-12-08 — PR79
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md). Accept new-mechanic core feasibility within actual tested scope. PR79 frozen technical reserve, not final product/canon cutover. Recommend targeted completion of existing HEALTH feasibility: scalable rendering/memory/audio budget for full game, actual timing and machine safety; not additional design research or later-stage product integration. Owner's scope of 7 exact prototype maps, direct glide, constructive Presence, local restart unchanged. F/S protected. Separate GRAPHICS/AUDIO/campaign/production authority required. No merge/release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## Användarbeslut 2026-12-08 — Mellan skuggorna
 
 Användaren: "Ja, fortsätt", som svar på MAIN VI:s förslag att godkänna Mellan skuggorna som ny utvecklingsinriktning utan slutligt byte av tidigare mekanik, och låta HEALTH kvalificera separat native Atari-prototyp. Godkänt scope: direkt glidriktning, konstruktiv rörlig Närvaro, exakt SPELPROV-baseline med 7 kartor och 5 rum per provomgång, fyra förhandskontrollerade kampanjkombinationer, lokal FIRE-omstart, ingen tidspress/poäng/sparfunktion. 15 rum/3 akter för framtida full produkt, inte auktoriserad i detta labb. Befintliga F/S och övriga ROM-versioner skyddas; tidigare beslut gäller de äldre mekanikerna. Inte slutlig canon/cutover eller release. [HEALTH-arbetsorder](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md).
