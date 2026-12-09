@@ -1,0 +1,14 @@
+# MAIN VII → GRAPHICS/AUDIO A30: raster contract and risk
+
+**No implementation permission. This file is art specification, not DASM/source or measured TIA proof.**
+
+- R3 screen: 160×192 native; 8 columns centers =24,40,56,72,104,120,136,152; 6 rows 32 scanlines; +2 setup then 30 visible; each tree/stone art is **4 PF bits** = 16 colorclock pixels, not a 16×30 variable width player bitmap.
+- TREE30 = `0 0 2 2 2 2 2 6 6 6 6 6 E E E E E F F F F F F F F E 2 2 2 2` nibble rows, top-down. STONE30 = `0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 6 E E F F F F F F E E 0`. Adjacent tree branch ends clipped in model only, collision/tree occupancy preserved. Exact cell-derived 23×6×120 PF bytes in zipped `RESULTAT/PIXELMASKER/ANDNINGSSKOG_A30_CANONICAL_SOURCE.json`.
+- P1 shadow: 8×20 topdown byte frames E/S/W/N ×3, source in [ART_A30_V2_SOURCE_ONLY.json](ART_A30_V2_SOURCE_ONLY.json). Stationary display micropulse 0–1–0–2–0, 1–2 internal bit toggles. Existing hunter heading/cell semantics unaffected.
+- Proposed palette act I BG B0 / PF C6 / P0 0E / P1 0C; act II F2/C6/0E/0C; act III A0/C4/0C/0A. Digital RGB LUT luminance proxies P1/BG 8.135/5.407/7.183 and P1/PF 2.259/2.259/2.575. Analog NTSC color and screen-size human contrast untested.
+- Stone must remain **nonblocking exact landing cell**. No separate halo/collision/exit. PF stone and trees share COLUPF; hardware can't assume different hues at the same scanline without timed split. Keep negative-space glade as the TIA-safe art direction.
+- 23 map variants exactly unchanged, including 15 campaign / 8 B alternatives; current U3 3×8x8 wing data protected; Music B and all scores/play rules protected.
+- 30row full PF raw 16560B >16KiB total! 214 four-byte raster vectors => idealized dictionary 4996B including one-byte indices but no decoder. Full unique 120-byte row dict 7698B, A5 fallback idealized 998B. Source G assembler/generator still missing. No claims of actual F6 fit, free RIOT RAM, bank safety or 76-cycle per scanline feasibility.
+- Model PASS 46 occupancy constraints, 24 subset overlap PF-pixel checks, P1 240/240 integer bytes, B/C 9 BG≠P1 checks. Real Stella/Gopher, simultaneous P0/P1 priority and Music B timbre, 262 NTSC, WCET/RIOT/reset, hardware, independent tests all NOT_RUN.
+
+**MAIN next choice:** human examine native 1× four direction/stone/tree scenes (especially crowded rooms06/09/14/15) and accept/reject A30 art direction. A5 if A30 resource feasibility is later rejected. After owner choice, separate authorization for rendering-only R3 HTML adaptation or native SOURCE-RECOVERY-dependent testing; this message itself does not activate either.
