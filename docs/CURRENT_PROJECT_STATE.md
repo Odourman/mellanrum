@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 integrated AV restoration
+
+**Phase:** MAIN_AV_RESTORATION_ACCEPTED_BOUNDED / MUSIC_B_TONAL_BACKBONE_RESTORED / INPUT_EDGE_FIX_REPRODUCED / ART_ACCEPTANCE_PENDING / TRANSITION_GHOSTING_UNRESOLVED / FULL_TECHNICAL_CLOSURE_PARTIAL / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and next gate](https://github.com/Odourman/mellanrum/blob/6b08d7cec89d8b0dd83af2da9068ca67d8e94d88/docs/MAIN_VII_REPLAY_R3_AV_RESTORATION_INTAKE_2026-12-09.md). Source00ba2c1aa315c547134955df9828d9da0cc025fd, publication1d0952b3e7b75ffaa681a274fa05e022f49c6d8d, new primary frozen technical candidate ROM16384B SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Actual Drive raw file identity and Git blob checks,1242 evidence/49 source manifest PASS. Actual ROM23 maps/138 rows, all6400 phase-clock arithmetic/64 bass/64 volume/15 control-divisor pairs exact PR69. MAIN actual rerun38400 music phase cases+432000 opcode frames,5888 input masks,23 reset-held,6900 cancels,86104 edges; full 256 code/5888 score rerun interrupted after code64, delivered complete log retained. Four archived natural routes60 wins/602 state checkpoints; MAIN72/72 screenshot digit checks, not fresh native joystick. Video174.783s10487 frames full analysis, three act palettes, 356 raw PCM windows20 dominant bins (not prior490Hz). CH1/dynamics adapted, no full S PCM/human acceptance. Trees crosslike, title includes extra words contrary MEL-032, dense text layout, video ghosting frames61/1569/4578 cause unresolved. Bank envelopes1066/1247/2737/2910B; RAM80 active/124 text incl four-byte stack reserve; full WCET/liveness/bank/reset and actual6400-frame audio trace pending, only600/216000 native idle per map. Next owner AV review and prepared narrow HEALTH continuation upon activation, preserve R3 and Music B, improve art and isolate ghosting before final-SHA long stress. FRI separate design. Older R3 checkpoint and PR76/77/79/80 protected. No fresh native build/emulator/SMOKE in MAIN review, no new specialist activation, cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 native checkpoint / restoration required
 
 **Phase:** MAIN_NATIVE_GAMEPLAY_FEASIBILITY_ACCEPTED_BOUNDED / AV_REJECTED_FOR_PRODUCT / INPUT_EDGE_MISMATCH_REPRODUCED / FULL_NATIVE_INTEGRATION_PARTIAL / HEALTH_CLOSURE_REQUIRED / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
