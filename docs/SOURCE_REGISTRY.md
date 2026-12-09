@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 independent closure
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-009 | [Independent R3 final audit](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7545325289), [ZIP](https://drive.google.com/file/d/1yKllb3ngDi5a5X8ZOI-2JK2s8mg6ynOh/view) | 21668B SHA256 d109bbc8ff2af2529883c7db342d074241051f10653776ceae830934c2bf24c1; MAIN raw CRC/SHA and7/7 manifest PASS; independent23 graphs21526 states86104 edges,0 locks,256 codes,5888 score cases,3840 logical room wins/34176 accepted moves,288 render rows; not runtime/native proof |
+| M-VII-SRC-010 | [Owner acceptance record](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7546878767) | explicit "Jag godkänner också" recorded by PUSSEL LOGIK, exact R3 design candidate accepted; no prototype activation |
+| M-VII-SRC-011 | [MAIN closure and prepared prototype gate](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md) | bounded independent audit intake, actual archive and R3 JSON checks, earlier MAIN model agreement; design phase closed, separate PUSSELDESIGN prototype authorization pending |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3
 
 | ID | Source | Identity and scope |
