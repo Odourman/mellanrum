@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — PR80 audiovisual rejection / restoration gate
+
+**Phase:** AV_REJECTED_FOR_PRODUCT / MUSIC_B_NOT_INTEGRATED / DIAGNOSTIC_CORE_EVIDENCE_RETAINED / RESTORATION_REQUIRED / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[Actual AV review and corrected HEALTH gate](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md). User objected to PR80 sound/graphics; actual frame-by-frame metrics and source confirm diagnostic constant tone and missing Music B, not codec defect. PR80 SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, video SHA2a7ca6ce994a4fed9999148a5a116f005a7abcd1c951ec9f11668de8effe18f7; 8511/8511 decoded frame metrics,8411 green gameplay frames/100 gray title; actual raw PCM291/291 half-sec windows490Hz, all6 TIA register write sites inspected. PR77 old-mechanic full video SHA a0b51e8a8a69ab8b1bec2efc88f0e5085f7b0215e6335630f9ae7d4d87fb024a,798 half-sec windows24 dominant bins; PR69 exact Music B composition and phase source preserved. PR80 is technical-only frozen reference, not AV baseline; restore music, title/act palettes/geometry, U3 and smooth movement in separately authorized native lab; preserve exact R3 maps/rules and score. Do not use prior bounded technical PASS as artistic acceptance. Native fit and human test open, FRI SKOG separate design. No new ROM/build or toolchain SMOKE in read-only review. All protected PRs unchanged. No cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — R3 native feasibility gate prepared
 
 **Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / HUMAN_NOT_RUN / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
