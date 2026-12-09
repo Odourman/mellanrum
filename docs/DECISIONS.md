@@ -1,3 +1,9 @@
+## MAIN VII Visual G recovery intake, 2026-12-09
+
+[Actual recovery review](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Freeze recovered G exact ROM SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d as experimental candidate, not product or approved art. Prior symbolic AV parent retained. Recommend owner video review and separate maintainable source reconstruction before further native work; no invented source provenance, later specialist or release approval.
+
+---
+
 ## Användarens AV-bedömning, 2026-12-09
 
 "Videon är förfärlig ut, men ugglan är bra och ljudet är bättre." Visuell presentation underkänd; nuvarande uggla uppskattad och ska skyddas; ljudet förbättrat relativt tidigare, inte slutgodkänt. [Förberedd riktad HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). MAIN rekommenderar grafisk omarbetning och isolering av bildblandning före full slutkvalificering, bevara R3 och Music B/HF-Q01. Ingen ny specialist aktiverad.
