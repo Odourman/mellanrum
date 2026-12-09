@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-006 | [score/replay intake](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7542625899), [Replay R2 design](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7543241099), [independent R2 audit](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7544135177) | Later design scope and evidence; R2 ZIP SHA fef4d0d925b13b88cf14297c8c56c0ce55fc557487a334a29cdc690eb9919978, independent audit SHA bfae8d7e2e59a33cd601c216e1b1205b8088fe0b5e608c91fe987504388663e9; MAIN actual85/85 and7/7 manifest |
+| M-VII-SRC-007 | [R3 handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7544777100), [R3 ZIP](https://drive.google.com/file/d/1xM5pAH_Wi461IyoTyj-kKZyeB-WmH6OW/view), [JSON](https://drive.google.com/file/d/1FZKG9SX3TdDva8JYqyprBDwhwP2e8wx4/view), [report](https://drive.google.com/file/d/17MBOLHdhmWfPR9UGXkKJNAfI-94CvSuu/view) | 433150B SHA256 014d55e8204509876b9d166516675674280094bc030aae336c4d367fb09c4e74,36/36 MAIN CRC/SHA; JSON119700B SHA46d8f43c39cebdce68a88285ce1ece0b4e8749ca6a7cd0e017e22b966644ccb7 and report15925B SHA1581c8f00415d9d69697d6746d2e2db64b38f2fa6561048759047f77c46d27dd byte-identical to archive; proposal only |
+| M-VII-SRC-008 | [MAIN R3 intake and prepared gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md) | separate model 23 graphs21526 states86104 edges,0 locks,21 unchanged,256 code schedules; changed pair caps/witnesses checked,288 rows,48/51 incl provisional title. No independent R3 closure or runtime proof |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — campaign R1
 
 | ID | Source | Identity and scope |
