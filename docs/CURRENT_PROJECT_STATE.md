@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 intake
+
+**Phase:** MAIN_REPLAY_R3_MODEL_ACCEPTED_BOUNDED / FINAL_VARIANTS_RECOMMENDED / INDEPENDENT_FINAL_REVIEW_PENDING / SCORED_RANDOMIZED_PROTOTYPE_NOT_AUTHORIZED_HERE / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN R3 intake and prepared final PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md). Exact R3 ZIP SHA 014d55e8204509876b9d166516675674280094bc030aae336c4d367fb09c4e74,36/36 manifest, standalone JSON/report byte-identical. 23 active configurations,21 unchanged, only14B/15B proposed replacement; 21526 states/86104 edges,0 dead,256 codes,L133/134,score max15000. New14B optimal pair returns0, new15B global minimum0 and >=3 active prewin deflections across all wins; lower-cap/witness checks K/S2/4,6/8 for changed pairs, six older proof results retained. 43 actual game row vectors,48/51 incl provisional title,1368 logical render B/253 map B; no new vectors vs Replay R2, full native fit unproven. Owner scoring/replay direction attested in Issue #78 and R3 original, future design only, no retroactive R1 changes. New15B non-oracle diagnostic worsens, human quality not established. R3 recommended frozen design candidate pending independent R3 audit and separate owner acceptance, then separately authorized scored/randomized HTML and practical playtests. No broad mathematical search recommended. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or new browser/human test; no implementation, merge/release or specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — campaign R1 intake
 
 **Phase:** MAIN_CAMPAIGN_MODEL_ACCEPTED_BOUNDED / HTML_CONTROLLED_BROWSER_REPRODUCED / ROW_COUNT_PASS / HUMAN_NOT_RUN / PUSSEL_LOGIK_GATE_PREPARED / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
