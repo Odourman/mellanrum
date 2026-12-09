@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — R3 native feasibility gate prepared
+
+**Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / HUMAN_NOT_RUN / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[Prepared HEALTH order and verified latest native video](https://github.com/Odourman/mellanrum/blob/7de898fcd5aa17c6deff0ee030246236af9d5028/docs/MAIN_VII_REPLAY_R3_NATIVE_FEASIBILITY_GATE_2026-12-09.md). User requested continuation and latest ROM video; MAIN prepared next technical assignment, no human acceptance inferred or specialist activated. Exact owner-accepted Replay R3 remains frozen,23 maps/15 rooms/256 codes, HTML SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089. PR80 still latest native candidate at93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM16384B SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b; video SHA2a7ca6ce994a4fed9999148a5a116f005a7abcd1c951ec9f11668de8effe18f7,141.85s actual Gopher diagnostic TIA, full decode PASS, not R3. Separate HEALTH activation needed for isolated full-R3 native fit, score/variants, art/audio, timing and RAM/stack/bank qualification. No new ROM/build or SMOKE this MAIN documentation/video intake; human testing remains open, FRI design and final art pending. PR76/77/79/80 protected. No cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — complete playable Replay R3 intake
 
 **Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / MODEL_REGRESSION_REPRODUCED / ARCHIVED_BROWSER_LOG_REPLAY_PASS / MAIN_NATURAL_RAF_TOUCH_SMOKE_PASS / VIDEO_DECODE_PASS / HUMAN_NOT_RUN / PHYSICAL_DEVICE_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
