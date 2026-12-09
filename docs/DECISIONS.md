@@ -1,3 +1,9 @@
+## MAIN VII riktat grafikintag, 2026-12-09
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Grafikpaketets integritet och 69 statiska kartkontroller godkända i modell, A endast rekommenderad arbetsreferens. B/C har osynlig Närvaro i angivna akter; GitHub A-export har51/60 ogiltiga W-byte, ZIP korrekt. Ingen slutlig artacceptans. Begär avgränsad rättning efter separat aktivering, förbättra träd/sten/skugga; bevara godkänd sten-i-glänta-inriktning, U3/Music B/R3. HEALTH källrekonstruktion separat. Ingen HTML-/ROM-integration eller senare etapp aktiverad.
+
+---
+
 ## Användarbeslut – stenen i gläntan / MAIN VII, 2026-12-09
 
 "Jag accepterar korrigeringarna, särskilt att stenen ska bevaras som centralt motiv och placeras i en gläntlik målgestalt." Godkänd konstnärlig inriktning inom R3: stenen behåller exakt befintlig icke-blockerande målruta och landningsregel; gläntan är visuell gestaltning, ingen separat utgång eller ny mekanik. Slutlig sprite/palett/animation ännu ej vald. Ugglan och Music B/HF-Q01 samt alla23 kartor/15 rum/256 koder/poängregler skyddade. [Samordnad arbetsorder](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md): förbered GRAPHICS/AUDIO designalternativ parallellt med separat HEALTH symbolisk G-rekonstruktion, därefter separat integration av vald grafik i befintlig HTML, praktiska spelprov, sedan native efter källgrind. Ingen specialist aktiverad genom dokumentationen, ingen ROM-/HTML-ändring eller release.
