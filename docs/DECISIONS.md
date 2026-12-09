@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII Replay R3 intake, 2026-12-09
+
+[MAIN review and prepared final PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md). Live Issue #78 specialist records and original R3 report attest owner direction: future Mellan skuggorna efficiency score, 500 base plus up to500 bonus, 25 per extra valid move over individual map L, floor500, blocked/waiting free, no refund on local FIRE, max15000, no timing bonus; 256-code architecture and targeted 14B/15B refinement. This records the reported later design scope, not retroactive changes to frozen no-score R1 or old ROMs. MAIN accepts R3 bounded model evidence, recommends both new final variants, preserves old variants and the other21 configurations. Exact R3 selection, runtime score/selection UI contract and scored/randomized prototype remain separately gated. Independent R3 review pending; no new specialist activation, product implementation, cutover, merge or release. Prior owner-approved controls remain unless explicitly superseded within scope.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VII R1 campaign intake, 2026-12-09
 
 [MAIN review and prepared PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md). Accept R1 bounded model evidence and controlled-browser reproduction as a frozen design candidate for further review, not owner final canon. Separate human pilot and PUSSEL LOGIK authorization required; early room02 recovery and room06 learning risk, art/title/FRI/coda/music remain open. No modifications to R1 or PR76/77/79/80, no native implementation, cutover, merge or release. No new specialist activated.
