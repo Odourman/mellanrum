@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII R3 native lab-intag, 2026-12-09
+
+[MAIN:s mottagningsgranskning och förberedd HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md). HEALTH:s isolerade experiment c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe, ROM SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8, accepteras av MAIN enbart som teknisk checkpoint för native spellogik. Alla23 kartor/256 koder/poänglogik i avgränsade tester; MAIN har reproducerat opcode-test och granskat297 arkiverade bilder. Music B och slutpresentation saknas, AV_REJECTED_FOR_PRODUCT kvarstår. Konkret inputavvikelse: $50→$70 (diagonal, släpp ned) accepterar drag utan ny riktning. Frys checkpoint och äldre PR76/77/79/80. Fortsätt återstående HEALTH-scope efter användarens aktivering, musikåterställning först, därefter AV/HUD/input och full maskinkvalificering. Ingen ny designcanon, human/independent/physical PASS, produktionsändring, cutover, merge eller release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## Användarens audiovisuella invändning / MAIN VII, 2026-12-09
 
 Användaren underkänner PR80-videons ljud och visuella utseende: tidigare ackord/basgång saknas. [MAIN:s faktiska AV-granskning och återställningsgrind](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md). Music B, THE HARMONIC FOREST, är tidigare valt i PR68, korrigerad fasreferens PR69 och bevarad i PR77/S. Ingen ny komposition eller försämring av skyddad art godkänd. PR80 har diagnostisk konstant ton/brus, ej Music B. 8511/8511 kodade videobildrutor analyserade maskinellt,291/291 halvsekundsintervall i råljudet dominant490Hz; äldre S varierar. AV_REJECTED_FOR_PRODUCT, tekniska avgränsade PR80-testresultat kvarstår. Skärp förberedda HEALTH-grinden: obligatorisk autentisk återställning av Music B, titel/tre aktpaletter, koniferer, läsbar Närvaro/sten/U3, mjuk rörelse, actual emulator AV evidence. Godkända R3-kartor/regler och tidigare PR76/77/79/80 frysta. Ingen ny produktimplementation/merge/release eller automatisk specialistaktivering.
