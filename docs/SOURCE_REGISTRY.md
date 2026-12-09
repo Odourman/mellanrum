@@ -1,5 +1,16 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — R3 native feasibility gate
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-014 | [Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/7de898fcd5aa17c6deff0ee030246236af9d5028/docs/MAIN_VII_REPLAY_R3_NATIVE_FEASIBILITY_GATE_2026-12-09.md) | Exact R3 and PR80 inputs, scoped isolated feasibility plan, separate activation pending, no native work or human acceptance inferred |
+| M-VII-SRC-015 | [PR80 ROM](https://drive.google.com/file/d/1xxGWN24QZDF7iF3CK2q16NiEHNHMLKt2/view), [PR80 video](https://drive.google.com/file/d/1VeIGyzmuUH8-imUzFPvLeQ5Ri9YVoO-W/view) | PR80 HEAD93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM16384B SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b; video1641614B SHA256 2a7ca6ce994a4fed9999148a5a116f005a7abcd1c951ec9f11668de8effe18f7; actual raw rehash/full decode PASS,141.85s, genuine diagnostic TIA; older seven-map prototype, not new R3 |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 playable intake
 
 | ID | Source | Identity and scope |
