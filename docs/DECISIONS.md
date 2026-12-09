@@ -1,3 +1,9 @@
+## Användarens AV-bedömning, 2026-12-09
+
+"Videon är förfärlig ut, men ugglan är bra och ljudet är bättre." Visuell presentation underkänd; nuvarande uggla uppskattad och ska skyddas; ljudet förbättrat relativt tidigare, inte slutgodkänt. [Förberedd riktad HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). MAIN rekommenderar grafisk omarbetning och isolering av bildblandning före full slutkvalificering, bevara R3 och Music B/HF-Q01. Ingen ny specialist aktiverad.
+
+---
+
 # Beslutsregister – Mellanrum
 
 ## MAIN VII AV-restaureringsintag, 2026-12-09
