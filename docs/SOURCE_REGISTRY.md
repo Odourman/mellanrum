@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — targeted visual refinement
+
+M-VII-SRC-025: [Owner stone-in-clearing direction and coordinated GRAPHICS/AUDIO and HEALTH orders](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md). Direct owner acceptance of visual direction; exact existing R3 HTML rehashed, R2 art/G source/ROM/full prototype ZIP metadata checked, source identities in order. Separate activation required; no new native art or game engine.
+
+---
+
 ## CURRENT — MAIN VII — recovered Visual G
 
 M-VII-SRC-024: [Versioned G delivery](https://github.com/Odourman/mellanrum/tree/2344e1700023db7b9112ec1e9c90a0d9892bc57c/experiments/replay_r3_visual_reconstruction_20261209), [handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7560893997), [MAIN intake](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Exact six raw Drive identities and Git blobs documented in report. ROM SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, source recovery only, not original symbolic code; delivery blocker resolved, technical/art gates remain.
