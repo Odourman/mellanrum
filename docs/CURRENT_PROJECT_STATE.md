@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — targeted visual design / symbolic recovery coordination (2026-12-09)
+
+**Phase:** OWNER_STONE_IN_CLEARING_DIRECTION_ACCEPTED / GRAPHICS_AUDIO_ORDER_PREPARED / HEALTH_SYMBOLIC_RECOVERY_ORDER_PREPARED / EXISTING_R3_HTML_FROZEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_NATIVE_ART_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated orders](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md). User accepts stone in clearing visual direction, not new goal mechanics or final sprite. Existing playable HTML30643B SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089 actually retrieved/rehashed; retain engine and original. Frozen G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, publication2344e1700023db7b9112ec1e9c90a0d9892bc57c, source provenance open. Two separate prepared assignments: GRAPHICS/AUDIO model design2–3 alternatives, HEALTH maintainable exact symbolic reconstruction only. No competing native art work. Later separately authorized existing HTML visual integration, regression and human tests; native after selected graphics and source recovery gate. Protect U3/Music B/R3 maps and score. PR76/77/79/80 live unchanged draft/unmerged. No new builds/tests, specialist activation, cutover/merge/release.
+
+---
+
 ## CURRENT — MAIN VII — Visual G recovered (2026-12-09)
 
 **Phase:** ORIGINAL_G_BYTES_ACCEPTED / DELIVERY_RECOVERY_PASS / ORIGINAL_SYMBOLIC_SOURCE_MISSING / BOUNDED_GOPHER_MEDIA_PASS / ART_ACCEPTANCE_PENDING / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
