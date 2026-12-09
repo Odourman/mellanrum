@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — targeted art intake
+
+M-VII-SRC-026: [GRAPHICS/AUDIO Issue81](https://github.com/Odourman/mellanrum/issues/81), [actual locked ZIP](https://drive.google.com/file/d/1gV4oD9RmSBWYxUSqfpUnlxmc5h1jB9NV/view), source branch f2bce4912e117a0472483f0752ee951777817b72, ZIP1366120B SHA256 baf10bbcd0bdbe5138de337b9d2ccaeb48594d8fd63cef150fc5e122f1a8cf34,328/328 manifest. ZIP authoritative bounded source pending corrected export; GitHub A mask blob13d40d6d88b29b663cd76ebf24e15a2584de48ec contains51 invalid W values. [MAIN review and prepared correction](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Not native evidence or final art.
+
+---
+
 ## CURRENT — MAIN VII — targeted visual refinement
 
 M-VII-SRC-025: [Owner stone-in-clearing direction and coordinated GRAPHICS/AUDIO and HEALTH orders](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md). Direct owner acceptance of visual direction; exact existing R3 HTML rehashed, R2 art/G source/ROM/full prototype ZIP metadata checked, source identities in order. Separate activation required; no new native art or game engine.
