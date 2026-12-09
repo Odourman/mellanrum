@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — targeted art intake / correction required (2026-12-09)
+
+**Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / MODEL_OCCUPANCY_REPRODUCED / A_WORKING_REFERENCE_ONLY / PRESENCE_PALETTE_FAIL_B_C / GITHUB_WEST_MASK_EXPORT_FAIL / ART_SELECTION_PENDING / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared correction order](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Actual art ZIP1366120B SHA256 baf10bbcd0bdbe5138de337b9d2ccaeb48594d8fd63cef150fc5e122f1a8cf34,328/328 manifest,23 exact source geometries,69 model occupancies,43 row vectors per option, U3 masks exact. A contrast illustrative1.776/2.672/1.607, B P1=BG in14/23 maps, C in5/23. GitHub A W mask export51/60 out-of-range values; ZIP valid. Room14 model art remains crosslike/ambiguous stone. A provisional recommendation, targeted graphics correction pending separate activation; no final art selection. Original R3 HTML frozen; G branch2344e1700023db7b9112ec1e9c90a0d9892bc57c unchanged, original symbolic source unresolved. No new ROM/build/emulator/human test or subsequent specialist activation.
+
+---
+
 ## CURRENT — MAIN VII — targeted visual design / symbolic recovery coordination (2026-12-09)
 
 **Phase:** OWNER_STONE_IN_CLEARING_DIRECTION_ACCEPTED / GRAPHICS_AUDIO_ORDER_PREPARED / HEALTH_SYMBOLIC_RECOVERY_ORDER_PREPARED / EXISTING_R3_HTML_FROZEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_NATIVE_ART_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
