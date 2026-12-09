@@ -1,3 +1,9 @@
+## Användarbeslut – stenen i gläntan / MAIN VII, 2026-12-09
+
+"Jag accepterar korrigeringarna, särskilt att stenen ska bevaras som centralt motiv och placeras i en gläntlik målgestalt." Godkänd konstnärlig inriktning inom R3: stenen behåller exakt befintlig icke-blockerande målruta och landningsregel; gläntan är visuell gestaltning, ingen separat utgång eller ny mekanik. Slutlig sprite/palett/animation ännu ej vald. Ugglan och Music B/HF-Q01 samt alla23 kartor/15 rum/256 koder/poängregler skyddade. [Samordnad arbetsorder](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md): förbered GRAPHICS/AUDIO designalternativ parallellt med separat HEALTH symbolisk G-rekonstruktion, därefter separat integration av vald grafik i befintlig HTML, praktiska spelprov, sedan native efter källgrind. Ingen specialist aktiverad genom dokumentationen, ingen ROM-/HTML-ändring eller release.
+
+---
+
 ## MAIN VII Visual G recovery intake, 2026-12-09
 
 [Actual recovery review](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Freeze recovered G exact ROM SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d as experimental candidate, not product or approved art. Prior symbolic AV parent retained. Recommend owner video review and separate maintainable source reconstruction before further native work; no invented source provenance, later specialist or release approval.
