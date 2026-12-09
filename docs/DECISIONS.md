@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## Användarbeslut och MAIN VII slutintag – Replay R3, 2026-12-09
+
+[Oberoende slutgranskning](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7545325289); [användarens godkännande](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7546878767), "Jag godkänner också", dokumenterat av PUSSEL LOGIK. Godkänner exakt granskad Replay R3 som designkandidat: reviderade 14B/15B,23 kartkonfigurationer,15 rum/tre akter,256 kampanjkoder och tidigare godkänd effektivitetspoäng. MAIN accepterar oberoende modellbevis och avslutar bred teoretisk pusseldesign. [Slutintag och förberedd prototyporder](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md). Nästa separata auktorisation: PUSSELDESIGN komplett offline HTML med poäng/randomisering, inte native ROM. Mänskligt spelprov NOT_RUN, native fit INCONCLUSIVE. Exakt R3 originaldata och äldre R1/PR76/77/79/80 skyddas; ej slutlig konstnärlig acceptans, cutover, merge eller release. Föreslagen runtime-testkontrakt inte automatiskt godkänd UI-canon. Ingen ny specialist aktiverad.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VII Replay R3 intake, 2026-12-09
 
 [MAIN review and prepared final PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md). Live Issue #78 specialist records and original R3 report attest owner direction: future Mellan skuggorna efficiency score, 500 base plus up to500 bonus, 25 per extra valid move over individual map L, floor500, blocked/waiting free, no refund on local FIRE, max15000, no timing bonus; 256-code architecture and targeted 14B/15B refinement. This records the reported later design scope, not retroactive changes to frozen no-score R1 or old ROMs. MAIN accepts R3 bounded model evidence, recommends both new final variants, preserves old variants and the other21 configurations. Exact R3 selection, runtime score/selection UI contract and scored/randomized prototype remain separately gated. Independent R3 review pending; no new specialist activation, product implementation, cutover, merge or release. Prior owner-approved controls remain unless explicitly superseded within scope.
