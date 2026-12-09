@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — owner visual rejection / targeted quality gate
+
+**Phase:** OWNER_VISUAL_REJECTED / OWL_POSITIVE_FEEDBACK / AUDIO_IMPROVED_NOT_FINAL_ACCEPTED / HEALTH_VISUAL_QUALITY_ORDER_PREPARED / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
+
+[Owner feedback and prepared gate](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). Frozen current ROM SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Preserve current owl, Music B and exact R3. Next isolated HEALTH visual quality work after user activation, native frame capture ghosting isolation, actual art alternatives and regression evidence before final-SHA stress. No new tests/build or product work by MAIN.
+
+---
+
 # Mellanrum: aktuellt projektläge
 
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 integrated AV restoration
