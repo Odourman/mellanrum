@@ -1,5 +1,17 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — AV restoration review
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-016 | [PR68 owner music selection](https://github.com/Odourman/mellanrum/pull/68), [PR69 corrected composition](https://github.com/Odourman/mellanrum/blob/2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23/experiments/harmonic_forest_music_phase_fix/composition.json) | Music B owner selected 2026-12-03, exact composition blob eb174e3d45013c53b01b37bce70d11a5ea62cc48; corrected phase ROM SHA7f3d5b5b1f9a3dbe23ad8e144350204175f74b07b66286c6f7335e878ad82068; music reference not R3 implementation |
+| M-VII-SRC-017 | [PR77/S full film](https://drive.google.com/file/d/10So_F8V1-kR9cOc6msZLhv4HOdlvxCNJ/view), [status](https://github.com/Odourman/mellanrum/pull/77#issuecomment-7499057202) | Actual raw10283085B SHA256 a0b51e8a8a69ab8b1bec2efc88f0e5085f7b0215e6335630f9ae7d4d87fb024a; 399.133s prior gameplay with Music B; MAIN decoded798 half-sec audio windows,24 dominant bins; not new R3 video |
+| M-VII-SRC-018 | [MAIN actual PR80 AV review / restoration gate](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md) | Exact native/video source and raw audio analysis, all8511 encoded frames,291 half-sec raw audio windows all490Hz; source confirms constant diagnostic tone, no B. AV product rejection, technical proof retained, no new implementation |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — R3 native feasibility gate
 
 | ID | Source | Identity and scope |
