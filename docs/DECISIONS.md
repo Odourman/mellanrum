@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII AV-restaureringsintag, 2026-12-09
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/6b08d7cec89d8b0dd83af2da9068ca67d8e94d88/docs/MAIN_VII_REPLAY_R3_AV_RESTORATION_INTAKE_2026-12-09.md). Ny isolerad ROM SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3 accepterad av MAIN som primär fryst teknisk AV-restaureringskandidat, inte konstnärligt slutgodkänd. Music B:s tonala grunddata och HF-Q01 opkodskontroll reproducerade; CH1 och vissa dynamikval anpassade, ej full S-ljudparitet. R3-regler/kartor skyddade; tidigare diagonalavvikelse korrigerad i opkodstest. Titeln innehåller ytterligare ord i strid med MEL-032, trädens silhuetter/Närvaron och videoövergångarnas bildblandning öppna. Ägarens tidigare godkännande av poäng och randomisering är inte automatiskt godkännande av ny titel/UI. Rekommendera ägarens lyssnings-/bildgranskning och riktad fortsatt HEALTH inom befintligt scope, efter separat aktivering. Full maskinkvalificering och human/independent/physical NOT_RUN/partiella. Inga nya designbeslut, produktionsändringar, merge/release eller senare specialistaktiveringar.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VII R3 native lab-intag, 2026-12-09
 
 [MAIN:s mottagningsgranskning och förberedd HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md). HEALTH:s isolerade experiment c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe, ROM SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8, accepteras av MAIN enbart som teknisk checkpoint för native spellogik. Alla23 kartor/256 koder/poänglogik i avgränsade tester; MAIN har reproducerat opcode-test och granskat297 arkiverade bilder. Music B och slutpresentation saknas, AV_REJECTED_FOR_PRODUCT kvarstår. Konkret inputavvikelse: $50→$70 (diagonal, släpp ned) accepterar drag utan ny riktning. Frys checkpoint och äldre PR76/77/79/80. Fortsätt återstående HEALTH-scope efter användarens aktivering, musikåterställning först, därefter AV/HUD/input och full maskinkvalificering. Ingen ny designcanon, human/independent/physical PASS, produktionsändring, cutover, merge eller release.
