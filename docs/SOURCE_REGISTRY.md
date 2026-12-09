@@ -1,5 +1,16 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — R3 native lab intake
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-019 | [HEALTH lab report](https://github.com/Odourman/mellanrum/blob/c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe/experiments/replay_r3_native_feasibility_20261209/REPORT_TO_MAIN_VII.md), [handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7551659794), [ROM](https://drive.google.com/file/d/1no56Qbx_wfnyzwmP5NJiIf9Liu9nDjqt/view), [source](https://drive.google.com/file/d/1NQQgkOpfFmYa68UOJnTkq1EHwSGkafdf/view), [evidence](https://drive.google.com/file/d/1FxyY_n6_pWC9DFyvNLD_pwezrZk7QXYW/view), [video](https://drive.google.com/file/d/10Mxi42PyMUu7N8Z2pHJ9AR8FCpvOFZlv/view) | ROM16384B SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8; source270036B SHA1ca21ce798d5f6732cc428ad44d72b56f5cc8f6a06594ef14625191f612ffdd3; evidence4924050B SHA08a756712581681292f1322083ed651fca064b6013c1d66491b169a13ba4e206; video1772102B SHA5f277431d022ca4ab17b2cde985e904906e421ff5f8184ae5c7c998f0431bed4; all actual raw SHA checked,436/436 manifest, ROM/source exact Git blobs. Lab checkpoint only, diagnostic audio. |
+| M-VII-SRC-020 | [MAIN native intake and restoration continuation](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md) | Actual byte-table comparison23 maps/138 game rows, rerun86104 opcode edges/256 campaigns/5888 score cases/6900 cancels,297 archived GUI pixels,7563 video frame metrics,260 PCM windows490Hz; input edge discrepancy reproduced. No fresh native build/emulator or independent verification. |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — AV restoration review
 
 | ID | Source | Identity and scope |
