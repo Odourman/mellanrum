@@ -1,5 +1,16 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 playable intake
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-012 | [Playable delivery](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7549276707), [locked source](https://github.com/Odourman/mellanrum/tree/f7dd99f0dc94d481d4f3af3b7026382286717340/design/replay-r3-playable-prototype-20261209), [HTML](https://drive.google.com/file/d/1rOk85ZEfinAP7X-8FCzWwNiyVIkc9WBD/view), [ZIP](https://drive.google.com/file/d/1AMK0CBrPlxSkikbEHKTn5eYWS2flIWVQ/view), [video](https://drive.google.com/file/d/1-rTdx8qHox-fACcW2qSOfl81YSyBol-Z/view) | HTML30643 B SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089; ZIP792490 B SHA256 ecf418b8104f7d09a1c3f30ad362e8e2edbd4236c75cc948e3100ce6b0ae2b29,94/94 MAIN manifest; MP4454476 B SHA256 273018b1d0f86167ce2eeee4e406fdefc313649a0ddc4cbe952171a5fd7d8ae4,105.133s silent browser; report14111 B SHA256 6626791af5c644af048ef472297040e276650b6c56a34c6656555391da9f9043; all four actual Drive bytes match Git blobs |
+| M-VII-SRC-013 | [MAIN intake and human playtest gate](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md) | Exact rebuild, rerun packaged oracle/model/score tests, archived browser log replay, new natural RAF touch smoke, full video decode. Bounded prototype acceptance, not independent ROM or human verification |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 independent closure
 
 | ID | Source | Identity and scope |
