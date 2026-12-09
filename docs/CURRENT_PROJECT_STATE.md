@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 native checkpoint / restoration required
+
+**Phase:** MAIN_NATIVE_GAMEPLAY_FEASIBILITY_ACCEPTED_BOUNDED / AV_REJECTED_FOR_PRODUCT / INPUT_EDGE_MISMATCH_REPRODUCED / FULL_NATIVE_INTEGRATION_PARTIAL / HEALTH_CLOSURE_REQUIRED / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and continuation order](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md). New frozen technical R3 checkpoint c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe, ROM16384B SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8, actual Drive/Git identity and436/436 manifest PASS. Actual ROM23 exact maps/138 game PF rows;48/51 vectors incl provisional title,1368 logical render B/253 map B+23 L. MAIN reran86104 edges/256 codes/3840 wins/5888 score cases/6900 cancels using packaged opcode harness, decoded297 archived actual GUI state images15+15 wins;72 archived capacity samples262. Actual input mismatch $50→$70 accepts move without fresh press. No new native build/SMOKE/joystick run or universal timing proof. RAM56 allocated envelope/70 guard/2 sampled stack, bank1 envelope1072B/bank3 low2183B, bank0/2 reserved; complete fit unproven. Video126.05s,7563 encoded frames,6812 green gameplay,260 raw half-sec dominant490Hz; Music B absent, AV rejection remains. Next same HEALTH lab continuation (separate user activation of prepared prompt): exact Music B/HF-Q01 first, actual R2 art/palettes/smooth motion/title/coda/score/code, input parity, full timer/stack/bank/reset/idle qualification. Exact R3 design unchanged; FRI separate decision. PR80 previous frozen reference, PR79 reserve,F/S protected. No cutover/merge/release/later specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — PR80 audiovisual rejection / restoration gate
 
 **Phase:** AV_REJECTED_FOR_PRODUCT / MUSIC_B_NOT_INTEGRATED / DIAGNOSTIC_CORE_EVIDENCE_RETAINED / RESTORATION_REQUIRED / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
