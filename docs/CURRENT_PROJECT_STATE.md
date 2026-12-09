@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 design closure
+
+**Phase:** OWNER_DESIGN_ACCEPTED / INDEPENDENT_PUZZLE_MODEL_PASS / THEORETICAL_PUZZLE_DESIGN_CLOSED / HTML_PROTOTYPE_READY_FOR_SEPARATE_AUTHORIZATION / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN closure and prepared prototype order](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md). Owner acceptance recorded in #78 comment7546878767 after independent R3 audit7545325289. Independent audit ZIP21668B SHA256 d109bbc8ff2af2529883c7db342d074241051f10653776ceae830934c2bf24c1, MAIN7/7 CRC/SHA PASS. Exact accepted R3 ZIP SHA014d55e8204509876b9d166516675674280094bc030aae336c4d367fb09c4e74, JSON SHA46d8f43c39cebdce68a88285ce1ece0b4e8749ca6a7cd0e017e22b966644ccb7. 23/23 maps,21526 states,86104 direction edges,0 locks,256 codes,5888 arithmetic cases,3840 model completions/34176 accepted moves. R3 per-map L16 for15B,17 for15A, max15000 all codes. 48/51 row vectors incl provisional title,1368 logical render B/253 map B; native fit not proven. Stop broad theoretical search. Next separate activation of PUSSELDESIGN for complete scored randomized HTML and practical playtest package; no activation yet. Human room02/06/09/15 and art/audio/native open. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, prior ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or new browser/human test, no product changes/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 intake
 
 **Phase:** MAIN_REPLAY_R3_MODEL_ACCEPTED_BOUNDED / FINAL_VARIANTS_RECOMMENDED / INDEPENDENT_FINAL_REVIEW_PENDING / SCORED_RANDOMIZED_PROTOTYPE_NOT_AUTHORIZED_HERE / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
