@@ -1,5 +1,15 @@
 # Mellanrum: aktuellt projektläge
 
+## CURRENT — MAIN VII 2026-12-09 — complete playable Replay R3 intake
+
+**Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / MODEL_REGRESSION_REPRODUCED / ARCHIVED_BROWSER_LOG_REPLAY_PASS / MAIN_NATURAL_RAF_TOUCH_SMOKE_PASS / VIDEO_DECODE_PASS / HUMAN_NOT_RUN / PHYSICAL_DEVICE_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and human playtest gate](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md). Exact HTML30643B SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089 at designcommit f7dd99f0dc94d481d4f3af3b7026382286717340; ZIP SHA ecf418b8104f7d09a1c3f30ad362e8e2edbd4236c75cc948e3100ce6b0ae2b29,94/94 manifest. Four actual Drive files match Git blobs. Rebuilt exact, regenerated packaged oracle,86104 direction edges,5888 scoring cases,256 engine campaigns/3840 wins,34176 moves; archived1948 browser events replayed: codes000/255 perfect15000, recovery25512675/513 accepted. New offline Chromium144 natural RAF touch smoke room01→02/reset PASS; full browser campaigns not rerun by MAIN. file:// blocked by admin, physical phone NOT_RUN. MP4 full decode PASS3154 frames105.133s silent. Accepted owner R3 design unchanged:23 maps/15 rooms/3 acts/256 codes, max15000. Next actual owner/uncoached playtests before any further design change or native authorization. R2 art provisional, FRI SKOG absent, final music/art/UI/native fit open. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, prior ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or human test, no product changes/merge/release or next specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
 ## CURRENT — MAIN VII 2026-12-09 — Replay R3 design closure
 
 **Phase:** OWNER_DESIGN_ACCEPTED / INDEPENDENT_PUZZLE_MODEL_PASS / THEORETICAL_PUZZLE_DESIGN_CLOSED / HTML_PROTOTYPE_READY_FOR_SEPARATE_AUTHORIZATION / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
