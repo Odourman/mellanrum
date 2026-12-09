@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## MAIN VII prototypintag – Replay R3, 2026-12-09
+
+[MAIN granskningsrapport](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md). PUSSELDESIGN:s uttryckligen aktiverade HTML-uppdrag är levererat på separat designcommit f7dd99f0dc94d481d4f3af3b7026382286717340. MAIN accepterar exakta HTML-bytes som spelbar designprototyp för praktiska spelprov, inte slutlig produkt eller konstnärlig canon. Tidigare ägarbeslut om R3-regler, kartor och poängmodell kvarstår; inga nya kart-/regeländringar. Mänskligt spelprov och fysisk telefon NOT_RUN, native fit INCONCLUSIVE. FRI SKOG och slutlig grafik/ljud/presentation kvarstår. Ingen senare specialist aktiverad, ingen ROM-implementation, cutover, merge eller release.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## Användarbeslut och MAIN VII slutintag – Replay R3, 2026-12-09
 
 [Oberoende slutgranskning](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7545325289); [användarens godkännande](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7546878767), "Jag godkänner också", dokumenterat av PUSSEL LOGIK. Godkänner exakt granskad Replay R3 som designkandidat: reviderade 14B/15B,23 kartkonfigurationer,15 rum/tre akter,256 kampanjkoder och tidigare godkänd effektivitetspoäng. MAIN accepterar oberoende modellbevis och avslutar bred teoretisk pusseldesign. [Slutintag och förberedd prototyporder](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md). Nästa separata auktorisation: PUSSELDESIGN komplett offline HTML med poäng/randomisering, inte native ROM. Mänskligt spelprov NOT_RUN, native fit INCONCLUSIVE. Exakt R3 originaldata och äldre R1/PR76/77/79/80 skyddas; ej slutlig konstnärlig acceptans, cutover, merge eller release. Föreslagen runtime-testkontrakt inte automatiskt godkänd UI-canon. Ingen ny specialist aktiverad.
