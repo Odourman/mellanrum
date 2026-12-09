@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — visual quality gate
+
+M-VII-SRC-023: [Owner AV feedback and prepared HEALTH continuation](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). User visual rejection, positive owl feedback, relative audio improvement; no final artistic acceptance or new implementation activation.
+
+---
+
 # Source ID Registry – Mellanrum
 
 ## CURRENT — MAIN VII 2026-12-09 — integrated AV restoration
