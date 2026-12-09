@@ -1,5 +1,16 @@
 # Source ID Registry – Mellanrum
 
+## CURRENT — MAIN VII 2026-12-09 — integrated AV restoration
+
+| ID | Source | Identity and scope |
+|---|---|---|
+| M-VII-SRC-021 | [HEALTH delivery](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7555751522), [locked source/publication](https://github.com/Odourman/mellanrum/tree/1d0952b3e7b75ffaa681a274fa05e022f49c6d8d/experiments/replay_r3_av_restoration_20261209), [ROM](https://drive.google.com/file/d/17sLp4k8Mw2EwkFy7WztYoM2uUViqqIiB/view), [source](https://drive.google.com/file/d/1H2MIOqw17vZpu1OojzAynoZ21yoPwYIQ/view), [evidence](https://drive.google.com/file/d/179RZJIFT76YAvEwxX4C14mwdrlYHBe1u/view), [video](https://drive.google.com/file/d/10tqMjtULKjpZfFf_95k6QN8GW-5PlTum/view) | Source commit00ba2c1aa315c547134955df9828d9da0cc025fd, ROM16384B SHA be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3; source327566B SHA eb67cbc8028e8abfdb331ae01eb14246782f7657e822146bcbde4426b8f7b746; evidence13053557B SHA6dda2c684b9a5688fa8b821158a6b5fc2498a9ccd16c98f58cfeeb1e1977805f; MP42758257B SHA51c5da51c589608c373ee131049934e42a02ff9263fffd08606776ea8005cd5e; actual4 raw checks,49/49 and1242/1242 manifests, Git blob match ROM/source/report. |
+| M-VII-SRC-022 | [MAIN AV intake](https://github.com/Odourman/mellanrum/blob/6b08d7cec89d8b0dd83af2da9068ca67d8e94d88/docs/MAIN_VII_REPLAY_R3_AV_RESTORATION_INTAKE_2026-12-09.md) | Exact ROM music table and phase arithmetic,38400+432000 opcode music rerun,5888 mask transitions,6900 cancels,23 maps/138 rows,86104 edges (campaign rerun interrupted after code64),72 text screenshot digit checks,10487 video frames/356 PCM windows/20 frequency bins. Title canon and ghosting/art pending; bounded technical restoration, no final artistic acceptance. |
+
+---
+
+# Source ID Registry – Mellanrum
+
 ## CURRENT — MAIN VII 2026-12-09 — R3 native lab intake
 
 | ID | Source | Identity and scope |
