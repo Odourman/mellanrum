@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — recovered Visual G
+
+M-VII-SRC-024: [Versioned G delivery](https://github.com/Odourman/mellanrum/tree/2344e1700023db7b9112ec1e9c90a0d9892bc57c/experiments/replay_r3_visual_reconstruction_20261209), [handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7560893997), [MAIN intake](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Exact six raw Drive identities and Git blobs documented in report. ROM SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, source recovery only, not original symbolic code; delivery blocker resolved, technical/art gates remain.
+
+---
+
 ## CURRENT — MAIN VII — visual quality gate
 
 M-VII-SRC-023: [Owner AV feedback and prepared HEALTH continuation](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). User visual rejection, positive owl feedback, relative audio improvement; no final artistic acceptance or new implementation activation.
