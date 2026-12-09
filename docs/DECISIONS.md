@@ -1,5 +1,13 @@
 # Beslutsregister – Mellanrum
 
+## Användarens audiovisuella invändning / MAIN VII, 2026-12-09
+
+Användaren underkänner PR80-videons ljud och visuella utseende: tidigare ackord/basgång saknas. [MAIN:s faktiska AV-granskning och återställningsgrind](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md). Music B, THE HARMONIC FOREST, är tidigare valt i PR68, korrigerad fasreferens PR69 och bevarad i PR77/S. Ingen ny komposition eller försämring av skyddad art godkänd. PR80 har diagnostisk konstant ton/brus, ej Music B. 8511/8511 kodade videobildrutor analyserade maskinellt,291/291 halvsekundsintervall i råljudet dominant490Hz; äldre S varierar. AV_REJECTED_FOR_PRODUCT, tekniska avgränsade PR80-testresultat kvarstår. Skärp förberedda HEALTH-grinden: obligatorisk autentisk återställning av Music B, titel/tre aktpaletter, koniferer, läsbar Närvaro/sten/U3, mjuk rörelse, actual emulator AV evidence. Godkända R3-kartor/regler och tidigare PR76/77/79/80 frysta. Ingen ny produktimplementation/merge/release eller automatisk specialistaktivering.
+
+---
+
+# Beslutsregister – Mellanrum
+
 ## MAIN VII prototypintag – Replay R3, 2026-12-09
 
 [MAIN granskningsrapport](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md). PUSSELDESIGN:s uttryckligen aktiverade HTML-uppdrag är levererat på separat designcommit f7dd99f0dc94d481d4f3af3b7026382286717340. MAIN accepterar exakta HTML-bytes som spelbar designprototyp för praktiska spelprov, inte slutlig produkt eller konstnärlig canon. Tidigare ägarbeslut om R3-regler, kartor och poängmodell kvarstår; inga nya kart-/regeländringar. Mänskligt spelprov och fysisk telefon NOT_RUN, native fit INCONCLUSIVE. FRI SKOG och slutlig grafik/ljud/presentation kvarstår. Ingen senare specialist aktiverad, ingen ROM-implementation, cutover, merge eller release.
