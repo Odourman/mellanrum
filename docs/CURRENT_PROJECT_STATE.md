@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Visual G reported, delivery blocked (2026-12-09)
+
+**Phase:** VISUAL_G_REPORTED_NOT_RETRIEVED / DELIVERY_RECOVERY_REQUIRED / OWNER_VISUAL_REJECTION_REMAINS / NO_CUTOVER / NO_RELEASE.
+
+HEALTH reports new Visual G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, native build/SMOKE_PASS, 30 raster rows per cell, preserved audio/game logic/U3, 112 raster samples and a bounded pixel-fade A/B experiment. These are reported claims, not MAIN reproduced results. Live [visual branch](https://github.com/Odourman/mellanrum/tree/health/replay-r3-visual-reconstruction-20261209) still resolves to previous AV publication commit 1d0952b3e7b75ffaa681a274fa05e022f49c6d8d; complete nontruncated tree contains no Visual G delivery, no push workflow runs at that commit, no newer handoff in Issue #78 at intake. Targeted Drive searches and local file check did not locate Visual G. PR76/77/79/80 heads checked unchanged, draft/unmerged. Latest retrievable reviewed technical ROM remains be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Do not treat it as G. Next: recover exact G ROM/source/logs/screens/video from HEALTH session, publish small essential artifacts to GitHub first if Drive transport fails, verify SHA and readback, then finish same-SHA no-fade video and actual transient checks. A/B fade result reported for title digits only, not universal rendering proof. No new experiments requested before preservation; if original lost, report loss and separately recover/reproduce within existing lab scope, do not mislabel replacement. Existing [visual quality order](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md) unchanged. No new build/test by MAIN, no artistic acceptance or subsequent stage activation.
+
+---
+
 ## CURRENT — MAIN VII — owner visual rejection / targeted quality gate
 
 **Phase:** OWNER_VISUAL_REJECTED / OWL_POSITIVE_FEEDBACK / AUDIO_IMPROVED_NOT_FINAL_ACCEPTED / HEALTH_VISUAL_QUALITY_ORDER_PREPARED / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
