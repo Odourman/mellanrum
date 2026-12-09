@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Visual G recovered (2026-12-09)
+
+**Phase:** ORIGINAL_G_BYTES_ACCEPTED / DELIVERY_RECOVERY_PASS / ORIGINAL_SYMBOLIC_SOURCE_MISSING / BOUNDED_GOPHER_MEDIA_PASS / ART_ACCEPTANCE_PENDING / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
+
+[MAIN recovery intake](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Exact original G ROM16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d now retrievable, publication2344e1700023db7b9112ec1e9c90a0d9892bc57c. Actual six raw SHA checks,385/385 evidence and11/11 recovery source manifest,197 delta runs exact, dc.b bytes exact, banks0/1 unchanged. Original symbolic source/generator and old raw logs not recovered. Actual8255 frame RGB checks,285 PCM windows20 bins, full decode. Gopher code000 natural15 wins and bounded archived tests; no new MAIN native build/test, no fresh full Stella/B route. New visual appearance needs owner review, trees still crosslike; no final art acceptance. Preserve G and parent; proposed separate HEALTH maintainable symbolic recovery gate, then targeted visual direction and final same-SHA qualification. No later stage or release.
+
+---
+
 ## CURRENT — MAIN VII — Visual G reported, delivery blocked (2026-12-09)
 
 **Phase:** VISUAL_G_REPORTED_NOT_RETRIEVED / DELIVERY_RECOVERY_REQUIRED / OWNER_VISUAL_REJECTION_REMAINS / NO_CUTOVER / NO_RELEASE.
