@@ -1,0 +1,2 @@
+# Visual G — recovery of original binary
+2026-12-09. Exact recovered ROM 16384 bytes NTSC F6, SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d. Original attachment recovered, no rebuilt or replacement ROM. [Drive copy](https://drive.google.com/file/d/1_9B5dkKr-OGaK2qUUdyx9umYTepZmhId/view). Parent 1d0952b3e7b75ffaa681a274fa05e022f49c6d8d is AV restoration, NOT Visual G source. Original Visual G source/logs recovery remains pending; do not claim source reproducibility. No production changes, merge, release or subsequent specialist stage.
