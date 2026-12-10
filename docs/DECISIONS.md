@@ -1,3 +1,9 @@
+## Användarbeslut – stenens färg, 2026-12-10
+
+"Stenen ska inte vara grön... Det fungerar inte." Bindande färgkrav i alla akter och tillstånd. Sten i glänta och exakt landningsregel bevaras. Neutral grå sten är MAIN:s rekommendation, inte godkänd exakt färg. [A30-intag och förberedd rättningsgrind](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). A30/A5 ej slutgodkända; delad COLUPF och native-kapacitet måste lösas. Ingen implementation auktoriserad.
+
+---
+
 ## MAIN VII riktat grafikintag, 2026-12-09
 
 [MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Grafikpaketets integritet och 69 statiska kartkontroller godkända i modell, A endast rekommenderad arbetsreferens. B/C har osynlig Närvaro i angivna akter; GitHub A-export har51/60 ogiltiga W-byte, ZIP korrekt. Ingen slutlig artacceptans. Begär avgränsad rättning efter separat aktivering, förbättra träd/sten/skugga; bevara godkänd sten-i-glänta-inriktning, U3/Music B/R3. HEALTH källrekonstruktion separat. Ingen HTML-/ROM-integration eller senare etapp aktiverad.
