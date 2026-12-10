@@ -102,7 +102,7 @@ GameMap:
  sta COLUBK
  lda ActOwl,y
  sta COLUP0
- lda #0
+ lda ActPresence,y
  sta COLUP1
  tya
  ldx won
@@ -245,6 +245,7 @@ ActBG: byte $b0,$f2,$a0
 ; Legacy constant tables retained for byte identity; active field uses ColorProfile*.
 ActPF: byte $ca,$da,$b8
 ActOwl: byte $0e,$0e,$0c
+ActPresence: byte $0a,$0a,$08
 ActWin: byte $cc,$1a,$bc
 CodaBG: byte $a2,$82,$02,$00
 ; Legacy coda PF constants retained; active coda uses ColorProfile*.

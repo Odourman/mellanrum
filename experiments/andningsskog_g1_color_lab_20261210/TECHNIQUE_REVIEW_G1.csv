@@ -1,0 +1,31 @@
+Nr,Technique,Current lab disposition,Evidence
+1,Sprite multiplexing,"Keep P0 owl, P1 Presence; no multiplex",46 exact static captures; native route
+2,Mid-scanline GRP rewriting,Reorder GRP/PF writes in five kernels,Five native register/beam traces; exact static pixels
+3,Venetian blinds,Not used because U3 clarity and stable height,Reviewed prior technique; no new implementation of this trick. Source only
+4,Sprite flickering,Not used both objects retained every game frame,Reviewed prior technique; no new implementation of this trick. Source plus sampled captures
+5,Dynamic playfield sprites,Factorized A30 pair templates; no global dictionary,512 template bytes +576 low pointers; two local tree gap masks
+6,Mid-frame sprite resizing,Not used NUSIZ0/1 fixed,Reviewed prior technique; no new implementation of this trick. Source only
+7,Asymmetric playfield,Asymmetric PF retained,46 exact static images
+8,Two-line kernel,Not used; existing 32-line bands retained,Reviewed prior technique; no new implementation of this trick. Source only
+9,VDEL,Not used,Reviewed prior technique; no new implementation of this trick. Source only
+10,HMOVE fine positioning,Existing HMOVE preserved in VBLANK,149 natural route position checks; transients not exhaustively audited
+11,Late HMOVE,Not used; VBLANK HMOVE,Reviewed prior technique; no new implementation of this trick. Source only
+12,Raster color changes,Timed COLUPF windows on five columns,9936 native writes; 123128 lit terrain color clocks
+13,48-pixel six-digit score kernel,Not used; full PF text instead avoids borrowing owl or Presence objects,Reviewed prior technique; no new implementation of this trick. Actual visible numeric screenshots
+14,Multiple display kernels,Text and map kernels plus five position-specialized loops,178 raster samples; 46 exact images
+15,NUSIZ sprite duplication,Not used,Reviewed prior technique; no new implementation of this trick. Source only
+16,Sprite reflection,No new reflection; protected U3 masks used,Reviewed prior technique; no new implementation of this trick. Source plus native pixels
+17,Missile and ball reuse,Missiles inherit player colors and max 8 clocks; ball PF color. No free gray object; rejected as baseline,"Hardware/register analysis only, no alternate native object test"
+18,Playfield score mode,Score mode ties halves to COLUP0/1; cannot isolate arbitrary cell and preserve P0/P1,Hardware/register analysis only
+19,Playfield priority switching,Not used; CTRLPF=0,Reviewed prior technique; no new implementation of this trick. Source only
+20,Hardware collision latches,Not used; R3 deterministic cell occupancy,Reviewed prior technique; no new implementation of this trick. 86104 actual-opcode transitions
+21,RIOT timer scheduling,Retain timer and text engine; fix row boundary schedule,"178 sampled rasters, native worst logic witness INTIM 0b SP ff"
+22,Stack/RAM mirroring,7 extra bytes DA-E0 during map rendering; no new mirroring,"46 guard samples E1-FD, text unchanged"
+23,Undocumented 6502 opcodes,Not used,Reviewed prior technique; no new implementation of this trick. Source only
+24,Precomputed tables/cycle exact kernel,16 x 32 byte templates and row pointers; generated native code for five timing paths,"Dual build, all 46 exact images, trace"
+25,Stack-based TIA register writes,Not used,Reviewed prior technique; no new implementation of this trick. Source only
+26,Timing-based horizontal scrolling,Not used; fixed maps,Reviewed prior technique; no new implementation of this trick. Source only
+27,SCABS automatic bank switching,No non-F6 banking,Scope
+28,Extra cartridge RAM/Superchip/Supercharger,No extra RAM,Scope
+29,DPC display chip,No DPC,Scope
+30,DPC+/CDF/ARM,No DPC+/CDF/ARM,Scope
