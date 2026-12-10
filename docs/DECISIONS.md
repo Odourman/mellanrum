@@ -1,3 +1,9 @@
+## MAIN VII grå sten – grafikintag, 2026-12-10
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). G1 uppfyller icke-grön sten i modellen och rekommenderas som arbetsoriginal, ej slutligt konstnärligt godkänd. G2 glöd frivillig och okvalificerad. 18/23 kartor,234/299 stenrader med färgkonflikt reproducerade från PF-data. Kräv separat native färgprov efter HEALTH:s underhållbara G-källrekonstruktion och uttrycklig aktivering. Ingen ändrad R3-mekanik, U3/Music B, ROM/HTML eller senare etapp.
+
+---
+
 ## Användarbeslut – stenens färg, 2026-12-10
 
 "Stenen ska inte vara grön... Det fungerar inte." Bindande färgkrav i alla akter och tillstånd. Sten i glänta och exakt landningsregel bevaras. Neutral grå sten är MAIN:s rekommendation, inte godkänd exakt färg. [A30-intag och förberedd rättningsgrind](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). A30/A5 ej slutgodkända; delad COLUPF och native-kapacitet måste lösas. Ingen implementation auktoriserad.
