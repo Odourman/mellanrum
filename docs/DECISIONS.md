@@ -1,3 +1,9 @@
+## MAIN VII G1 native färgintag, 2026-12-10
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). G1 SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf accepteras som fryst integrerad laboratoriekandidat. Grå sten och gröna barrträd samtidigt tekniskt godkänt i avgränsade statiska prov, inte slutlig grafikacceptans. MAIN reproducerade46 bildjämförelser/1413120 färgklockor,46 arkiverade COLUPF-spår/9936 skrivningar/123128 terrängfärgklockor utan avvikelse; bank0–2 och U3-masker exakt G. Två lokala trädtrimningar, ljus kontur-Närvaro och coda ej ägargodkända; gläntan fortfarande svag. Rekommendera ägarens faktiska video-/spelbedömning före separat aktivering av eventuell riktad polering eller dynamisk kvalificering. Ingen produktionsövergång eller senare specialistaktivering.
+
+---
+
 ## MAIN VII Track B godkänd källrekonstruktion, 2026-12-10
 
 [MAIN:s faktiska reproduktion](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Rekonstruerad underhållbar Visual G-källa be54c503b259da5d7a7f42f185ee339379b4b055, publication6c46feee0427023582128da8877538b531771365, accepteras för nästa isolerade lab. MAIN två rena DASM-byggen exakt G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, faktisk SMOKE_PASS, generator/dataaudit PASS. Originalförfattarens symboler saknas fortfarande; funktionell rekonstruktion, inte originalåterfynd. Källgrinden stängd, G1 färglab redo för separat ägaraktivering enligt tidigare arbetsorder. Grå/icke-grön sten och gröna träd, U3/Music B/R3 skyddade. Ingen slutlig artacceptans, ny ROM, produktionsövergång eller senare specialistaktivering.
