@@ -1,0 +1,11 @@
+# Andningsskog G1 – HEALTH native color lab
+**G1_NATIVE_COLOR_FEASIBILITY_PASS_BOUNDED / PLAYABLE_LAB_CANDIDATE / OWNER_ART_REVIEW_PENDING / NO_CUTOVER / NO_RELEASE.**
+Source commit c6bd78c308fd0755fd02e030c8fcaad0ec02cb82. ROM SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf, NTSC F6 16384B. Two clean native builds, SMOKE_PASS, unchanged banks0–2. 46 exact Stella static frames (1,413,120 colorclocks), 46 native Gopher COLUPF traces (9936 writes,123128 lit clocks,0 mismatches), 138 map +40 text raster samples 262, 46 RAM guard samples. Natural Gopher code000 15/15 rooms, 149/149 settled positions,15 score screens, result15000, coda/return, four host input retries. Full and short actual TIA audio recordings. Two local tree edge masks adapted and P1 hollow contour chosen for lab; owner art acceptance and later gates remain open.
+[Report](REPORT_TO_MAIN_VII.md) · [Source ZIP](MELLANRUM_G1_HEALTH_SOURCE.zip) · [ROM](MELLANRUM_G1_HEALTH_NTSC_F6.bin) · [Actual art comparison](COMPARISON.png) · [Presence comparison](PRESENCE_COMPARISON.png)
+- [ROM Drive](https://drive.google.com/file/d/1FEz6nHUfn8J87X1zHMV448OCaQ_s6zvP/view)
+- [Source 48 manifest entries](https://drive.google.com/file/d/134atcqJoJiEvbWs-tuOdiUhpmVivCQdX/view) SHA c48dd9943d3a328c1e5515a4cb43cec9008e34540eae1b627e73e813a0b03499
+- [Evidence 988 manifest entries](https://drive.google.com/file/d/1G5TTkA9kEEy1ra8nlcXmlWrzd3NiSqlf/view) SHA 9f920fc7117317e33370936c580677dc9c8764a49d7dcd0ee39751287f9d66c0
+- [Short actual video 52.8s](https://drive.google.com/file/d/1AbpsW2XfXdBTHUFU3GAEvNq5VCjM0YqH/view) SHA 1184ff26b629e509f8ccdbdcd014ef0087ad963e30eb431ee5ca9590fedb23a6
+- [Full actual route 167.3s](https://drive.google.com/file/d/1zfD9YuPtul4UlwbcMQHMllAMbtBEnrhm/view) SHA ad900a1676ea7e88b6c708bf27d20c39d373535109f98577baec57031cbca7cd
+- [Report](https://drive.google.com/file/d/1bwOSr-W9ni0zBmYxEshC6JsGDDhHSgg3/view) SHA 3d50a8c2e46b3cebf3bdf4aeca401fa75d1216c7d445cae0b25c37e816a751bf
+All ten Drive provider SHA256 values match locally generated artifacts. Source ZIP contains complete lab layout, inputs and diagnostics including oracle and startup-bank test. Do not treat static pixel proof as exhaustive moving-frame or human quality proof. No merge or release.
