@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — G1 native color accepted bounded (2026-12-10)
+
+**Phase:** MAIN_G1_NATIVE_COLOR_ACCEPTED_BOUNDED / G1_FROZEN_LAB_CANDIDATE / OWNER_ART_REVIEW_PENDING / DYNAMIC_AND_FINAL_QUALIFICATION_OPEN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). Source c6bd78c308fd0755fd02e030c8fcaad0ec02cb82, publication5d02a951681fa7eba3e3667e2a5fe8afef6befe2, ROM16384B SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf. Six actual raw SHA checks,48/48 source and988/988 evidence manifests PASS, archived dual builds exact, bank0–2 identical to G/three U3 masks exact. MAIN reran archived46 Stella pixel comparison1413120 no diff, independently parsed46 Gopher COLUPF traces9936 writes/123128 terrain clocks zero mismatch,13205 encoded frame analysis exact archived CSV. No fresh native build/emulator or independent verification by MAIN. Actual static gray stone and green tree mechanism accepted, A30 factorized1088B, bank3+294B, RAM+7B, col6 static75/76 near limit. Two tree trims in12/12B, static hollow Presence, coda and weak glade art acceptance open. Natural Gopher code00015/15 with4 retries, full fresh Stella/B route and moving overlap, long idle/full music trace/WCET/stack/reset/bank open. Owner video/art review first; no subsequent implementation/specialist activation. G/TrackB/PR76/77/79/80 protected. FRI separate.
+
+---
+
 ## CURRENT — MAIN VII — Track B accepted / G1 color lab ready (2026-12-10)
 
 **Phase:** MAIN_SYMBOLIC_RECONSTRUCTION_ACCEPTED / MAIN_EXACT_DUAL_NATIVE_BUILD_PASS / MAIN_SMOKE_PASS / SYMBOLIC_RECOVERY_GATE_CLOSED / G1_COLOR_LAB_READY_FOR_SEPARATE_ACTIVATION / NO_CUTOVER / NO_RELEASE.
