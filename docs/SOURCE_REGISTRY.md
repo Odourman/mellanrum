@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — neutral stone design
+
+M-VII-SRC-028: [GRAPHICS handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7571755347), [locked source](https://github.com/Odourman/mellanrum/tree/1e4ed4b79b53c1963c320edd828bcf560cc1ffd4/design/main-vii-neutral-stone-20261210), [Drive ZIP](https://drive.google.com/file/d/1th3qU3IOaPKkN9EPzrJ5wIq3mvFsCJEF/view) SHA256 018376200d751ea87d1768e0f7365630855a01a2d735c6fe7204d84bb959b4ed,908678B,193 manifest checks. [MAIN review and prepared technical gate](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). Source-only; no actual native color proof or new art authorization.
+
+---
+
 ## CURRENT — MAIN VII — A30 refinement
 
 M-VII-SRC-027: [A30 handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7564504165), [locked source](https://github.com/Odourman/mellanrum/tree/8bc432aea76ed0d3feac20a54418531f5804c031/design/main-vii-andningsskog-a30-20261209), [Drive ZIP](https://drive.google.com/file/d/1bnxDIe4ep-wAX-rMDpVghHmUvafP7tZU/view) SHA256 a14f97f43710a7c9bdc5215f563f1615803917b31bab92ec9631a63f4eb5fe0c,2414192B,295 manifest validator PASS. [MAIN review and explicit non-green stone decision](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). Model art only, not implementation permission.
