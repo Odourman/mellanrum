@@ -1,3 +1,9 @@
+## Användarens visuella beslut och förslag om progression, 2026-12-10
+
+Användaren accepterar svart negativ Närvaro och återinförd skogsram. Grå sten, U3, Music B och godkänd kartgeometri skyddade. Användaren föredrar antingen poäng med randomisering eller fasta banor med kod; MAIN rekommenderar 15 fasta rum med bankoder och utan poäng. Exakt banval och lösenordsmodell ännu inte uttryckligen godkända; befintlig R3-poäng/256-kodcanon ändras inte genom förslaget. [Förberedda arbetsorder och designförslag](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). Ingen implementation aktiverad.
+
+---
+
 ## MAIN VII G1 native färgintag, 2026-12-10
 
 [MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). G1 SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf accepteras som fryst integrerad laboratoriekandidat. Grå sten och gröna barrträd samtidigt tekniskt godkänt i avgränsade statiska prov, inte slutlig grafikacceptans. MAIN reproducerade46 bildjämförelser/1413120 färgklockor,46 arkiverade COLUPF-spår/9936 skrivningar/123128 terrängfärgklockor utan avvikelse; bank0–2 och U3-masker exakt G. Två lokala trädtrimningar, ljus kontur-Närvaro och coda ej ägargodkända; gläntan fortfarande svag. Rekommendera ägarens faktiska video-/spelbedömning före separat aktivering av eventuell riktad polering eller dynamisk kvalificering. Ingen produktionsövergång eller senare specialistaktivering.
