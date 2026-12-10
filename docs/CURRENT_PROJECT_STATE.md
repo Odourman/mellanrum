@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — neutral stone intake / color feasibility gate (2026-12-10)
+
+**Phase:** NON_GREEN_STONE_MODEL_PASS / G1_WORKING_REFERENCE_RECOMMENDED / NATIVE_COLOR_FEASIBILITY_OPEN / SYMBOLIC_RECOVERY_GATE_OPEN / OWNER_FINAL_ART_PENDING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). Actual ZIP908678B SHA256 018376200d751ea87d1768e0f7365630855a01a2d735c6fe7204d84bb959b4ed, CRC and193 manifest validator PASS, embedded R3 originals exact, U3/P1 data equal embedded A30 source. Independent packed PF decode18/23 conflict maps234/299 lines4328 tree pixels,220 vectors. G1 gray candidates08/08/06, wins0A/0A/08; G2 glow model only. G remains frozen29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, branch2344e1700023db7b9112ec1e9c90a0d9892bc57c; symbolic recovery still open. Next complete recovery, then separately authorize bounded native color feasibility; preserve original HTML, R3 and music. No new native/art selection or later activation.
+
+---
+
 ## CURRENT — MAIN VII — A30 intake / non-green stone required (2026-12-10)
 
 **Phase:** OWNER_NON_GREEN_STONE_REQUIRED / A30_MODEL_ACCEPTED_BOUNDED / STONE_COLOR_REJECTED / NATIVE_FEASIBILITY_OPEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
