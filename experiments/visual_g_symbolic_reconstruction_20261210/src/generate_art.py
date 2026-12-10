@@ -26,7 +26,7 @@ for i,name in enumerate(['PFLeft1Lo','PFLeft2Lo','PFRight1Lo','PFRight2Lo']):
   for row in range(6):
    def kind(cell):return 'S' if cell==m['stone'] else 'T' if cell in m['trees'] else '.'
    a,b=kind(row*8+2*i),kind(row*8+2*i+1)
-   index={(' .'.strip(),'.'):0,('T','.'):1,('.','T'):2,('T','T'):3,('S','.'):4,('S','T'):5,('.','S'):6,('T','S'):7}[(a,b)]
+   index={('.','.'):0,('T','.'):1,('.','T'):2,('T','T'):3,('S','.'):4,('S','T'):5,('.','S'):6,('T','S'):7}[(a,b)]
    table.append('<Terrain'+prefix+keys[index])
  s+=refs(name,table)
 # Preserve original page padding and ten 32-byte color ramps.

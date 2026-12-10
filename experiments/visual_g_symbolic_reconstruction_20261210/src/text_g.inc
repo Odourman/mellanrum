@@ -1,5 +1,6 @@
 ; Reconstructed Visual G text routines. Timing and layout fixed to original G.
 TextTitle:
+ ; Title displays selected/rolling 3-digit code, other numeric buffers cleared.
  lda #0
  sta textMode
  ldx #59
@@ -301,6 +302,7 @@ NumericSplitSetup:
  jmp TextNumericSplitLine
  align 256
 TextNumericCenterLine:
+ ; Right PF0 bridges center; five-digit scores do not split at middle.
  sta WSYNC
  lda #0
  sta PF0
@@ -330,6 +332,7 @@ TextNumericCenterLine:
 TextNumericCenterDone:
  jmp TextBandDone
 TextNumericSplitLine:
+ ; Result band: independent campaign and record codes.
  sta WSYNC
  lda TextL1,x
  sta PF1

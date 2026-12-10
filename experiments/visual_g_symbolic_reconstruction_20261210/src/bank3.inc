@@ -51,6 +51,7 @@ FrameStart:
  ; VBLANK helper computes both interpolated positions and six clipped row pointers.
  jmp $ff90
 VBlankContinue:
+ ; Bank2 has prepared position and six low-byte pointers per sprite.
  lda ox
  ldx #0
  jsr Position
@@ -111,6 +112,7 @@ GameMap:
 ChooseColor:
  tax
 ChoosePF:
+ ; X selects one of ten 32-byte scanline color profiles.
  lda ColorProfileLo,x
  sta ColorPtr
  lda ColorProfileHi,x
@@ -122,6 +124,7 @@ BlankWait:
  lda INTIM
  bne BlankWait
 RowSetup:
+ ; Two setup scanlines per 32-line cell, then 30 visible terrain rows.
  sta WSYNC
  lda #0
  sta PF0
@@ -156,6 +159,8 @@ SetupCommon:
  ldy #29
  lda (ColorPtr),y
 Kernel:
+ ; Y counts down 29..0. Color preloaded before WSYNC. Page-safe pointers.
+ ; Preserve order: COLUPF, P0, P1, left PF1/PF2, right PF1/PF2.
  sta WSYNC
  sta COLUPF
  lda (optr),y
@@ -215,10 +220,12 @@ Coarse:
  rts
 ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2
 ActBG: byte $a0,$f0,$02
+; Legacy constant tables retained for byte identity; active field uses ColorProfile*.
 ActPF: byte $ca,$da,$b8
 ActOwl: byte $0e,$0e,$0c
 ActWin: byte $cc,$1a,$bc
 CodaBG: byte $a2,$82,$02,$00
+; Legacy coda PF constants retained; active coda uses ColorProfile*.
 CodaPF: byte $0a,$08,$04,$00
 CodaOwl: byte $0e,$0a,$04,$00
 RenderEnd:
