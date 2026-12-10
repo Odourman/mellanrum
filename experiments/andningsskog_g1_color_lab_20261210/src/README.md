@@ -1,0 +1,1 @@
+G1 color lab checkpoint: native build 5b5fad71e25bb0c10875205d5185a8565f817ba54ad370a23215c809a8df6419; 69/69 sampled rasters 262 and 23/23 RAM guards. Color beam qualification and video pending. Not accepted art. No merge or release.
