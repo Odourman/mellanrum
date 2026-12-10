@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — negative Presence and forest perimeter
+
+M-VII-SRC-031: [Owner visual direction and prepared orders; fixed-room progression proposal](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). User-provided earlier video visually sampled, historical exact ROM identity unknown. No implementation or supersession of scoring pending explicit progression decision.
+
+---
+
 ## CURRENT — MAIN VII — G1 native color lab
 
 M-VII-SRC-030: [HEALTH handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7581535961), [locked source/publication](https://github.com/Odourman/mellanrum/tree/5d02a951681fa7eba3e3667e2a5fe8afef6befe2/experiments/andningsskog_g1_color_lab_20261210), [ROM](https://drive.google.com/file/d/1FEz6nHUfn8J87X1zHMV448OCaQ_s6zvP/view) SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf, [source](https://drive.google.com/file/d/134atcqJoJiEvbWs-tuOdiUhpmVivCQdX/view)494188B SHA c48dd9943d3a328c1e5515a4cb43cec9008e34540eae1b627e73e813a0b03499, [evidence](https://drive.google.com/file/d/1G5TTkA9kEEy1ra8nlcXmlWrzd3NiSqlf/view)9317460B SHA 9f920fc7117317e33370936c580677dc9c8764a49d7dcd0ee39751287f9d66c0, [short video](https://drive.google.com/file/d/1AbpsW2XfXdBTHUFU3GAEvNq5VCjM0YqH/view), [full video](https://drive.google.com/file/d/1zfD9YuPtul4UlwbcMQHMllAMbtBEnrhm/view). [MAIN actual review](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). Bounded native static color proof, latest frozen lab candidate only, no owner final art/implementation activation.
