@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — A30 refinement
+
+M-VII-SRC-027: [A30 handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7564504165), [locked source](https://github.com/Odourman/mellanrum/tree/8bc432aea76ed0d3feac20a54418531f5804c031/design/main-vii-andningsskog-a30-20261209), [Drive ZIP](https://drive.google.com/file/d/1bnxDIe4ep-wAX-rMDpVghHmUvafP7tZU/view) SHA256 a14f97f43710a7c9bdc5215f563f1615803917b31bab92ec9631a63f4eb5fe0c,2414192B,295 manifest validator PASS. [MAIN review and explicit non-green stone decision](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). Model art only, not implementation permission.
+
+---
+
 ## CURRENT — MAIN VII — targeted art intake
 
 M-VII-SRC-026: [GRAPHICS/AUDIO Issue81](https://github.com/Odourman/mellanrum/issues/81), [actual locked ZIP](https://drive.google.com/file/d/1gV4oD9RmSBWYxUSqfpUnlxmc5h1jB9NV/view), source branch f2bce4912e117a0472483f0752ee951777817b72, ZIP1366120B SHA256 baf10bbcd0bdbe5138de337b9d2ccaeb48594d8fd63cef150fc5e122f1a8cf34,328/328 manifest. ZIP authoritative bounded source pending corrected export; GitHub A mask blob13d40d6d88b29b663cd76ebf24e15a2584de48ec contains51 invalid W values. [MAIN review and prepared correction](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Not native evidence or final art.
