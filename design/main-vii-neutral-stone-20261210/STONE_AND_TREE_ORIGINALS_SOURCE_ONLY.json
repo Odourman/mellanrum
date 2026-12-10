@@ -1,0 +1,174 @@
+{
+  "schema": "MELLANRUM_MAIN_VII_NEUTRAL_STONE_ART_V1",
+  "status": "SOURCE_ONLY / SYNTHETIC / NOT_STELLA_EVIDENCE / NOT_ROM_IMPLEMENTATION",
+  "authority": {
+    "order_commit": "d7d410d65029fcfcfa4a31430db6e609ddc43d94",
+    "locked_R3_maps_sha256": "46d8f43c39cebdce68a88285ce1ece0b4e8749ca6a7cd0e017e22b966644ccb7",
+    "locked_R3_HTML_sha256": "7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089",
+    "frozen_G_ROM_sha256": "29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d"
+  },
+  "sprites": {
+    "tree30_topdown_nibbles": [
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      6,
+      6,
+      6,
+      6,
+      14,
+      14,
+      14,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "stone30_topdown_nibbles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      6,
+      14,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      14,
+      14,
+      0
+    ],
+    "compact5_tree": [
+      2,
+      6,
+      14,
+      15,
+      6
+    ],
+    "compact5_stone": [
+      0,
+      0,
+      2,
+      15,
+      14
+    ],
+    "owl_U3_UNCHANGED": [
+      [
+        24,
+        126,
+        219,
+        247,
+        247,
+        126,
+        126,
+        36
+      ],
+      [
+        24,
+        126,
+        219,
+        247,
+        247,
+        255,
+        189,
+        36
+      ],
+      [
+        24,
+        126,
+        219,
+        247,
+        247,
+        255,
+        255,
+        36
+      ]
+    ],
+    "p1_presence_UNCHANGED_reference": "exact 4 directions x 3 x 20 original values in full ZIP"
+  },
+  "palette_even_TIA_hex": {
+    "actI": {
+      "BG": "B0",
+      "TREE_PF": "C6",
+      "STONE_COLOR_WINDOW_CANDIDATE": "08",
+      "STONE_WIN": "0A",
+      "P0_U3": "0E",
+      "P1_PRESENCE": "0C"
+    },
+    "actII": {
+      "BG": "F2",
+      "TREE_PF": "C6",
+      "STONE_COLOR_WINDOW_CANDIDATE": "08",
+      "STONE_WIN": "0A",
+      "P0_U3": "0E",
+      "P1_PRESENCE": "0C"
+    },
+    "actIII": {
+      "BG": "A0",
+      "TREE_PF": "C4",
+      "STONE_COLOR_WINDOW_CANDIDATE": "06",
+      "STONE_WIN": "08",
+      "P0_U3": "0C",
+      "P1_PRESENCE": "0A"
+    }
+  },
+  "physical_hardware": {
+    "single_COLUPF_for_PF_tree_and_PF_stone": true,
+    "no_free_extra_stone_color": true,
+    "independent_stone_color_in_images": "ART_CONCEPT_ONLY",
+    "actual_local_color_window": "NOT_TESTED",
+    "missiles_inherit_player_colors": true,
+    "ball_inherits_PF_color": true
+  },
+  "model_measurement": {
+    "original_R3_map_configs": 23,
+    "conflicted_maps": 18,
+    "conflicting_stone_tree_scanlines": 234,
+    "visible_stone_scanlines": 299,
+    "tree_pixels_incorrectly_grayed_fullscanline": 4328,
+    "raw_PF_bytes": 16560,
+    "idealized_4byte_dictionary_plus_indices": 5020,
+    "P1_data_bytes_unchanged": 240
+  },
+  "complete_drive_package": {
+    "url": "https://drive.google.com/file/d/1th3qU3IOaPKkN9EPzrJ5wIq3mvFsCJEF/view",
+    "SHA256": "018376200d751ea87d1768e0f7365630855a01a2d735c6fe7204d84bb959b4ed",
+    "bytes": 908678,
+    "files": 194,
+    "manifest_entries": 193
+  }
+}
