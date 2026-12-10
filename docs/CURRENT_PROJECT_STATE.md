@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Track B accepted / G1 color lab ready (2026-12-10)
+
+**Phase:** MAIN_SYMBOLIC_RECONSTRUCTION_ACCEPTED / MAIN_EXACT_DUAL_NATIVE_BUILD_PASS / MAIN_SMOKE_PASS / SYMBOLIC_RECOVERY_GATE_CLOSED / G1_COLOR_LAB_READY_FOR_SEPARATE_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN reproduction and next gate](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Exact locked source be54c503b259da5d7a7f42f185ee339379b4b055, publication6c46feee0427023582128da8877538b531771365, two actual MAIN native DASM builds16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, original G exact. Raw source/evidence archives40/40 and173/173 manifest PASS, actual shared kit SMOKE_PASS, generated3 includes exact, logic generator PASS,23 maps/1104 cell masks/33120 raster cell masks/552 pointers/256 schedules data audit PASS. No fresh full game emulator or opcode campaign by MAIN. Reconstructed symbols not original recovered author files. G head2344e1700023db7b9112ec1e9c90a0d9892bc57c and PR76/77/79/80 protected. Next separately authorize existing G1 native color lab, use factorized G terrain templates first as possible compression baseline, actual color/raster proof, short readable native video. No new ROM bytes or final art/verification/release. FRI separate.
+
+---
+
 ## CURRENT — MAIN VII — Track B prerequisite / color lab blocked (2026-12-10)
 
 **Phase:** HEALTH_COLOR_INTAKE_RECEIVED / SYMBOLIC_RECOVERY_APPROVAL_GATE_OPEN / NATIVE_COLOR_LAB_BLOCKED / TRACK_B_PRIORITY / NO_CUTOVER / NO_RELEASE.
