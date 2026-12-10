@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — fixed campaign / numeric passwords (2026-12-10)
+
+**Phase:** OWNER_FIXED_CAMPAIGN_NO_SCORE_DIRECTION_ACCEPTED / OWNER_NUMERIC_PASSWORD_FORMAT_ACCEPTED / PUSSELDESIGN_ORDER_PREPARED / EXISTING_R3_G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Prepared fixed campaign selection and password design](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Future direction15 fixed rooms, no scores/records/random campaign, four numeric digits for continuation, exact map selection/password table/UI pending. Choose existing maps only; archive unused8. Black Presence/forest frame/gray stone/U3/Music B protected. Prior graphic order remains separate. G1 frozen SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf; old complete R3 HTML frozen. No new build/test or specialist activation.
+
+---
+
 ## CURRENT — MAIN VII — black Presence / forest frame / progression proposal (2026-12-10)
 
 **Phase:** OWNER_VISUAL_DIRECTION_ACCEPTED / FIXED_ROOMS_PASSWORDS_NO_SCORE_PROPOSED / GRAPHICS_HEALTH_ORDERS_PREPARED / G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
