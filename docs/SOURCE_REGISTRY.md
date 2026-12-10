@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — Track B reconstructed Visual G source
+
+M-VII-SRC-029: [HEALTH handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7578022217), [locked source/publication](https://github.com/Odourman/mellanrum/tree/6c46feee0427023582128da8877538b531771365/experiments/visual_g_symbolic_reconstruction_20261210), [source ZIP](https://drive.google.com/file/d/1HRV0Rhyx_Oi0l6u2Z4bqONY1vEgvTJnf/view)285754B SHA256 71bca96df6729bbc19b50f9da6ab7b9ecb4d571c3728b08ea101f405be033bba, [evidence](https://drive.google.com/file/d/1AB1IKUWb9h_iJCSLMRDVQwBamUDLV0SZ/view)1245723B SHA256 61e5fa02d9feb0753a23e87b643ab06a50c26405f0543063034e45da07671953. [MAIN exact dual build and acceptance](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Reconstructed maintainable source accepted for isolated lab; original ROM SHA unchanged, actual MAIN SMOKE_PASS and data audit. G1 separate activation pending.
+
+---
+
 ## CURRENT — MAIN VII — neutral stone design
 
 M-VII-SRC-028: [GRAPHICS handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7571755347), [locked source](https://github.com/Odourman/mellanrum/tree/1e4ed4b79b53c1963c320edd828bcf560cc1ffd4/design/main-vii-neutral-stone-20261210), [Drive ZIP](https://drive.google.com/file/d/1th3qU3IOaPKkN9EPzrJ5wIq3mvFsCJEF/view) SHA256 018376200d751ea87d1768e0f7365630855a01a2d735c6fe7204d84bb959b4ed,908678B,193 manifest checks. [MAIN review and prepared technical gate](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). Source-only; no actual native color proof or new art authorization.
