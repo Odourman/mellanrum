@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — black Presence and forest frame art
+
+M-VII-SRC-033: [Graphics handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7592259750), [locked art](https://github.com/Odourman/mellanrum/tree/7fa2ffa5d26190245ee3718eaa0700a19378628c/design/main-vii-black-presence-forest-frame-20261210), [Drive ZIP](https://drive.google.com/file/d/1OFjwH9EUZnoRIwA2Zl68a9MuDUBqDZ0a/view)1562583B SHA256 5559b17f6f553e18f47d96ce7ef5334cd273f96429c2d5c488489a35816ee7a0,307 manifest PASS. [MAIN review](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Source-only; F2 not native-approved. Fixed campaign direction accepted, exact map selection pending.
+
+---
+
 ## CURRENT — MAIN VII — fixed campaign and numeric passwords
 
 M-VII-SRC-032: [Owner progression/format direction and prepared PUSSELDESIGN order](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Exact chosen15 and code table pending; existing locked R3 maps and G1 source retained. No implementation permission.
