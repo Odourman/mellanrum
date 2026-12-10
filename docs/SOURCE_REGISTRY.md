@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — fixed campaign and numeric passwords
+
+M-VII-SRC-032: [Owner progression/format direction and prepared PUSSELDESIGN order](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Exact chosen15 and code table pending; existing locked R3 maps and G1 source retained. No implementation permission.
+
+---
+
 ## CURRENT — MAIN VII — negative Presence and forest perimeter
 
 M-VII-SRC-031: [Owner visual direction and prepared orders; fixed-room progression proposal](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). User-provided earlier video visually sampled, historical exact ROM identity unknown. No implementation or supersession of scoring pending explicit progression decision.
