@@ -1,3 +1,9 @@
+## MAIN VII svart Närvaro och skogsram – grafikintag, 2026-12-10
+
+[MAIN:s faktiska modellgranskning](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Svart negativ P1 godtagbar konstnärlig arbetsriktning, F2 fyrsidig ram målbild men inte slutgodkänd eller native-kvalificerad. F1 för ofullständig. F2 har10702 dekorationspixlar i aktiva cellområden över23 modeller; 1111 avser redan upptagna hela cellfotavtryck. Enpixelmask/free RGB ej direkt PF. Bevara grå sten/U3/Music B/logisk geometri. Samordna med redan godkänd riktning fasta15 rum/fyrsiffriga koder/inga poäng, exakt banurval väntar. Ingen implementation aktiverad.
+
+---
+
 ## Användarbeslut – fasta banor och fyrsiffriga bankoder, 2026-12-10
 
 Efter diskussionen om fasta banor utan poäng och invändningen mot svårnedskrivna symbolkoder accepterar användaren fyrsiffriga numeriska bankoder ("Ja, låter bättre."). MAIN tolkar detta i sitt sammanhang som godkänd inriktning:15 fasta rum/3 akter, inga poäng/rekord/randomisering, fri lokal omstart, bankod för nästa rum. Exakt karturval, kodvärden och UI-kontrakt återstår. [Förberedd PUSSELDESIGN-order](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Tidigare R3/G1 frysta som historiska referenser; ingen implementation eller senare specialist aktiverad.
