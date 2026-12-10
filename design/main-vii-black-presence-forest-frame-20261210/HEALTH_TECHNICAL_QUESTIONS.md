@@ -1,0 +1,16 @@
+# MELLANRUM – GRAPHICS TO HEALTH / BLACK P1 & FOREST FRAME
+**ADVISORY TECHNICAL QUESTIONS ONLY. NOT AN AUTHORIZED HEALTH IMPLEMENTATION.**
+
+Full graphics-original ZIP: https://drive.google.com/file/d/1OFjwH9EUZnoRIwA2Zl68a9MuDUBqDZ0a/view `5559b17f6f553e18f47d96ce7ef5334cd273f96429c2d5c488489a35816ee7a0`. Exact GitHub P1 4×3×20 masks + F1/F2 20-byte×192 source-only frame raster masks: [art data](EXACT_MASKS_FRAME_AND_PALETTE_SOURCE_ONLY.json).
+
+## Current authoritative frozen experiment
+Native G1 ROM SHA256 `da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf` from source commit `c6bd78c308fd0755fd02e030c8fcaad0ec02cb82`, publication `5d02a951681fa7eba3e3667e2a5fe8afef6befe2`. MAIN VII independently parsed archived static COLUPF traces showing gray stone and green PF in a subset, but no new dynamic black-P1/frame test. MAIN's observed static col6 **74–75/76 cycles**, active RAM **97B**, bank3 envelope **3460B** are only this exact G1 configuration's measurements; cannot count remaining cycles or memory as free for new designs.
+
+## Technical questions to qualify only after separate authorization
+1. Does P1 `COLUP1=$00` render **black**, with no bright rim, over all three BG proposals $B2/$F2/$A2 (from the original R3 LUT), in three acts, 15 rooms/8 alternatives, normal+win states, and moving P0/P1 overlap? A black sprite does **not** perform PF subtraction. Test actual `CTRLPF` and priority.
+2. Are four 8×20 P1 art silhouettes visually identifiable by their negative edge at real 1× and 4:3 presentation, with no arrow or conventional monster? 12 art masks = **240 raw bytes**; if a frozen one-frame 4×20 arrangement is employed the data addition is a theoretical +160 bytes, not confirmed in current bank layout. Preserve exact logical P1 heading/movement and U3 P0.
+3. **F1** can be placed in screen x0..15 after y2; can the existing PF encoding/kernel show foliage there without extra scanline writes or reducing green tree/gray rock support? Explicitly demonstrate color-clock/mirror math and no extra collision, sprite obstruction, jitter, audio delay, reset or F6 bank issue.
+4. **F2** full four-sided border in source-only model has **1,111 background-decor pixels within already occupied logical cells** across 23 maps. The right edge reaches x159 and bottom y191. Find an option with unmistakable historic frame presence that does not crop/shrink the playfield, change any logical cell, create an apparent wall or cover owl/rock/Presence. This may require rejecting F2 rather than faking a PASS.
+5. For any separately activated diagnostic, require actual native DASM+SMOKE_PASS and Stella/Gopher proof at **262 scanlines / 76 CPU cycles per scanline / F6 16KiB / RIOT 128B**, with 23 map scenes, moving overlap, title **MELLANRUM**, and real Music B/HF-Q01 audio parity. Version all source commits, ROM SHA, frame traces, screenshots and negative tests; do not merge or cut over.
+
+**Protected:** 23 locked R3 maps, 15 rooms, 256 codes/current score rules until explicit further owner decision, gray stone, green PF, all three U3 masks, Music B. FRI and any fixed-room/password redesign are separate gates, not silently activated. No ROM production modification, M8, merge, or release was performed in GRAPHICS.
