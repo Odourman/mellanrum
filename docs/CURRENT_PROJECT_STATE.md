@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Track B prerequisite / color lab blocked (2026-12-10)
+
+**Phase:** HEALTH_COLOR_INTAKE_RECEIVED / SYMBOLIC_RECOVERY_APPROVAL_GATE_OPEN / NATIVE_COLOR_LAB_BLOCKED / TRACK_B_PRIORITY / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH intake](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7577528685) accepted as read-only blocker report, not new technical evidence. MAIN checked live Issue78, source recovery report, branch searches and protected PR76/77/79/80 heads (unchanged, draft/unmerged); G branch remains2344e1700023db7b9112ec1e9c90a0d9892bc57c. Drive metadata confirms G ROM16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, byte recovery ZIP351330B SHA bf5d97c5c291f7837dab2035b81aaf41cf3c21b4fd07ef483f28fed6582fc093, symbolic AV parent ZIP327566B SHA eb67cbc8028e8abfdb331ae01eb14246782f7657e822146bcbde4426b8f7b746. No approved maintainable G source found. Prioritize existing [Track B order](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md) only, separately activated by owner; require readable labeled native source and reproducible graphics data, two exact DASM builds, actual SMOKE_PASS, incremental publication and MAIN review. If exact maintainable reconstruction cannot be achieved, report concrete gaps and costed alternative maintainable baseline for separate owner decision. Do not waive gate or automatically start G1 color lab. Original G/parent/HTML and R3 design protected; non-green stone requirement remains. No fresh native build/test by MAIN, no implementation authorization inferred from handoff.
+
+---
+
 ## CURRENT — MAIN VII — neutral stone intake / color feasibility gate (2026-12-10)
 
 **Phase:** NON_GREEN_STONE_MODEL_PASS / G1_WORKING_REFERENCE_RECOMMENDED / NATIVE_COLOR_FEASIBILITY_OPEN / SYMBOLIC_RECOVERY_GATE_OPEN / OWNER_FINAL_ART_PENDING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
