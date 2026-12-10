@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — black Presence / forest frame / progression proposal (2026-12-10)
+
+**Phase:** OWNER_VISUAL_DIRECTION_ACCEPTED / FIXED_ROOMS_PASSWORDS_NO_SCORE_PROPOSED / GRAPHICS_HEALTH_ORDERS_PREPARED / G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated visual orders and progression proposal](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). Owner accepts black negative Presence and forest perimeter; retain gray stone, U3, Music B and R3 geometry. Prior video sampled, older perimeter visible, exact provenance unestablished. MAIN recommends fixed15 rooms and per-room continuation passwords, no scores/randomization; exact progression decision pending owner, not silently replacing accepted R3. G1 source c6bd78c308fd0755fd02e030c8fcaad0ec02cb82/publication5d02a951681fa7eba3e3667e2a5fe8afef6befe2, SHA da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf frozen. No new ROM/build or technical tests. Separate graphic selection and native feasibility activation, FRI separate.
+
+---
+
 ## CURRENT — MAIN VII — G1 native color accepted bounded (2026-12-10)
 
 **Phase:** MAIN_G1_NATIVE_COLOR_ACCEPTED_BOUNDED / G1_FROZEN_LAB_CANDIDATE / OWNER_ART_REVIEW_PENDING / DYNAMIC_AND_FINAL_QUALIFICATION_OPEN / NO_CUTOVER / NO_RELEASE.
