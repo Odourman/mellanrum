@@ -1,0 +1,5 @@
+# MELLANRUM Visual G — Track B reconstructed symbolic source
+
+Checkpoint, 2026-12-10. This is reconstructed source, not the lost original authoring workspace. Native DASM first exact build matches the frozen Visual G ROM SHA256 `29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d`, 16 KiB NTSC F6. No ROM changes. Bank0 and bank1 logic/music use the unchanged AV Restoration assembly. Bank2 text changes and bank3 renderer are labeled instructions, recovered by comparing the frozen parent assembly and G bytes. Editable data source `art_g.json` and approved `locked_maps.json` regenerate the three art includes without any ROM or binary patch. `extract_art_reference.py` is provenance only, not part of normal builds.
+
+From this directory: `python3 generate_art.py; /path/to/approved/dasm r3.asm -f3 -or3.bin -lr3.lst -sr3.sym`. SHA256 must match above. Do not use any older generator which overwrites this source. Timing-sensitive instructions/padding must be preserved unless explicitly authorized for later experiments. No native color lab, production change, merge, or release. MAIN review pending.
