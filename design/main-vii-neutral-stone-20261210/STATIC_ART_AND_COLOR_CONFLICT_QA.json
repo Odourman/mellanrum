@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-10",
+  "scope": "GRAPHICS_SOURCE_ONLY_STATIC_PF_ANALYSIS_NOT_NATIVE",
+  "authority_commit": "d7d410d65029fcfcfa4a31430db6e609ddc43d94",
+  "model_code": "generate_stone_design.py in full Drive archive",
+  "configurations": 23,
+  "main_rooms": 15,
+  "variants_B": 8,
+  "all_geometry_unchanged": true,
+  "all_rock_and_win_palette_TIA_hue_0": true,
+  "all_trees_still_green_target": true,
+  "by_act": {
+    "actI": {
+      "maps": 5,
+      "conflicting_maps": 2,
+      "rock_scanlines": 65,
+      "conflicting_scanlines": 26
+    },
+    "actII": {
+      "maps": 9,
+      "conflicting_maps": 9,
+      "rock_scanlines": 117,
+      "conflicting_scanlines": 117
+    },
+    "actIII": {
+      "maps": 9,
+      "conflicting_maps": 7,
+      "rock_scanlines": 117,
+      "conflicting_scanlines": 91
+    }
+  },
+  "all_acts": {
+    "conflicting_maps": 18,
+    "stone_tree_same_scanline": 234,
+    "stone_visible_scanlines": 299,
+    "tree_pixels_inadvertently_gray_full_line": 4328
+  },
+  "no_fullscanline_conflict_maps": [
+    "01",
+    "02",
+    "03",
+    "13",
+    "15B"
+  ],
+  "same_half_and_same_band_tree_maps": [
+    "04",
+    "05",
+    "06",
+    "08",
+    "10",
+    "11",
+    "12",
+    "06B",
+    "07B",
+    "12B"
+  ],
+  "source_only_replay": {
+    "archive_crc": "PASS",
+    "manifest_entries_pass": 193,
+    "graphics_files_byte_identical": 184
+  },
+  "native_proof": {
+    "COLUPF_split_timed": "NOT_RUN",
+    "actual_ROMSHA": null,
+    "emulator": "NOT_RUN",
+    "F6_bank_stack": "NOT_RUN",
+    "physical_hardware": "NOT_RUN",
+    "independent_verification": "NOT_RUN"
+  }
+}
