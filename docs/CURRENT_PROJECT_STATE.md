@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — A30 intake / non-green stone required (2026-12-10)
+
+**Phase:** OWNER_NON_GREEN_STONE_REQUIRED / A30_MODEL_ACCEPTED_BOUNDED / STONE_COLOR_REJECTED / NATIVE_FEASIBILITY_OPEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared correction](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). Actual A30 ZIP2414192B SHA256 a14f97f43710a7c9bdc5215f563f1615803917b31bab92ec9631a63f4eb5fe0c, CRC and delivered validator295 manifest PASS; three embedded original hashes exact, corrected live old W export240 valid, A30/B/C palette inequality fixed. A30 stone shares green PF $C6/$C6/$C4 and fails owner color requirement. Raw16560B PF exceeds full ROM; compressed budgets theoretical. Prepare targeted graphic non-green stone/clearing correction and later separately authorized hardware color feasibility after HEALTH source gate. U3/Music B/R3 and Visual G protected. No new native work or later activation.
+
+---
+
 ## CURRENT — MAIN VII — targeted art intake / correction required (2026-12-09)
 
 **Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / MODEL_OCCUPANCY_REPRODUCED / A_WORKING_REFERENCE_ONLY / PRESENCE_PALETTE_FAIL_B_C / GITHUB_WEST_MASK_EXPORT_FAIL / ART_SELECTION_PENDING / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
