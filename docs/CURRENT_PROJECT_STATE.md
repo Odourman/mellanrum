@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — black Presence / forest frame model intake (2026-12-10)
+
+**Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / BLACK_NEGATIVE_FORM_MODEL_PASS / F2_ART_TARGET_RECOMMENDED_NOT_APPROVED / FRAME_NATIVE_FEASIBILITY_OPEN / FIXED_CAMPAIGN_SELECTION_PENDING / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Actual ZIP1562583B SHA256 5559b17f6f553e18f47d96ce7ef5334cd273f96429c2d5c488489a35816ee7a0, CRC/307 manifest validator PASS,23 exact map geometry fields,240 P1 bytes/min Hamming27, U3 exact. Independently counted F2 active cell decoration10702 over23, occupied whole footprints1111; F1 active cell0; raw partial PF4-clock groups433/612. No native proof, F2 desired direction too thin vs historic frame. Await PUSSELDESIGN exact fixed15/password contract; then separately authorized coordinated native feasibility, actual layout/cost evidence and owner art choice. G1 frozen, PR76/77/79/80 unchanged at intake. No new ROM/HTML or later stage.
+
+---
+
 ## CURRENT — MAIN VII — fixed campaign / numeric passwords (2026-12-10)
 
 **Phase:** OWNER_FIXED_CAMPAIGN_NO_SCORE_DIRECTION_ACCEPTED / OWNER_NUMERIC_PASSWORD_FORMAT_ACCEPTED / PUSSELDESIGN_ORDER_PREPARED / EXISTING_R3_G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
