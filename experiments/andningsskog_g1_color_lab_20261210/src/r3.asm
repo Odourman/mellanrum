@@ -125,8 +125,7 @@ Gray=$db
 StoneRow=$dc
 StoneK=$dd
 RowKernel=$df
-StoneXColor=$e1
-RowColor=$e2
+; $e1-$fd game-only guard area
 
 
 ; audio clock/sfx live across bank switches; renderer scratch is mode-dependent

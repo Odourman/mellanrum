@@ -112,7 +112,7 @@ GameMap:
 ChooseColor:
  tax
 ChoosePF:
- ; X selects one of ten 32-byte scanline color profiles.
+ ; X selects one of ten static green/neutral-gray profiles.
  lda GreenByProfile,x
  sta Green
  lda GrayByProfile,x
@@ -254,17 +254,17 @@ RenderEnd:
  include "terrain_g.inc"
  include "sprites_g.inc"
 
-; G1 position-specific kernel loops; X holds stable restore color (col1 gray).
+; G1 position-specific kernel loops; X holds the green restore color.
 KernelStone1:
  sta WSYNC
- lda Gray
- sta COLUPF
  lda (optr),y
  sta GRP0
  lda (hptr),y
  sta GRP1
  lda (PFLeft1Ptr),y
  sta PF1
+ lda Gray
+ sta COLUPF
  lda (PFLeft2Ptr),y
  sta PF2
  stx COLUPF
@@ -371,7 +371,6 @@ GrayByProfile: byte 8,8,6,10,10,8,6,4,2,0
 StoneRowsG1: byte 0,1,3,1,3,0,4,2,2,2,5,3,3,2,4,4,5,5,1,3,3,2,3,255
 StoneKernelLo: byte <KernelStone3,<KernelStone4,<KernelStone6,<KernelStone3,<KernelStone2,<KernelStone6,<KernelStone4,<KernelStone2,<KernelStone3,<KernelStone4,<KernelStone3,<KernelStone6,<KernelStone4,<KernelStone4,<KernelStone1,<KernelStone2,<KernelStone6,<KernelStone3,<KernelStone3,<KernelStone3,<KernelStone6,<KernelStone4,<KernelStone3,<KernelStone1
 StoneKernelHi: byte >KernelStone3,>KernelStone4,>KernelStone6,>KernelStone3,>KernelStone2,>KernelStone6,>KernelStone4,>KernelStone2,>KernelStone3,>KernelStone4,>KernelStone3,>KernelStone6,>KernelStone4,>KernelStone4,>KernelStone1,>KernelStone2,>KernelStone6,>KernelStone3,>KernelStone3,>KernelStone3,>KernelStone6,>KernelStone4,>KernelStone3,>KernelStone1
-StoneUsesGrayX: byte 0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
 
 DataEnd:
  org $3f90

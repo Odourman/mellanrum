@@ -30,9 +30,9 @@ TerrainNormalStoneSecond:
  byte $00,$0e,$0e,$0f,$0f,$0f,$0f,$0f,$0f,$0f,$0f,$0e,$06,$02,$00,$00
  byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
  ds 2,0
-TerrainNormalTreeFirstStoneSecond:
- byte $60,$6e,$6e,$6f,$6f,$ff,$ff,$ff,$ff,$ff,$ff,$fe,$f6,$f2,$f0,$e0
- byte $e0,$e0,$e0,$e0,$60,$60,$60,$60,$20,$20,$20,$20,$00,$00
+TerrainNormalTreeSecondEdgeGap:
+ byte $06,$06,$06,$06,$06,$0e,$0e,$0e,$0e,$0e,$0e,$0e,$0e,$0e,$0e,$0e
+ byte $0e,$0e,$0e,$0e,$06,$06,$06,$06,$02,$02,$02,$02,$00,$00
  ds 2,0
 TerrainReverseBlank:
  byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
@@ -113,14 +113,14 @@ PFRight1Lo:
  byte <TerrainNormalStoneFirst,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalTreeSecond,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank
  byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond
  byte <TerrainNormalStoneFirstTreeSecond,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTwoTrees,<TerrainNormalTreeFirst
- byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalTreeSecond,<TerrainNormalBlank
+ byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecondEdgeGap,<TerrainNormalTreeSecond,<TerrainNormalBlank
  byte <TerrainNormalTwoTrees,<TerrainNormalTreeSecond,<TerrainNormalTreeSecond,<TerrainNormalStoneFirst,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank
  byte <TerrainNormalStoneFirst,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalTreeSecond,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeFirst
  byte <TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalTreeFirst
  byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank
  byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalBlank
  byte <TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalTwoTrees,<TerrainNormalTreeSecond,<TerrainNormalTwoTrees,<TerrainNormalTreeFirst
- byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond
+ byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecondEdgeGap,<TerrainNormalTreeSecond,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeSecond
  byte <TerrainNormalStoneFirst,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalTreeFirst,<TerrainNormalBlank,<TerrainNormalBlank
  byte <TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank,<TerrainNormalBlank
 PFRight2Lo:

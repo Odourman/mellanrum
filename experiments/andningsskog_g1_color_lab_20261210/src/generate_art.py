@@ -19,7 +19,11 @@ keys=['Blank','TreeFirst','TreeSecond','TwoTrees','StoneFirst','StoneFirstTreeSe
 patterns=[Z,tf,ts,pair(tf,ts),sf,pair(sf,ts),ss,pair(tf,ss)]
 s='; Generated from art_g.json and locked_maps.json; do not hand-edit.\nMapPF: byte '+','.join(str(i*6) for i in range(24))+'\nPrepXPosG: byte 24,40,56,72,104,120,136,152\n align 256\n'
 for prefix, rev in [('Normal',False),('Reverse',True)]:
- for key,v in zip(keys,patterns):s+=emit('Terrain'+prefix+key,[reverse(x) if rev else x for x in v])+pad(2)
+ for i,(key,v) in enumerate(zip(keys,patterns)):
+  # The normal TS slot is unused by every locked map. Reuse it for the
+  # column-5 tree touching a column-6 stone in 12/12B, retaining all 30 lines.
+  if not rev and i==7:key='TreeSecondEdgeGap';v=[x&0x0e for x in ts]
+  s+=emit('Terrain'+prefix+key,[reverse(x) if rev else x for x in v])+pad(2)
 for i,name in enumerate(['PFLeft1Lo','PFLeft2Lo','PFRight1Lo','PFRight2Lo']):
  prefix='Reverse' if i%2 else 'Normal'; table=[]
  for m in M+[{'trees':[],'stone':-1}]:
@@ -27,7 +31,10 @@ for i,name in enumerate(['PFLeft1Lo','PFLeft2Lo','PFRight1Lo','PFRight2Lo']):
    def kind(cell):return 'S' if cell==m['stone'] else 'T' if cell in m['trees'] else '.'
    a,b=kind(row*8+2*i),kind(row*8+2*i+1)
    index={('.','.'):0,('T','.'):1,('.','T'):2,('T','T'):3,('S','.'):4,('S','T'):5,('.','S'):6,('T','S'):7}[(a,b)]
-   table.append('<Terrain'+prefix+keys[index])
+   if prefix=='Normal':assert index!=7, 'normal TS template not available in G1'
+   if i==2 and m['stone']==row*8+6 and (a,b)==('.','T'):
+    table.append('<TerrainNormalTreeSecondEdgeGap')
+   else:table.append('<Terrain'+prefix+keys[index])
  s+=refs(name,table)
 # Preserve original page padding and ten 32-byte color ramps.
 s+=' align 256\n'

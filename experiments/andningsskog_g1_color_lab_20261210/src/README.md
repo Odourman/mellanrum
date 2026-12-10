@@ -1,1 +1,1 @@
-G1 color lab checkpoint: native build 5b5fad71e25bb0c10875205d5185a8565f817ba54ad370a23215c809a8df6419; 69/69 sampled rasters 262 and 23/23 RAM guards. Color beam qualification and video pending. Not accepted art. No merge or release.
+G1 A30 checkpoint 89d05d719c3facc646639c35c121eccc45ec3f98cc05a4686aa65ac74713ccae. Raw Stella 23 maps normal and win, 46 snapshots, outside sprite overlap 115032 tree and 7383 stone pixels checked, zero color or geometry differences vs adapted masks. Local gap 12/12B, full stone. Fresh final raster/trace and video pending.
