@@ -1,3 +1,9 @@
+## MAIN VII Track B godkänd källrekonstruktion, 2026-12-10
+
+[MAIN:s faktiska reproduktion](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Rekonstruerad underhållbar Visual G-källa be54c503b259da5d7a7f42f185ee339379b4b055, publication6c46feee0427023582128da8877538b531771365, accepteras för nästa isolerade lab. MAIN två rena DASM-byggen exakt G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, faktisk SMOKE_PASS, generator/dataaudit PASS. Originalförfattarens symboler saknas fortfarande; funktionell rekonstruktion, inte originalåterfynd. Källgrinden stängd, G1 färglab redo för separat ägaraktivering enligt tidigare arbetsorder. Grå/icke-grön sten och gröna träd, U3/Music B/R3 skyddade. Ingen slutlig artacceptans, ny ROM, produktionsövergång eller senare specialistaktivering.
+
+---
+
 ## MAIN VII grå sten – grafikintag, 2026-12-10
 
 [MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). G1 uppfyller icke-grön sten i modellen och rekommenderas som arbetsoriginal, ej slutligt konstnärligt godkänd. G2 glöd frivillig och okvalificerad. 18/23 kartor,234/299 stenrader med färgkonflikt reproducerade från PF-data. Kräv separat native färgprov efter HEALTH:s underhållbara G-källrekonstruktion och uttrycklig aktivering. Ingen ändrad R3-mekanik, U3/Music B, ROM/HTML eller senare etapp.
