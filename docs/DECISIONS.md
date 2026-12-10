@@ -1,3 +1,9 @@
+## Användarbeslut – fasta banor och fyrsiffriga bankoder, 2026-12-10
+
+Efter diskussionen om fasta banor utan poäng och invändningen mot svårnedskrivna symbolkoder accepterar användaren fyrsiffriga numeriska bankoder ("Ja, låter bättre."). MAIN tolkar detta i sitt sammanhang som godkänd inriktning:15 fasta rum/3 akter, inga poäng/rekord/randomisering, fri lokal omstart, bankod för nästa rum. Exakt karturval, kodvärden och UI-kontrakt återstår. [Förberedd PUSSELDESIGN-order](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Tidigare R3/G1 frysta som historiska referenser; ingen implementation eller senare specialist aktiverad.
+
+---
+
 ## Användarens visuella beslut och förslag om progression, 2026-12-10
 
 Användaren accepterar svart negativ Närvaro och återinförd skogsram. Grå sten, U3, Music B och godkänd kartgeometri skyddade. Användaren föredrar antingen poäng med randomisering eller fasta banor med kod; MAIN rekommenderar 15 fasta rum med bankoder och utan poäng. Exakt banval och lösenordsmodell ännu inte uttryckligen godkända; befintlig R3-poäng/256-kodcanon ändras inte genom förslaget. [Förberedda arbetsorder och designförslag](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). Ingen implementation aktiverad.
