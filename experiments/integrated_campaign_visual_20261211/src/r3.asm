@@ -84,7 +84,7 @@ sfxID=$bb
 phaseMax=$bc
 winView=$a7 ; attemptMask dead when won, reused only during win display
 codaStage=$a8 ; renderer-only, 0..3
-; text-mode scratch aliases renderer-only RAM, numbers use $c0-$fb
+; text scratch overlays renderer RAM; four five-byte arrays at C0,CF,DE,ED
 numLo=$bd
 numHi=$be
 numDigit=$bf
@@ -119,7 +119,9 @@ Green=$86
 Gray=$a9
 StoneRow=$dc
 RowKernel=$da
-; $e1-$fd game-only guard area
+StoneXMode=$dd
+RowXColor=$de
+; $df-$fd game-only guard area
 
 
 ; audio clock/sfx live across bank switches; renderer scratch is mode-dependent
@@ -572,17 +574,7 @@ SetOwlPhase:
  beq ShortPhase
  lda moveDir
  and #1
- bne LongPhase
- lda renderOwl
- and #7
- ldx moveDir
- beq EastPhase
- cmp #4
- beq LongPhase
- bne ShortPhase
-EastPhase:
- cmp #3
- bne ShortPhase
+ beq ShortPhase
 LongPhase:
  lda #8
  bne SetPhase

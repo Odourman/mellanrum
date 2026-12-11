@@ -124,16 +124,6 @@ OwlRowLoop:
  lda posDir
  and #1
  bne ShadeLong
- lda posCell
- and #7
- ldx posDir
- beq ShadeEast
- cmp #4
- beq ShadeLong
- bne ShadeShort
-ShadeEast:
- cmp #3
- beq ShadeLong
 ShadeShort:
  lda #4
  bne ShadeCap
@@ -247,7 +237,7 @@ PointerNegative:
 PointerBlank:
  lda maskBlank
  rts
-PrepXPos: byte 24,40,56,72,104,120,136,152
+PrepXPos: byte 24,40,56,72,88,104,120,136
 RowY: byte 0,32,64,96,128,160
 OwlMaskLo: byte <OwlMask,<OwlMask1,<OwlMask2
 OwlMaskHi: byte >OwlMask,>OwlMask1,>OwlMask2

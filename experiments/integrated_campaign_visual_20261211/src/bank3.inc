@@ -46,11 +46,26 @@ FrameStart:
  sta WSYNC
  lda #0
  sta VSYNC
+ ; 208 visible field lines versus 192 text lines. Reduce game VBLANK budget.
+ lda title
+ beq GameTimer
+ cmp #2
+ beq GameTimer
+ cmp #5
+ beq GameTimer
+ cmp #7
+ beq GameTimer
  lda #43
+ bne SetVTimer
+GameTimer:
+ lda #33
+SetVTimer:
  sta TIM64T
  ; VBLANK helper computes both interpolated positions and six clipped row pointers.
  jmp $ff90
 VBlankContinue:
+ lda #1
+ sta CTRLPF
  ; Bank2 has prepared position and six low-byte pointers per sprite.
  lda ox
  ldx #0
@@ -119,11 +134,40 @@ ChoosePF:
  sta StoneK
  lda StoneKernelHi,x
  sta StoneK+1
+ ldx map
+ lda StoneUsesGrayX,x
+ beq StoneColorGreen
+ lda Gray
+ bne StoneColorReady
+ beq StoneColorReady
+StoneColorGreen:
+ lda Green
+StoneColorReady:
+ sta StoneXMode
  lda #0
  sta PF0
 BlankWait:
  lda INTIM
  bne BlankWait
+ ; Eight actual forest scanlines before the unscaled game board.
+ lda #0
+ sta GRP0
+ sta GRP1
+ lda Green
+ sta COLUPF
+ ldy #7
+TopBorder:
+ sta WSYNC
+ lda #0
+ sta VBLANK
+ lda BorderPF0,y
+ sta PF0
+ lda BorderPF1,y
+ sta PF1
+ lda BorderPF2,y
+ sta PF2
+ dey
+ bpl TopBorder
 RowSetup:
  ; Two setup scanlines per 32-line cell, then 30 visible terrain rows.
  sta WSYNC
@@ -132,33 +176,35 @@ RowSetupBody:
  sta PF1
  sta PF2
 SetupCommon:
- inc row
- sta VBLANK
  sta GRP0
  sta GRP1
+ inc row
  ldx row
  lda OwlRows,x
  sta optr
- lda Green
- sta COLUPF
+ ; All row kernels restore green before the last visible clock.
  cpx StoneRow
  beq UseStoneKernel
  lda #<Kernel
  sta RowKernel
  lda #>Kernel
  sta RowKernel+1
- bne KernelSelected
+ jmp RowUseGreen
 UseStoneKernel:
  lda StoneK
  sta RowKernel
  lda StoneK+1
  sta RowKernel+1
+ lda StoneXMode
+ jmp RowGreenReady
+RowUseGreen:
+ lda Green
+RowGreenReady:
+ sta RowXColor
 KernelSelected:
  sta WSYNC
- lda #0
+ lda #$70
  sta PF0
- sta PF1
- sta PF2
  ldx row
  lda ShadeRows,x
  sta hptr
@@ -172,15 +218,14 @@ KernelSelected:
  lda PFRight2Lo,x
  sta PFRight2Ptr
  ldy #29
- ldx Green
+ ldx RowXColor
+ lda (optr),y
  jmp (RowKernel)
 Kernel:
- ; Y counts down 29..0. Color preloaded before WSYNC. Page-safe pointers.
- ; Preserve order: COLUPF, P0, P1, left PF1/PF2, right PF1/PF2.
  sta WSYNC
- stx COLUPF
- lda (optr),y
  sta GRP0
+ lda SidePF,y
+ sta PF0
  lda (hptr),y
  sta GRP1
  lda (PFLeft1Ptr),y
@@ -188,12 +233,18 @@ Kernel:
  lda (PFLeft2Ptr),y
  sta PF2
  lda (PFRight1Ptr),y
- sta PF1
- lda (PFRight2Ptr),y
+ nop
+ nop
+ nop
  sta PF2
+ lda (PFRight2Ptr),y
+ sta PF1
  dey
- bmi NextRow
+ bmi KernelDone
+ lda (optr),y
  jmp Kernel
+KernelDone:
+ jmp NextRow
 NextRow:
  sta WSYNC
  inc pfindex
@@ -201,15 +252,33 @@ NextRow:
  beq RowsDoneAfterSync
  jmp RowSetupBody
 RowsDoneAfterSync:
- ; overscan starts at existing WSYNC
+ ; First bottom-border scanline is the WSYNC already taken by NextRow.
+ ldy #0
+BottomBorder:
+ lda #0
+ sta GRP0
+ sta GRP1
+ lda Green
+ sta COLUPF
+ lda BorderPF0,y
+ sta PF0
+ lda BorderPF1,y
+ sta PF1
+ lda BorderPF2,y
+ sta PF2
+ iny
+ cpy #8
+ sta WSYNC
+ bne BottomBorder
  lda #2
  sta VBLANK
  lda #0
+ sta PF0
  sta PF1
  sta PF2
  sta GRP0
  sta GRP1
- lda #37
+ lda #27
  sta TIM64T
  jmp $ffb0
 OverscanWait:
@@ -245,115 +314,124 @@ RenderEnd:
  include "terrain_g.inc"
  include "sprites_g.inc"
 
-; G1 position-specific kernel loops; X holds the green restore color.
-KernelStone1:
- sta WSYNC
- lda (optr),y
- sta GRP0
- lda (hptr),y
- sta GRP1
- lda (PFLeft1Ptr),y
- sta PF1
- lda Gray
- sta COLUPF
- lda (PFLeft2Ptr),y
- sta PF2
- stx COLUPF
- lda (PFRight1Ptr),y
- sta PF1
- lda (PFRight2Ptr),y
- sta PF2
- dey
- bpl KernelStone1
- jmp NextRow
 KernelStone2:
  sta WSYNC
- lda (PFLeft1Ptr),y
- sta PF1
- lda (optr),y
  sta GRP0
  lda (hptr),y
  sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
  lda (PFLeft2Ptr),y
  sta PF2
  lda Gray
- sta COLUPF
- bit Green
- stx COLUPF
+ sta.w COLUPF
  lda (PFRight1Ptr),y
- sta PF1
+ nop
+ stx COLUPF
+ sta.w PF2
  lda (PFRight2Ptr),y
- sta PF2
+ sta PF1
  dey
- bpl KernelStone2
+ bmi KernelStone2Done
+ lda (optr),y
+ jmp KernelStone2
+KernelStone2Done:
  jmp NextRow
 KernelStone3:
  sta WSYNC
- lda (PFLeft1Ptr),y
- sta PF1
- lda (optr),y
  sta GRP0
+ lda SidePF,y
+ sta PF0
  lda (hptr),y
  sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
  lda (PFLeft2Ptr),y
  sta PF2
  lda Gray
- nop
- nop
- nop
  sta COLUPF
  lda (PFRight1Ptr),y
- sta PF1
- stx COLUPF
- lda (PFRight2Ptr),y
  sta PF2
+ lda #0
+ stx COLUPF
+ sta PF1
  dey
- bpl KernelStone3
+ bmi KernelStone3Done
+ lda (optr),y
+ jmp KernelStone3
+KernelStone3Done:
+ jmp NextRow
+KernelStone3a:
+ sta WSYNC
+ sta GRP0
+ lda SidePF,y
+ sta PF0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda #0
+ nop
+ bit Green
+ stx COLUPF
+ sta.w PF2
+ lda #0
+ sta PF1
+ lda Green
+ sta COLUPF
+ dey
+ bmi KernelStone3aDone
+ lda (optr),y
+ jmp KernelStone3a
+KernelStone3aDone:
  jmp NextRow
 KernelStone4:
  sta WSYNC
- lda (PFLeft1Ptr),y
- sta PF1
- lda (optr),y
  sta GRP0
+ lda SidePF,y
+ sta PF0
  lda (hptr),y
  sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
  lda (PFLeft2Ptr),y
  sta PF2
- lda (PFRight1Ptr),y
- sta PF1
  lda Gray
- nop
- nop
  sta COLUPF
- lda (PFRight2Ptr),y
- nop
- stx COLUPF
+ lda (PFRight1Ptr),y
  sta PF2
+ lda (PFRight2Ptr),y
+ sta PF1
+ stx COLUPF
  dey
- bpl KernelStone4
+ bmi KernelStone4Done
+ lda (optr),y
+ jmp KernelStone4
+KernelStone4Done:
  jmp NextRow
 KernelStone6:
  sta WSYNC
- stx COLUPF
- lda (PFLeft1Ptr),y
- sta PF1
  lda (optr),y
  sta GRP0
  lda (hptr),y
  sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
  lda (PFLeft2Ptr),y
  sta PF2
  lda (PFRight1Ptr),y
- sta PF1
- lda (PFRight2Ptr),y
+ nop
+ nop
+ nop
+ nop
  sta PF2
- lda Gray
- nop
- nop
- nop
- nop
- sta COLUPF
+ lda (PFRight2Ptr),y
+ sta PF1
+ stx COLUPF
+ lda Green
+ sta.w COLUPF
  dey
  bpl KernelStone6
  jmp NextRow
@@ -361,8 +439,14 @@ GreenByProfile: byte $c6,$c6,$c4,$c6,$c6,$c4,$c4,$c2,$c2,0
 GrayByProfile: byte 8,8,6,10,10,8,6,4,2,0
 StoneRowsG1:
  byte $00,$01,$03,$01,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,$ff
-StoneKernelLo: byte <KernelStone3,<KernelStone4,<KernelStone6,<KernelStone3,<KernelStone2,<KernelStone6,<KernelStone6,<KernelStone2,<KernelStone3,<KernelStone3,<KernelStone3,<KernelStone6,<KernelStone4,<KernelStone4,<KernelStone3,<KernelStone1
-StoneKernelHi: byte >KernelStone3,>KernelStone4,>KernelStone6,>KernelStone3,>KernelStone2,>KernelStone6,>KernelStone6,>KernelStone2,>KernelStone3,>KernelStone3,>KernelStone3,>KernelStone6,>KernelStone4,>KernelStone4,>KernelStone3,>KernelStone1
+StoneKernelLo: byte <KernelStone3,<KernelStone4,<KernelStone6,<KernelStone3a,<KernelStone2,<KernelStone6,<KernelStone6,<KernelStone2,<KernelStone3,<KernelStone3,<KernelStone3,<KernelStone6,<KernelStone4,<KernelStone4,<KernelStone3,<KernelStone2
+StoneKernelHi: byte >KernelStone3,>KernelStone4,>KernelStone6,>KernelStone3a,>KernelStone2,>KernelStone6,>KernelStone6,>KernelStone2,>KernelStone3,>KernelStone3,>KernelStone3,>KernelStone6,>KernelStone4,>KernelStone4,>KernelStone3,>KernelStone2
+StoneUsesGrayX: byte 0,0,1,1,0,1,1,0,0,0,0,1,0,0,0,0
+ align 256
+SidePF: byte $30,$30,$30,$30,$f0,$f0,$f0,$f0,$70,$70,$70,$30,$30,$f0,$f0,$f0,$f0,$70,$70,$70,$30,$30,$30,$70,$70,$30,$30,$30,$10,$10
+BorderPF0: byte $60,$60,$f0,$60,$f0,$60,$40,$40
+BorderPF1: byte $66,$66,$ff,$66,$ff,$66,$22,$22
+BorderPF2: byte $66,$66,$ff,$66,$ff,$66,$44,$44
 
 DataEnd:
  org $3f90

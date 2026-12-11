@@ -115,8 +115,7 @@ TextWait:
  jmp TextBand
 DigitIndex: byte 0,5,10,15,20,25,30,35,40,45
 CursorBand: byte 40,45,50,55
-CodeHiUI: byte 25,19,39,144,145,151,32,56,24,48,130,128,41,146
-CodeLoUI: byte 8,146,25,56,128,2,145,9,32,130,144,41,48,113
+ include "password_ui.inc"
  align 256
 TextStaticLine:
  sta WSYNC
