@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — artistic/harmonic polish results
+
+M-VII-SRC-037: [locked publication](https://github.com/Odourman/mellanrum/tree/50147965f6fa5a07d1f0f893cad9440922278f21/experiments/artistic_harmonic_polish_20261211), [source](https://drive.google.com/file/d/1gLMFrerLoDi3DAT2_cPltkiIO2hN6ODW/view), [evidence](https://drive.google.com/file/d/1uMVaKH2mV-KhFTHLnQ45mCFdrDmjFl0m/view), [MAIN intake](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). Actual manifests140+1972 PASS; two separate frozen SHA identities in report. No final art/audio/harm approval or release.
+
+---
+
 ## CURRENT — MAIN VII — artistic/harmonic polish and threat hypothesis
 
 M-VII-SRC-036: [Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md), exact Music B reference PR69 composition2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23 and integrated baseline7398fa9289da1eb4b19c4d89c51319f91b071a9f. New threat is a test hypothesis, not verified or accepted gameplay. No new source or ROM bytes.
