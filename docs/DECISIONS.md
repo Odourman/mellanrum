@@ -1,3 +1,9 @@
+## MAIN VII oberoende skadegranskning och renderingsstudie, 2026-12-11
+
+Användaren accepterar fortsatt arbete ("ok, fortsätt"). [Förberedda parallella arbetsorder](https://github.com/Odourman/mellanrum/blob/c2248a0f1c74982226d85803f931418ade1f9314/docs/MAIN_VII_INDEPENDENT_DAMAGE_AND_FOREST_ARCHITECTURE_GATE_2026-12-11.md): PUSSEL LOGIK granskar exakt DAMAGE oberoende; GRAPHICS/AUDIO undersöker alternativa TIA-renderingsprinciper och lokal varningsfeedback utan ROM-ändring. CONTROL/DAMAGE frysta; ingen slutlig skaderegel eller konstnärlig kompromiss godkänd. HEALTH senare separat, FRI separat, ingen release.
+
+---
+
 ## MAIN VII CONTROL/DAMAGE – intag 2026-12-11
 
 [MAIN review](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). CONTROL och DAMAGE accepteras endast som avgränsade frysta laboratoriekandidater; CONTROL arbetsreferens för harmoniskt ljud, DAMAGE experiment utan canonändring. Egen modell och faktiska ROM-data verifierade. Skog och glänta fortfarande otillräckliga; röd helskärmsvarning avråds, lokal ugglefeedback föreslås ej godkänd. Ägarens spel/ljudbedömning och separat oberoende skadegranskning rekommenderas före ytterligare arbete. Ingen senare aktivering, FRI, cutover eller release.
