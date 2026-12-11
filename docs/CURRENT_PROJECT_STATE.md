@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — fixed campaign reviewed / coordinated HEALTH order prepared (2026-12-11)
+
+**Phase:** MAIN_FIXED_CAMPAIGN_MODEL_ACCEPTED / OWNER_EXACT_SELECTION_PENDING / HEALTH_ORDER_PREPARED_NOT_ACTIVATED / G1_FROZEN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared coordinated order](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Actual ZIP84247B SHA256 3f373c0a688efbaa03007f4ad0d7fddddaf704d2bdb5f7f08ab7cd9fb9fbb4d4,16/16 manifest,23 exact source objects, own BFS15/15 13978 states/55912 edges/0 dead/L133;14 valid decimal and packed lookup codes. PUSSEL LOGIK independent model review supports selection. User pasted proposed approval expressly not issued; exact map/code/UI owner approval and separate HEALTH activation pending. G1 frozen, no new native/HTML work, FRI separate. PR76/77/79/80 unchanged at intake.
+
+---
+
 ## CURRENT — MAIN VII — black Presence / forest frame model intake (2026-12-10)
 
 **Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / BLACK_NEGATIVE_FORM_MODEL_PASS / F2_ART_TARGET_RECOMMENDED_NOT_APPROVED / FRAME_NATIVE_FEASIBILITY_OPEN / FIXED_CAMPAIGN_SELECTION_PENDING / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
