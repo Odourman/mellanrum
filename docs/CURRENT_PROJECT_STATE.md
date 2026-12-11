@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — CONTROL and DAMAGE reviewed (2026-12-11)
+
+**Phase:** MAIN_POLISH_TECHNICAL_INTAKE_PASS_BOUNDED / CONTROL_FROZEN_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / ART_AUDIO_OWNER_REVIEW_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). Locked publication50147965f6fa5a07d1f0f893cad9440922278f21, source9181e4e1387e90d9a8c53fcc2f7d9c7c599b81ce, CONTROL SHA256 8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908, DAMAGE SHA256 6a0dbf5c00f449ae1d818539461f1f436fda8c9cc76c5b1ab18c6e135096ae6f. Actual CRC/140+1972 manifest PASS, 720 CH0/90 U3 bytes exact, maps/passwords exact, own BFS14388 states/57552 edges/402 reset edges/0 needs reset/L135. Both frozen, no harm canon approval. Art partial, human audio/play and independent threat review open; FRI separate. No fresh MAIN build/emulator or subsequent stage activation.
+
+---
+
 ## CURRENT — MAIN VII — final artistic/harmonic polish lab prepared (2026-12-11)
 
 **Phase:** POLISH_LAB_ORDER_PREPARED / DAMAGE_MECHANIC_EXPERIMENT_ONLY / INTEGRATED_BASE_FROZEN / NO_CUTOVER / NO_RELEASE.
