@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — integrated campaign laboratory candidate (2026-12-11)
+
+**Phase:** MAIN_INTEGRATED_LAB_INTAKE_PASS_BOUNDED / OWNER_ART_AND_PLAY_REVIEW_PENDING / FRI_SEPARATE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Locked publication7398fa9289da1eb4b19c4d89c51319f91b071a9f, source64d2f3620fea402e387fb2d6920f045cc476035d, ROM16384B SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696. Actual Drive/Git identity and82+984 manifest PASS,15 exact selected geometry/14 codes,878 music+90 owl bytes preserved. Archived developer native15/15 both,14 code entries,7781 audio comparison frames. No fresh MAIN emulator/build. HEALTH reports explicit owner lab activation; no new later authorization. New candidate frozen, art/readability and FRI separate. PR76/77/79/80 unchanged at intake. No release.
+
+---
+
 ## CURRENT — MAIN VII — fixed campaign reviewed / coordinated HEALTH order prepared (2026-12-11)
 
 **Phase:** MAIN_FIXED_CAMPAIGN_MODEL_ACCEPTED / OWNER_EXACT_SELECTION_PENDING / HEALTH_ORDER_PREPARED_NOT_ACTIVATED / G1_FROZEN / NO_CUTOVER / NO_RELEASE.
