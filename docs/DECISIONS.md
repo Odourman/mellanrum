@@ -1,3 +1,9 @@
+## MAIN VII CONTROL/DAMAGE – intag 2026-12-11
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). CONTROL och DAMAGE accepteras endast som avgränsade frysta laboratoriekandidater; CONTROL arbetsreferens för harmoniskt ljud, DAMAGE experiment utan canonändring. Egen modell och faktiska ROM-data verifierade. Skog och glänta fortfarande otillräckliga; röd helskärmsvarning avråds, lokal ugglefeedback föreslås ej godkänd. Ägarens spel/ljudbedömning och separat oberoende skadegranskning rekommenderas före ytterligare arbete. Ingen senare aktivering, FRI, cutover eller release.
+
+---
+
 ## MAIN VII konstnärlig och harmonisk slutpolering – förberett lab, 2026-12-11
 
 Användaren frågar efter hot mot ugglan och ursprunglig tonart, och svarar "ok fortsätt" på föreslagen labbinriktning. [Avgränsad HEALTH-order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md). Musik B:s CH0 skyddas, CH1 harmoniska effekter prövas; skada vid två konsekutiva kontakter endast experiment, ingen ändring av godkänd grundregel eller slutlig canon. Bevara 15 kartor/14 koder, U3, grå sten och svart Närvaro. Fryst Integrated kvar. Ingen senare etapp, FRI eller release aktiverad.
