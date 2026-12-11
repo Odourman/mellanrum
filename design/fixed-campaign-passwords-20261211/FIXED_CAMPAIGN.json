@@ -1,0 +1,806 @@
+{
+  "schema": "mellanrum-fixed-campaign-design-v1",
+  "status": "DESIGN_READY_PENDING_MAIN_OWNER_REVIEW",
+  "source_R3_sha256": "46d8f43c39cebdce68a88285ce1ece0b4e8749ca6a7cd0e017e22b966644ccb7",
+  "source_G1_map_projection_sha256": "8baf0e9786c29625a7ca1e2c07b32df89e38121bf9fd4382df364d63babaffb5",
+  "room_count": 15,
+  "act_count": 3,
+  "maps": [
+    {
+      "id": "01",
+      "trees": [
+        18
+      ],
+      "owl": 0,
+      "stone": 3,
+      "hunter": 4,
+      "heading": 0,
+      "act": 1,
+      "name": "Första avståndet",
+      "source": "V2:T1"
+    },
+    {
+      "id": "02",
+      "trees": [
+        16,
+        25,
+        34
+      ],
+      "owl": 0,
+      "stone": 12,
+      "hunter": 14,
+      "heading": 2,
+      "act": 1,
+      "name": "Stenen väntar",
+      "source": "V2:T2"
+    },
+    {
+      "trees": [
+        12,
+        17,
+        22,
+        35,
+        36,
+        37,
+        39,
+        40
+      ],
+      "owl": 14,
+      "stone": 30,
+      "hunter": 28,
+      "heading": 3,
+      "id": "03",
+      "act": 1,
+      "name": "Vändningen",
+      "source": "search seed 26001208 trial 4298"
+    },
+    {
+      "id": "04",
+      "trees": [
+        2,
+        10,
+        18,
+        26
+      ],
+      "owl": 0,
+      "stone": 11,
+      "hunter": 4,
+      "heading": 0,
+      "act": 1,
+      "name": "Det genomskinliga målet",
+      "source": "V2:T3"
+    },
+    {
+      "id": "05",
+      "trees": [
+        10,
+        18,
+        23,
+        24,
+        39,
+        46,
+        47
+      ],
+      "owl": 7,
+      "stone": 26,
+      "hunter": 3,
+      "heading": 3,
+      "act": 1,
+      "name": "Skogen svarar",
+      "source": "V2:A0"
+    },
+    {
+      "id": "06",
+      "trees": [
+        4,
+        14,
+        26,
+        31,
+        32,
+        33,
+        35,
+        38,
+        41,
+        43
+      ],
+      "owl": 15,
+      "stone": 6,
+      "hunter": 7,
+      "heading": 1,
+      "act": 2,
+      "name": "Den första knuten",
+      "source": "V2:B0"
+    },
+    {
+      "trees": [
+        6,
+        9,
+        10,
+        20,
+        22,
+        24,
+        26,
+        30,
+        38,
+        44
+      ],
+      "stone": 46,
+      "owl": 28,
+      "hunter": 5,
+      "heading": 2,
+      "id": "07B",
+      "act": 2
+    },
+    {
+      "trees": [
+        3,
+        4,
+        9,
+        10,
+        13,
+        15,
+        16,
+        19,
+        21,
+        22,
+        23,
+        32,
+        33,
+        36
+      ],
+      "owl": 38,
+      "stone": 18,
+      "hunter": 28,
+      "heading": 0,
+      "id": "08",
+      "act": 2,
+      "name": "Täta samband",
+      "source": "search seed 26001208 trial 4812"
+    },
+    {
+      "trees": [
+        0,
+        21,
+        25,
+        30,
+        40,
+        41
+      ],
+      "owl": 31,
+      "stone": 19,
+      "hunter": 39,
+      "heading": 0,
+      "id": "09",
+      "act": 2,
+      "name": "Tomrummets kant",
+      "source": "search seed 26001208 trial 6300"
+    },
+    {
+      "trees": [
+        0,
+        13,
+        18,
+        26,
+        33,
+        35,
+        43,
+        45
+      ],
+      "stone": 11,
+      "owl": 2,
+      "hunter": 37,
+      "heading": 3,
+      "id": "10B",
+      "act": 2
+    },
+    {
+      "trees": [
+        2,
+        7,
+        11,
+        13,
+        20,
+        21,
+        29,
+        34,
+        36,
+        37,
+        44,
+        46
+      ],
+      "stone": 27,
+      "owl": 17,
+      "hunter": 16,
+      "heading": 2,
+      "id": "11B",
+      "act": 3
+    },
+    {
+      "trees": [
+        9,
+        11,
+        14,
+        17,
+        22,
+        29,
+        37,
+        41
+      ],
+      "owl": 26,
+      "stone": 30,
+      "hunter": 0,
+      "heading": 1,
+      "id": "12",
+      "act": 3,
+      "name": "Fyra steg åt samma håll",
+      "source": "search seed 26001208 trial 3132"
+    },
+    {
+      "trees": [
+        2,
+        4,
+        5,
+        8,
+        13,
+        21,
+        33,
+        34,
+        41,
+        42
+      ],
+      "owl": 12,
+      "stone": 28,
+      "hunter": 23,
+      "heading": 3,
+      "id": "13",
+      "act": 3,
+      "name": "Den brutna korridoren",
+      "source": "search seed 26001208 trial 10557"
+    },
+    {
+      "trees": [
+        7,
+        11,
+        13,
+        16,
+        24,
+        35,
+        36,
+        46,
+        47
+      ],
+      "stone": 20,
+      "owl": 5,
+      "hunter": 44,
+      "heading": 3,
+      "id": "14B",
+      "act": 3
+    },
+    {
+      "trees": [
+        0,
+        1,
+        12,
+        22,
+        23,
+        32,
+        33,
+        46,
+        47
+      ],
+      "stone": 27,
+      "owl": 26,
+      "hunter": 45,
+      "heading": 3,
+      "id": "15B",
+      "act": 3
+    }
+  ],
+  "archived_alternatives": [
+    {
+      "trees": [
+        8,
+        9,
+        17,
+        22,
+        26,
+        30,
+        33,
+        35,
+        40,
+        42,
+        43,
+        46
+      ],
+      "owl": 7,
+      "stone": 36,
+      "hunter": 0,
+      "heading": 2,
+      "id": "07",
+      "act": 2,
+      "name": "Mittgapet",
+      "source": "search seed 26001208 trial 10542"
+    },
+    {
+      "trees": [
+        7,
+        13,
+        16,
+        17,
+        21,
+        36
+      ],
+      "owl": 28,
+      "stone": 20,
+      "hunter": 26,
+      "heading": 1,
+      "id": "10",
+      "act": 2,
+      "name": "Rörelsen som minne",
+      "source": "search seed 26001208 trial 7434"
+    },
+    {
+      "trees": [
+        0,
+        8,
+        10,
+        14,
+        20,
+        21,
+        27,
+        28,
+        35,
+        40,
+        47
+      ],
+      "owl": 15,
+      "stone": 43,
+      "hunter": 45,
+      "heading": 3,
+      "id": "11",
+      "act": 3,
+      "name": "Den återvändande skuggan",
+      "source": "search seed 26001208 trial 7985"
+    },
+    {
+      "trees": [
+        0,
+        1,
+        8,
+        16,
+        27,
+        35,
+        37,
+        43,
+        45
+      ],
+      "owl": 7,
+      "stone": 20,
+      "hunter": 14,
+      "heading": 1,
+      "id": "14",
+      "act": 3,
+      "name": "Dubbla återkomsten",
+      "source": "search seed 26001208 trial 11666"
+    },
+    {
+      "trees": [
+        4,
+        17,
+        18,
+        28,
+        30,
+        36
+      ],
+      "owl": 16,
+      "stone": 33,
+      "hunter": 38,
+      "heading": 0,
+      "id": "15",
+      "act": 3,
+      "name": "Skogen lyssnar",
+      "source": "search seed 26001208 trial 8624"
+    },
+    {
+      "trees": [
+        5,
+        9,
+        17,
+        18,
+        28,
+        30,
+        32,
+        40,
+        41,
+        44
+      ],
+      "stone": 34,
+      "owl": 7,
+      "hunter": 37,
+      "heading": 2,
+      "id": "06B",
+      "act": 2
+    },
+    {
+      "trees": [
+        0,
+        1,
+        17,
+        22,
+        24,
+        45
+      ],
+      "stone": 43,
+      "owl": 23,
+      "hunter": 25,
+      "heading": 1,
+      "id": "09B",
+      "act": 2
+    },
+    {
+      "trees": [
+        9,
+        11,
+        14,
+        17,
+        22,
+        29,
+        37,
+        41
+      ],
+      "stone": 30,
+      "owl": 27,
+      "hunter": 33,
+      "heading": 0,
+      "id": "12B",
+      "act": 3
+    }
+  ],
+  "rooms": [
+    {
+      "room": 1,
+      "runtime_index": 0,
+      "source_id": "01",
+      "source_G1_index": 0,
+      "password": null,
+      "password_after_win": "1908",
+      "initial_state": [
+        0,
+        4,
+        0
+      ],
+      "oracle_distance_for_test_only": 1
+    },
+    {
+      "room": 2,
+      "runtime_index": 1,
+      "source_id": "02",
+      "source_G1_index": 1,
+      "password": "1908",
+      "password_after_win": "1392",
+      "initial_state": [
+        0,
+        14,
+        2
+      ],
+      "oracle_distance_for_test_only": 2
+    },
+    {
+      "room": 3,
+      "runtime_index": 2,
+      "source_id": "03",
+      "source_G1_index": 2,
+      "password": "1392",
+      "password_after_win": "2719",
+      "initial_state": [
+        14,
+        28,
+        3
+      ],
+      "oracle_distance_for_test_only": 4
+    },
+    {
+      "room": 4,
+      "runtime_index": 3,
+      "source_id": "04",
+      "source_G1_index": 3,
+      "password": "2719",
+      "password_after_win": "9038",
+      "initial_state": [
+        0,
+        4,
+        0
+      ],
+      "oracle_distance_for_test_only": 5
+    },
+    {
+      "room": 5,
+      "runtime_index": 4,
+      "source_id": "05",
+      "source_G1_index": 4,
+      "password": "9038",
+      "password_after_win": "9180",
+      "initial_state": [
+        7,
+        3,
+        3
+      ],
+      "oracle_distance_for_test_only": 6
+    },
+    {
+      "room": 6,
+      "runtime_index": 5,
+      "source_id": "06",
+      "source_G1_index": 5,
+      "password": "9180",
+      "password_after_win": "9702",
+      "initial_state": [
+        15,
+        7,
+        1
+      ],
+      "oracle_distance_for_test_only": 7
+    },
+    {
+      "room": 7,
+      "runtime_index": 6,
+      "source_id": "07B",
+      "source_G1_index": 16,
+      "password": "9702",
+      "password_after_win": "2091",
+      "initial_state": [
+        28,
+        5,
+        2
+      ],
+      "oracle_distance_for_test_only": 8
+    },
+    {
+      "room": 8,
+      "runtime_index": 7,
+      "source_id": "08",
+      "source_G1_index": 7,
+      "password": "2091",
+      "password_after_win": "3809",
+      "initial_state": [
+        38,
+        28,
+        0
+      ],
+      "oracle_distance_for_test_only": 9
+    },
+    {
+      "room": 9,
+      "runtime_index": 8,
+      "source_id": "09",
+      "source_G1_index": 8,
+      "password": "3809",
+      "password_after_win": "1820",
+      "initial_state": [
+        31,
+        39,
+        0
+      ],
+      "oracle_distance_for_test_only": 10
+    },
+    {
+      "room": 10,
+      "runtime_index": 9,
+      "source_id": "10B",
+      "source_G1_index": 18,
+      "password": "1820",
+      "password_after_win": "3082",
+      "initial_state": [
+        2,
+        37,
+        3
+      ],
+      "oracle_distance_for_test_only": 11
+    },
+    {
+      "room": 11,
+      "runtime_index": 10,
+      "source_id": "11B",
+      "source_G1_index": 19,
+      "password": "3082",
+      "password_after_win": "8290",
+      "initial_state": [
+        17,
+        16,
+        2
+      ],
+      "oracle_distance_for_test_only": 12
+    },
+    {
+      "room": 12,
+      "runtime_index": 11,
+      "source_id": "12",
+      "source_G1_index": 11,
+      "password": "8290",
+      "password_after_win": "8029",
+      "initial_state": [
+        26,
+        0,
+        1
+      ],
+      "oracle_distance_for_test_only": 13
+    },
+    {
+      "room": 13,
+      "runtime_index": 12,
+      "source_id": "13",
+      "source_G1_index": 12,
+      "password": "8029",
+      "password_after_win": "2930",
+      "initial_state": [
+        12,
+        23,
+        3
+      ],
+      "oracle_distance_for_test_only": 14
+    },
+    {
+      "room": 14,
+      "runtime_index": 13,
+      "source_id": "14B",
+      "source_G1_index": 21,
+      "password": "2930",
+      "password_after_win": "9271",
+      "initial_state": [
+        5,
+        44,
+        3
+      ],
+      "oracle_distance_for_test_only": 15
+    },
+    {
+      "room": 15,
+      "runtime_index": 14,
+      "source_id": "15B",
+      "source_G1_index": 22,
+      "password": "9271",
+      "password_after_win": null,
+      "initial_state": [
+        26,
+        45,
+        3
+      ],
+      "oracle_distance_for_test_only": 16
+    }
+  ],
+  "password_table": [
+    {
+      "room": 2,
+      "code": "1908",
+      "packed_bcd": [
+        25,
+        8
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 3,
+      "code": "1392",
+      "packed_bcd": [
+        19,
+        146
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 4,
+      "code": "2719",
+      "packed_bcd": [
+        39,
+        25
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 5,
+      "code": "9038",
+      "packed_bcd": [
+        144,
+        56
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 6,
+      "code": "9180",
+      "packed_bcd": [
+        145,
+        128
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 7,
+      "code": "9702",
+      "packed_bcd": [
+        151,
+        2
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 8,
+      "code": "2091",
+      "packed_bcd": [
+        32,
+        145
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 9,
+      "code": "3809",
+      "packed_bcd": [
+        56,
+        9
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 10,
+      "code": "1820",
+      "packed_bcd": [
+        24,
+        32
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 11,
+      "code": "3082",
+      "packed_bcd": [
+        48,
+        130
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 12,
+      "code": "8290",
+      "packed_bcd": [
+        130,
+        144
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 13,
+      "code": "8029",
+      "packed_bcd": [
+        128,
+        41
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 14,
+      "code": "2930",
+      "packed_bcd": [
+        41,
+        48
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 15,
+      "code": "9271",
+      "packed_bcd": [
+        146,
+        113
+      ],
+      "digit_change_presses_from_0000": 7
+    }
+  ],
+  "score": false,
+  "randomization": false,
+  "record": false,
+  "save_in_room": false,
+  "coda_frames": 720,
+  "win_reveal_frames": 30,
+  "fri_skog": "SEPARATE_DECISION"
+}
