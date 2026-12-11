@@ -1,3 +1,9 @@
+## MAIN VII integrerad kampanj – mottagningsgranskning 2026-12-11
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Accepterar tekniskt avgränsad laboratoriekandidat på exakt SHA 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696, fryses. HEALTH rapporterar uttrycklig aktivering av laboratorieordern. Ingen ny ägaracceptans av grafik, förändrad centergeometri eller slutprodukt antas. Mänskligt spelprov och FRI SKOG separat; ingen senare etapp aktiverad. Ingen produktionsövergång, merge eller release.
+
+---
+
 ## MAIN VII fast kampanj – designintag, 2026-12-11
 
 [MAIN:s granskning](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Exakt15 kartor och14 koder rekommenderas efter egna modellkontroller och PUSSEL LOGIK:s oberoende granskning. Ägarens tidigare övergripande inriktning kvarstår, men överlämnad beslutstext är uttryckligen ett förslag och inte utfärdad auktorisation. Samordnad HEALTH-order förberedd, kräver exakt ägargodkännande och separat aktivering. Ingen implementation, FRI SKOG eller release.
