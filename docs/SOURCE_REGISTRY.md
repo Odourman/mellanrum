@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — artistic/harmonic polish and threat hypothesis
+
+M-VII-SRC-036: [Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md), exact Music B reference PR69 composition2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23 and integrated baseline7398fa9289da1eb4b19c4d89c51319f91b071a9f. New threat is a test hypothesis, not verified or accepted gameplay. No new source or ROM bytes.
+
+---
+
 ## CURRENT — MAIN VII — integrated campaign
 
 M-VII-SRC-035: [HEALTH locked publication](https://github.com/Odourman/mellanrum/tree/7398fa9289da1eb4b19c4d89c51319f91b071a9f/experiments/integrated_campaign_visual_20261211), [ROM](https://drive.google.com/file/d/1FxhVbVgFGHZBtK4TpXR2PQxWwLo6IP7L/view) SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696, [source](https://drive.google.com/file/d/178Z_V7wyc-x29DcHFBmFCyrrB1W_Z2zg/view), [evidence](https://drive.google.com/file/d/1mbtNpDVVIyYY-mkQMV535ZCD0TVRzgXZ/view), [MAIN intake](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Actual manifests82+984 PASS. Frozen laboratory candidate, not owner art approved or release.
