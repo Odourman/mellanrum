@@ -1,3 +1,9 @@
+## MAIN VII fast kampanj – designintag, 2026-12-11
+
+[MAIN:s granskning](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Exakt15 kartor och14 koder rekommenderas efter egna modellkontroller och PUSSEL LOGIK:s oberoende granskning. Ägarens tidigare övergripande inriktning kvarstår, men överlämnad beslutstext är uttryckligen ett förslag och inte utfärdad auktorisation. Samordnad HEALTH-order förberedd, kräver exakt ägargodkännande och separat aktivering. Ingen implementation, FRI SKOG eller release.
+
+---
+
 ## MAIN VII svart Närvaro och skogsram – grafikintag, 2026-12-10
 
 [MAIN:s faktiska modellgranskning](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Svart negativ P1 godtagbar konstnärlig arbetsriktning, F2 fyrsidig ram målbild men inte slutgodkänd eller native-kvalificerad. F1 för ofullständig. F2 har10702 dekorationspixlar i aktiva cellområden över23 modeller; 1111 avser redan upptagna hela cellfotavtryck. Enpixelmask/free RGB ej direkt PF. Bevara grå sten/U3/Music B/logisk geometri. Samordna med redan godkänd riktning fasta15 rum/fyrsiffriga koder/inga poäng, exakt banurval väntar. Ingen implementation aktiverad.
