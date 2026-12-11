@@ -1,3 +1,9 @@
+## MAIN VII konstnärlig och harmonisk slutpolering – förberett lab, 2026-12-11
+
+Användaren frågar efter hot mot ugglan och ursprunglig tonart, och svarar "ok fortsätt" på föreslagen labbinriktning. [Avgränsad HEALTH-order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md). Musik B:s CH0 skyddas, CH1 harmoniska effekter prövas; skada vid två konsekutiva kontakter endast experiment, ingen ändring av godkänd grundregel eller slutlig canon. Bevara 15 kartor/14 koder, U3, grå sten och svart Närvaro. Fryst Integrated kvar. Ingen senare etapp, FRI eller release aktiverad.
+
+---
+
 ## MAIN VII integrerad kampanj – mottagningsgranskning 2026-12-11
 
 [MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Accepterar tekniskt avgränsad laboratoriekandidat på exakt SHA 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696, fryses. HEALTH rapporterar uttrycklig aktivering av laboratorieordern. Ingen ny ägaracceptans av grafik, förändrad centergeometri eller slutprodukt antas. Mänskligt spelprov och FRI SKOG separat; ingen senare etapp aktiverad. Ingen produktionsövergång, merge eller release.
