@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — fixed campaign selection
+
+M-VII-SRC-034: [locked design](https://github.com/Odourman/mellanrum/tree/15a6d837c761c37a7d4acc35afe5e3edf4d07d36/design/fixed-campaign-passwords-20261211), [Drive ZIP](https://drive.google.com/file/d/1tCs-eJgMPKnHXfCAaEDp8XBi4O0y7F85/view), SHA256 3f373c0a688efbaa03007f4ad0d7fddddaf704d2bdb5f7f08ab7cd9fb9fbb4d4, [independent model audit](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7628157123), [MAIN review and prepared order](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Model accepted, exact owner approval pending, no implementation authority.
+
+---
+
 ## CURRENT — MAIN VII — black Presence and forest frame art
 
 M-VII-SRC-033: [Graphics handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7592259750), [locked art](https://github.com/Odourman/mellanrum/tree/7fa2ffa5d26190245ee3718eaa0700a19378628c/design/main-vii-black-presence-forest-frame-20261210), [Drive ZIP](https://drive.google.com/file/d/1OFjwH9EUZnoRIwA2Zl68a9MuDUBqDZ0a/view)1562583B SHA256 5559b17f6f553e18f47d96ce7ef5334cd273f96429c2d5c488489a35816ee7a0,307 manifest PASS. [MAIN review](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Source-only; F2 not native-approved. Fixed campaign direction accepted, exact map selection pending.
