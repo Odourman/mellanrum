@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — independent damage audit accepted / revise before adoption (2026-12-12)
+
+**Phase:** MAIN_INDEPENDENT_DAMAGE_MODEL_ACCEPTED / REVISE_BEFORE_ADOPTION / CONTROL_REMAINS_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / GRAPHICS_DELIVERY_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md). Audit ZIP101729B SHA256 9ae26a5a5d1fc61eaf5ea8fe6023723a44d788e20909bfefb6df3440828f7849,13/13 manifest PASS. MAIN reran all3 analysis programs exit0,3 JSON outputs byte-identical.126/905 original shortest paths reset,333 states longer recovery, all15 require contact,6 mandatory warning, no gain in minimum causal deflections,0 forced-reset-only states. Reject immediate harm; two-contact DAMAGE not approved canon. CONTROL remains frozen working reference. Await existing graphics architecture delivery; practical comparison and any feedback change separately authorized. No new ROM/build/native/human test or later activation. FRI separate.
+
+---
+
 ## CURRENT — MAIN VII — independent damage and forest architecture orders prepared (2026-12-11)
 
 **Phase:** TWO_SPECIALIST_ORDERS_PREPARED / CONTROL_AND_DAMAGE_FROZEN / HARM_CANON_PENDING / GRAPHICS_ARCHITECTURE_RESEARCH_ONLY / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
