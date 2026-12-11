@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — independent damage audit
+
+M-VII-SRC-039: [PUSSEL LOGIK handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7638309218), [Drive ZIP](https://drive.google.com/file/d/1oNDat7gZIWnkg_4nDGKYOQiLFRbEwPOB/view),101729B SHA256 9ae26a5a5d1fc61eaf5ea8fe6023723a44d788e20909bfefb6df3440828f7849. [MAIN reproduced audit](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md).13 manifest PASS,3 JSON outputs exact. Independent model only, no fresh native verification or canon adoption.
+
+---
+
 ## CURRENT — MAIN VII — damage audit and forest rendering study
 
 M-VII-SRC-038: [Prepared specialist orders](https://github.com/Odourman/mellanrum/blob/c2248a0f1c74982226d85803f931418ade1f9314/docs/MAIN_VII_INDEPENDENT_DAMAGE_AND_FOREST_ARCHITECTURE_GATE_2026-12-11.md), based on locked polish publication50147965f6fa5a07d1f0f893cad9440922278f21 and live renderer source. Research/model review only; no new ROM or implementation evidence.
