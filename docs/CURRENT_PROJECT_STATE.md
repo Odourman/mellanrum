@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — final artistic/harmonic polish lab prepared (2026-12-11)
+
+**Phase:** POLISH_LAB_ORDER_PREPARED / DAMAGE_MECHANIC_EXPERIMENT_ONLY / INTEGRATED_BASE_FROZEN / NO_CUTOVER / NO_RELEASE.
+
+[Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md). Owner requested review and possible threat, accepted continuing the proposed lab preparation. Preserve Integrated source64d2f3620fea402e387fb2d6920f045cc476035d, ROM SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696; fixed15/14 codes, U3 and CH0 Music B exact. Target graphical polish and chord-aware CH1 cues in D natural minor/F major; harm only separate model/native experiment if qualified, no final rule adoption. Baseline no-damage control required. No new build/test or specialist activation by MAIN. FRI separate. PR76/77/79/80 live unchanged draft/unmerged.
+
+---
+
 ## CURRENT — MAIN VII — integrated campaign laboratory candidate (2026-12-11)
 
 **Phase:** MAIN_INTEGRATED_LAB_INTAKE_PASS_BOUNDED / OWNER_ART_AND_PLAY_REVIEW_PENDING / FRI_SEPARATE / NO_CUTOVER / NO_RELEASE.
