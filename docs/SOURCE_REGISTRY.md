@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — integrated campaign
+
+M-VII-SRC-035: [HEALTH locked publication](https://github.com/Odourman/mellanrum/tree/7398fa9289da1eb4b19c4d89c51319f91b071a9f/experiments/integrated_campaign_visual_20261211), [ROM](https://drive.google.com/file/d/1FxhVbVgFGHZBtK4TpXR2PQxWwLo6IP7L/view) SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696, [source](https://drive.google.com/file/d/178Z_V7wyc-x29DcHFBmFCyrrB1W_Z2zg/view), [evidence](https://drive.google.com/file/d/1mbtNpDVVIyYY-mkQMV535ZCD0TVRzgXZ/view), [MAIN intake](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Actual manifests82+984 PASS. Frozen laboratory candidate, not owner art approved or release.
+
+---
+
 ## CURRENT — MAIN VII — fixed campaign selection
 
 M-VII-SRC-034: [locked design](https://github.com/Odourman/mellanrum/tree/15a6d837c761c37a7d4acc35afe5e3edf4d07d36/design/fixed-campaign-passwords-20261211), [Drive ZIP](https://drive.google.com/file/d/1tCs-eJgMPKnHXfCAaEDp8XBi4O0y7F85/view), SHA256 3f373c0a688efbaa03007f4ad0d7fddddaf704d2bdb5f7f08ab7cd9fb9fbb4d4, [independent model audit](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7628157123), [MAIN review and prepared order](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Model accepted, exact owner approval pending, no implementation authority.
