@@ -1,0 +1,1 @@
+Fixed campaign first native build checkpoint, smoke PASS, SHA 600c3bac06666f2fc1c57273c450d18fd233756a463c30a2ae26b2ceb6bbbe51. New code editor, no score/randomization, black Presence; forest frame and emulator regression pending. Not promoted.
