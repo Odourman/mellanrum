@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — independent damage and forest architecture orders prepared (2026-12-11)
+
+**Phase:** TWO_SPECIALIST_ORDERS_PREPARED / CONTROL_AND_DAMAGE_FROZEN / HARM_CANON_PENDING / GRAPHICS_ARCHITECTURE_RESEARCH_ONLY / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Prepared orders](https://github.com/Odourman/mellanrum/blob/c2248a0f1c74982226d85803f931418ade1f9314/docs/MAIN_VII_INDEPENDENT_DAMAGE_AND_FOREST_ARCHITECTURE_GATE_2026-12-11.md). User accepts continuation of prior recommended independent threat review and targeted art research. Actual bank3 source reviewed: four independent PF bits per cell, critical76/76 cycles, bank3 contiguous310B. PUSSEL LOGIK independent damage model audit; GRAPHICS/AUDIO focused architecture/design comparison, not another broad mask polish. Separate activation required. CONTROL SHA8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908, DAMAGE SHA6a0dbf5c00f449ae1d818539461f1f436fda8c9cc76c5b1ab18c6e135096ae6f remain frozen. No harm canon or final art approval, HEALTH integration later separately authorized, FRI separate. PR76/77/79/80 unchanged at intake. No fresh native build/test.
+
+---
+
 ## CURRENT — MAIN VII — CONTROL and DAMAGE reviewed (2026-12-11)
 
 **Phase:** MAIN_POLISH_TECHNICAL_INTAKE_PASS_BOUNDED / CONTROL_FROZEN_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / ART_AUDIO_OWNER_REVIEW_PENDING / NO_CUTOVER / NO_RELEASE.
