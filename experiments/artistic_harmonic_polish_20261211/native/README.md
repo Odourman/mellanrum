@@ -1,11 +1,14 @@
-# MELLANRUM fixed campaign / forest-frame HEALTH lab
-Experimental NTSC standard F6 16384 bytes. Not a release or product cutover. G1 source c6bd78c308fd0755fd02e030c8fcaad0ec02cb82 frozen. Approved fixed campaign design 15a6d837c761c37a7d4acc35afe5e3edf4d07d36, art 7fa2ffa5d26190245ee3718eaa0700a19378628c. Build with the approved ATARI2600 TOOLCHAIN after actual SMOKE_PASS. In this directory:
-
+# MELLANRUM Artistic & Harmonic Polish Lab
+Authorized isolated HEALTH experiment, 2026-12-11. No cutover/merge/release/FRI SKOG. Frozen base publication 7398fa9289da1eb4b19c4d89c51319f91b071a9f SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696.
+Use shared approved ATARI2600 TOOLCHAIN after actual SMOKE_PASS. DASM 2.20.14.1. From this directory:
 ```
 python3 generate_logic.py
 python3 generate_art.py
 python3 generate_logic.py --check
-/path/to/approved/dasm r3.asm -f3 -or3.bin -lr3.lst -sr3.sym
-sha256sum r3.bin
+/path/to/approved/dasm r3.asm -f3 -DDAMAGE=0 -or3.bin -lr3.lst -sr3.sym
+/path/to/approved/dasm r3.asm -f3 -DDAMAGE=1 -odamage.bin -ldamage.lst -sdamage.sym
+sha256sum r3.bin damage.bin
 ```
-Expected SHA256 `94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696`. No binary input. `locked_maps.json` is the exact selected G1 map projection; the unused historical L/PF metadata is not used as score or runtime map variants. `password_table.json` supplies both code tables. `art_g.json` supplies current terrain, original U3, black directional Presence. Old palette and glyph metadata may remain in the model but no score/record UI is generated. `extract_art_reference.py` is historical only, NOT a build step. Do not run historical integration scripts as a build step. All F6 gateways remain fixed. Current source deliberately retains page alignment and some unused legacy symbols to avoid changing proven bytes. Owner art review and independent verification pending. FRI SKOG separate.
+Expected control: 8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908
+Expected harm: 6a0dbf5c00f449ae1d818539461f1f436fda8c9cc76c5b1ab18c6e135096ae6f
+Both 16384B standard F6/NTSC. No binary input. DAMAGE=0 preserves bank1 exactly; DAMAGE=1 separate experiment, settled stone win takes precedence, 2 consecutive legal glides stopped by Presence, 30-frame feedback then room-local reset, safe glide clears. Keep all geometry/codes unchanged. Harm is not approved canon. Original CH0 tables and U3 masks unchanged. New CH1 chord-tone policy in native source. Historical extract_art_reference.py not a build step. No synthetic image/audio as evidence. See lab report and evidence manifest for test scopes and limitations.
