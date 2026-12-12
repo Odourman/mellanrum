@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — final native forest comparison reviewed (2026-12-12)
+
+**Phase:** MAIN_FOREST_COMPARISON_INTAKE_PASS_BOUNDED / KEEP_EXACT_CONTROL / P_ART_REJECTED / C2_DIAGNOSTIC_ONLY / OWNER_ART_DECISION_PENDING / FRI_DESIGN_DECISION_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Locked publication fdc981bf8e48de7ae89557c3a31b7b9eb191df11, source515f38246c3f19159790dad38ad80186f4d6acc9. Actual source/evidence manifests150+2257 PASS; all4 ROM SHA and12 archived builds match, actual WAVs identical4069963 samples each, reproduced pixel JSON byte-identical from60 images after restoring base/work from source ZIP. A/B/C/C2 unwanted joins0/26/261/0. Keep exact CONTROL SHA8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908; no new art accepted. Stop cosmetic mask loop, owner art direction and FRI design decisions pending. DAMAGE frozen REVISE. No fresh native build/emulator/human/independent test or later activation; PR76/77/79/80 unchanged at intake.
+
+---
+
 ## CURRENT — MAIN VII — forest architecture reviewed / native comparison prepared (2026-12-12)
 
 **Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED_BOUNDED / P_TREE_ART_NOT_APPROVED / P_NATIVE_DIAGNOSTIC_PREPARED / CONTROL_REFERENCE / DAMAGE_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
