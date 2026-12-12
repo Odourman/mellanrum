@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — independent Rupture model audit accepted bounded (2026-12-12)
+
+**Phase:** MAIN_MODEL_REPRODUCTION_PASS / ACCEPT_BOUNDED / OWNER_DESIGN_DECISION_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake](https://github.com/Odourman/mellanrum/blob/f84a16aa21d17ba61b2f2ecee2d2412842f8495e/docs/MAIN_VIII_RUPTURE_INDEPENDENT_AUDIT_INTAKE_2026-12-12.md). Fresh audit ZIP 60854B, SHA256 4c129bc96e41dabe24932707b290ddcb3ff6f26313cec657b0447f6a886540af; CRC/26 manifest PASS, all five analysis scripts replayed, six JSON byte-identical; identity script 31+140+16 manifest and actual CONTROL ROM/map/code PASS. MAIN recommends 10B cell34 instead of29; other14 retain as provisional; owner decision pending, no adopted design delta. Require symmetric contact boundary, visibility under P1 overlap and perceptible nonblocking intrusion tails. Prepared GRAPHICS/AUDIO scope not activated; HEALTH separate. FRI reserve no longer mandatory; FRI deferred/optional, unchanged frozen references.
+
+---
+
 ## CURRENT — MAIN VIII — campaign first, FRI SKOG optional (2026-12-12)
 
 **Phase:** OWNER_CAMPAIGN_FIRST / FRI_SCOPE_DEFERRED_OPTIONAL / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
