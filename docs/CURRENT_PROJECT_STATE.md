@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — 10B34 oracle accepted, HEALTH lab order prepared (2026-12-13)
+
+**Phase:** LOGIC_ORACLE_ACCEPTED / MATHEMATICAL_DESIGN_CLOSED / ART_AUDIO_SOURCE_ONLY_ACCEPTED / HEALTH_ORDER_PREPARED / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN reproduction and prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/935d18273a21ca5ff1d6d3608c41cf3509e208a2/docs/MAIN_VIII_10B34_INTAKE_AND_HEALTH_NATIVE_QUALIFICATION_ORDER_2026-12-13.md). Actual 884725B ZIP CRC/46 manifest,4 Git chunk identities,410 input manifests,7 analysis scripts,9 byte-identical JSON PASS; original29 retained, effective34 oracle accepted. 11786 states/47144 directions/1064 fatal/153 overlap/367 late-index cases,0 dead,L133. MAIN confirms proposed tail scheduling as laboratory test convention only, not owner art/audio acceptance. Primary art16x32 B target, fallback A diagnostic; visibility, native cycle/ROM/RAM, genuine TIA and integrated feasibility open. HEALTH isolated lab order requires explicit separate owner activation. No production modification; FRI optional, no deletion.
+
+---
+
 ## CURRENT — MAIN VIII — graphics/audio source-only intake (2026-12-12)
 
 **Phase:** ART_AUDIO_SOURCE_ONLY_ACCEPTED / NATIVE_FEASIBILITY_OPEN / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_HEALTH_ACTIVATION / NO_CUTOVER / NO_RELEASE.
