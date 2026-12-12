@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — musical direction / abstract hazard clarification (2026-12-12)
+
+**Phase:** OWNER_MUSICAL_DIRECTION_CLARIFIED / LITERAL_FIRE_REJECTED / DESIGN_ORDER_ADDENDUM / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_RELEASE.
+
+[Design addendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md) supersedes conflicting art/music wording in previous combined order. Target F major/relative D minor, nominal72 BPM 4/4, original Twin Peaks-inspired harmonic language incl optional borrowed Fm (Ab not in existing measured note table). Existing Music B preserved as reference, no silent musical byte change. Contact-lethal stationary anomaly, no flame/fire depiction; exact name/shape pending. Both Presences/coda unchanged design direction, fixed15/14, FRI separate. No build/emulator or specialist activation.
+
+---
+
 ## CURRENT — MAIN VII — Ember / dual Presence / liberation coda design gate (2026-12-12)
 
 **Phase:** OWNER_NEW_ARTISTIC_DIRECTION_ACCEPTED / EXACT_NEW_RULES_AND_ASSETS_PENDING / COORDINATED_DESIGN_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
