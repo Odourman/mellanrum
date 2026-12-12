@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — Ember, simultaneous Presences and liberation coda
+
+M-VII-SRC-042: [User direction and coordinated prepared design order](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Existing CONTROL and fixed campaign sources retained. New feature exact design, native feasibility and acceptance open. No implementation permission.
+
+---
+
 ## CURRENT — MAIN VII — final native forest comparison
 
 M-VII-SRC-041: [locked publication](https://github.com/Odourman/mellanrum/tree/fdc981bf8e48de7ae89557c3a31b7b9eb191df11/experiments/final_native_forest_comparison_20261212), [source](https://drive.google.com/file/d/1sweUakOPrJztsjZ4U7v_IYGd0nh8TuLs/view), [evidence](https://drive.google.com/file/d/17-C86iqcvQ0rb5BbDSNmWwz1TTJQ9aCJ/view), [MAIN intake](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Actual manifests150+2257 PASS, all4 ROM identities and replayed pixel counts verified. A same SHA CONTROL, B/C rejected, C2 diagnostic. No promotion or release.
