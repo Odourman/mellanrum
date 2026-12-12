@@ -1,3 +1,9 @@
+## MAIN VII slutlig native-skogjämförelse – intag 2026-12-12
+
+[MAIN:s reproducerade granskning](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Accepterar teknisk jämförelse avgränsat och behåller exakt CONTROL. B/C avråds, C2 diagnostisk reserv, inte ny slutgrafik. Sammanfogningar0/26/261/0 reproducerade från arkiverade Stella-bilder; ljudfiler exakt lika. Föreslår avsluta fyrabitars kosmetiska studier; konstnärlig slutacceptans och eventuell ny arkitektur kräver ägarbeslut. FRI SKOG nästa separata designfråga; äldre MEL-037/040 ska förenas med nuvarande kampanjmeny. DAMAGE fortsatt experiment. Ingen ny implementation eller release.
+
+---
+
 ## MAIN VII skogsarkitektur – intag 2026-12-12
 
 [MAIN:s faktiska modellgranskning och förberedd order](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). SOURCE_ONLY accepterad, P:s interna träd inte konstnärligt godkända (186/81 beräknade sammanfogade rasterradsförekomster). P perimeter-only och full P föreslås som avgränsade diagnostiska jämförelser mot fryst CONTROL. Q/R eller ändrad geometri kräver nytt beslut. Skademekanik REVISE, DAMAGE fryst, ingen WARNING-implementation. Separat aktivering krävs; ingen ROM, cutover eller release.
