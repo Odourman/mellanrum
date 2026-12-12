@@ -1,0 +1,70 @@
+{
+  "length_frames": 1200,
+  "source": "pinned campaign coda contract, model-only interpolation",
+  "stages": [
+    {
+      "start": 0,
+      "end": 200,
+      "phase": "I",
+      "name": "Den sista landningen",
+      "visual": "Settled room15, gray stone gains a restrained pale ring/glow; U3 at stone; visible Presence retains its actual terminal state and its mask narrows after frame100; upper frame develops negative gap. No input, no hazard deaths after winning."
+    },
+    {
+      "start": 200,
+      "end": 400,
+      "phase": "II",
+      "name": "Verkligheten brister",
+      "visual": "200–249 peripheral seams; 250–299 asymmetric forest crops and low-contrast shifts; 300–349 visible Presence disintegrates into negative strips; 350–399 forest and rupture dissolve, no additional entity or full-screen flash. P0 remains legible; game physics stopped."
+    },
+    {
+      "start": 400,
+      "end": 800,
+      "phase": "III",
+      "name": "Befrielsen",
+      "visual": "400–499 open frame from central seam toward edges, reveal first horizon at y64; 500–699 U3 flies upward from (72,122) toward (80,48); 700–799 switch to smaller derived distant owl shape and move toward (82,34). No simulated depth by changing logical maps."
+    },
+    {
+      "start": 800,
+      "end": 1200,
+      "phase": "IV",
+      "name": "Bortom skogen",
+      "visual": "800–899 distant owl to (84,24); 900–949 two-clock silhouette becomes one light point; 950–999 point dims to zero; 1000–1099 horizon fades to still dark blue/violet; 1100–1199 hold still and silent; at frame1200 exact title MELLANRUM with neutral rearm."
+    }
+  ],
+  "anchor_keyframes": [
+    [
+      400,
+      72,
+      122
+    ],
+    [
+      500,
+      72,
+      122
+    ],
+    [
+      600,
+      76,
+      85
+    ],
+    [
+      699,
+      80,
+      48
+    ],
+    [
+      799,
+      82,
+      34
+    ],
+    [
+      899,
+      84,
+      24
+    ]
+  ],
+  "output": "MELLANRUM title only, not YOU WIN",
+  "gameplay_suspended": true,
+  "audio_channels": 2,
+  "native_kernel": "HYPOTHESIS_NOT_RUN"
+}

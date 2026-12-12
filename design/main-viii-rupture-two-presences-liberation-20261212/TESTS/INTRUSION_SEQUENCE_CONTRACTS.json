@@ -1,0 +1,74 @@
+[
+  {
+    "room": 6,
+    "id": "I_HINT",
+    "blocking": false,
+    "contract_frames": 18,
+    "residual_frames": 24,
+    "total_visible_duration_frames": 42,
+    "gif": "INTRUSION_I_HINT_06.gif"
+  },
+  {
+    "room": 8,
+    "id": "II_HINT",
+    "blocking": false,
+    "contract_frames": 24,
+    "residual_frames": 30,
+    "total_visible_duration_frames": 54,
+    "gif": "INTRUSION_II_HINT_08.gif"
+  },
+  {
+    "room": 10,
+    "id": "III_HINT",
+    "blocking": false,
+    "contract_frames": 30,
+    "residual_frames": 36,
+    "total_visible_duration_frames": 66,
+    "gif": "INTRUSION_III_HINT_10.gif"
+  },
+  {
+    "room": 11,
+    "id": "I_INTRUSION",
+    "blocking": true,
+    "contract_frames": 36,
+    "residual_frames": 0,
+    "total_visible_duration_frames": 36,
+    "gif": "INTRUSION_I_INTRUSION_11.gif"
+  },
+  {
+    "room": 12,
+    "id": "II_INTRUSION",
+    "blocking": true,
+    "contract_frames": 24,
+    "residual_frames": 0,
+    "total_visible_duration_frames": 24,
+    "gif": "INTRUSION_II_INTRUSION_12.gif"
+  },
+  {
+    "room": 13,
+    "id": "III_INTRUSION",
+    "blocking": true,
+    "contract_frames": 42,
+    "residual_frames": 0,
+    "total_visible_duration_frames": 42,
+    "gif": "INTRUSION_III_INTRUSION_13.gif"
+  },
+  {
+    "room": 14,
+    "id": "IV_INTRUSION",
+    "blocking": true,
+    "contract_frames": 48,
+    "residual_frames": 0,
+    "total_visible_duration_frames": 48,
+    "gif": "INTRUSION_IV_INTRUSION_14.gif"
+  },
+  {
+    "room": 15,
+    "id": "V_INTRUSION",
+    "blocking": true,
+    "contract_frames": 36,
+    "residual_frames": 0,
+    "total_visible_duration_frames": 36,
+    "gif": "INTRUSION_V_INTRUSION_15.gif"
+  }
+]

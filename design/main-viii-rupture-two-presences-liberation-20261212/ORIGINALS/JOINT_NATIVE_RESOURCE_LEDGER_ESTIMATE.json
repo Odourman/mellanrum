@@ -1,0 +1,106 @@
+{
+  "status": "SOURCE_ONLY_ESTIMATES_NEED_HEALTH_MEASUREMENT",
+  "baseline_control_rom_sha256": "8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908",
+  "baseline_historical_used_end_offsets": [
+    1334,
+    1104,
+    1912,
+    3674
+  ],
+  "gateway_offsets": [
+    4016,
+    4019,
+    3987,
+    3984
+  ],
+  "historical_before_gateway_noncontiguous_free_upper_bound": [
+    2682,
+    2915,
+    2075,
+    310
+  ],
+  "note": "These upper bounds include unknown alignment/overlays; do not treat as allocable free space.",
+  "ROM_proposed_new_data_ranges_bytes": {
+    "hazard_2phase_raw_generated_terrain": {
+      "min": 384,
+      "max": 576,
+      "bank": "bank3 or indirect relocation",
+      "qualification": "OUT_OF_CONTIGUOUS_BANK3_310_IF_384"
+    },
+    "death_derived_mask": {
+      "min": 30,
+      "max": 60,
+      "bank": "bank3 or presentation bank"
+    },
+    "intrusion_perimeter_and_phase_patterns": {
+      "min": 50,
+      "max": 160,
+      "bank": "bank3 or presentation bank"
+    },
+    "campaign_CH0_music_not_replacement_of_Music_B": {
+      "min": 130,
+      "max": 360,
+      "bank": "bank0"
+    },
+    "harmonic_CH1_effect_selector_and_Fm": {
+      "min": 90,
+      "max": 220,
+      "bank": "bank0"
+    },
+    "new_event_scheduler_and_hazard_logic": {
+      "min": 130,
+      "max": 340,
+      "bank": "bank1"
+    },
+    "coda_separate_kernel_and_visual_data": {
+      "min": 512,
+      "max": 1400,
+      "bank": "bank2 prioritized separate mode"
+    },
+    "coda_two_channel_register_score": {
+      "min": 110,
+      "max": 260,
+      "bank": "bank0 or bank2"
+    }
+  },
+  "total_naive_independent_min_bytes": 1436,
+  "total_naive_independent_max_bytes": 3376,
+  "potential_reuse_savings_unmeasured": [
+    "old sprite page consolidation up to 512B theoretical",
+    "existing dead 64B terrain template reuse candidate",
+    "compress duplicate phase masks; shared scripts",
+    "FRI old planning reserve1248B no longer mandatory but NOT actual cleared bytes"
+  ],
+  "RAM_tentative": {
+    "hazard_cell": 1,
+    "dead_death_counter": 1,
+    "intrusion_id_phase": 2,
+    "cue_tail": 1,
+    "coda_frame_low_hi": 2,
+    "total_naive": 7,
+    "overlay_possible_only_if_liveness_verified": true
+  },
+  "CPU": {
+    "critical_visible_scanline_historical": 76,
+    "budget": 76,
+    "spare_on_critical": 0,
+    "new_visible_extra_PF_write_allowed_without_redesign": false,
+    "precomputation_during_VBLANK": "NOT_RUN",
+    "separate_coda_kernel": "NOT_RUN"
+  },
+  "palette": "Shared COLUPF cannot give isolated pale hazard free of color/timing cost; green-source fall-back is visually worse. Must qualify.",
+  "screen": {
+    "NTSC_total_scanlines": 262,
+    "visible_reference_scanlines": 212,
+    "max_cycles_per_scanline": 76
+  },
+  "hardware": [
+    "unmodified Atari 2600",
+    "6507",
+    "TIA",
+    "RIOT 128B",
+    "F6 4x4096",
+    "2 monophonic TIA channels"
+  ],
+  "FRI_SKOG": "NO_RESERVE_REQUIRED / NO_IMPLEMENTATION_OR_REMOVAL"
+}

@@ -1,0 +1,125 @@
+{
+  "source": "Music design based on historical archived Stella/Gopher lab measured core frequencies; original table SHA8bff99db93ef687b8131910d4d23b20324d633f5",
+  "notes": {
+    "F2": {
+      "audc": 1,
+      "audf": 23,
+      "core_hz": 87.33334,
+      "physical_ntsc_hz": 87.22162,
+      "cents": -1.695
+    },
+    "D2": {
+      "audc": 6,
+      "audf": 13,
+      "core_hz": 72.4424,
+      "physical_ntsc_hz": 72.34973,
+      "cents": -25.333
+    },
+    "A2": {
+      "audc": 1,
+      "audf": 18,
+      "core_hz": 110.31578,
+      "physical_ntsc_hz": 110.17466,
+      "cents": 2.747
+    },
+    "Bb2": {
+      "audc": 1,
+      "audf": 17,
+      "core_hz": 116.44444,
+      "physical_ntsc_hz": 116.29548,
+      "cents": -3.65
+    },
+    "C2": {
+      "audc": 1,
+      "audf": 31,
+      "core_hz": 65.50001,
+      "physical_ntsc_hz": 65.41622,
+      "cents": 0.26
+    },
+    "C3": {
+      "audc": 1,
+      "audf": 15,
+      "core_hz": 131.0,
+      "physical_ntsc_hz": 130.83242,
+      "cents": 0.26
+    },
+    "G2": {
+      "audc": 1,
+      "audf": 20,
+      "core_hz": 99.80953,
+      "physical_ntsc_hz": 99.68185,
+      "cents": 29.479
+    },
+    "F3": {
+      "audc": 12,
+      "audf": 29,
+      "core_hz": 174.66666,
+      "physical_ntsc_hz": 174.44322,
+      "cents": -1.695
+    },
+    "G3": {
+      "audc": 12,
+      "audf": 26,
+      "core_hz": 194.07408,
+      "physical_ntsc_hz": 193.82581,
+      "cents": -19.291
+    },
+    "A3": {
+      "audc": 12,
+      "audf": 23,
+      "core_hz": 218.33333,
+      "physical_ntsc_hz": 218.05403,
+      "cents": -15.381
+    },
+    "Ab3": {
+      "audc": 12,
+      "audf": 24,
+      "core_hz": 209.60001,
+      "physical_ntsc_hz": 209.33188,
+      "cents": 13.946
+    },
+    "Bb3": {
+      "audc": 1,
+      "audf": 8,
+      "core_hz": 232.88889,
+      "physical_ntsc_hz": 232.59096,
+      "cents": -3.65
+    },
+    "C4": {
+      "audc": 12,
+      "audf": 19,
+      "core_hz": 262.0,
+      "physical_ntsc_hz": 261.66484,
+      "cents": 0.26
+    },
+    "D4": {
+      "audc": 12,
+      "audf": 17,
+      "core_hz": 291.11111,
+      "physical_ntsc_hz": 290.73871,
+      "cents": -17.336
+    },
+    "E4": {
+      "audc": 12,
+      "audf": 15,
+      "core_hz": 327.50001,
+      "physical_ntsc_hz": 327.08105,
+      "cents": -13.426
+    },
+    "F4": {
+      "audc": 12,
+      "audf": 14,
+      "core_hz": 349.33334,
+      "physical_ntsc_hz": 348.88646,
+      "cents": -1.695
+    },
+    "A4": {
+      "audc": 12,
+      "audf": 11,
+      "core_hz": 436.66666,
+      "physical_ntsc_hz": 436.10806,
+      "cents": -15.381
+    }
+  },
+  "not_measured_in_this_graphics_run": true
+}
