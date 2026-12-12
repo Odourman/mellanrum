@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — campaign first, FRI SKOG optional (2026-12-12)
+
+**Phase:** OWNER_CAMPAIGN_FIRST / FRI_SCOPE_DEFERRED_OPTIONAL / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Owner priority decision](https://github.com/Odourman/mellanrum/blob/dd2496adf545ee609e7087ab3dd3d309a11e529a/docs/DECISIONS.md). The previous nominal 1248 B FRI planning reserve (including 96 B bank3) is no longer mandatory for campaign feasibility; prioritize full campaign quality within unchanged 16 KiB F6/128 B RAM NTSC. No definitive deletion of FRI SKOG or change to frozen ROM; decide future mode scope separately after campaign resource qualification. Existing PUSSEL LOGIK audit gate remains; no later specialist activation.
+
+---
+
 ## CURRENT — MAIN VII — Rupture campaign design reviewed (2026-12-12)
 
 **Phase:** MAIN_DESIGN_MODEL_INTAKE_PASS_BOUNDED / EXACT_DESIGN_PROVISIONAL / INDEPENDENT_LOGIC_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
