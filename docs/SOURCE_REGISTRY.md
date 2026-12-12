@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — forest rendering architecture
+
+M-VII-SRC-040: [GRAPHICS handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7639741094), [locked art](https://github.com/Odourman/mellanrum/tree/8dc716fcce3f18d43fe8dd3e670806eb95456dcd/design/main-vii-forest-rendering-architecture-20261212), [Drive ZIP](https://drive.google.com/file/d/1Jfb-B7N-dYXdSnB5uPkDDlv2_jZxVBrZ/view)754678B SHA256 c4fa17b48a7926196e0dcd8b59d806f906ebbcce368d8d147590bf7b092e4109. [MAIN review](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). 126 manifest PASS, model replay exact, actual source blob identity confirmed. SOURCE_ONLY, P not native/art approved, next order prepared not activated.
+
+---
+
 ## CURRENT — MAIN VII — independent damage audit
 
 M-VII-SRC-039: [PUSSEL LOGIK handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7638309218), [Drive ZIP](https://drive.google.com/file/d/1oNDat7gZIWnkg_4nDGKYOQiLFRbEwPOB/view),101729B SHA256 9ae26a5a5d1fc61eaf5ea8fe6023723a44d788e20909bfefb6df3440828f7849. [MAIN reproduced audit](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md).13 manifest PASS,3 JSON outputs exact. Independent model only, no fresh native verification or canon adoption.
