@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — final native forest comparison
+
+M-VII-SRC-041: [locked publication](https://github.com/Odourman/mellanrum/tree/fdc981bf8e48de7ae89557c3a31b7b9eb191df11/experiments/final_native_forest_comparison_20261212), [source](https://drive.google.com/file/d/1sweUakOPrJztsjZ4U7v_IYGd0nh8TuLs/view), [evidence](https://drive.google.com/file/d/17-C86iqcvQ0rb5BbDSNmWwz1TTJQ9aCJ/view), [MAIN intake](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Actual manifests150+2257 PASS, all4 ROM identities and replayed pixel counts verified. A same SHA CONTROL, B/C rejected, C2 diagnostic. No promotion or release.
+
+---
+
 ## CURRENT — MAIN VII — forest rendering architecture
 
 M-VII-SRC-040: [GRAPHICS handoff](https://github.com/Odourman/mellanrum/issues/81#issuecomment-7639741094), [locked art](https://github.com/Odourman/mellanrum/tree/8dc716fcce3f18d43fe8dd3e670806eb95456dcd/design/main-vii-forest-rendering-architecture-20261212), [Drive ZIP](https://drive.google.com/file/d/1Jfb-B7N-dYXdSnB5uPkDDlv2_jZxVBrZ/view)754678B SHA256 c4fa17b48a7926196e0dcd8b59d806f906ebbcce368d8d147590bf7b092e4109. [MAIN review](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). 126 manifest PASS, model replay exact, actual source blob identity confirmed. SOURCE_ONLY, P not native/art approved, next order prepared not activated.
