@@ -1,3 +1,9 @@
+## MAIN VII nya konstnärliga inriktningen – 2026-12-12
+
+Användaren föredrar Glöden som farlig punkt även vid passage, bekräftar att synlig och äldre osynlig Närvaro ska samexistera, och accepterar den föreslagna spektakulära avslutningens inriktning. [Samlat designunderlag](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Exakta faropositioner, kontaktsemantik, intrång och codaoriginal återstår; ingen ny implementation eller slutligt artgodkännande. CONTROL fryst, äldre DAMAGE ej adopterad, FRI separat.
+
+---
+
 ## MAIN VII slutlig native-skogjämförelse – intag 2026-12-12
 
 [MAIN:s reproducerade granskning](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Accepterar teknisk jämförelse avgränsat och behåller exakt CONTROL. B/C avråds, C2 diagnostisk reserv, inte ny slutgrafik. Sammanfogningar0/26/261/0 reproducerade från arkiverade Stella-bilder; ljudfiler exakt lika. Föreslår avsluta fyrabitars kosmetiska studier; konstnärlig slutacceptans och eventuell ny arkitektur kräver ägarbeslut. FRI SKOG nästa separata designfråga; äldre MEL-037/040 ska förenas med nuvarande kampanjmeny. DAMAGE fortsatt experiment. Ingen ny implementation eller release.
