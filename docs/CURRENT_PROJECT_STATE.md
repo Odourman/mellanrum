@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — forest architecture reviewed / native comparison prepared (2026-12-12)
+
+**Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED_BOUNDED / P_TREE_ART_NOT_APPROVED / P_NATIVE_DIAGNOSTIC_PREPARED / CONTROL_REFERENCE / DAMAGE_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared HEALTH A/B/C order](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). Actual ZIP754678B SHA256 c4fa17b48a7926196e0dcd8b59d806f906ebbcce368d8d147590bf7b092e4109 CRC/126 manifest PASS, model replay exact. Own mask audit CONTROL0/0 vs P186 tree-tree/81 tree-side joined row occurrences; model side indexing/room12 trim discrepancies, Q not fully PF aligned. P full art not approved. Recommend bounded CONTROL vs perimeter-only vs full P native comparison after explicit activation; no new broad art loop. CONTROL and DAMAGE raw SHA unchanged, damage audit REVISE. FRI separate. PR76/77/79/80 unchanged at intake. No new native build/test or later activation.
+
+---
+
 ## CURRENT — MAIN VII — independent damage audit accepted / revise before adoption (2026-12-12)
 
 **Phase:** MAIN_INDEPENDENT_DAMAGE_MODEL_ACCEPTED / REVISE_BEFORE_ADOPTION / CONTROL_REMAINS_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / GRAPHICS_DELIVERY_PENDING / NO_CUTOVER / NO_RELEASE.
