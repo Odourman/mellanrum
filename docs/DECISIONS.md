@@ -1,3 +1,9 @@
+## MAIN VIII – 10B och GRAPHICS/AUDIO – 2026-12-12
+
+Användarens "Ok, ge mig prompten åt graphics" som svar på MAIN:s föregående rekommendation tolkas som acceptans av cell34 i 10B (övriga14 behålls inför praktiskt prov) och nästa konstnärliga uppdrag. [Arbetsorder och explicit design-delta](https://github.com/Odourman/mellanrum/blob/432693b6347c1abf7071ecd7d5672f6b7c2056d9/docs/MAIN_VIII_GRAPHICS_AUDIO_RUPTURE_LIBERATION_ORDER_2026-12-12.md). Originalkontrakt och gamla modellresultat för cell29 bevaras; reviderat orakel och berörda vittnen måste kvalificeras före native-integration. Föreslagen kort perceptibel restsignal för icke-blockerande intrång prövas inom konstnärligt scope utan ny kontrollåsning. Kampanj först, FRI separat/valfritt. Ingen ROM-implementation, HEALTH-aktivering, cutover eller release.
+
+---
+
 ## MAIN VIII – huvudkampanj prioriteras framför FRI SKOG – användarbeslut 2026-12-12
 
 Användaren: "Vi kan offra upp fri skog om det behövs. Huvud spelet är viktigast. Sedan kan vi bestämma hur fri skog ska vara, eller om det ens ska vara."
