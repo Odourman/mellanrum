@@ -1,0 +1,33 @@
+{
+  "sha": "762e0add624f1c2c8d6c82193a98fbfa52f6c7ffd12bf2686e0a67ff48f7411c",
+  "edges": 55912,
+  "max_cycles": [
+    1384,
+    [
+      "03",
+      [
+        31,
+        32,
+        1
+      ],
+      2,
+      [
+        24,
+        33,
+        0
+      ]
+    ]
+  ],
+  "min_sp": 253,
+  "lookup_values": 65536,
+  "valid_codes": 14,
+  "decimal_subset": 10000,
+  "suffixes": 15,
+  "wins": 120,
+  "code_screens": 105,
+  "code_idle_opcode_frames": 12600,
+  "raw_mask_pairs": 3840,
+  "reset_held": 240,
+  "maxsettle": 54,
+  "seconds": 36.030720949172974
+}

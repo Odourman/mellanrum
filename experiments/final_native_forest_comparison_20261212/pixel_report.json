@@ -1,0 +1,1578 @@
+{
+  "A": {
+    "maps": 15,
+    "sum": {
+      "tree_tree": 0,
+      "tree_side": 0,
+      "tree_stone": 0,
+      "tree_vertical": 0,
+      "expected_tree_pixels": 23324,
+      "expected_stone_pixels": 1740,
+      "tree_missing": 0,
+      "stone_missing": 0,
+      "false_green": 0,
+      "false_gray": 0,
+      "green_count": 99940,
+      "outer_green_count": 76616
+    },
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 196,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5320,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 588,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5712,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6652,
+        "outer_green_count": 5084
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 784,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5908,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1372,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6456,
+        "outer_green_count": 5084
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7044,
+        "outer_green_count": 5084
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7040,
+        "outer_green_count": 5080
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2744,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7828,
+        "outer_green_count": 5084
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1176,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6300,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6692,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2352,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7476,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6652,
+        "outer_green_count": 5084
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7084,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6888,
+        "outer_green_count": 5124
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6888,
+        "outer_green_count": 5124
+      }
+    ]
+  },
+  "B": {
+    "maps": 15,
+    "sum": {
+      "tree_tree": 0,
+      "tree_side": 26,
+      "tree_stone": 0,
+      "tree_vertical": 0,
+      "expected_tree_pixels": 23324,
+      "expected_stone_pixels": 1740,
+      "tree_missing": 0,
+      "stone_missing": 0,
+      "false_green": 0,
+      "false_gray": 0,
+      "green_count": 98692,
+      "outer_green_count": 75368
+    },
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 196,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5240,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 588,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5632,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6564,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 784,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5828,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1372,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6368,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6956,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6952,
+        "outer_green_count": 4992
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2744,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7740,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1176,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6220,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6612,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2352,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7396,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6564,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7004,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6808,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6808,
+        "outer_green_count": 5044
+      }
+    ]
+  },
+  "C": {
+    "maps": 15,
+    "sum": {
+      "tree_tree": 186,
+      "tree_side": 72,
+      "tree_stone": 3,
+      "tree_vertical": 0,
+      "expected_tree_pixels": 31848,
+      "expected_stone_pixels": 1740,
+      "tree_missing": 0,
+      "stone_missing": 0,
+      "false_green": 0,
+      "false_gray": 0,
+      "green_count": 107296,
+      "outer_green_count": 75448
+    },
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 268,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5312,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 3,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 804,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5848,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "03",
+        "tree_tree": 18,
+        "tree_side": 6,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2144,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7140,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 3,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1072,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6116,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "05",
+        "tree_tree": 7,
+        "tree_side": 9,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1876,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6888,
+        "outer_green_count": 5012
+      },
+      {
+        "map": "06",
+        "tree_tree": 7,
+        "tree_side": 6,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2680,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7676,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "07B",
+        "tree_tree": 11,
+        "tree_side": 3,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2680,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7680,
+        "outer_green_count": 5000
+      },
+      {
+        "map": "08",
+        "tree_tree": 47,
+        "tree_side": 6,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 3752,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 8748,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "09",
+        "tree_tree": 7,
+        "tree_side": 6,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1608,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6652,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 3,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2144,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7196,
+        "outer_green_count": 5052
+      },
+      {
+        "map": "11B",
+        "tree_tree": 14,
+        "tree_side": 3,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 3216,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 8276,
+        "outer_green_count": 5060
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2100,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7096,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "13",
+        "tree_tree": 29,
+        "tree_side": 3,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2680,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7724,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "14B",
+        "tree_tree": 18,
+        "tree_side": 12,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2412,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7472,
+        "outer_green_count": 5060
+      },
+      {
+        "map": "15B",
+        "tree_tree": 28,
+        "tree_side": 12,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2412,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7472,
+        "outer_green_count": 5060
+      }
+    ]
+  },
+  "C2": {
+    "maps": 15,
+    "sum": {
+      "tree_tree": 0,
+      "tree_side": 0,
+      "tree_stone": 0,
+      "tree_vertical": 0,
+      "expected_tree_pixels": 23324,
+      "expected_stone_pixels": 1740,
+      "tree_missing": 0,
+      "stone_missing": 0,
+      "false_green": 0,
+      "false_gray": 0,
+      "green_count": 98692,
+      "outer_green_count": 75368
+    },
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 196,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5240,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 588,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5632,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6564,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 784,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 5828,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1372,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6368,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6956,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6952,
+        "outer_green_count": 4992
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 2744,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7740,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1176,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6220,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          61,
+          151,
+          60
+        ],
+        "gray": [
+          162,
+          162,
+          161
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6612,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 2352,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7396,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1568,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6564,
+        "outer_green_count": 4996
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1960,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 7004,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6808,
+        "outer_green_count": 5044
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0,
+        "tree_vertical": 0,
+        "green": [
+          40,
+          121,
+          39
+        ],
+        "gray": [
+          132,
+          132,
+          131
+        ],
+        "expected_tree_pixels": 1764,
+        "expected_stone_pixels": 116,
+        "tree_missing": 0,
+        "stone_missing": 0,
+        "false_green": 0,
+        "false_gray": 0,
+        "green_count": 6808,
+        "outer_green_count": 5044
+      }
+    ]
+  }
+}

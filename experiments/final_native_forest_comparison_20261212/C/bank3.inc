@@ -1,0 +1,487 @@
+; bank 3 renderer
+ org $3000
+ rorg $f000
+ jmp Init
+ jmp OverscanWait
+Init:
+ sei
+ cld
+ ldx #$ff
+ txs
+ lda #0
+Clear:
+ sta $00,x
+ dex
+ bne Clear
+ sta VSYNC
+ lda #1
+ sta title
+ ; set initial room via logic reset style (initialize here)
+ lda #4
+ sta shade
+ sta renderShade
+ lda #3
+ sta stone
+ lda #$f0
+ sta joyprev
+ lda #$0e
+ sta COLUP0
+ lda #$02
+ sta COLUP1
+ lda #$c8
+ sta COLUPF
+ lda #$c2
+ sta COLUBK
+ lda #0
+ sta NUSIZ0
+ sta NUSIZ1
+ sta CTRLPF
+ lda #2
+ sta VBLANK
+FrameStart:
+ lda #2
+ sta VSYNC
+ sta WSYNC
+ sta WSYNC
+ sta WSYNC
+ lda #0
+ sta VSYNC
+ ; 208 visible field lines versus 192 text lines. Reduce game VBLANK budget.
+ ldx title
+ lda VTimers,x
+ nop
+ sta TIM64T
+ ; VBLANK helper computes both interpolated positions and six clipped row pointers.
+ jmp $ff90
+VBlankContinue:
+ lda #1
+ sta CTRLPF
+ ; Bank2 has prepared position and six low-byte pointers per sprite.
+ lda ox
+ ldx #0
+ jsr Position
+ lda hx
+ ldx #1
+ jsr Position
+ sta WSYNC
+ sta HMOVE
+ lda #>TerrainNormalBlank
+ sta PFLeft1Ptr+1
+ sta PFRight1Ptr+1
+ lda #>TerrainReverseBlank
+ sta PFLeft2Ptr+1
+ sta PFRight2Ptr+1
+ lda #$ff
+ sta row
+ lda #6
+ sta rowsLeft
+ lda title
+ cmp #2
+ beq CodaMap
+ jmp GameMap
+CodaMap:
+ ldy codaStage
+ lda CodaBG,y
+ sta COLUBK
+ lda #0
+ sta COLUP1
+ lda CodaOwl,y
+ sta COLUP0
+ tya
+ clc
+ adc #6
+ tax
+ jmp ChoosePF
+GameMap:
+ ldx slot
+ lda ActBySlot,x
+ tay
+ lda ActBG,y
+ IF DAMAGE
+ ldx title
+ bne DamageBGReady
+ ldx hurtDelay
+ beq WarningBGCheck
+ lda #$02
+ bne DamageBGReady
+WarningBGCheck:
+ ldx warnFlag
+ beq DamageBGReady
+ lda ActWarnBG,y
+DamageBGReady:
+ ENDIF
+ sta COLUBK
+ lda ActOwl,y
+ sta COLUP0
+ lda ActPresence,y
+ sta COLUP1
+ tya
+ ldx won
+ beq ChooseColor
+ clc
+ adc #3
+ChooseColor:
+ tax
+ChoosePF:
+ ; X selects one of ten static green/neutral-gray profiles.
+ lda GreenByProfile,x
+ sta Green
+ lda GrayByProfile,x
+ sta Gray
+ ldx map
+ lda MapPF,x
+ sta pfindex
+ lda StoneRowsG1,x
+ sta StoneRow
+ lda StoneKernelLo,x
+ sta StoneK
+ lda StoneKernelHi,x
+ sta StoneK+1
+ ldx map
+ lda StoneUsesGrayX,x
+ beq StoneColorGreen
+ lda Gray
+ bne StoneColorReady
+ beq StoneColorReady
+StoneColorGreen:
+ lda Green
+StoneColorReady:
+ sta StoneXMode
+ lda #0
+ sta PF0
+BlankWait:
+ lda INTIM
+ bne BlankWait
+ ; Eight actual forest scanlines before the unscaled game board.
+ lda #0
+ sta GRP0
+ sta GRP1
+ lda Green
+ sta COLUPF
+ ldy #9
+TopBorder:
+ sta WSYNC
+ lda #0
+ sta VBLANK
+ lda BorderPF0,y
+ sta PF0
+ lda BorderPF1,y
+ sta PF1
+ lda BorderPF2,y
+ sta PF2
+ dey
+ bpl TopBorder
+RowSetup:
+ ; Two setup scanlines per 32-line cell, then 30 visible terrain rows.
+ sta WSYNC
+RowSetupBody:
+ lda #0
+ sta PF1
+ sta PF2
+SetupCommon:
+ sta GRP0
+ sta GRP1
+ inc row
+ ldx row
+ lda OwlRows,x
+ sta optr
+ ; All row kernels restore green before the last visible clock.
+ cpx StoneRow
+ beq UseStoneKernel
+ lda #<Kernel
+ sta RowKernel
+ lda #>Kernel
+ sta RowKernel+1
+ jmp RowUseGreen
+UseStoneKernel:
+ lda StoneK
+ sta RowKernel
+ lda StoneK+1
+ sta RowKernel+1
+ lda StoneXMode
+ jmp RowGreenReady
+RowUseGreen:
+ lda Green
+RowGreenReady:
+ sta RowXColor
+KernelSelected:
+ sta WSYNC
+ lda #$30
+ sta PF0
+ ldx row
+ lda ShadeRows,x
+ sta hptr
+ ldx pfindex
+ lda PFLeft1Lo,x
+ sta PFLeft1Ptr
+ lda PFLeft2Lo,x
+ sta PFLeft2Ptr
+ lda PFRight1Lo,x
+ sta PFRight1Ptr
+ lda PFRight2Lo,x
+ sta PFRight2Ptr
+ ldy #29
+ ldx RowXColor
+ lda (optr),y
+ jmp (RowKernel)
+Kernel:
+ sta WSYNC
+ sta GRP0
+ lda SidePF,y
+ sta PF0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda (PFRight1Ptr),y
+ nop
+ nop
+ nop
+ sta PF2
+ lda (PFRight2Ptr),y
+ sta PF1
+ dey
+ bmi KernelDone
+ lda (optr),y
+ jmp Kernel
+KernelDone:
+ jmp NextRow
+NextRow:
+ sta WSYNC
+ inc pfindex
+ dec rowsLeft
+ beq RowsDoneAfterSync
+ jmp RowSetupBody
+RowsDoneAfterSync:
+ ; First bottom-border scanline is the WSYNC already taken by NextRow.
+ ldy #0
+BottomBorder:
+ lda #0
+ sta GRP0
+ sta GRP1
+ lda Green
+ sta COLUPF
+ lda BottomPF0,y
+ sta PF0
+ lda BottomPF1,y
+ sta PF1
+ lda BottomPF2,y
+ sta PF2
+ iny
+ cpy #10
+ sta WSYNC
+ bne BottomBorder
+ lda #2
+ sta VBLANK
+ lda #0
+ sta PF0
+ sta PF1
+ sta PF2
+ sta GRP0
+ sta GRP1
+ lda #27
+ sta TIM64T
+ jmp $ffb0
+OverscanWait:
+ jmp $ffc6
+WaitTimer:
+ lda INTIM
+ bne WaitTimer
+ sta WSYNC
+ jmp FrameStart
+Position:
+ sec
+ sta WSYNC
+Coarse:
+ sbc #15
+ bcs Coarse
+ eor #7
+ asl
+ asl
+ asl
+ asl
+ sta HMP0,x
+ sta RESP0,x
+ rts
+VTimers: byte 28,43,28,43,43,28,43,28
+ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2
+ActBG: byte $b2,$62,$a2
+ IF DAMAGE
+ActWarnBG: byte $44,$34,$84
+ ENDIF
+; Legacy constant tables retained for byte identity; active field uses ColorProfile*.
+ActOwl: byte $0e,$0e,$0c
+ActPresence: byte 0,0,0
+CodaBG: byte $a2,$82,$02,$00
+; Legacy coda PF constants retained; active coda uses ColorProfile*.
+CodaOwl: byte $0e,$0a,$04,$00
+RenderEnd:
+ include "terrain_g.inc"
+ include "sprites_g.inc"
+
+KernelStone2:
+ sta WSYNC
+ sta GRP0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda Gray
+ sta.w COLUPF
+ lda (PFRight1Ptr),y
+ nop
+ stx COLUPF
+ sta.w PF2
+ lda (PFRight2Ptr),y
+ sta PF1
+ dey
+ bmi KernelStone2Done
+ lda (optr),y
+ jmp KernelStone2
+KernelStone2Done:
+ jmp NextRow
+KernelStone3:
+ sta WSYNC
+ sta GRP0
+ lda SidePF,y
+ sta PF0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda Gray
+ sta COLUPF
+ lda (PFRight1Ptr),y
+ sta PF2
+ lda #0
+ stx COLUPF
+ sta PF1
+ dey
+ bmi KernelStone3Done
+ lda (optr),y
+ jmp KernelStone3
+KernelStone3Done:
+ jmp NextRow
+KernelStone3a:
+ sta WSYNC
+ sta GRP0
+ lda SidePF,y
+ sta PF0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda #0
+ nop
+ bit Green
+ stx COLUPF
+ sta.w PF2
+ lda #0
+ sta PF1
+ lda Green
+ sta COLUPF
+ dey
+ bmi KernelStone3aDone
+ lda (optr),y
+ jmp KernelStone3a
+KernelStone3aDone:
+ jmp NextRow
+KernelStone4:
+ sta WSYNC
+ sta GRP0
+ lda SidePF,y
+ sta PF0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda Gray
+ sta COLUPF
+ lda (PFRight1Ptr),y
+ sta PF2
+ lda (PFRight2Ptr),y
+ sta PF1
+ stx COLUPF
+ dey
+ bmi KernelStone4Done
+ lda (optr),y
+ jmp KernelStone4
+KernelStone4Done:
+ jmp NextRow
+KernelStone6:
+ sta WSYNC
+ lda (optr),y
+ sta GRP0
+ lda (hptr),y
+ sta GRP1
+ lda (PFLeft1Ptr),y
+ sta PF1
+ lda (PFLeft2Ptr),y
+ sta PF2
+ lda (PFRight1Ptr),y
+ nop
+ nop
+ nop
+ nop
+ sta PF2
+ lda (PFRight2Ptr),y
+ sta PF1
+ stx COLUPF
+ lda Green
+ sta.w COLUPF
+ dey
+ bpl KernelStone6
+ jmp NextRow
+GreenByProfile: byte $c6,$c6,$c4,$c6,$c6,$c4,$c4,$c2,$c2,0
+GrayByProfile: byte 8,8,6,10,10,8,6,4,2,0
+StoneRowsG1:
+ byte $00,$01,$03,$01,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,$ff
+StoneKernelLo: byte <KernelStone3,<KernelStone4,<KernelStone6,<KernelStone3a,<KernelStone2,<KernelStone6,<KernelStone6,<KernelStone2,<KernelStone3,<KernelStone3,<KernelStone3,<KernelStone6,<KernelStone4,<KernelStone4,<KernelStone3,<KernelStone2
+StoneKernelHi: byte >KernelStone3,>KernelStone4,>KernelStone6,>KernelStone3a,>KernelStone2,>KernelStone6,>KernelStone6,>KernelStone2,>KernelStone3,>KernelStone3,>KernelStone3,>KernelStone6,>KernelStone4,>KernelStone4,>KernelStone3,>KernelStone2
+StoneUsesGrayX: byte 0,0,1,1,0,1,1,0,0,0,0,1,0,0,0,0
+ align 256
+SidePF: byte $10,$10,$10,$30,$30,$70,$70,$f0,$f0,$70,$70,$30,$30,$10,$10,$30,$70,$f0,$f0,$70,$70,$30,$30,$10,$10,$30,$70,$30,$10,$10
+BorderPF0: byte $00,$40,$40,$60,$60,$60,$e0,$f0,$f0,$f0
+BottomPF0: byte $00,$40,$40,$60,$60,$60,$e0,$f0,$f0,$f0
+BorderPF1: byte $04,$04,$06,$46,$46,$6e,$6f,$6f,$ef,$ff
+BottomPF1: byte $04,$04,$06,$46,$46,$6e,$6f,$6f,$ef,$ff
+BorderPF2: byte $00,$04,$44,$46,$66,$66,$6e,$ef,$ff,$ff
+BottomPF2: byte $00,$04,$44,$46,$66,$66,$6e,$ef,$ff,$ff
+
+DataEnd:
+ org $3f90
+ rorg $ff90
+ bit $fff8
+ org $3f99
+ rorg $ff99
+ jmp VBlankContinue
+ org $3fb0
+ rorg $ffb0
+ bit $fff7
+ jmp $f000
+ org $3fc3
+ rorg $ffc3
+ jmp $f003
+ org $3fc6
+ rorg $ffc6
+ bit $fff6
+ org $3fd3
+ rorg $ffd3
+ jmp WaitTimer
+ org $3fe0
+ rorg $ffe0
+ bit $fff9
+ jmp $f000
+ org $3ffc
+ rorg $fffc
+ word $ffe0,$ffe0

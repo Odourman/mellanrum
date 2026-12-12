@@ -1,0 +1,392 @@
+[
+  {
+    "map": "01",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 196,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "map": "02",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 588,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      0,
+      14,
+      2
+    ]
+  },
+  {
+    "map": "03",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1568,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      14,
+      28,
+      3
+    ]
+  },
+  {
+    "map": "04",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 784,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "map": "05",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1372,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      7,
+      3,
+      3
+    ]
+  },
+  {
+    "map": "06",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1960,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      15,
+      7,
+      1
+    ]
+  },
+  {
+    "map": "07B",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1960,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      28,
+      5,
+      2
+    ]
+  },
+  {
+    "map": "08",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 2744,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      38,
+      28,
+      0
+    ]
+  },
+  {
+    "map": "09",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1176,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      31,
+      39,
+      0
+    ]
+  },
+  {
+    "map": "10B",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1568,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      2,
+      37,
+      3
+    ]
+  },
+  {
+    "map": "11B",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 2352,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      17,
+      16,
+      2
+    ]
+  },
+  {
+    "map": "12",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1568,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      26,
+      0,
+      1
+    ]
+  },
+  {
+    "map": "13",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1960,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      12,
+      23,
+      3
+    ]
+  },
+  {
+    "map": "14B",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1764,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      5,
+      44,
+      3
+    ]
+  },
+  {
+    "map": "15B",
+    "win": 0,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "guard": true,
+    "checks": {
+      "tree": 1764,
+      "stone": 116
+    },
+    "mismatches": 0,
+    "first_fail": [],
+    "pf2_boundary": {
+      "76": 180
+    },
+    "color_writes": 71,
+    "origin": 33,
+    "state": [
+      26,
+      45,
+      3
+    ]
+  }
+]

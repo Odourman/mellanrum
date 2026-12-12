@@ -1,0 +1,414 @@
+{
+  "A": {
+    "sha256": "8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908",
+    "rom_diff": 0,
+    "size": 16384,
+    "bank3_data_end": "0xfe5a",
+    "tree_tree": 0,
+    "tree_side": 0,
+    "tree_stone": 0,
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      }
+    ],
+    "symbol_addresses_equal": true,
+    "non_art_bytes_equal": true
+  },
+  "B": {
+    "sha256": "6a07a3addf8455a4ef778a9ca91acb336e9038bcf801c0c6a56446608624440f",
+    "rom_diff": 67,
+    "size": 16384,
+    "bank3_data_end": "0xfe5a",
+    "tree_tree": 0,
+    "tree_side": 30,
+    "tree_stone": 0,
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 2,
+        "tree_stone": 0
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 4,
+        "tree_stone": 0
+      }
+    ],
+    "symbol_addresses_equal": true,
+    "non_art_bytes_equal": true
+  },
+  "C": {
+    "sha256": "8a073bebdabe209c514264420d73a29945892a0a5726d8d44253ff79be84460d",
+    "rom_diff": 320,
+    "size": 16384,
+    "bank3_data_end": "0xfe5a",
+    "tree_tree": 186,
+    "tree_side": 81,
+    "tree_stone": 3,
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 3,
+        "tree_stone": 0
+      },
+      {
+        "map": "03",
+        "tree_tree": 18,
+        "tree_side": 6,
+        "tree_stone": 0
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 3
+      },
+      {
+        "map": "05",
+        "tree_tree": 7,
+        "tree_side": 12,
+        "tree_stone": 0
+      },
+      {
+        "map": "06",
+        "tree_tree": 7,
+        "tree_side": 6,
+        "tree_stone": 0
+      },
+      {
+        "map": "07B",
+        "tree_tree": 11,
+        "tree_side": 3,
+        "tree_stone": 0
+      },
+      {
+        "map": "08",
+        "tree_tree": 47,
+        "tree_side": 12,
+        "tree_stone": 0
+      },
+      {
+        "map": "09",
+        "tree_tree": 7,
+        "tree_side": 6,
+        "tree_stone": 0
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 3,
+        "tree_stone": 0
+      },
+      {
+        "map": "11B",
+        "tree_tree": 14,
+        "tree_side": 3,
+        "tree_stone": 0
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "13",
+        "tree_tree": 29,
+        "tree_side": 3,
+        "tree_stone": 0
+      },
+      {
+        "map": "14B",
+        "tree_tree": 18,
+        "tree_side": 12,
+        "tree_stone": 0
+      },
+      {
+        "map": "15B",
+        "tree_tree": 28,
+        "tree_side": 12,
+        "tree_stone": 0
+      }
+    ],
+    "symbol_addresses_equal": true,
+    "non_art_bytes_equal": true
+  },
+  "C2": {
+    "sha256": "762e0add624f1c2c8d6c82193a98fbfa52f6c7ffd12bf2686e0a67ff48f7411c",
+    "rom_diff": 252,
+    "size": 16384,
+    "bank3_data_end": "0xfe5a",
+    "tree_tree": 0,
+    "tree_side": 0,
+    "tree_stone": 0,
+    "per_map": [
+      {
+        "map": "01",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "02",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "03",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "04",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "05",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "06",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "07B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "08",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "09",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "10B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "11B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "12",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "13",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "14B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      },
+      {
+        "map": "15B",
+        "tree_tree": 0,
+        "tree_side": 0,
+        "tree_stone": 0
+      }
+    ],
+    "symbol_addresses_equal": true,
+    "non_art_bytes_equal": true
+  }
+}
