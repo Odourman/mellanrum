@@ -1,3 +1,11 @@
+## MAIN VIII – huvudkampanj prioriteras framför FRI SKOG – användarbeslut 2026-12-12
+
+Användaren: "Vi kan offra upp fri skog om det behövs. Huvud spelet är viktigast. Sedan kan vi bestämma hur fri skog ska vara, eller om det ens ska vara."
+
+Bindande prioritering: huvudkampanjens spelmässiga, konstnärliga och tekniska kvalitet har företräde. Den tidigare planeringsreserven för FRI SKOG (1248 B, inklusive 96 B i bank 3) är inte längre ett obligatoriskt resurskrav för kampanjens framtida kvalificering. Resurser får planeras för huvudkampanjen först; FRI SKOG kan förenklas, skjutas upp eller utgå efter separat ägarbeslut när den faktiska resursbilden är känd. Detta är inte ett definitivt borttagningsbeslut. Bevara frysta referenser och tidigare FRI-underlag; inga produktändringar, radering, ändrad hårdvarugräns, ny implementation, specialistaktivering, cutover eller release härmed. Övriga skyddade kampanjkrav och granskningsgrindar kvarstår.
+
+---
+
 ## MAIN VII Bristningen, två Närvaror och befrielsen – designintag 2026-12-12
 
 [MAIN review](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md). Matematiskt underlag accepterat med avgränsning, exakta15 faropositioner/36f död/8 intrång/1200f coda/ny F-durkomposition rekommenderas som granskningsförslag, inte slutlig canon. Logiskt centruminträde måste göras visuellt begripligt; 162 P1-överlapp kräver läsbarhetsbevis. Ingen fysisk pixelkontakt- eller ljudacceptans. PUSSEL LOGIK nästa separat aktiverade uppdrag, GRAPHICS/AUDIO därefter, HEALTH separat. Ingen ROM, FRI, cutover eller release.
