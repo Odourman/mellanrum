@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Rupture campaign design reviewed (2026-12-12)
+
+**Phase:** MAIN_DESIGN_MODEL_INTAKE_PASS_BOUNDED / EXACT_DESIGN_PROVISIONAL / INDEPENDENT_LOGIC_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared PUSSEL LOGIK order](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md). Locked design5784c8cba333ee608cbc628ad7a663652ab06b7e. Actual ZIP553764B SHA256 0c145fb6b5fdee43888a54173dbd1c18bca463259cb12b63c3334f57e98393db,31 manifest PASS. Own BFS all556 candidate and11733/46932 selected graph comparisons match;8 trigger proofs reproduced;1079 fatal,162 overlap,0 forced reset; L133→135. Three delivered model scripts replayed exact. Exact hazard visual contact, human difficulty, new music/art, combined native resources pending. CONTROL remains frozen, no independent specialist or native test yet. FRI separate.
+
+---
+
 ## CURRENT — MAIN VII — musical direction / abstract hazard clarification (2026-12-12)
 
 **Phase:** OWNER_MUSICAL_DIRECTION_CLARIFIED / LITERAL_FIRE_REJECTED / DESIGN_ORDER_ADDENDUM / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_RELEASE.
