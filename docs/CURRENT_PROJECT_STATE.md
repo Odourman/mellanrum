@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — graphics/audio source-only intake (2026-12-12)
+
+**Phase:** ART_AUDIO_SOURCE_ONLY_ACCEPTED / NATIVE_FEASIBILITY_OPEN / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_HEALTH_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared 10B34 gate](https://github.com/Odourman/mellanrum/blob/a5ecb15acbf605ec43e692f0ff549ae21e39000b/docs/MAIN_VIII_GRAPHICS_AUDIO_INTAKE_AND_10B34_GATE_2026-12-12.md). Owner-forwarded 198-member art/audio ZIP reproduced (197 manifest,176 generated,31 static,15 Git chunks PASS); separate earlier232-member alternative preserved, no mixing. 16x32 B recommended as unqualified art target, four-bit A diagnostic only; owner final art/real audio acceptance pending. Combined P0/P1 readability, bank3 timing, RAM and coda native feasibility open. 10B34 revised full oracle next, no broad map search or ROM modification; HEALTH requires separate activation after reviewed delta. FRI reserve optional.
+
+---
+
 ## CURRENT — MAIN VIII — graphics/audio order prepared (2026-12-12)
 
 **Phase:** 10B34_DESIGN_DELTA / ART_AUDIO_ORDER_PREPARED / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_NATIVE_INTEGRATION / NO_CUTOVER / NO_RELEASE.
