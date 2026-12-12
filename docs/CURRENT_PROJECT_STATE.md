@@ -1,3 +1,11 @@
+## CURRENT — MAIN VII — Ember / dual Presence / liberation coda design gate (2026-12-12)
+
+**Phase:** OWNER_NEW_ARTISTIC_DIRECTION_ACCEPTED / EXACT_NEW_RULES_AND_ASSETS_PENDING / COORDINATED_DESIGN_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated design order](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Preserve fixed15/14, U3, Music B/CH1 and visible black Presence. New direction: lethal stationary cell including crossings, localized dissolution/reset, old invisible Presence alongside current one with escalating intrusions, spectacular forest-opening/flight finale and two-channel music. Exact model/art/implementation pending. CONTROL SHA256 8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908. First PUSSELDESIGN, independent logic review and targeted art/audio then separately authorized HEALTH. FRI SKOG separate. No new ROM/build or specialist activation.
+
+---
+
 ## CURRENT — MAIN VII — final native forest comparison reviewed (2026-12-12)
 
 **Phase:** MAIN_FOREST_COMPARISON_INTAKE_PASS_BOUNDED / KEEP_EXACT_CONTROL / P_ART_REJECTED / C2_DIAGNOSTIC_ONLY / OWNER_ART_DECISION_PENDING / FRI_DESIGN_DECISION_PENDING / NO_CUTOVER / NO_RELEASE.
