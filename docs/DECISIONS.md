@@ -1,3 +1,9 @@
+## MAIN VII Bristningen, två Närvaror och befrielsen – designintag 2026-12-12
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md). Matematiskt underlag accepterat med avgränsning, exakta15 faropositioner/36f död/8 intrång/1200f coda/ny F-durkomposition rekommenderas som granskningsförslag, inte slutlig canon. Logiskt centruminträde måste göras visuellt begripligt; 162 P1-överlapp kräver läsbarhetsbevis. Ingen fysisk pixelkontakt- eller ljudacceptans. PUSSEL LOGIK nästa separat aktiverade uppdrag, GRAPHICS/AUDIO därefter, HEALTH separat. Ingen ROM, FRI, cutover eller release.
+
+---
+
 ## MAIN VII musik och abstrakt fara – användarförtydligande 2026-12-12
 
 Användaren anger F-dur som musikaliskt centrum med d-mollpassager, ca72 BPM/4/4, F/Dm/Bb/C och lånat Fm, Twin Peaks-inspirerad harmonik. Bokstavlig eld avvisas uttryckligen. [Bindande konstnärligt förtydligande och designaddendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md). Befintlig Music B D-F-Bb-C-basgång skyddad som referens; exakt nytt arrangemang ej beslutat. Faran är fortsatt kontaktletal även vid passage, men ska gestaltas abstrakt, inte som skogsbrand. "Bristningen" endast MAIN-förslag. Ingen ROM-ändring eller ny aktivering.
