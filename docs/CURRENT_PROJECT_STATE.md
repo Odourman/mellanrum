@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — graphics/audio order prepared (2026-12-12)
+
+**Phase:** 10B34_DESIGN_DELTA / ART_AUDIO_ORDER_PREPARED / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_NATIVE_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[GRAPHICS/AUDIO order](https://github.com/Odourman/mellanrum/blob/432693b6347c1abf7071ecd7d5672f6b7c2056d9/docs/MAIN_VIII_GRAPHICS_AUDIO_RUPTURE_LIBERATION_ORDER_2026-12-12.md). Owner assent interpreted in context as 10B34, other14 retained for playtest. Original cell29 design/audit untouched; revised logic oracle required before native integration. New art/audio source-only scope; user forwards prompt to specialist. No mandatory FRI reserve. No product modifications or HEALTH activation.
+
+---
+
 ## CURRENT — MAIN VIII — independent Rupture model audit accepted bounded (2026-12-12)
 
 **Phase:** MAIN_MODEL_REPRODUCTION_PASS / ACCEPT_BOUNDED / OWNER_DESIGN_DECISION_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
