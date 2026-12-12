@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — musical and hazard clarification
+
+M-VII-SRC-043: [Owner clarification and design addendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md), [actual Music B composition](https://github.com/Odourman/mellanrum/blob/2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23/experiments/harmonic_forest_music_phase_fix/composition.json) blob eb174e3d45013c53b01b37bce70d11a5ea62cc48. Supersedes conflicting artistic brief, not frozen ROM bytes. No implementation permission.
+
+---
+
 ## CURRENT — MAIN VII — Ember, simultaneous Presences and liberation coda
 
 M-VII-SRC-042: [User direction and coordinated prepared design order](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Existing CONTROL and fixed campaign sources retained. New feature exact design, native feasibility and acceptance open. No implementation permission.
