@@ -1,3 +1,9 @@
+## MAIN VII skogsarkitektur – intag 2026-12-12
+
+[MAIN:s faktiska modellgranskning och förberedd order](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). SOURCE_ONLY accepterad, P:s interna träd inte konstnärligt godkända (186/81 beräknade sammanfogade rasterradsförekomster). P perimeter-only och full P föreslås som avgränsade diagnostiska jämförelser mot fryst CONTROL. Q/R eller ändrad geometri kräver nytt beslut. Skademekanik REVISE, DAMAGE fryst, ingen WARNING-implementation. Separat aktivering krävs; ingen ROM, cutover eller release.
+
+---
+
 ## MAIN VII oberoende skadegranskning – intag 2026-12-12
 
 [MAIN:s reproduktion](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md). Accepterar PUSSEL LOGIK:s REVISE: matematisk modell godkänd, inte styrkt spelmässigt mervärde. CONTROL kvar som referens, DAMAGE fryst experiment. Omedelbar skada avråds. Ingen ny kartrevision; lokal feedback och praktisk jämförelse endast efter separat auktorisation. Ingen slutlig regeländring, ROM eller senare etapp.
