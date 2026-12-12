@@ -1,0 +1,6 @@
+# MAIN VIII – independent final campaign logic audit
+2026-12-12. MODEL_PASS / ACCEPT_BOUNDED / TARGETED_DESIGN_REVIEW_REQUIRED.
+
+Complete reproducible archive in this directory (60854 bytes, SHA256 4c129bc96e41dabe24932707b290ddcb3ff6f26313cec657b0447f6a886540af; Git blob 232a1b7261cec8c173082f8fc4b4111237e8d865). 26/26 payload manifest, CRC PASS. [Identical Drive copy](https://drive.google.com/file/d/1LXZVNhamYoQmOlGTzUicujwxuuF9lTJq/view).
+
+Original independent report, Python source, exhaustive candidate table, per-room/edge comparisons, contact and input witnesses, abstract mode tests and logs retained. All five scripts re-executed and all six JSON outputs byte-identical; reproduction logs included. Locked source and native CONTROL hashes in report. 556 candidates, 11733 states, 46932 edges, 1079 fatal, zero dead, eight trigger proofs, 120 suffix wins. Recommend focused 10B cell29/34 comparison, explicit directional boundary equality and legible marker including P1 overlap before separately authorized implementation. 13–15 retained as proposed test placements. No native build/test, art/audio acceptance, human playtest, product modification, merge, or release. Read REPORT_TO_MAIN_VII.md and RECHECK_MAIN_VIII/REPRODUCTION.md inside archive; historical recipient name preserved. Branch for audit only, no PR.
