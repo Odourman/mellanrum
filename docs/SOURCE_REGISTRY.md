@@ -1,3 +1,9 @@
+## MAIN VIII — independent Rupture model audit (2026-12-12)
+
+[Locked audit publication](https://github.com/Odourman/mellanrum/tree/9d7f1ce7818dd6e94b2f99a648993d00483c10e7/audits/main-viii-rupture-20261212); [Drive ZIP](https://drive.google.com/file/d/1LXZVNhamYoQmOlGTzUicujwxuuF9lTJq/view); [Issue #78 handoff](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7655727457); [MAIN VIII reproduction/intake](https://github.com/Odourman/mellanrum/blob/f84a16aa21d17ba61b2f2ecee2d2412842f8495e/docs/MAIN_VIII_RUPTURE_INDEPENDENT_AUDIT_INTAKE_2026-12-12.md). 60854 B, SHA256 4c129bc96e41dabe24932707b290ddcb3ff6f26313cec657b0447f6a886540af. MAIN actual 26/26 manifest, five scripts and six byte-identical output JSON, identity checks PASS. 10B cell34 recommendation, not owner-approved/adopted. Native/human NOT_RUN. Campaign-first decision dd2496adf545ee609e7087ab3dd3d309a11e529a supersedes mandatory FRI planning reserve only.
+
+---
+
 ## CURRENT — MAIN VII — Rupture campaign exact design proposal
 
 M-VII-SRC-044: [Locked design](https://github.com/Odourman/mellanrum/tree/5784c8cba333ee608cbc628ad7a663652ab06b7e/design/rupture-two-presences-liberation-20261212), [Drive ZIP](https://drive.google.com/file/d/1IBLlUvmQaa5TLcOKqEXh4G8Ytu9tM9aD/view)553764B SHA256 0c145fb6b5fdee43888a54173dbd1c18bca463259cb12b63c3334f57e98393db. [MAIN review and prepared independent gate](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md).31 manifest PASS, own graph comparisons and three script replays PASS_BOUNDED. Design proposal, no native or owner exact approval.
