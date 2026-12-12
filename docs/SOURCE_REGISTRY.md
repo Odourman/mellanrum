@@ -1,3 +1,9 @@
+## CURRENT — MAIN VII — Rupture campaign exact design proposal
+
+M-VII-SRC-044: [Locked design](https://github.com/Odourman/mellanrum/tree/5784c8cba333ee608cbc628ad7a663652ab06b7e/design/rupture-two-presences-liberation-20261212), [Drive ZIP](https://drive.google.com/file/d/1IBLlUvmQaa5TLcOKqEXh4G8Ytu9tM9aD/view)553764B SHA256 0c145fb6b5fdee43888a54173dbd1c18bca463259cb12b63c3334f57e98393db. [MAIN review and prepared independent gate](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md).31 manifest PASS, own graph comparisons and three script replays PASS_BOUNDED. Design proposal, no native or owner exact approval.
+
+---
+
 ## CURRENT — MAIN VII — musical and hazard clarification
 
 M-VII-SRC-043: [Owner clarification and design addendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md), [actual Music B composition](https://github.com/Odourman/mellanrum/blob/2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23/experiments/harmonic_forest_music_phase_fix/composition.json) blob eb174e3d45013c53b01b37bce70d11a5ea62cc48. Supersedes conflicting artistic brief, not frozen ROM bytes. No implementation permission.
