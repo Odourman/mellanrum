@@ -1,3 +1,9 @@
+## MAIN VII musik och abstrakt fara – användarförtydligande 2026-12-12
+
+Användaren anger F-dur som musikaliskt centrum med d-mollpassager, ca72 BPM/4/4, F/Dm/Bb/C och lånat Fm, Twin Peaks-inspirerad harmonik. Bokstavlig eld avvisas uttryckligen. [Bindande konstnärligt förtydligande och designaddendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md). Befintlig Music B D-F-Bb-C-basgång skyddad som referens; exakt nytt arrangemang ej beslutat. Faran är fortsatt kontaktletal även vid passage, men ska gestaltas abstrakt, inte som skogsbrand. "Bristningen" endast MAIN-förslag. Ingen ROM-ändring eller ny aktivering.
+
+---
+
 ## MAIN VII nya konstnärliga inriktningen – 2026-12-12
 
 Användaren föredrar Glöden som farlig punkt även vid passage, bekräftar att synlig och äldre osynlig Närvaro ska samexistera, och accepterar den föreslagna spektakulära avslutningens inriktning. [Samlat designunderlag](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Exakta faropositioner, kontaktsemantik, intrång och codaoriginal återstår; ingen ny implementation eller slutligt artgodkännande. CONTROL fryst, äldre DAMAGE ej adopterad, FRI separat.
