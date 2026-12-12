@@ -1,0 +1,1170 @@
+{
+  "schema": "mellanrum-final-campaign-rupture-design-v1",
+  "status": "DESIGN_PROPOSED_PENDING_MAIN_OWNER_AND_INDEPENDENT_REVIEW",
+  "fixed_map_sha256": "fa9262d10faa33ffde20c1744dd69b7908d50b6174334f954f8c8b1a6b1bb23a",
+  "reference_CONTROL_sha256": "8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908",
+  "rooms": [
+    {
+      "room": 1,
+      "source_id": "01",
+      "hazard_cell": 16,
+      "x": 0,
+      "y": 2,
+      "password": null,
+      "intrusion": null
+    },
+    {
+      "room": 2,
+      "source_id": "02",
+      "hazard_cell": 22,
+      "x": 6,
+      "y": 2,
+      "password": "1908",
+      "intrusion": null
+    },
+    {
+      "room": 3,
+      "source_id": "03",
+      "hazard_cell": 19,
+      "x": 3,
+      "y": 2,
+      "password": "1392",
+      "intrusion": null
+    },
+    {
+      "room": 4,
+      "source_id": "04",
+      "hazard_cell": 36,
+      "x": 4,
+      "y": 4,
+      "password": "2719",
+      "intrusion": null
+    },
+    {
+      "room": 5,
+      "source_id": "05",
+      "hazard_cell": 19,
+      "x": 3,
+      "y": 2,
+      "password": "9038",
+      "intrusion": null
+    },
+    {
+      "room": 6,
+      "source_id": "06",
+      "hazard_cell": 46,
+      "x": 6,
+      "y": 5,
+      "password": "9180",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "I_HINT",
+        "frames": 18,
+        "blocking": false,
+        "name": "En frånvaro i ramen",
+        "visual": [
+          [
+            0,
+            6,
+            "top frame left segment loses a branch"
+          ],
+          [
+            6,
+            12,
+            "hold missing segment"
+          ],
+          [
+            12,
+            18,
+            "restore branch gradually"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            6,
+            "CH0 baseline minus 1, CH1 normal cue expires"
+          ],
+          [
+            6,
+            18,
+            "CH0 baseline, no new cue"
+          ]
+        ],
+        "scope": "perimeter only",
+        "perimeter_segment": "top left quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 7,
+      "source_id": "07B",
+      "hazard_cell": 12,
+      "x": 4,
+      "y": 1,
+      "password": "9702",
+      "intrusion": null
+    },
+    {
+      "room": 8,
+      "source_id": "08",
+      "hazard_cell": 11,
+      "x": 3,
+      "y": 1,
+      "password": "2091",
+      "intrusion": {
+        "trigger": "settled_count",
+        "threshold": 3,
+        "id": "II_HINT",
+        "frames": 24,
+        "blocking": false,
+        "name": "Den förskjutna kanten",
+        "visual": [
+          [
+            0,
+            6,
+            "upper and lower frame offset one PF group inward within gutter"
+          ],
+          [
+            6,
+            18,
+            "hold asymmetric negative gap"
+          ],
+          [
+            18,
+            24,
+            "return to original perimeter"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            12,
+            "CH0 baseline minus 1"
+          ],
+          [
+            12,
+            24,
+            "CH0 baseline"
+          ]
+        ],
+        "scope": "perimeter only",
+        "perimeter_segment": "top right quarter + bottom left quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 9,
+      "source_id": "09",
+      "hazard_cell": 33,
+      "x": 1,
+      "y": 4,
+      "password": "3809",
+      "intrusion": null
+    },
+    {
+      "room": 10,
+      "source_id": "10B",
+      "hazard_cell": 29,
+      "x": 5,
+      "y": 3,
+      "password": "1820",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "III_HINT",
+        "frames": 30,
+        "blocking": false,
+        "name": "Skogen slutar svara",
+        "visual": [
+          [
+            0,
+            8,
+            "small bottom frame section vanishes"
+          ],
+          [
+            8,
+            22,
+            "negative perimeter seam remains"
+          ],
+          [
+            22,
+            30,
+            "restore original frame"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            6,
+            "CH1 AUDC8 AUDF12 AUDV1=2"
+          ],
+          [
+            6,
+            22,
+            "CH1 silent; CH0 baseline minus 1"
+          ],
+          [
+            22,
+            30,
+            "CH0 baseline; no stale cue"
+          ]
+        ],
+        "scope": "perimeter only",
+        "perimeter_segment": "bottom right quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 11,
+      "source_id": "11B",
+      "hazard_cell": 10,
+      "x": 2,
+      "y": 1,
+      "password": "3082",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "I_INTRUSION",
+        "frames": 36,
+        "blocking": true,
+        "name": "En ofullständig silhuett",
+        "visual": [
+          [
+            0,
+            8,
+            "frame opens one negative notch"
+          ],
+          [
+            8,
+            24,
+            "subtract a stepped negative silhouette from one tree crown and frame; frozen"
+          ],
+          [
+            24,
+            36,
+            "restore tree then frame"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            8,
+            "CH0 -1; CH1 AUDC8 AUDF16 AUDV1=1"
+          ],
+          [
+            8,
+            24,
+            "both channels silent"
+          ],
+          [
+            24,
+            36,
+            "CH0 volume ramps 0 to current base; CH1 silent"
+          ]
+        ],
+        "scope": "frozen tableau, preserve owl, visible Presence, stone and rupture",
+        "crop_cells": [
+          2
+        ],
+        "crop_rows_from_top_visible": [
+          1,
+          8
+        ],
+        "crop_phase": "only middle hold interval, restore before rearm",
+        "perimeter_segment": "upper left quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 12,
+      "source_id": "12",
+      "hazard_cell": 32,
+      "x": 0,
+      "y": 4,
+      "password": "8290",
+      "intrusion": {
+        "trigger": "settled_count",
+        "threshold": 4,
+        "id": "II_INTRUSION",
+        "frames": 24,
+        "blocking": true,
+        "name": "Ett omöjligt eko",
+        "visual": [
+          [
+            0,
+            6,
+            "one side of frame displaced outwards"
+          ],
+          [
+            6,
+            18,
+            "dim tree palette one luminance step, retain shapes"
+          ],
+          [
+            18,
+            24,
+            "restore palette and frame"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            6,
+            "CH0 -1"
+          ],
+          [
+            6,
+            18,
+            "both silent"
+          ],
+          [
+            18,
+            24,
+            "CH0 restore"
+          ]
+        ],
+        "scope": "frozen tableau",
+        "perimeter_segment": "right side upper third",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 13,
+      "source_id": "13",
+      "hazard_cell": 26,
+      "x": 2,
+      "y": 3,
+      "password": "8029",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "III_INTRUSION",
+        "frames": 42,
+        "blocking": true,
+        "name": "Den lånade skuggan",
+        "visual": [
+          [
+            0,
+            6,
+            "perimeter loses one asymmetric section"
+          ],
+          [
+            6,
+            30,
+            "negative diagonal suggestion in peripheral tree crowns; subdued violet background"
+          ],
+          [
+            30,
+            36,
+            "hold negative void without flash"
+          ],
+          [
+            36,
+            42,
+            "restore exact normal scene"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            6,
+            "CH0 fade current note, CH1 silent"
+          ],
+          [
+            6,
+            22,
+            "F2 CH0 vol2 + Ab3 CH1 vol2"
+          ],
+          [
+            22,
+            30,
+            "F2 CH0 vol2 + C4 CH1 vol1"
+          ],
+          [
+            30,
+            36,
+            "both silent"
+          ],
+          [
+            36,
+            42,
+            "restore underlying beat with short volume ramp"
+          ]
+        ],
+        "scope": "frozen tableau, Fm borrowing",
+        "crop_cells": [
+          21
+        ],
+        "crop_rows_from_top_visible": [
+          1,
+          8
+        ],
+        "crop_phase": "only middle hold interval, restore before rearm",
+        "perimeter_segment": "bottom left quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 14,
+      "source_id": "14B",
+      "hazard_cell": 6,
+      "x": 6,
+      "y": 0,
+      "password": "2930",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "IV_INTRUSION",
+        "frames": 48,
+        "blocking": true,
+        "name": "Skogen har ett hål",
+        "visual": [
+          [
+            0,
+            12,
+            "irregular negative opening in two frame sections"
+          ],
+          [
+            12,
+            32,
+            "subtract crowns from two trees on opposite halves; background subdued; hold"
+          ],
+          [
+            32,
+            48,
+            "restore crowns then perimeter"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            8,
+            "CH1 AUDC8 AUDF9 AUDV1=2, CH0 -1"
+          ],
+          [
+            8,
+            32,
+            "both silent"
+          ],
+          [
+            32,
+            48,
+            "CH0 gradual restore"
+          ]
+        ],
+        "scope": "frozen tableau",
+        "crop_cells": [
+          11,
+          7
+        ],
+        "crop_rows_from_top_visible": [
+          1,
+          8
+        ],
+        "crop_phase": "only middle hold interval, restore before rearm",
+        "perimeter_segment": "top left quarter + bottom right quarter",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    },
+    {
+      "room": 15,
+      "source_id": "15B",
+      "hazard_cell": 25,
+      "x": 1,
+      "y": 3,
+      "password": "9271",
+      "intrusion": {
+        "trigger": "prewin_deflection",
+        "threshold": 1,
+        "id": "V_INTRUSION",
+        "frames": 36,
+        "blocking": true,
+        "name": "Det som inte finns",
+        "visual": [
+          [
+            0,
+            8,
+            "single wide break in upper frame"
+          ],
+          [
+            8,
+            24,
+            "darken peripheral forest, retain all active markers"
+          ],
+          [
+            24,
+            36,
+            "reconstruct frame and palette"
+          ]
+        ],
+        "audio": [
+          [
+            0,
+            6,
+            "CH1 AUDC8 AUDF18 AUDV1=1, CH0 -1"
+          ],
+          [
+            6,
+            24,
+            "both silent"
+          ],
+          [
+            24,
+            36,
+            "CH0 restore"
+          ]
+        ],
+        "scope": "frozen tableau, do not reveal horizon yet",
+        "perimeter_segment": "top middle half",
+        "perimeter_model_units": "quarters of top/bottom length, thirds of side; mask clipped to existing frame outside 8x6 cells"
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "id": "01",
+      "trees": [
+        18
+      ],
+      "owl": 0,
+      "stone": 3,
+      "hunter": 4,
+      "heading": 0,
+      "act": 1,
+      "name": "Första avståndet",
+      "source": "V2:T1"
+    },
+    {
+      "id": "02",
+      "trees": [
+        16,
+        25,
+        34
+      ],
+      "owl": 0,
+      "stone": 12,
+      "hunter": 14,
+      "heading": 2,
+      "act": 1,
+      "name": "Stenen väntar",
+      "source": "V2:T2"
+    },
+    {
+      "trees": [
+        12,
+        17,
+        22,
+        35,
+        36,
+        37,
+        39,
+        40
+      ],
+      "owl": 14,
+      "stone": 30,
+      "hunter": 28,
+      "heading": 3,
+      "id": "03",
+      "act": 1,
+      "name": "Vändningen",
+      "source": "search seed 26001208 trial 4298"
+    },
+    {
+      "id": "04",
+      "trees": [
+        2,
+        10,
+        18,
+        26
+      ],
+      "owl": 0,
+      "stone": 11,
+      "hunter": 4,
+      "heading": 0,
+      "act": 1,
+      "name": "Det genomskinliga målet",
+      "source": "V2:T3"
+    },
+    {
+      "id": "05",
+      "trees": [
+        10,
+        18,
+        23,
+        24,
+        39,
+        46,
+        47
+      ],
+      "owl": 7,
+      "stone": 26,
+      "hunter": 3,
+      "heading": 3,
+      "act": 1,
+      "name": "Skogen svarar",
+      "source": "V2:A0"
+    },
+    {
+      "id": "06",
+      "trees": [
+        4,
+        14,
+        26,
+        31,
+        32,
+        33,
+        35,
+        38,
+        41,
+        43
+      ],
+      "owl": 15,
+      "stone": 6,
+      "hunter": 7,
+      "heading": 1,
+      "act": 2,
+      "name": "Den första knuten",
+      "source": "V2:B0"
+    },
+    {
+      "trees": [
+        6,
+        9,
+        10,
+        20,
+        22,
+        24,
+        26,
+        30,
+        38,
+        44
+      ],
+      "stone": 46,
+      "owl": 28,
+      "hunter": 5,
+      "heading": 2,
+      "id": "07B",
+      "act": 2
+    },
+    {
+      "trees": [
+        3,
+        4,
+        9,
+        10,
+        13,
+        15,
+        16,
+        19,
+        21,
+        22,
+        23,
+        32,
+        33,
+        36
+      ],
+      "owl": 38,
+      "stone": 18,
+      "hunter": 28,
+      "heading": 0,
+      "id": "08",
+      "act": 2,
+      "name": "Täta samband",
+      "source": "search seed 26001208 trial 4812"
+    },
+    {
+      "trees": [
+        0,
+        21,
+        25,
+        30,
+        40,
+        41
+      ],
+      "owl": 31,
+      "stone": 19,
+      "hunter": 39,
+      "heading": 0,
+      "id": "09",
+      "act": 2,
+      "name": "Tomrummets kant",
+      "source": "search seed 26001208 trial 6300"
+    },
+    {
+      "trees": [
+        0,
+        13,
+        18,
+        26,
+        33,
+        35,
+        43,
+        45
+      ],
+      "stone": 11,
+      "owl": 2,
+      "hunter": 37,
+      "heading": 3,
+      "id": "10B",
+      "act": 2
+    },
+    {
+      "trees": [
+        2,
+        7,
+        11,
+        13,
+        20,
+        21,
+        29,
+        34,
+        36,
+        37,
+        44,
+        46
+      ],
+      "stone": 27,
+      "owl": 17,
+      "hunter": 16,
+      "heading": 2,
+      "id": "11B",
+      "act": 3
+    },
+    {
+      "trees": [
+        9,
+        11,
+        14,
+        17,
+        22,
+        29,
+        37,
+        41
+      ],
+      "owl": 26,
+      "stone": 30,
+      "hunter": 0,
+      "heading": 1,
+      "id": "12",
+      "act": 3,
+      "name": "Fyra steg åt samma håll",
+      "source": "search seed 26001208 trial 3132"
+    },
+    {
+      "trees": [
+        2,
+        4,
+        5,
+        8,
+        13,
+        21,
+        33,
+        34,
+        41,
+        42
+      ],
+      "owl": 12,
+      "stone": 28,
+      "hunter": 23,
+      "heading": 3,
+      "id": "13",
+      "act": 3,
+      "name": "Den brutna korridoren",
+      "source": "search seed 26001208 trial 10557"
+    },
+    {
+      "trees": [
+        7,
+        11,
+        13,
+        16,
+        24,
+        35,
+        36,
+        46,
+        47
+      ],
+      "stone": 20,
+      "owl": 5,
+      "hunter": 44,
+      "heading": 3,
+      "id": "14B",
+      "act": 3
+    },
+    {
+      "trees": [
+        0,
+        1,
+        12,
+        22,
+        23,
+        32,
+        33,
+        46,
+        47
+      ],
+      "stone": 27,
+      "owl": 26,
+      "hunter": 45,
+      "heading": 3,
+      "id": "15B",
+      "act": 3
+    }
+  ],
+  "password_table": [
+    {
+      "room": 2,
+      "code": "1908",
+      "packed_bcd": [
+        25,
+        8
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 3,
+      "code": "1392",
+      "packed_bcd": [
+        19,
+        146
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 4,
+      "code": "2719",
+      "packed_bcd": [
+        39,
+        25
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 5,
+      "code": "9038",
+      "packed_bcd": [
+        144,
+        56
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 6,
+      "code": "9180",
+      "packed_bcd": [
+        145,
+        128
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 7,
+      "code": "9702",
+      "packed_bcd": [
+        151,
+        2
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 8,
+      "code": "2091",
+      "packed_bcd": [
+        32,
+        145
+      ],
+      "digit_change_presses_from_0000": 4
+    },
+    {
+      "room": 9,
+      "code": "3809",
+      "packed_bcd": [
+        56,
+        9
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 10,
+      "code": "1820",
+      "packed_bcd": [
+        24,
+        32
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 11,
+      "code": "3082",
+      "packed_bcd": [
+        48,
+        130
+      ],
+      "digit_change_presses_from_0000": 7
+    },
+    {
+      "room": 12,
+      "code": "8290",
+      "packed_bcd": [
+        130,
+        144
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 13,
+      "code": "8029",
+      "packed_bcd": [
+        128,
+        41
+      ],
+      "digit_change_presses_from_0000": 5
+    },
+    {
+      "room": 14,
+      "code": "2930",
+      "packed_bcd": [
+        41,
+        48
+      ],
+      "digit_change_presses_from_0000": 6
+    },
+    {
+      "room": 15,
+      "code": "9271",
+      "packed_bcd": [
+        146,
+        113
+      ],
+      "digit_change_presses_from_0000": 7
+    }
+  ],
+  "score": false,
+  "records": false,
+  "randomization": false,
+  "lives": false,
+  "HP": false,
+  "visible_presence": {
+    "rule": "exact CONTROL, ESWN 0..3, glide stops before trees/boundary/current shade; on safe accepted glide one patrol step in current heading or clockwise fallback, avoid final owl, trees and boundary; may occupy stone and hazard; no collision harm from shade; no two-contact rule",
+    "unchanged": true,
+    "may_occupy_rupture": true,
+    "visual_priority": "black P1 retains directional silhouette; permanent outer rupture rails remain visible even on overlap; if actual rendering cannot ensure both readable, report BLOCKER rather than make invisible death"
+  },
+  "hazard": {
+    "name": "Bristningen",
+    "working_name": true,
+    "cell_index": "y*8+x zero based",
+    "always_lethal": true,
+    "stopper": false,
+    "checks": "only owl legal traversed cells excluding origin including would-be landing; check actual ray only, never beyond first ordinary stopper; at first hazard entry no Hunt/settlement/goal; animation phase independent; P1 unaffected",
+    "contact": "logical center enters hazardous tile; wings/black pixel/TIA collision flags not authoritative. 16x32 logical tile, center x=24+16*x, y=10+16+32*y nominal CONTROL visible coordinates; native alignment to qualify",
+    "contact_frame": "k * (4 horizontal or 8 vertical) + half that span; k zero-based traversed-cell index. Start accepted frame0. Clamp interpolated anchor at first cell boundary, no crossing to further cells.",
+    "marker": [
+      [
+        "....",
+        "....",
+        "#..#",
+        "#..#",
+        "#..#",
+        "#..#",
+        "....",
+        ".#..",
+        ".#..",
+        ".#..",
+        ".##.",
+        ".##.",
+        ".##.",
+        "....",
+        "....",
+        "....",
+        "....",
+        "..#.",
+        "..#.",
+        "..#.",
+        "..#.",
+        ".##.",
+        ".##.",
+        ".##.",
+        "....",
+        "#..#",
+        "#..#",
+        "#..#",
+        "#..#",
+        "...."
+      ],
+      [
+        "....",
+        "....",
+        "#..#",
+        "#..#",
+        "#..#",
+        "#..#",
+        "....",
+        "..#.",
+        "..#.",
+        "..#.",
+        ".##.",
+        ".##.",
+        ".##.",
+        "....",
+        "....",
+        "....",
+        "....",
+        ".#..",
+        ".#..",
+        ".#..",
+        ".#..",
+        ".##.",
+        ".##.",
+        ".##.",
+        "....",
+        "#..#",
+        "#..#",
+        "#..#",
+        "#..#",
+        "...."
+      ]
+    ],
+    "phase_frames": 32,
+    "overlap_rule": "constant separated side rails, distinct from trees and stone; animation inside marker only; no strobe, no hidden hazard; reserve priority for complete readability"
+  },
+  "death": {
+    "mode": "DEATH",
+    "frames": 36,
+    "phases": [
+      {
+        "start": 0,
+        "end": 8,
+        "visual": "U3 displaced alternating +/-1 color clock at 4-frame boundary; freeze anchor at entry and fade local palette"
+      },
+      {
+        "start": 8,
+        "end": 20,
+        "visual": "one proposed fragment mask, local offset +/-2 clocks at 4-frame boundary, clip inside valid display"
+      },
+      {
+        "start": 20,
+        "end": 36,
+        "visual": "owl absent, exact forest, shade, stone and rupture still present"
+      }
+    ],
+    "audio": "CH0 continues underlying clock, no reset; CH1 brief dry chord-aware two-note cue then silence, not fire or loud jump scare",
+    "reset": "frame36 exact natural room start, same code and visit fired flag, count reset, neutral rearm",
+    "fire": "ignored during death; fresh FIRE before contact cancels as ordinary restart, at contact death wins except console RESET",
+    "console_RESET": "always highest priority, title and clear visit flags"
+  },
+  "input": {
+    "inherited": "fixed campaign code UI, all14 unchanged; no autorepeat, diagonals invalid, fresh FIRE priority except contact and coda; reset highest",
+    "play_modes": [
+      "PLAY_IDLE",
+      "SAFE_FLIGHT",
+      "RUPTURE_FLIGHT",
+      "DEATH",
+      "INTRUSION_LOCK",
+      "WIN_REVEAL",
+      "CODE_SHOW",
+      "CODA",
+      "TITLE",
+      "MENU",
+      "CODE_ENTRY"
+    ],
+    "new_room": "clear event latch and counter, exact natural state, neutral rearm",
+    "local_restart": "keep visit event-fired latch, clear count and active effects, exact natural state; no lost progress",
+    "hints": "nonblocking, cancel immediately on accepted legal direction or fresh FIRE; blocked inputs do not trigger or prolong; no hidden terrain changes",
+    "major": "no direction accepted, snapshot unchanged, disarm on entry; neutral may rearm FIRE abort (local restart) during lock, direction discarded; at restoration disarm again until full neutral sample",
+    "winning": "safe settled win has priority over intrusion trigger; room01–14 30-frame existing solved reveal then indefinite next password and fresh FIRE; room15 directly CODA from settled win, no extra FIRE or old result",
+    "coda": "1200 nominal NTSC frames; ignore all joystick/FIRE, console RESET abort to title; no skip or unlock; neutral rearm on return"
+  },
+  "intrusion": {
+    "progression": "actI none; II 3 nonblocking hints in6/8/10; III 5 one-shot locked events in11–15; terminal coda largest",
+    "fire_latch": "once per room visit, persists through local FIRE/death, clears on new code/start/next room/RESET",
+    "trigger": "only settled safe non-winning glide, real deflection vs no-owl patrol or saturated settled count; no idle, blocked or fatal triggers; track safe moves only",
+    "audio": "underlying Music B reference clock / proposed future F-centered clock continues while overridden; no phase reset; suppress stale CH1 and restore current beat",
+    "safety": "effects never mutate logical geometry, hazard, owl, shade or heading; freeze for any inside-cell subtraction; always retain hazard/stone/visible shade/anchor; restore exact scene before fresh input; no full-screen flashing, no more than one abrupt fade into/out of darkness",
+    "fri": "separate, no new behavior"
+  },
+  "coda": {
+    "frames": 1200,
+    "nominal_rate": 60,
+    "stages": [
+      {
+        "start": 0,
+        "end": 200,
+        "phase": "I",
+        "name": "Den sista landningen",
+        "visual": "Settled room15, gray stone gains a restrained pale ring/glow; U3 at stone; visible Presence retains its actual terminal state and its mask narrows after frame100; upper frame develops negative gap. No input, no hazard deaths after winning."
+      },
+      {
+        "start": 200,
+        "end": 400,
+        "phase": "II",
+        "name": "Verkligheten brister",
+        "visual": "200–249 peripheral seams; 250–299 asymmetric forest crops and low-contrast shifts; 300–349 visible Presence disintegrates into negative strips; 350–399 forest and rupture dissolve, no additional entity or full-screen flash. P0 remains legible; game physics stopped."
+      },
+      {
+        "start": 400,
+        "end": 800,
+        "phase": "III",
+        "name": "Befrielsen",
+        "visual": "400–499 open frame from central seam toward edges, reveal first horizon at y64; 500–699 U3 flies upward from (72,122) toward (80,48); 700–799 switch to smaller derived distant owl shape and move toward (82,34). No simulated depth by changing logical maps."
+      },
+      {
+        "start": 800,
+        "end": 1200,
+        "phase": "IV",
+        "name": "Bortom skogen",
+        "visual": "800–899 distant owl to (84,24); 900–949 two-clock silhouette becomes one light point; 950–999 point dims to zero; 1000–1099 horizon fades to still dark blue/violet; 1100–1199 hold still and silent; at frame1200 exact title MELLANRUM with neutral rearm."
+      }
+    ],
+    "anchor_keyframes": [
+      [
+        400,
+        72,
+        122
+      ],
+      [
+        500,
+        72,
+        122
+      ],
+      [
+        600,
+        76,
+        85
+      ],
+      [
+        699,
+        80,
+        48
+      ],
+      [
+        799,
+        82,
+        34
+      ],
+      [
+        899,
+        84,
+        24
+      ]
+    ],
+    "music": "see MUSIC_DESIGN.json",
+    "output": "title only, no text/reward screen",
+    "separate_kernel": "proposed full-frame presentation kernel in bank2 with game-only RAM overlays, bank0 audio; no midvisible F6 hotspot; actual 262/76 qualification pending"
+  },
+  "fri": "SEPARATE_DECISION_RESERVED_RESOURCES",
+  "protected": [
+    "CONTROL",
+    "DAMAGE",
+    "exact 15 map objects",
+    "14 codes",
+    "U3 masks",
+    "visible black Presence and patrol",
+    "gray stone/glade",
+    "green trees and four-sided frame",
+    "title MELLANRUM",
+    "Music B original control"
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "schema": "mellanrum-music-design-proposal-v1",
+  "status": "PROPOSED_NOT_SYNTHESIZED_NOT_NATIVE_NOT_OWNER_APPROVED",
+  "source": {
+    "original_composition": "https://github.com/Odourman/mellanrum/blob/2c04b6f997c8c2a597d5a73fc7ef62108a4a6c23/experiments/harmonic_forest_music_phase_fix/composition.json",
+    "original_blob": "eb174e3d45013c53b01b37bce70d11a5ea62cc48",
+    "pitch_table": "https://github.com/Odourman/mellanrum/blob/792e3b16ed47d6a44ded4c1762afe6413f5d5c20/experiments/tonal_drone_audio_lab_i/pitch/pitch_table.csv",
+    "pitch_blob": "8bff99db93ef687b8131910d4d23b20324d633f5",
+    "measurement": "archived measured emulator core Hz and physical NTSC estimates; not new qualification"
+  },
+  "note_columns": [
+    "AUDC",
+    "AUDF",
+    "measured_core_Hz",
+    "physical_NTSC_estimate_Hz",
+    "physical_NTSC_estimate_cents"
+  ],
+  "notes": {
+    "F2": [
+      1,
+      23,
+      87.33334,
+      87.22162,
+      -1.695
+    ],
+    "D2": [
+      6,
+      13,
+      72.4424,
+      72.34973,
+      -25.333
+    ],
+    "A2": [
+      1,
+      18,
+      110.31578,
+      110.17466,
+      2.747
+    ],
+    "Bb2": [
+      1,
+      17,
+      116.44444,
+      116.29548,
+      -3.65
+    ],
+    "C2": [
+      1,
+      31,
+      65.50001,
+      65.41622,
+      0.26
+    ],
+    "C3": [
+      1,
+      15,
+      131.0,
+      130.83242,
+      0.26
+    ],
+    "G2": [
+      1,
+      20,
+      99.80953,
+      99.68185,
+      29.479
+    ],
+    "F3": [
+      12,
+      29,
+      174.66666,
+      174.44322,
+      -1.695
+    ],
+    "G3": [
+      12,
+      26,
+      194.07408,
+      193.82581,
+      -19.291
+    ],
+    "A3": [
+      12,
+      23,
+      218.33333,
+      218.05403,
+      -15.381
+    ],
+    "Ab3": [
+      12,
+      24,
+      209.60001,
+      209.33188,
+      13.946
+    ],
+    "Bb3": [
+      1,
+      8,
+      232.88889,
+      232.59096,
+      -3.65
+    ],
+    "C4": [
+      12,
+      19,
+      262.0,
+      261.66484,
+      0.26
+    ],
+    "D4": [
+      12,
+      17,
+      291.11111,
+      290.73871,
+      -17.336
+    ],
+    "E4": [
+      12,
+      15,
+      327.50001,
+      327.08105,
+      -13.426
+    ],
+    "F4": [
+      12,
+      14,
+      349.33334,
+      348.88646,
+      -1.695
+    ],
+    "A4": [
+      12,
+      11,
+      436.66666,
+      436.10806,
+      -15.381
+    ]
+  },
+  "center": "F major with D minor passages; modal borrowing Fm only room13 intrusion and coda bar2",
+  "tempo_nominal": 72,
+  "time_signature": "4/4",
+  "frames_per_beat": 50,
+  "campaign": {
+    "bars": [
+      {
+        "bar": 1,
+        "chord": "Fadd9",
+        "CH0": [
+          "F2",
+          "F2",
+          "C3",
+          "F2"
+        ],
+        "CH1_allowed": [
+          "A3",
+          "G3",
+          "C4",
+          "F4"
+        ]
+      },
+      {
+        "bar": 2,
+        "chord": "Dm7",
+        "CH0": [
+          "D2",
+          "D2",
+          "A2",
+          "D2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "A3",
+          "C4",
+          "D4"
+        ]
+      },
+      {
+        "bar": 3,
+        "chord": "Fadd9",
+        "CH0": [
+          "F2",
+          "C3",
+          "F2",
+          "F2"
+        ],
+        "CH1_allowed": [
+          "A3",
+          "G3",
+          "C4",
+          "F4"
+        ]
+      },
+      {
+        "bar": 4,
+        "chord": "Dm7",
+        "CH0": [
+          "D2",
+          "A2",
+          "D2",
+          "D2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "A3",
+          "C4",
+          "D4"
+        ]
+      },
+      {
+        "bar": 5,
+        "chord": "Bb6",
+        "CH0": [
+          "Bb2",
+          "Bb2",
+          "F2",
+          "Bb2"
+        ],
+        "CH1_allowed": [
+          "D4",
+          "G3",
+          "F3",
+          "Bb3"
+        ]
+      },
+      {
+        "bar": 6,
+        "chord": "Bb",
+        "CH0": [
+          "Bb2",
+          "F2",
+          "Bb2",
+          "Bb2"
+        ],
+        "CH1_allowed": [
+          "D4",
+          "F3",
+          "Bb3"
+        ]
+      },
+      {
+        "bar": 7,
+        "chord": "Csus4",
+        "CH0": [
+          "C2",
+          "C2",
+          "G2",
+          "C2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "G3",
+          "C4"
+        ]
+      },
+      {
+        "bar": 8,
+        "chord": "C",
+        "CH0": [
+          "C2",
+          "G2",
+          "C2",
+          "C2"
+        ],
+        "CH1_allowed": [
+          "E4",
+          "G3",
+          "C4"
+        ]
+      },
+      {
+        "bar": 9,
+        "chord": "Fadd9",
+        "CH0": [
+          "F2",
+          "F2",
+          "C3",
+          "C3"
+        ],
+        "CH1_allowed": [
+          "A3",
+          "G3",
+          "C4",
+          "F4"
+        ]
+      },
+      {
+        "bar": 10,
+        "chord": "Dm7",
+        "CH0": [
+          "D2",
+          "D2",
+          "D2",
+          "A2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "A3",
+          "C4",
+          "D4"
+        ]
+      },
+      {
+        "bar": 11,
+        "chord": "Fadd9",
+        "CH0": [
+          "F2",
+          "C3",
+          "F2",
+          "C3"
+        ],
+        "CH1_allowed": [
+          "A3",
+          "G3",
+          "C4",
+          "F4"
+        ]
+      },
+      {
+        "bar": 12,
+        "chord": "Dm7",
+        "CH0": [
+          "D2",
+          "A2",
+          "D2",
+          "D2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "A3",
+          "C4",
+          "D4"
+        ]
+      },
+      {
+        "bar": 13,
+        "chord": "Bb6",
+        "CH0": [
+          "Bb2",
+          "Bb2",
+          "F2",
+          "Bb2"
+        ],
+        "CH1_allowed": [
+          "D4",
+          "G3",
+          "F3",
+          "Bb3"
+        ]
+      },
+      {
+        "bar": 14,
+        "chord": "Bb",
+        "CH0": [
+          "Bb2",
+          "Bb2",
+          "Bb2",
+          "F2"
+        ],
+        "CH1_allowed": [
+          "D4",
+          "F3",
+          "Bb3"
+        ]
+      },
+      {
+        "bar": 15,
+        "chord": "Csus4",
+        "CH0": [
+          "C2",
+          "C2",
+          "G2",
+          "C2"
+        ],
+        "CH1_allowed": [
+          "F3",
+          "G3",
+          "C4"
+        ]
+      },
+      {
+        "bar": 16,
+        "chord": "C",
+        "CH0": [
+          "C2",
+          "C2",
+          "C2",
+          "C2"
+        ],
+        "CH1_allowed": [
+          "E4",
+          "G3",
+          "C4"
+        ]
+      }
+    ],
+    "CH0_volume": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "CH1_policy": "normal motion/restart/block/settle/win use brief existing cue envelopes with chord-compatible notes recomputed from actual harmonic clock; no continuous second melody; no three simultaneous tones. Prefer consonance to actual bass, held tone may change on chord boundary. CH1 rough only Presence exceptions; preserve original measured reference and test alternative.",
+    "clock": "3200 frames phrase, continue through idle/menu/code/death/intrusion; no phase reset except separate coda score starts on final settle. Fm event overrides both channels while clock continues underneath; return to current beat."
+  },
+  "coda": {
+    "duration_frames": 1200,
+    "bar_chords": [
+      "Fadd9",
+      "Fm",
+      "Bb6",
+      "Csus4→C",
+      "Fadd9",
+      "F"
+    ],
+    "CH0_bars": [
+      [
+        "F2",
+        "F2",
+        "C3",
+        "F2"
+      ],
+      [
+        "F2",
+        "F2",
+        "C3",
+        "F2"
+      ],
+      [
+        "Bb2",
+        "Bb2",
+        "F2",
+        "Bb2"
+      ],
+      [
+        "C2",
+        "C2",
+        "G2",
+        "C2"
+      ],
+      [
+        "F2",
+        "F2",
+        "C3",
+        "F2"
+      ],
+      [
+        "F2",
+        "F2",
+        null,
+        null
+      ]
+    ],
+    "CH0_max_volume": [
+      3,
+      2,
+      2,
+      2,
+      3,
+      2
+    ],
+    "CH0_first_8_frames": "fade old campaign bass, then first F2; no phase wait",
+    "CH0_last_fade": [
+      1050,
+      1100
+    ],
+    "CH1_events": [
+      {
+        "start": 0,
+        "duration": 42,
+        "note": "C4",
+        "max_volume": 2
+      },
+      {
+        "start": 50,
+        "duration": 34,
+        "note": "G3",
+        "max_volume": 2
+      },
+      {
+        "start": 100,
+        "duration": 42,
+        "note": "A3",
+        "max_volume": 2
+      },
+      {
+        "start": 150,
+        "duration": 40,
+        "note": "C4",
+        "max_volume": 2
+      },
+      {
+        "start": 200,
+        "duration": 82,
+        "note": "Ab3",
+        "max_volume": 2
+      },
+      {
+        "start": 300,
+        "duration": 42,
+        "note": "C4",
+        "max_volume": 1
+      },
+      {
+        "start": 400,
+        "duration": 82,
+        "note": "D4",
+        "max_volume": 2
+      },
+      {
+        "start": 500,
+        "duration": 42,
+        "note": "G3",
+        "max_volume": 2
+      },
+      {
+        "start": 550,
+        "duration": 42,
+        "note": "F4",
+        "max_volume": 2
+      },
+      {
+        "start": 600,
+        "duration": 78,
+        "note": "F4",
+        "max_volume": 2
+      },
+      {
+        "start": 700,
+        "duration": 44,
+        "note": "E4",
+        "max_volume": 2
+      },
+      {
+        "start": 750,
+        "duration": 42,
+        "note": "C4",
+        "max_volume": 2
+      },
+      {
+        "start": 800,
+        "duration": 42,
+        "note": "A4",
+        "max_volume": 2
+      },
+      {
+        "start": 850,
+        "duration": 42,
+        "note": "G3",
+        "max_volume": 2
+      },
+      {
+        "start": 900,
+        "duration": 46,
+        "note": "C4",
+        "max_volume": 2
+      },
+      {
+        "start": 950,
+        "duration": 46,
+        "note": "F4",
+        "max_volume": 3
+      },
+      {
+        "start": 1000,
+        "duration": 90,
+        "note": "F4",
+        "max_volume": 2
+      }
+    ],
+    "envelope": "4-frame attack at low level, 8-frame release; for final F4 1000–1090 long decay; 1090–1200 CH1 silent, both 1100–1200 silent; do not reattack identical consecutive CH0 notes",
+    "special_rough": "coda 200–205 optionally CH1 rough AUDC8 AUDF12 vol1 instead of first six Ab3 frames; default NO for clean Fm contrast",
+    "no_copy": "original interval/rhythm sketch, not a quotation or arrangement of Twin Peaks music"
+  },
+  "note": "All chord extensions implied over time, not four-voice chords. G2 detuned about +29.5 cents, D2 -25.3 cents relative estimates: A/B compare octave alternatives; Ab3 +13.946 cents available from archived pitch grid but not Music B table. No physical pitch claim."
+}
