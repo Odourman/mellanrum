@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — bounded artistic polish review (2026-12-13)
+
+**Phase:** ARTISTIC_REVIEW_AUTHORIZED / POLISH_PROPOSALS_ONLY / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / NO_ART_COMPROMISE_APPROVAL / NO_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII artistic review and prepared GRAPHICS/AUDIO order](https://github.com/Odourman/mellanrum/blob/6fc39b0bc29dda789c2fb03651d4ed7287765720/docs/MAIN_VIII_ARTISTIC_FINAL_POLISH_REVIEW_ORDER_2026-12-13.md). MAIN reviewed actual same-SHA CODA262 video sample frames, current graphics/audio sources and primary original art; no listening acceptance or new native run. Propose cohesive restrained palettes, intentional geometric anomaly, more distinct intrusions/death, harmonic refinement and coda polish within existing architecture. User forwards source-only order; no automatic specialist execution. Final art decision and exact-candidate engineering closure remain open. No new renderer campaign.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH X bounded renderer campaign completed (2026-12-13)
 
 **Phase:** HEALTH_X_BOUNDED_CAMPAIGN_COMPLETED / BEAM_REJECTED / CODA262_RETAINED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / OWNER_ARTISTIC_DECISION_REQUIRED / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
