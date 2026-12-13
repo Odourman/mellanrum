@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH XI final intake, owner contrast decision pending (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSURE_RECOMMENDED / MASK_OWNERSHIP_PASS_BOUNDED / LEGAL_STATE_WCET_RAM_REGISTER_PASS_BOUNDED / AUDIO_PRIORITY_PASS_BOUNDED / CODA_AUDIO_1200_PASS / OWNER_CONTRAST_DECISION_REQUIRED / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII final intake and contrast decision](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md). Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. MAIN actual 2883/2883 manifest,9 chunk identities and12 reproduced JSON PASS; coda1200 actual six-register rows/7200 values, title separate, last100 silence. 120 residual retests PASS, ownership1268 checks bounded; actual P1 contrast as low as1/79 both settled and moving. 8 conservative cycles after first complete INTIM read; legal-state/manual premises, not universal formal theorem. Recommend end open-ended HEALTH engineering; owner choice A explicit contrast acceptance or B (recommended) separately authorized narrow ROM DEVELOPMENT readability correction, no broad renderer campaign. No new phase or owner acceptance recorded. Independent Verification/Pachinko/physical and production/release gates remain open.
+
+---
+
 ## CURRENT — MAIN VIII — POLISH final native matrix intake (2026-12-13)
 
 **Phase:** NATIVE_MATRIX_PASS / NATURAL_CAMPAIGN_PASS_BOUNDED / CODA_RASTER_PASS / CODA_AUDIO_1199_OF_1200_COMPLETE_ROWS / PARTIAL_TECHNICAL_CLOSURE / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
