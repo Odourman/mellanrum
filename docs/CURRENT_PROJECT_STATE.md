@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — CODA262 bounded regression accepted, artistic decision pending (2026-12-13)
+
+**Phase:** CODA262_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_DECISION_PENDING / CONTROL_FROZEN / FAST_PREP_FROZEN / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and decision gate](https://github.com/Odourman/mellanrum/blob/c8e78a615d05a568197bb90ccbd4c9a8023b57c4/docs/MAIN_VIII_CODA262_INTAKE_AND_ARTISTIC_DECISION_GATE_2026-12-13.md). Exact CODA262 SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc, 16384B. MAIN actual 1403+840 manifest entries PASS, both archives/ROM/report/video SHA verified,1064 unique native fatal test records exactly match embedded 10B34 oracle keys/contact frames,52718 raster samples262. Same-SHA natural both15/15, Stella14 entered codes, idle27000 endpoints, native fatalities and selected timing/audio tests bounded PASS. Full WCET/liveness and moving pixel/art/audio acceptance remain open. COPYMUX fixed-position diagnostic only, PFCUT2 rejected. Recommend stop broad experiment campaign; separate owner decision on current geometric hazard vs one bounded renderer architecture qualification (recommended). No new phase started. FRI optional, no deletion.
+
+---
+
 ## CURRENT — MAIN VIII — FAST PREP both natural routes accepted bounded (2026-12-13)
 
 **Phase:** F_NATURAL_BOTH_PASS / F_IDLE15_PASS_ENDPOINTS / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_QUALITY_OPEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
