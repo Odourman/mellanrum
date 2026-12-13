@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH XII interim takeover accepted (2026-12-14)
+
+**Phase:** HEALTH_XII_TAKEOVER_ACCEPTED / RECOVERY_C_INTERIM_EVIDENCE_CHECKED / FINAL_HEALTH_CLOSURE_PENDING / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_INTEGRATION.
+
+[MAIN interim intake](https://github.com/Odourman/mellanrum/blob/c84b758703e75e5d098185d64afbf58bc1a976a0/docs/MAIN_VIII_HEALTH_XII_INTERIM_INTAKE_2026-12-14.md). Existing C-first order unchanged, no new scope. CI49175047341 attempt2 41/41 jobs SUCCESS,41 artifacts listed, individual contents pending HEALTH closure. Actual two ROMs exact CI input,51/51 manifest and3/3 Git chunks, baseline/neutral/C tail50/243/220B, static and visible proof replays match, refined legal-state INTIM post-read margins18/35/15. C SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1, neutral bd80fd767375861167d2e3172ff4041d1f02ea5e59f0fd0d28408b03f38d5280. C longplay decoded, capture provenance/full protected equality pending. No new MAIN native build/emulation. HEALTH XII finishes existing mandate, closes actual gaps only, final package then separate MAIN/owner intake. PR82 HEAD unchanged; no D, new feature, merge, cutover or release. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — owner C-first, HEALTH recovery order revised (2026-12-13)
 
 **Phase:** OWNER_C_FIRST / HEALTH_RESOURCE_RECOVERY_C_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_IMPLEMENTATION.
