@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — ROM DEVELOPMENT XI order prepared (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / ROM_DEVELOPMENT_XI_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NO_MERGE_CUTOVER_RELEASE.
+
+[Bounded final production integration order](https://github.com/Odourman/mellanrum/blob/69c19b312a2e65477b5d8410f967a49146e720cd/docs/MAIN_VIII_ROM_DEVELOPMENT_XI_FINAL_PRODUCTION_INTEGRATION_ORDER_2026-12-13.md). Owner requested the prompt after accepting A. Activate only when owner submits order to specialist. Prefer exact POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe on new isolated branch/draft PR, preserve protected references and PR76/77/79/80. No redesign, FRI decision or contrast correction. Human art/audio/playability, independent Verification/Pachinko, physical testing, merge/cutover/release separately gated.
+
+---
+
 ## CURRENT — MAIN VIII — owner accepted contrast compromise A, HEALTH laboratory closed (2026-12-13)
 
 **Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / OWNER_REMAINING_ART_AUDIO_APPROVAL_OPEN / ROM_DEVELOPMENT_AUTHORIZATION_PENDING / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
