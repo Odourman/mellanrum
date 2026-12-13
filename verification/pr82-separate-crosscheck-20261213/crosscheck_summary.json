@@ -1,0 +1,335 @@
+{
+  "rom_sha256": "82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe",
+  "source_commit": "2a4807612b193496eb534669199ce20634f63d70",
+  "natural_stella_checkpoints": 158,
+  "natural_supplemental_frames": 8047,
+  "rooms": 15,
+  "codes": [
+    {
+      "room": "01",
+      "code": null,
+      "idle": 1800,
+      "entry_frame": 48
+    },
+    {
+      "room": "02",
+      "code": "1908",
+      "idle": 1800,
+      "entry_frame": 129
+    },
+    {
+      "room": "03",
+      "code": "1392",
+      "idle": 1800,
+      "entry_frame": 156
+    },
+    {
+      "room": "04",
+      "code": "2719",
+      "idle": 1800,
+      "entry_frame": 156
+    },
+    {
+      "room": "05",
+      "code": "9038",
+      "idle": 1800,
+      "entry_frame": 147
+    },
+    {
+      "room": "06",
+      "code": "9180",
+      "idle": 1800,
+      "entry_frame": 129
+    },
+    {
+      "room": "07B",
+      "code": "9702",
+      "idle": 1800,
+      "entry_frame": 147
+    },
+    {
+      "room": "08",
+      "code": "2091",
+      "idle": 1800,
+      "entry_frame": 129
+    },
+    {
+      "room": "09",
+      "code": "3809",
+      "idle": 1800,
+      "entry_frame": 147
+    },
+    {
+      "room": "10B",
+      "code": "1820",
+      "idle": 1800,
+      "entry_frame": 138
+    },
+    {
+      "room": "11B",
+      "code": "3082",
+      "idle": 1800,
+      "entry_frame": 156
+    },
+    {
+      "room": "12",
+      "code": "8290",
+      "idle": 1800,
+      "entry_frame": 138
+    },
+    {
+      "room": "13",
+      "code": "8029",
+      "idle": 1800,
+      "entry_frame": 138
+    },
+    {
+      "room": "14B",
+      "code": "2930",
+      "idle": 1800,
+      "entry_frame": 147
+    },
+    {
+      "room": "15B",
+      "code": "9271",
+      "idle": 1800,
+      "entry_frame": 156
+    }
+  ],
+  "fresh_supplemental_idle_callbacks": 27000,
+  "fresh_gopher_idle_frames": 7200,
+  "fresh_gopher_directed_raster_samples_including_idle_and_coda": 10947,
+  "startup_banks": [
+    [
+      36,
+      262,
+      262
+    ],
+    [
+      36,
+      262,
+      262
+    ],
+    [
+      36,
+      262,
+      262
+    ],
+    [
+      36,
+      262,
+      262
+    ]
+  ],
+  "fatal_executions": 10,
+  "fatal_unique": 6,
+  "fatal_witnesses": [
+    {
+      "room": "10B",
+      "state": [
+        42,
+        23,
+        0
+      ],
+      "direction": "N",
+      "contact": 4,
+      "half_open": 5
+    },
+    {
+      "room": "10B",
+      "state": [
+        42,
+        23,
+        0
+      ],
+      "direction": "N",
+      "contact": 4,
+      "half_open": 5
+    },
+    {
+      "room": "01",
+      "state": [
+        0,
+        4,
+        0
+      ],
+      "direction": "S",
+      "contact": 12,
+      "half_open": 12
+    },
+    {
+      "room": "06",
+      "state": [
+        45,
+        16,
+        2
+      ],
+      "direction": "E",
+      "contact": 2,
+      "half_open": 2
+    },
+    {
+      "room": "15B",
+      "state": [
+        26,
+        45,
+        3
+      ],
+      "direction": "W",
+      "contact": 2,
+      "half_open": 3
+    },
+    {
+      "room": "10B",
+      "state": [
+        42,
+        31,
+        1
+      ],
+      "direction": "N",
+      "contact": 4,
+      "half_open": 5
+    },
+    {
+      "room": "10B",
+      "state": [
+        42,
+        44,
+        1
+      ],
+      "direction": "N",
+      "contact": 4,
+      "half_open": 5
+    },
+    {
+      "room": "01",
+      "state": [
+        0,
+        4,
+        0
+      ],
+      "direction": "S",
+      "contact": 12,
+      "half_open": 12
+    },
+    {
+      "room": "06",
+      "state": [
+        45,
+        16,
+        2
+      ],
+      "direction": "E",
+      "contact": 2,
+      "half_open": 2
+    },
+    {
+      "room": "15B",
+      "state": [
+        26,
+        45,
+        3
+      ],
+      "direction": "W",
+      "contact": 2,
+      "half_open": 3
+    }
+  ],
+  "shield_executions": 5,
+  "shield_unique": 5,
+  "negative_rooms": 4,
+  "peak_cases": 32,
+  "peak_timer_samples": 96,
+  "death_frames": 36,
+  "intrusions": [
+    [
+      "06",
+      1,
+      13
+    ],
+    [
+      "06",
+      5,
+      12
+    ],
+    [
+      "08",
+      1,
+      13
+    ],
+    [
+      "08",
+      5,
+      14
+    ],
+    [
+      "10B",
+      1,
+      13
+    ],
+    [
+      "10B",
+      5,
+      16
+    ],
+    [
+      "11B",
+      3,
+      36
+    ],
+    [
+      "12",
+      3,
+      24
+    ],
+    [
+      "13",
+      3,
+      42
+    ],
+    [
+      "14B",
+      3,
+      48
+    ],
+    [
+      "15B",
+      3,
+      36
+    ]
+  ],
+  "coda_frames": 1200,
+  "coda_registers": 7200,
+  "coda_last100_silent": true,
+  "audio_checkpoints": 69,
+  "audio_register_values": 414,
+  "pixel_ownership_checks": 18,
+  "gopher_gui_scanline_samples": 158,
+  "gopher_gui_images_pass": 7,
+  "gopher_gui_images_missing": 2,
+  "gopher_gui_disposition": "FAIL_CAPTURE_QUALIFICATION_NOT_PRODUCT_FAIL; no fresh Gopher full-route gameplay credit",
+  "negative_controls": [
+    "Gopher contact oracle",
+    "supplemental Stella mode",
+    "coda observed TIA register",
+    "audio observed TIA register"
+  ],
+  "archive_reanalysis": {
+    "archived_fatal_raw_samples_checked": 6384,
+    "archived_fatal_cases": 1064,
+    "late_cases": 367,
+    "archived_shield_raw_samples_checked": 1128,
+    "shield_cases": 376,
+    "oracle_states": 11786,
+    "oracle_edges": 47144,
+    "pass": true,
+    "scope": "prior native archived raw samples, not new emulator executions"
+  },
+  "graph": {
+    "states": 11786,
+    "edges": 47144,
+    "fatal": 1064,
+    "late": 367
+  },
+  "gate": "PASS_BOUNDED_RECOMMEND_CLOSE_SEPARATE_REVIEWER_GATE"
+}
