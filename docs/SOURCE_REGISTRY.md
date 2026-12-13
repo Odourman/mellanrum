@@ -1,3 +1,9 @@
+## MAIN VIII — C carry-forward and unseen Presence design order (2026-12-14)
+
+[New source-only order](https://github.com/Odourman/mellanrum/blob/3ac449e4c81641a72706f6b707cf0ea21d89ee2c/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_ORDER_C_BASE_2026-12-14.md), binding user C-preservation decision recorded. Exact C source and ROM pinned via HEALTH XII final intake; live PR82 unchanged, C Drive metadata confirmed. Design only, no native evidence or ROM changes in this step.
+
+---
+
 ## MAIN VIII — HEALTH XII final C acceptance (2026-12-14)
 
 [MAIN final intake](https://github.com/Odourman/mellanrum/blob/1d3685d8629aec40548d991dd30b6d006bcabc2f/docs/MAIN_VIII_HEALTH_XII_FINAL_C_INTAKE_2026-12-14.md); [final addendum](https://github.com/Odourman/mellanrum/blob/b44f48246413af17c1aaf5c1dc953af070f5f0cb/experiments/health_resource_recovery_c_20261213/HEALTH_XII_FINAL_ADDENDUM.md), [Issue83 return](https://github.com/Odourman/mellanrum/issues/83#issuecomment-7682756833). Exact source ef2e27cf407e1566a440d11a0685af1ab0eb6720, [C ROM](https://drive.google.com/file/d/1g636uNPOLqyDiaT1gfCRh6Rwf9m71SQn/view) SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. All four ZIP identities and manifest10489,41 CI archive digests,28 source/bin/map blobs and4 analysis replay outputs verified by MAIN; bounded laboratory acceptance, no production authority. Archive links/hashes and limitations in intake. PR82 frozen.
