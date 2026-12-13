@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH XI POLISH bounded intake (2026-12-13)
+
+**Phase:** POLISH_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_XI_PARTIAL / TECHNICAL_CLOSURE_PENDING / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and continuation](https://github.com/Odourman/mellanrum/blob/14c96f6a8e99fe6f56f45a6c69bd03960bf1ca2f/docs/MAIN_VIII_HEALTH_XI_POLISH_INTAKE_AND_CLOSURE_2026-12-13.md). Exact POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. MAIN actual source144/evidence872 manifest PASS,11 evidence chunk Git identities,645120 pointer replay byte-identical JSON,67 pixel comparisons exact. Reported Stella15/15 codes14/14, opcode47144 PASS, native fatal28/1064, Gopher10/15 timeout, remaining closure open. Original audio retained; CUE/FM inconclusive separate. Continue existing HEALTH XI mandate only, no new renderer, product promotion or art acceptance. CODA262/FAST PREP/CONTROL frozen.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH XI bounded artistic implementation authorized (2026-12-13)
 
 **Phase:** HEALTH_XI_ORDER_READY / ARTISTIC_POLISH_NATIVE_LAB_AUTHORIZED / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / FINAL_ART_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
