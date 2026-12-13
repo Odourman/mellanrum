@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH X bounded renderer campaign completed (2026-12-13)
+
+**Phase:** HEALTH_X_BOUNDED_CAMPAIGN_COMPLETED / BEAM_REJECTED / CODA262_RETAINED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / OWNER_ARTISTIC_DECISION_REQUIRED / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and stop gate](https://github.com/Odourman/mellanrum/blob/dfba50d7f8dff6d62ef812728e365e2e936bd8e4/docs/MAIN_VIII_HEALTH_X_INTAKE_AND_RENDERER_STOP_GATE_2026-12-13.md). Actual MAIN 748/748 manifest payloads and seven GitHub/Drive file identities PASS, source110/110 members match evidence, two image-analysis reruns byte-identical. BEAM rejected: 2248 outside-cell pixel differences in112/112 comparisons, insufficient organic shape and +2284B allocated envelope. Stationary672/672 raster endpoints and selected232/232 peak samples bounded PASS only; changed-SHA full campaign correctly NOT_RUN after pixel/art FAIL. CODA262 exact SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc retained, FAST PREP and CONTROL frozen. Recommend owner accept geometric anomaly as explicit visual compromise, not automatic acceptance. Full technical closure, human art/audio approval, later implementation and independent tests still open. No new renderer campaign or production activation.
+
+---
+
 ## CURRENT — MAIN VIII — bounded hybrid Rupture renderer authorized (2026-12-13)
 
 **Phase:** OWNER_OPTION_B_ASSENT / HEALTH_HYBRID_RENDERER_ORDER_READY / CODA262_FROZEN_LAB_BASE / FAST_PREP_FROZEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
