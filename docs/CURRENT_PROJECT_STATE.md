@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — owner D/C choice, HEALTH recovery order prepared (2026-12-13)
+
+**Phase:** OWNER_D_PREFERRED_C_FALLBACK / HEALTH_RESOURCE_RECOVERY_D_C_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_IMPLEMENTATION.
+
+[HEALTH order](https://github.com/Odourman/mellanrum/blob/e905d6c3e9e029eae77c77e440cf7b69c5b3e919/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_D_C_ORDER_2026-12-13.md). D >=156B estimated, C45–46B, historical bank3 gap50B, actual recovery and native feasibility NOT_RUN. Neutral recovery candidate first, D then C if D blocked, no B/A without new owner decision. Protected gameplay/audio/coda and no unrelated features. Prior PR82 Pachinko intake remains pending separately.
+
+---
+
 ## CURRENT — MAIN VIII — Bristningen design received (2026-12-13)
 
 **Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED / B_RECOMMENDED_OWNER_VISUAL_CHOICE_PENDING / NATIVE_FEASIBILITY_NOT_RUN / PR82_FROZEN / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
