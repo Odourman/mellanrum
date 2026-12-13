@@ -1,3 +1,9 @@
+## MAIN VIII — ROM DEVELOPMENT XI prepared final integration order (2026-12-13)
+
+[Order](https://github.com/Odourman/mellanrum/blob/69c19b312a2e65477b5d8410f967a49146e720cd/docs/MAIN_VIII_ROM_DEVELOPMENT_XI_FINAL_PRODUCTION_INTEGRATION_ORDER_2026-12-13.md); [owner contrast A](https://github.com/Odourman/mellanrum/blob/3ae732dcfde8ac6cf9686f15fc8593fb1a275a0f/docs/DECISIONS.md). Live main at intake 1601fc01eb981c2c3c5ca842d85da505876ae29a, protected PR76/77/79/80 unchanged draft/unmerged. POLISH exact source and evidence identities in order. Owner forwards prompt; no production change or new native run by MAIN.
+
+---
+
 ## MAIN VIII — owner contrast compromise A accepted (2026-12-13)
 
 [Owner decision](https://github.com/Odourman/mellanrum/blob/3ae732dcfde8ac6cf9686f15fc8593fb1a275a0f/docs/DECISIONS.md) supersedes pending contrast choice in [final intake](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md). Actual evidence and SHA unchanged; 1/79 limitation accepted artistically, not measured universal contrast PASS. HEALTH lab closed with bounded evidence; remaining art/audio and production authorization open.
