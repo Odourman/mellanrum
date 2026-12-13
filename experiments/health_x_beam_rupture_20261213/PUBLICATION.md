@@ -1,0 +1,8 @@
+# HEALTH X immutable diagnostic delivery
+Status: HEALTH_X_ARCHITECTURE_PARTIAL / BEAM_RASTER_PASS_BOUNDED / BEAM_PIXEL_FAIL / ARTISTIC_DECISION_REQUIRED. Not a selected campaign candidate.
+- Evidence ZIP 2438077 bytes SHA256 fcc1e4cf35f191dd42832a449199ddd2436c776a30454c83aa6546c5bf211320, 748 manifest payloads, CRC and hashes verified after Drive readback. [Drive](https://drive.google.com/file/d/1gxK57FDwNqmNy8ga4ZT1mXzJmNjajUvA/view).
+- Source ZIP 358829 bytes SHA256 775a826da8ea80cb307d7f7b64b8b157f4221f7cffd1fff8637b508d59ba7d1a. [Drive](https://drive.google.com/file/d/18-LqscmM-1bJ67i_dLOj1y0FP2C-6Hml/view).
+- BEAM_ALL diagnostic 16384B SHA256 1605a2d120787f9533f99d5415dec294a4224481d2cc0093a99372e366c6c909. [Drive](https://drive.google.com/file/d/1kXB1R7EnG1pemEo9sTLxmZev-vHLalnr/view).
+- Standalone 4K diagnostic SHA256 6a23ab1f4baa304beb3121e7dfcb7dafeb1c71d49b9e2c74563214a29b1796f9. [Drive](https://drive.google.com/file/d/1sWuSHPYD-m6m53IHwif98D-IgEf4ZRUw/view).
+- [Actual comparison](https://drive.google.com/file/d/1ZWtGLagw23AkM9ZbW6v5Xhb3R19mUv7d/view), [report](https://drive.google.com/file/d/13XgIE3R8gigziUvDY5r1h2RwnymsS8MM/view), [manifest](https://drive.google.com/file/d/1wkitXhAQHkwDiHFLYWC8kXeTu-RsKop_/view).
+All seven actual Drive file byte streams matched expected Git blob SHAs. Full binary archives, both ROMs, comparison, report and manifest stored here directly; no reliance on a filename-only reference. Previous same-SHA CODA262 video is reference only. No new complete video because rejected art gate. CONTROL/FAST PREP/CODA262 frozen, no integration/FRI/cutover/merge/release.
