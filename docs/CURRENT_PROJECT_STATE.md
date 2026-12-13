@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH XI bounded artistic implementation authorized (2026-12-13)
+
+**Phase:** HEALTH_XI_ORDER_READY / ARTISTIC_POLISH_NATIVE_LAB_AUTHORIZED / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / FINAL_ART_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH XI order](https://github.com/Odourman/mellanrum/blob/4d1392e03c516a946b61562ab71837139a122d9e/docs/MAIN_VIII_HEALTH_XI_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_ORDER_2026-12-13.md). GRAPHICS/AUDIO II actual ZIP 657037B SHA256 7c34a672a5d6dcc00231d96526d13b995be2ed2a42988e9b4502f953bbfa195d, MAIN 29/29 manifest and5/5 chunk identities PASS; exact JSON reviewed, generation not rerun. Palette A,11 border byte replacements, progressive death, limited optional audio A/B; preserve rupture and coda. Full same-SHA engineering closure required. User forwards order; no automatic execution. No new ROM by MAIN.
+
+---
+
 ## CURRENT — MAIN VIII — bounded artistic polish review (2026-12-13)
 
 **Phase:** ARTISTIC_REVIEW_AUTHORIZED / POLISH_PROPOSALS_ONLY / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / NO_ART_COMPROMISE_APPROVAL / NO_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
