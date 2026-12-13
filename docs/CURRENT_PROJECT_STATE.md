@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — Bristningen design received (2026-12-13)
+
+**Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED / B_RECOMMENDED_OWNER_VISUAL_CHOICE_PENDING / NATIVE_FEASIBILITY_NOT_RUN / PR82_FROZEN / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/be5418765a75c6fdbefeeb61652982a1aebc0941/docs/MAIN_VIII_RUPTURE_ANIMATION_DESIGN_INTAKE_2026-12-13.md). Actual ZIP9/9 manifest,4 Git blob identities and scratch generator reproduction byte-identical. B recommended, A fallback; +36B/+17 setup cycles estimated, no native qualification. Existing P1 speed, puzzle/restart rules, fixed lethal cell, A and coda protected. Owner visual choice then separate HEALTH authorization; other revision goals deferred. No new ROM/build or native run. Earlier PACHINKO intake pending separately.
+
+---
+
 ## CURRENT — MAIN VIII — Bristningen prioritized, P1 speed preserved (2026-12-13)
 
 **Phase:** OWNER_P1_SPEED_PRESERVED / RUPTURE_DESIGN_PRIORITY / GRAPHICS_AUDIO_SOURCE_ONLY_ORDER_PREPARED / PR82_FROZEN / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
