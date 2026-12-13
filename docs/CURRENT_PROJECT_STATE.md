@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — RD XI integration accepted, independent VERIFICATION prepared (2026-12-13)
+
+**Phase:** PRODUCTION_INTEGRATION_ACCEPTED_BOUNDED / EXACT_POLISH_IDENTITY / PR82_FROZEN / VERIFICATION_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NO_MERGE_CUTOVER_RELEASE.
+
+[MAIN intake and verification order](https://github.com/Odourman/mellanrum/blob/f3ec7b119796d74a5a299bd58411ad2168a795de/docs/MAIN_VIII_RD_XI_INTAKE_AND_INDEPENDENT_VERIFICATION_ORDER_2026-12-13.md). Live draft PR82 head2a4807612b193496eb534669199ce20634f63d70, native CI head601669c55f2293cfe6a2f33aba7720d787d0897b run49154281470 success (build/static only). Actual source25/evidence522 manifest PASS, 12 active+9 reference blobs exact, downloaded CI archive and both ROMs byte-identical frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe,16384B. Developer long idle logs 15 rooms/1260000 frame-period callbacks,27720000 stack-region writes, min sampled SP FB; supplemental core instrumentation needs independent qualification. No fresh MAIN emulator or build. A accepted, original audio unchanged, FRI no active menu (not deleted by new decision). Human art/audio/playability, independent VERIFICATION and PACHINKO, physical test and release approval open. Preserve PR82 and earlier protected references; no code modifications or automatic next phase.
+
+---
+
 ## CURRENT — MAIN VIII — ROM DEVELOPMENT XI order prepared (2026-12-13)
 
 **Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / ROM_DEVELOPMENT_XI_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NO_MERGE_CUTOVER_RELEASE.
