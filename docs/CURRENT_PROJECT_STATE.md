@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — owner audiovisual/playability observations (2026-12-13)
+
+**Phase:** PR82_FROZEN / SEPARATE_VERIFICATION_ACCEPTED_PASS_BOUNDED / HUMAN_ART_PLAYABILITY_REVIEW_OPEN / SPRITE_ROW_SETUP_DISCONTINUITY_CONFIRMED / DIFFICULTY_REVIEW_RECOMMENDED / PACHINKO_RETURN_PENDING_MAIN_REVIEW / RD_XII_MAINTENANCE_STANDBY / NO_NEW_IMPLEMENTATION / NO_MERGE_CUTOVER_RELEASE.
+
+[MAIN all-frame video and difficulty review](https://github.com/Odourman/mellanrum/blob/4175b794965a8f1d4a93662c749c40a73b083791/docs/MAIN_VIII_PR82_FULL_VIDEO_AND_DIFFICULTY_REVIEW_2026-12-13.md). Live PR82 head2a4807612b193496eb534669199ce20634f63d70, ROM SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe. Owner praised ending, noted horizontal lines and suspected excessive ease; not a new implementation mandate. MAIN analyzed all8047 decoded film frames and exact RAM/input trace, calibrated detector427 owl/152 Presence split-sprite witnesses (579 distinct movie frames), confirmed known row setup GRP0/1 blanking in actual lossless reference and source, distinct from A. No wide isolated gameplay line under chosen detector; deliberate coda horizon preserved by recommendation. 133 optimum directions, known scripted route, 46 detours away from stone,108 unique optimal-direction states; no novice human trial. Bounded technical verification unchanged, human quality gate open. [PACHINKO return](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7680984843) pending separate MAIN intake. No native rerun or product modification. Recommend separate authorization before renderer feasibility or source-only map revision; no automatic changes.
+
+---
+
 ## CURRENT — MAIN VIII — separate VERIFICATION accepted; PACHINKO prepared (2026-12-13)
 
 **Phase:** SEPARATE_VERIFICATION_ACCEPTED_PASS_BOUNDED / PR82_FROZEN / GOPHER_GUI_CAPTURE_FAIL_EXCLUDED / PACHINKO_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / RD_XII_MAINTENANCE_STANDBY / NO_MERGE_CUTOVER_RELEASE.
