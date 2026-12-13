@@ -1,3 +1,9 @@
+## MAIN VIII — Bristningen animation revision intake (2026-12-13)
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/be5418765a75c6fdbefeeb61652982a1aebc0941/docs/MAIN_VIII_RUPTURE_ANIMATION_DESIGN_INTAKE_2026-12-13.md); [source-only design publication](https://github.com/Odourman/mellanrum/tree/ae12f329b6c2f3c544a4c1ebd1551972af7fea11/design/rupture-animation-revision-20261213), [Issue83](https://github.com/Odourman/mellanrum/issues/83), [ZIP](https://drive.google.com/file/d/1IfIUeWHQcoAYZf-_4klZ6wmrOlpZ0azo/view) SHA256768d402cadf90b32548a820431d863e2a3e88509c8d1045637fb42759dcbd9ff. Actual MAIN manifest9/9,4 Git identities and generator reproduction PASS. B recommendation only, not owner approval/native feasibility. PR82 frozen.
+
+---
+
 ## MAIN VIII — owner priority change: Bristningen (2026-12-13)
 
 [Source-only design order](https://github.com/Odourman/mellanrum/blob/63df844cd066a8af54121d56fbac455a844e466c/docs/MAIN_VIII_RUPTURE_PRIORITY_DESIGN_ORDER_2026-12-13.md). Explicit owner decision preserves current P1 speed and prioritizes hazard. Earlier speed study historical only, not active scope. PR82 unchanged, no native or implementation authorization.
