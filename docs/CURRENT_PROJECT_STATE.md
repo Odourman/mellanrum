@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH XII final C intake accepted (2026-12-14)
+
+**Phase:** HEALTH_RESOURCE_RECOVERY_ACCEPTED_PASS_BOUNDED / RUPTURE_C_LAB_ACCEPTED_PASS_BOUNDED / C_LAB_FROZEN / HEALTH_XII_SCOPE_CLOSED / PR82_FROZEN / OWNER_INTEGRATION_DECISION_PENDING / NO_PRODUCT_INTEGRATION.
+
+[MAIN final intake](https://github.com/Odourman/mellanrum/blob/1d3685d8629aec40548d991dd30b6d006bcabc2f/docs/MAIN_VIII_HEALTH_XII_FINAL_C_INTAKE_2026-12-14.md). C lab source ef2e27cf407e1566a440d11a0685af1ab0eb6720, ROM SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1, 16384B F6 NTSC. Actual 10489 manifest payloads,41 CI digests,28 source/bin/map identities,4 regenerated analysis JSONs byte-identical. 116925 scoped raster samples,1064 fatal/376 shield,2835 images,211 protected groups per ROM, original coda1200x6 registers exact; bounded evidence, not fresh MAIN emulation or independent verification. 220B contiguous bank3 reserve (+170),13B additional bank2 slots,15 conservative post-read cycles,zero added RAM. C frozen technical lab reference; recommend separately scoped second Presence design before integration, no automatic new scope. PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 unchanged. RD XII standby; human approval, physical hardware and eventual independent final-SHA verification/Pachinko separate. Earlier PR82 PACHINKO intake not adjudicated.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH XII interim takeover accepted (2026-12-14)
 
 **Phase:** HEALTH_XII_TAKEOVER_ACCEPTED / RECOVERY_C_INTERIM_EVIDENCE_CHECKED / FINAL_HEALTH_CLOSURE_PENDING / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_INTEGRATION.
