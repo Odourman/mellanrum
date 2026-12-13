@@ -1,3 +1,9 @@
+## MAIN VIII — HEALTH XII final C acceptance (2026-12-14)
+
+[MAIN final intake](https://github.com/Odourman/mellanrum/blob/1d3685d8629aec40548d991dd30b6d006bcabc2f/docs/MAIN_VIII_HEALTH_XII_FINAL_C_INTAKE_2026-12-14.md); [final addendum](https://github.com/Odourman/mellanrum/blob/b44f48246413af17c1aaf5c1dc953af070f5f0cb/experiments/health_resource_recovery_c_20261213/HEALTH_XII_FINAL_ADDENDUM.md), [Issue83 return](https://github.com/Odourman/mellanrum/issues/83#issuecomment-7682756833). Exact source ef2e27cf407e1566a440d11a0685af1ab0eb6720, [C ROM](https://drive.google.com/file/d/1g636uNPOLqyDiaT1gfCRh6Rwf9m71SQn/view) SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. All four ZIP identities and manifest10489,41 CI archive digests,28 source/bin/map blobs and4 analysis replay outputs verified by MAIN; bounded laboratory acceptance, no production authority. Archive links/hashes and limitations in intake. PR82 frozen.
+
+---
+
 ## MAIN VIII — HEALTH XII interim takeover intake (2026-12-14)
 
 [Actual interim intake](https://github.com/Odourman/mellanrum/blob/c84b758703e75e5d098185d64afbf58bc1a976a0/docs/MAIN_VIII_HEALTH_XII_INTERIM_INTAKE_2026-12-14.md); [CI run](https://github.com/Odourman/mellanrum/actions/runs/49175047341) head0851ab6254b4aeb676fd4b3a442e57ef4b0a7fca; [CI input ZIP](https://drive.google.com/file/d/1DCQwnqT92M0EUFTzyfL38tHwUYwUCQqZ/view) SHA25602f2255b1d969d544625325ebfa49349b55a2199aeb9f82412cc0c996a3ff377. Actual MAIN ROM hashes,51 manifest,3 Git blobs, static/visible proof replays, full video decode PASS; individual CI output artifact audit and final HEALTH closure pending. Corrected [neutral ROM link](https://drive.google.com/file/d/1GzmFMHYPdMf-tcUvCz-kWxhCttWMbkoD/view), [C ROM](https://drive.google.com/file/d/1g636uNPOLqyDiaT1gfCRh6Rwf9m71SQn/view), [C longplay](https://drive.google.com/file/d/1zIpeOMnpy8B8T_taMxhOSTrpOA_ysC-a/view). Interim acceptance only, no integration authority.
