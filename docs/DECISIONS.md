@@ -1,3 +1,9 @@
+## MAIN VIII – Bristningen D först, C reserv (2026-12-13)
+
+Användaren: "Jag tycker helst D, men C får duga om vi har lite plats." D är prioriterad konstnärlig riktning, C accepterad reserv om resurserna inte räcker. MAIN:s tidigare B/A-rekommendation är inte längre styrande; inget ägargodkännande av B/A som reserv. [Förberedd HEALTH-order](https://github.com/Odourman/mellanrum/blob/e905d6c3e9e029eae77c77e440cf7b69c5b3e919/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_D_C_ORDER_2026-12-13.md) kombinerar riktad kod/resursrevision med isolerad D/C-feasibility. Aktiveras genom att användaren överlämnar ordern; ingen produktionsimplementation, merge eller release. PR82 fryst.
+
+---
+
 ## MAIN VIII – Närvarons hastighet bevaras, Bristningen prioriteras (2026-12-13)
 
 Användaren: "Ok, låt närvaron vara lika snabb som den är nu. Prioritera hotet". P1:s befintliga patrullregel, animationshastighet och rörelsetiming bevaras. Tidigare snabbare alternativ är inte längre beställda. Bristningens visuella animation prioriteras före övrig designrevision. [Avgränsad source-only arbetsorder](https://github.com/Odourman/mellanrum/blob/63df844cd066a8af54121d56fbac455a844e466c/docs/MAIN_VIII_RUPTURE_PRIORITY_DESIGN_ORDER_2026-12-13.md). Fast logisk farocell och tidigare accepterad A bevaras; ingen literal eld, ingen ny oförutsägbar kollisionsregel. Övriga förbättringsmål kvarstår utan ny implementationsauktorisation. PR82 fryst; RD XII standby.
