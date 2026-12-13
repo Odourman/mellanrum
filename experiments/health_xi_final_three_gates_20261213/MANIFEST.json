@@ -1,0 +1,27 @@
+[
+  {
+    "name": "PIXELS.zip",
+    "size": 2008246,
+    "sha256": "8c581ad2342d04972efb32514fc2a2fb935b946a58a6a6bbd3fbef92d206e7dc",
+    "payloads": 2115,
+    "git_chunks": [
+      "157db83122b7a3c5763b5b03ff428b4c55560710",
+      "6c76a1cf0f6f59d93e334c307129c84e4bf932c2",
+      "11f7b1fcee95af59452a6fcd0dc1f22b45ae4729",
+      "340e0c4ebcd80b149b71683a7982e37de2d9b4f5",
+      "22d156760be06afa62f2d50970182fa8d7274496"
+    ]
+  },
+  {
+    "name": "PROOFS.zip",
+    "size": 1435656,
+    "sha256": "6b460fba9b80287426e0b258f502affd12ae8b46423330e4184df5dfe165cdaa",
+    "payloads": 768,
+    "git_chunks": [
+      "1c705cd270ff8aa031993d35155deaa3a5192c26",
+      "a8552755ca90ecf8bca25981d5d24a0de2ba5979",
+      "5a61bc3c142049849f149f14e42b1de91184006f",
+      "5b26887a0310cfd67273b9706634b5218e7886b9"
+    ]
+  }
+]
