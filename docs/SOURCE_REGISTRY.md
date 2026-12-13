@@ -1,3 +1,9 @@
+## MAIN VIII — HEALTH X BEAM intake and stop gate (2026-12-13)
+
+[Locked HEALTH X delivery](https://github.com/Odourman/mellanrum/tree/1544ff93ab40b543d88ae4a67fec1cfcf9e09b38/experiments/health_x_beam_rupture_20261213) [MAIN intake](https://github.com/Odourman/mellanrum/blob/dfba50d7f8dff6d62ef812728e365e2e936bd8e4/docs/MAIN_VIII_HEALTH_X_INTAKE_AND_RENDERER_STOP_GATE_2026-12-13.md) [Issue78](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7673807876). [Evidence ZIP](https://drive.google.com/file/d/1gxK57FDwNqmNy8ga4ZT1mXzJmNjajUvA/view) SHA256 fcc1e4cf35f191dd42832a449199ddd2436c776a30454c83aa6546c5bf211320, [source ZIP](https://drive.google.com/file/d/18-LqscmM-1bJ67i_dLOj1y0FP2C-6Hml/view) SHA256 775a826da8ea80cb307d7f7b64b8b157f4221f7cffd1fff8637b508d59ba7d1a. [BEAM ALL diagnostic](https://drive.google.com/file/d/1kXB1R7EnG1pemEo9sTLxmZev-vHLalnr/view) SHA256 1605a2d120787f9533f99d5415dec294a4224481d2cc0093a99372e366c6c909; [4K diagnostic](https://drive.google.com/file/d/1sWuSHPYD-m6m53IHwif98D-IgEf4ZRUw/view) SHA256 6a23ab1f4baa304beb3121e7dfcb7dafeb1c71d49b9e2c74563214a29b1796f9. MAIN actual 748 manifest,110 source members,7 Git blob identities and two reproduced image JSON files PASS; actual PNG inspected. BEAM rejected at stop gate, no fresh MAIN native build/emulator. CODA262 retained, owner art decision pending. No new authorization.
+
+---
+
 ## MAIN VIII — focused hybrid Rupture renderer order (2026-12-13)
 
 [Owner-authorized bounded HEALTH X order](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). Pinned CODA262 lab base, source/evidence, primary art and 10B34 oracle specified in order; no new native evidence. Owner assent interpreted as option B only. Earlier diagnostic and negative results preserved; no production promotion.
