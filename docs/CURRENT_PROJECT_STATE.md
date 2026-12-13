@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — C protected, unseen Presence design next (2026-12-14)
+
+**Phase:** OWNER_C_CARRY_FORWARD / UNSEEN_PRESENCE_SOURCE_ONLY_DESIGN_ORDER_PREPARED / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_NEW_NATIVE_OR_PRODUCT_IMPLEMENTATION.
+
+[Design order](https://github.com/Odourman/mellanrum/blob/3ac449e4c81641a72706f6b707cf0ea21d89ee2c/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_ORDER_C_BASE_2026-12-14.md). C and resource recovery mandatory carry-forward; exact source ef2e27cf407e1566a440d11a0685af1ab0eb6720, ROM SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. 220B contiguous bank3 reserve and 15 bounded post-read cycles reference only. Existing eight events and audio, C phase/guard, P1, puzzle/restart rules, coda protected. First source-only GRAPHICS/AUDIO, owner visual choice, separately authorized HEALTH later. Seam and puzzle revision deferred. User forwards order; no specialist activated by publication. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH XII final C intake accepted (2026-12-14)
 
 **Phase:** HEALTH_RESOURCE_RECOVERY_ACCEPTED_PASS_BOUNDED / RUPTURE_C_LAB_ACCEPTED_PASS_BOUNDED / C_LAB_FROZEN / HEALTH_XII_SCOPE_CLOSED / PR82_FROZEN / OWNER_INTEGRATION_DECISION_PENDING / NO_PRODUCT_INTEGRATION.
