@@ -1,0 +1,79 @@
+[
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_NATIVE.zip",
+    "size": 2670704,
+    "sha256": "87ed18e2db9be7dfb399640c1a2732618502a19e7ae672a18f12fe7f91d4e534",
+    "git_chunks": [
+      "52a1c031efdf8ee1a92ae4129db2872d25c54911",
+      "f367df06e33dfab495c0316656cdea5de5e5aadf",
+      "f9c919d099fe92f46e937bb5bff47a8bc23867db",
+      "ebac4e4195676fff8c7a3a183501a08e53c4672e",
+      "299756b52763884e4c3a51963b0a4a1f32bb95c5",
+      "20531b3060bfeb6c8d6369f9bb1beae8d5ece33a"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_NATURAL.zip",
+    "size": 2828534,
+    "sha256": "c47cc4c3a4d81adf421ce1253ecc308112aa6f789bc7ba89ff35a61addaa3dc3",
+    "git_chunks": [
+      "3ad5c705b946b55402d6bc11947da363e5cd1d1d",
+      "a780705c2addb25755afc51ff89f7e17adc9b64e",
+      "0ae09e48aae761f00d156eef3f3fdfbf82b85df7",
+      "7c3383017cc6f6038e02d67e22e38dea5943a7ae",
+      "08066728841a7c8c541ad1ec1977e18ba27287bc",
+      "d7db24aed146ea71dde5cc5b17046b65854bef7a",
+      "4b5ed964dc86384a0da88c20b68af44678ff52ab"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_VIDEO_EVIDENCE.zip",
+    "size": 2801244,
+    "sha256": "3b80fc682f6016fef903bc51a63620fe8c48d8ae211780a745f3038ba2f341a4",
+    "git_chunks": [
+      "44a0de300a14ab0d9fd82231546078db35e25895",
+      "9b6ba704d8a0c620fe42021ed9726554c461f9ab",
+      "d349fc1d5552a42ec1cd35706539352a9b09d953",
+      "735b536044a9e53d85d814ac5a0690d46198e749",
+      "5a86017e423cbec4a0cb83e0f877d2698325f39e",
+      "4361b92371c6ab1c5cea2c1cefd771c1e1e88ba3",
+      "da6fa802eca2843ecf5ee335e999122958a90366"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_LOCAL.zip",
+    "size": 380584,
+    "sha256": "d5100080f1fbb8ddc6b89feac714b90eeb627dfc43e1956d98bd0b0917a302ee",
+    "git_chunks": [
+      "3d40fe0d4cdd1a9c623e7372d6d95f425c93cbf1"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_PCM.zip",
+    "size": 196677,
+    "sha256": "c0e574386b79ad8bcea67e8d557beacd783717222c643066fcc9d212092c0708",
+    "git_chunks": [
+      "434929020f22a32e9b4736c09eec844d52dbc9ed"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_CLOSURE_REPORT.md",
+    "size": 9206,
+    "sha256": "4b9e3861650cf7e826b0d32a3a62fbe1d327cda63bcb48666fc24fc28ff9fdfb",
+    "git_chunks": [
+      "eb59bcb4a22fa0974215d382604151b718b4f1a5"
+    ]
+  },
+  {
+    "name": "MELLANRUM_HEALTH_XI_POLISH_LONGPLAY.mp4",
+    "size": 1854219,
+    "sha256": "bf95d8d108ed37c71577b4a2ea35f2a15e4a015ae7aa8a133135cf89483ab81b",
+    "git_chunks": [
+      "f20e02d1811b41ebbc665a18bf43fa76be41a558",
+      "fd03a5206f1fa99cf41aebc248927b215cbcf060",
+      "3df88249c145068670d733c49d70ebb791712935",
+      "bcce83ae376474b37599a259f4c249095dcafceb",
+      "e86011fba7123154c9e19ccb101c29b643bf7cde"
+    ]
+  }
+]
