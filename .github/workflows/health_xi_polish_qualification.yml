@@ -1,0 +1,95 @@
+name: HEALTH XI POLISH remaining native gates
+on:
+  push:
+    branches: ['experiments/health-xi-qualification-20261213']
+    paths: ['.github/workflows/health_xi_polish_qualification.yml', 'experiments/health_xi_qualification_20261213/ci_input/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify-adapter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore exact input and approved Gopher component
+        run: |
+          set -euo pipefail
+          mkdir -p work/oracle work/rom
+          cat experiments/health_xi_qualification_20261213/ci_input/part-*.bin > work/input.zip
+          echo 'ad628744698e98c90eedc94a76af376d9c6054a2a28661ab1a6afccbdcfb8014  work/input.zip' | sha256sum -c
+          unzip -q work/input.zip -d work
+          echo '58d98ef91393e4475c6efafb329de735ef40afbdcec37852fd2eeffe79ac8002  work/oracle.zip' | sha256sum -c
+          unzip -q work/oracle.zip -d work/oracle
+          cp experiments/health_xi_artistic_polish_20261213/variants/polish/{r3.bin,locked_maps.json} work/rom/
+          cp work/r3.sym work/rom/
+          echo '82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe  work/rom/r3.bin' | sha256sum -c
+          curl -fL --retry 3 https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o work/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  work/gopher2600' | sha256sum -c
+          chmod +x work/gopher2600
+          if ldd work/gopher2600 | grep 'not found'; then sudo apt-get update && sudo apt-get install -y --no-install-recommends libsdl2-2.0-0 libgl1; fi
+          ldd work/gopher2600 | tee work/gopher-ldd.log
+          ! grep 'not found' work/gopher-ldd.log
+      - name: Native approved-component smoke and adapter controls
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          echo '089971559b94a4f80623be854012ab373a7fc102afb4c3933c14cd2b481e9f73  work/smoke.bin' | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/gopher-smoke"
+          HOME="$RUNNER_TEMP/gopher-smoke" XDG_CONFIG_HOME="$RUNNER_TEMP/gopher-smoke" work/gopher2600 regress add -frames 1800 "$PWD/work/smoke.bin" | tee evidence/component-smoke-add.log
+          HOME="$RUNNER_TEMP/gopher-smoke" XDG_CONFIG_HOME="$RUNNER_TEMP/gopher-smoke" work/gopher2600 regress run | tee evidence/component-smoke-run.log
+          python3 work/qualify.py --rom-dir work/rom --oracle work/oracle --gopher work/gopher2600 --out evidence/control --suite control --timeout 120
+          # Whole shared toolchain SMOKE_PASS was performed in HEALTH XI locally; this runner checks only the exact approved Gopher component.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-adapter-control
+          path: evidence/
+          retention-days: 30
+  native-shards:
+    needs: qualify-adapter
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore frozen inputs and approved Gopher binary
+        run: |
+          set -euo pipefail
+          mkdir -p work/oracle work/rom
+          cat experiments/health_xi_qualification_20261213/ci_input/part-*.bin > work/input.zip
+          echo 'ad628744698e98c90eedc94a76af376d9c6054a2a28661ab1a6afccbdcfb8014  work/input.zip' | sha256sum -c
+          unzip -q work/input.zip -d work
+          echo '58d98ef91393e4475c6efafb329de735ef40afbdcec37852fd2eeffe79ac8002  work/oracle.zip' | sha256sum -c
+          unzip -q work/oracle.zip -d work/oracle
+          cp experiments/health_xi_artistic_polish_20261213/variants/polish/{r3.bin,locked_maps.json} work/rom/
+          cp work/r3.sym work/rom/
+          echo '82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe  work/rom/r3.bin' | sha256sum -c
+          curl -fL --retry 3 https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o work/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  work/gopher2600' | sha256sum -c
+          chmod +x work/gopher2600
+          if ldd work/gopher2600 | grep 'not found'; then sudo apt-get update && sudo apt-get install -y --no-install-recommends libsdl2-2.0-0 libgl1; fi
+          ! ldd work/gopher2600 | grep 'not found'
+      - name: Execute native tests; preserve raw logs including incomplete tests
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          python3 work/qualify.py --rom-dir work/rom --oracle work/oracle --gopher work/gopher2600 --out evidence --shard ${{ matrix.shard }} --shards 32 --timeout 900 | tee evidence/run.log
+          python3 -c 'import json; d=json.load(open("evidence/shard_summary.json")); assert d["pass"], d'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-native-shard-${{ matrix.shard }}
+          path: |
+            evidence/*.json
+            evidence/*.log
+            evidence/*.script
+          retention-days: 30
