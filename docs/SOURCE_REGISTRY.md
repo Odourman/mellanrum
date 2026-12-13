@@ -1,3 +1,9 @@
+## MAIN VIII — HEALTH XII interim takeover intake (2026-12-14)
+
+[Actual interim intake](https://github.com/Odourman/mellanrum/blob/c84b758703e75e5d098185d64afbf58bc1a976a0/docs/MAIN_VIII_HEALTH_XII_INTERIM_INTAKE_2026-12-14.md); [CI run](https://github.com/Odourman/mellanrum/actions/runs/49175047341) head0851ab6254b4aeb676fd4b3a442e57ef4b0a7fca; [CI input ZIP](https://drive.google.com/file/d/1DCQwnqT92M0EUFTzyfL38tHwUYwUCQqZ/view) SHA25602f2255b1d969d544625325ebfa49349b55a2199aeb9f82412cc0c996a3ff377. Actual MAIN ROM hashes,51 manifest,3 Git blobs, static/visible proof replays, full video decode PASS; individual CI output artifact audit and final HEALTH closure pending. Corrected [neutral ROM link](https://drive.google.com/file/d/1GzmFMHYPdMf-tcUvCz-kWxhCttWMbkoD/view), [C ROM](https://drive.google.com/file/d/1g636uNPOLqyDiaT1gfCRh6Rwf9m71SQn/view), [C longplay](https://drive.google.com/file/d/1zIpeOMnpy8B8T_taMxhOSTrpOA_ysC-a/view). Interim acceptance only, no integration authority.
+
+---
+
 ## MAIN VIII — owner C-first resource recovery order (2026-12-13)
 
 [Revised HEALTH order](https://github.com/Odourman/mellanrum/blob/cc7e9d5147e46686f53cddad2548e72e56a8f2f3/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_C_ORDER_2026-12-13.md) supersedes D-first priority. C first; D deferred; resource audit and isolated lab only upon owner forwarding. No new builds or resource gains measured by MAIN.
