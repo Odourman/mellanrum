@@ -1,3 +1,9 @@
+## MAIN VIII — source-only patrol revision feasibility (2026-12-13)
+
+[Order and model results](https://github.com/Odourman/mellanrum/blob/1fb43f17b7c02442c41c6fb7d5d9842980f13fb5/docs/MAIN_VIII_PRESENCE_REVISION_DESIGN_FEASIBILITY_ORDER_2026-12-13.md). Frozen PR82 actual ROM tables + symbols and effective 10B34 oracle used, baseline full edge/target/path/deflection/distance agreement. Local delivered model ZIP SHA2568b73f0628855e11a645584e425b1852c98844aaa4805f8c72016a95b7b253d32, script SHA256cd07c1c59e3e78f892b4bd585515b6967dfa017a4f7da609ba64be9f56e28472, result SHA25622d9dfefc228816b86717cb1ecfbe576c16973cb7231672bfde1df2117ba4340. No native claims. No new ROM authorization.
+
+---
+
 ## MAIN VIII — full PR82 movie and difficulty review (2026-12-13)
 
 [Actual review](https://github.com/Odourman/mellanrum/blob/4175b794965a8f1d4a93662c749c40a73b083791/docs/MAIN_VIII_PR82_FULL_VIDEO_AND_DIFFICULTY_REVIEW_2026-12-13.md); [same-SHA film](https://drive.google.com/file/d/1ZoiRPOd3ffBaGJxcbmK-gFTVZ6ZQzt-0/view) SHA256841ba1fc037526bc59050ddc269bc4e7a1ca898923f8aff1567048d12d441384, exact verification archive movie/frames.tsv SHA2566018b5541f0330afec125292c36054cf9478bc120dc6ea24a9472e25d8c954bc. MAIN all8047 frame decode/diagnostic scan, actual lossless crosscheck, calibrated per-frame CSV SHA25681e3db5d83e1484a8334b862789d2178054a14d2c62b92625059526ef4442e65 delivered in chat. 427/152 visible split witnesses, not universal defect count. User observations recorded, no new implementation authority. Human approval remains open; PACHINKO return separately awaiting intake.
