@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — Bristningen prioritized, P1 speed preserved (2026-12-13)
+
+**Phase:** OWNER_P1_SPEED_PRESERVED / RUPTURE_DESIGN_PRIORITY / GRAPHICS_AUDIO_SOURCE_ONLY_ORDER_PREPARED / PR82_FROZEN / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
+
+[Priority order](https://github.com/Odourman/mellanrum/blob/63df844cd066a8af54121d56fbac455a844e466c/docs/MAIN_VIII_RUPTURE_PRIORITY_DESIGN_ORDER_2026-12-13.md). Supersedes faster-P1 study and previous task ordering. P1 current logic and animation speed unchanged. First task Bristningen local lateral/shape motion, fixed readable lethal footprint, accepted A and coda protected. Other design goals deferred, not cancelled. No new ROM/build or native lab. Earlier Pachinko return still awaiting separate intake.
+
+---
+
 ## CURRENT — MAIN VIII — coordinated design revision feasibility (2026-12-13)
 
 **Phase:** OWNER_SOURCE_ONLY_REVISION_ASSENT / PR82_FROZEN / PATROL_MODEL_PRELIMINARY_PASS / FASTER_GLOBAL_RULE_REJECTED / DESIGN_ORDER_PREPARED / HUMAN_ACCEPTANCE_OPEN / PACHINKO_RETURN_PENDING_MAIN_REVIEW / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
