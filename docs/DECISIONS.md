@@ -1,3 +1,9 @@
+## MAIN VIII – Bristningen C skyddas, andra Närvaron nästa (2026-12-14)
+
+Användaren: "ok, fortsätt. Men kom ihåg C". MAIN tolkar fortsättningen som godkännande av nästa avgränsade konstnärliga designuppdrag, inte native- eller produktionsimplementation. Bristningen C och HEALTH XII:s resursoptimering ska bevaras i vidareutvecklingen och senare integration; exakt C-källcommit ef2e27cf407e1566a440d11a0685af1ab0eb6720, ROM SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. Ingen återgång till äldre PR82 som utvecklingsbas. [Ny designorder](https://github.com/Odourman/mellanrum/blob/3ac449e4c81641a72706f6b707cf0ea21d89ee2c/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_ORDER_C_BASE_2026-12-14.md). PR82 och C-lab förblir frysta; ingen ny ROM, merge eller release.
+
+---
+
 ## MAIN VIII – Bristningen C först (2026-12-13)
 
 Användaren: "Ok, ändra så att c är förstahandsvalet." C är nu förstahandsval och ersätter tidigare D-först. D skjuts upp; ingen automatisk reservvariant. Kod- och resursrevisionen kvarstår. [Reviderad HEALTH-order](https://github.com/Odourman/mellanrum/blob/cc7e9d5147e46686f53cddad2548e72e56a8f2f3/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_C_ORDER_2026-12-13.md). Isolerat laboratorium endast efter användarens överlämning; ingen produktionsimplementation, merge eller release. PR82 fryst.
