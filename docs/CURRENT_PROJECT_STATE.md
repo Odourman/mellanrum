@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — owner accepted contrast compromise A, HEALTH laboratory closed (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / OWNER_REMAINING_ART_AUDIO_APPROVAL_OPEN / ROM_DEVELOPMENT_AUTHORIZATION_PENDING / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[Owner decision](https://github.com/Odourman/mellanrum/blob/3ae732dcfde8ac6cf9686f15fc8593fb1a275a0f/docs/DECISIONS.md). User's "ja" interpreted in immediate context as acceptance of the actual visible P1/Rupture merger on POLISH; worst 1/79 contrasting mask pixels remains documented, no universal contrast PASS or human playability proof. No contrast correction, new renderer or further HEALTH investigation commissioned. Existing bounded technical evidence accepted unchanged. Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. CONTROL/FAST PREP/CODA262 frozen. Next proposed step is separately authorized ROM DEVELOPMENT finalization without readability redesign, then remaining human art/audio/playability acceptance, independent Verification/Pachinko and physical/release gates. No new phase activation by this decision.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH XI final intake, owner contrast decision pending (2026-12-13)
 
 **Phase:** HEALTH_LAB_CLOSURE_RECOMMENDED / MASK_OWNERSHIP_PASS_BOUNDED / LEGAL_STATE_WCET_RAM_REGISTER_PASS_BOUNDED / AUDIO_PRIORITY_PASS_BOUNDED / CODA_AUDIO_1200_PASS / OWNER_CONTRAST_DECISION_REQUIRED / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
