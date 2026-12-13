@@ -1,3 +1,9 @@
+## MAIN VIII – konstnärlig granskning – 2026-12-13
+
+Användaren klargjorde att föregående bildbeställning gällde WRONG TRACK!, inte MELLANRUM, men valde att fortsätta den konstnärliga granskningen av MELLANRUM. Efterföljande "Ok, fortsätt" tolkas som mandat för avgränsad granskning och konstnärliga förslag enligt [arbetsordern](https://github.com/Odourman/mellanrum/blob/6fc39b0bc29dda789c2fb03651d4ed7287765720/docs/MAIN_VIII_ARTISTIC_FINAL_POLISH_REVIEW_ORDER_2026-12-13.md). Inte acceptans av geometrisk Bristning, inte nytt native-mandat. CODA262 förblir fryst, renderingskampanjen avslutad. Inga ändrade spelregler eller andra projektbeslut.
+
+---
+
 ## MAIN VIII – riktad hybridrenderer, alternativ B – 2026-12-13
 
 Användarens "ok, fortsätt" direkt efter MAIN:s rekommendation av alternativ B tolkas som godkännande av ett avgränsat isolerat native-laboratorieuppdrag för Bristningens renderer. [Bindande arbetsorder](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). CODA262, FAST PREP, CONTROL och skyddade PR-versioner förblir frysta. Ingen acceptans av befintlig geometrisk Bristning, ingen bred kampanjombyggnad, FRI-etapp, produktionsintegration, cutover, merge eller release. HEALTH X är arbetsorderns föreslagna namn, inte en automatiskt skapad chatt. Konstnärliga kompromisser och senare steg kräver separat ägarbeslut.
