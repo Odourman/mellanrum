@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — RD XII maintenance handoff and bounded technical verification (2026-12-13)
+
+**Phase:** RD_XII_MAINTENANCE_ROLE_ACCEPTED / PR82_FROZEN / TECHNICAL_VERIFICATION_PASS_BOUNDED / SEPARATE_REVIEWER_GATE_OPEN / PACHINKO_NOT_RUN / NO_NEW_IMPLEMENTATION / NO_MERGE_CUTOVER_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/79b8ed4f77f51dd7a045fc93b5b0937a33a1eaba/docs/MAIN_VIII_RD_XII_TAKEOVER_AND_VERIFICATION_INTAKE_2026-12-13.md). Live PR82 head2a4807612b193496eb534669199ce20634f63d70, ROM SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe,16384B. Verification publication9313710013748bc5f1f55c3e1b94b8b3e999742b. Actual archive1831 manifest PASS,7 ROM copies exact, 4 archived script/doc Git identities exact; reported fresh technical runs PASS_BOUNDED, same conversation previously ROM DEVELOPMENT, separate reviewer gate remains open. RD XII accepted as maintenance successor, no new local smoke/build or implementation claimed. Next: separately authorized separate-chat VERIFICATION crosscheck and PACHINKO; human/physical/FRI/release gates separate. No changes to protected candidate.
+
+---
+
 ## CURRENT — MAIN VIII — RD XI integration accepted, independent VERIFICATION prepared (2026-12-13)
 
 **Phase:** PRODUCTION_INTEGRATION_ACCEPTED_BOUNDED / EXACT_POLISH_IDENTITY / PR82_FROZEN / VERIFICATION_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NO_MERGE_CUTOVER_RELEASE.
