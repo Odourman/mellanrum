@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — coordinated design revision feasibility (2026-12-13)
+
+**Phase:** OWNER_SOURCE_ONLY_REVISION_ASSENT / PR82_FROZEN / PATROL_MODEL_PRELIMINARY_PASS / FASTER_GLOBAL_RULE_REJECTED / DESIGN_ORDER_PREPARED / HUMAN_ACCEPTANCE_OPEN / PACHINKO_RETURN_PENDING_MAIN_REVIEW / RD_XII_STANDBY / NO_ROM_IMPLEMENTATION.
+
+[Design feasibility and prepared assignment](https://github.com/Odourman/mellanrum/blob/1fb43f17b7c02442c41c6fb7d5d9842980f13fb5/docs/MAIN_VIII_PRESENCE_REVISION_DESIGN_FEASIBILITY_ORDER_2026-12-13.md). Actual MAIN mathematical study: 12 rules ×15 maps,431736 direction evaluations. Baseline matches oracle, 2-step global only7/15 solvable,5/15 fully recoverable,2381 dead states; all tested global speedups fail universal safe recovery. No new ROM/build or native tests. Game design first, graphics/audio specification coordinated, combined native feasibility only later with explicit authorization. Preserve ending, no forced restart except hazard, fixed logical hazard, stronger nonlethal unseen presence. PR82 SHA unchanged, previous tests apply only that candidate.
+
+---
+
 ## CURRENT — MAIN VIII — owner audiovisual/playability observations (2026-12-13)
 
 **Phase:** PR82_FROZEN / SEPARATE_VERIFICATION_ACCEPTED_PASS_BOUNDED / HUMAN_ART_PLAYABILITY_REVIEW_OPEN / SPRITE_ROW_SETUP_DISCONTINUITY_CONFIRMED / DIFFICULTY_REVIEW_RECOMMENDED / PACHINKO_RETURN_PENDING_MAIN_REVIEW / RD_XII_MAINTENANCE_STANDBY / NO_NEW_IMPLEMENTATION / NO_MERGE_CUTOVER_RELEASE.
