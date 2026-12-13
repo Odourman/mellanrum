@@ -1,3 +1,9 @@
+## MAIN VIII — owner C-first resource recovery order (2026-12-13)
+
+[Revised HEALTH order](https://github.com/Odourman/mellanrum/blob/cc7e9d5147e46686f53cddad2548e72e56a8f2f3/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_C_ORDER_2026-12-13.md) supersedes D-first priority. C first; D deferred; resource audit and isolated lab only upon owner forwarding. No new builds or resource gains measured by MAIN.
+
+---
+
 ## MAIN VIII — owner D/C choice and resource recovery order (2026-12-13)
 
 [Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/e905d6c3e9e029eae77c77e440cf7b69c5b3e919/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_D_C_ORDER_2026-12-13.md) supersedes earlier B/A recommendation. D first/C fallback; recovery audit and isolated lab only upon owner forwarding. No new builds or resource gains measured by MAIN.
