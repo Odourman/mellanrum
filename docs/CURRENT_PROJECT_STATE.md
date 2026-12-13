@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — owner C-first, HEALTH recovery order revised (2026-12-13)
+
+**Phase:** OWNER_C_FIRST / HEALTH_RESOURCE_RECOVERY_C_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_IMPLEMENTATION.
+
+[Revised HEALTH order](https://github.com/Odourman/mellanrum/blob/cc7e9d5147e46686f53cddad2548e72e56a8f2f3/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_C_ORDER_2026-12-13.md). Supersedes D-first ordering. C45–46B estimated, actual recovery/native feasibility NOT_RUN. Neutral recovery candidate first; C priority, D deferred, no automatic fallback. Protected gameplay/audio/coda and no unrelated features. Prior PR82 Pachinko intake remains pending separately.
+
+---
+
 ## CURRENT — MAIN VIII — owner D/C choice, HEALTH recovery order prepared (2026-12-13)
 
 **Phase:** OWNER_D_PREFERRED_C_FALLBACK / HEALTH_RESOURCE_RECOVERY_D_C_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_IMPLEMENTATION.
