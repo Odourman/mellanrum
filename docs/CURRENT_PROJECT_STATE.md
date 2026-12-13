@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — POLISH final native matrix intake (2026-12-13)
+
+**Phase:** NATIVE_MATRIX_PASS / NATURAL_CAMPAIGN_PASS_BOUNDED / CODA_RASTER_PASS / CODA_AUDIO_1199_OF_1200_COMPLETE_ROWS / PARTIAL_TECHNICAL_CLOSURE / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and remaining proofs](https://github.com/Odourman/mellanrum/blob/1b3a3f680350e086d8074577d6c710fa4a6eed98/docs/MAIN_VIII_POLISH_FINAL_MATRIX_INTAKE_AND_REMAINING_PROOFS_2026-12-13.md). Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe. Live CI33/33 jobs; actual five ZIP CRC,507 internal manifest entries,33 nested CI artifact digests/CRC and seven payload chunk identities PASS. Fatal1064 unique incl367 equality, shield376, negative15, idle27000 framewise, peak232, both natural15/15 bounded. Actual Gopher JPEG threshold145/158 and147/158 not universal pixel PASS. MAIN corrected coda audio count:1199 complete coda rows match expanded score,7194/7194 values, final100 silent, first score row missing; final logged row is title. Coda raster1200 PASS. Continue only existing HEALTH XI remaining lossless moving pixel/contrast, legal-state WCET/liveness and concurrent audio priority including missing coda row. No new design or ROM change without reproduced defect. No new phase or final acceptance. CONTROL/FAST PREP/CODA262/POLISH frozen.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH XI POLISH bounded intake (2026-12-13)
 
 **Phase:** POLISH_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_XI_PARTIAL / TECHNICAL_CLOSURE_PENDING / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
