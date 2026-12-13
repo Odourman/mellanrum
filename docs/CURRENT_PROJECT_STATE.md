@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — HEALTH IX FAST PREP bounded lab acceptance (2026-12-13)
+
+**Phase:** FAST_PREP_ACCEPTED_AS_LAB_BASE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / MATHEMATICAL_DESIGN_CLOSED / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and remaining gates](https://github.com/Odourman/mellanrum/blob/4fdf9d92aba49aa1be36181b569e759fd7b701b5/docs/MAIN_VIII_HEALTH_IX_INTAKE_AND_CONTINUATION_2026-12-13.md). Original HEALTH order active within isolated lab scope per owner-resumed HEALTH reports. F SHA256 2be71fb8cf318c4c51f51bd43ce80f54293f005b81331ede6ffeb14538c4b134, 16384B; actual MAIN source/evidence manifests246/1094, seven Git chunk identities, both ROMs and report Git blob identity, pointer replay3072/3072 byte-identical JSON, F/T banks0/1/3 exact. Reported dynamic376/376 and14106 raster samples262, Stella15/15 codes14/14; natural Gopher FAIL, idle timeout, moving overlap/art/audio/full WCET open; fatal-tail-clear not exercised. DUALWRITE separate diagnostic only. F not production base. Continue original isolated order, no new scope or specialist activation. FRI optional, no deletion.
+
+---
+
 ## CURRENT — MAIN VIII — 10B34 oracle accepted, HEALTH lab order prepared (2026-12-13)
 
 **Phase:** LOGIC_ORACLE_ACCEPTED / MATHEMATICAL_DESIGN_CLOSED / ART_AUDIO_SOURCE_ONLY_ACCEPTED / HEALTH_ORDER_PREPARED / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_ACTIVATION / NO_CUTOVER / NO_RELEASE.
