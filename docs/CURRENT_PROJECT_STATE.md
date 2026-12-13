@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — bounded hybrid Rupture renderer authorized (2026-12-13)
+
+**Phase:** OWNER_OPTION_B_ASSENT / HEALTH_HYBRID_RENDERER_ORDER_READY / CODA262_FROZEN_LAB_BASE / FAST_PREP_FROZEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH X focused order](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). Owner assent interpreted in context as one isolated renderer architecture qualification, not acceptance of current art. Exact CODA262 SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc. Classify reachable raster ownership; evaluate coherent hybrid across all conflicts, require actual native material art gain and simultaneous resources; return bounded evidence or quantified owner choice. User forwards order to specialist; no automatic execution. Remaining WCET/liveness and other qualification gates retained. FRI optional, no deletion.
+
+---
+
 ## CURRENT — MAIN VIII — CODA262 bounded regression accepted, artistic decision pending (2026-12-13)
 
 **Phase:** CODA262_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_DECISION_PENDING / CONTROL_FROZEN / FAST_PREP_FROZEN / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
