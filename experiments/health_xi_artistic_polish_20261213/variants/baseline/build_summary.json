@@ -1,0 +1,18 @@
+{
+  "name": "baseline",
+  "sha256": "68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc",
+  "size": 16384,
+  "delta_per_bank": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "end": {
+    "MusicEnd": "0xf588",
+    "LogicEnd": "0xf61d",
+    "PrepEnd": "0xfc40",
+    "DataEnd": "0xfe8c"
+  },
+  "changed_offsets": []
+}

@@ -1,0 +1,3 @@
+# HEALTH XI isolated source and build package
+
+Not a production or release candidate. Build authority: 4d1392e03c516a946b61562ab71837139a122d9e. Exact CODA262 baseline and all four isolated variants. Each variant contains its complete assembly and inputs, not merely a patch. Rebuild with the approved DASM 2.20.14.1 from the shared kit using commands in build_summary.json. The reproduction scripts expect the original intake archive hierarchy under health_xi/{kit,prior,oracle,art,engineering,delivery}; reconstruct it from the pinned input archives referenced in the binding order. Do not execute generators over frozen production source. Full test results and limitations are delivered separately.

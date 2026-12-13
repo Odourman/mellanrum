@@ -1,0 +1,79 @@
+{
+  "name": "visual",
+  "sha256": "326dae87d30f8d775f151cf9c0eb822f0c45c433e99b01d9116b9058e228ce7a",
+  "size": 16384,
+  "delta_per_bank": [
+    0,
+    0,
+    0,
+    12
+  ],
+  "end": {
+    "MusicEnd": "0xf588",
+    "LogicEnd": "0xf61d",
+    "PrepEnd": "0xfc40",
+    "DataEnd": "0xfe8c"
+  },
+  "changed_offsets": [
+    {
+      "offset": 12890,
+      "old": 98,
+      "new": 114
+    },
+    {
+      "offset": 15957,
+      "old": 3,
+      "new": 15
+    },
+    {
+      "offset": 15962,
+      "old": 3,
+      "new": 195
+    },
+    {
+      "offset": 15965,
+      "old": 3,
+      "new": 60
+    },
+    {
+      "offset": 15966,
+      "old": 195,
+      "new": 129
+    },
+    {
+      "offset": 15974,
+      "old": 3,
+      "new": 51
+    },
+    {
+      "offset": 15978,
+      "old": 15,
+      "new": 243
+    },
+    {
+      "offset": 15981,
+      "old": 195,
+      "new": 231
+    },
+    {
+      "offset": 15989,
+      "old": 3,
+      "new": 15
+    },
+    {
+      "offset": 15994,
+      "old": 3,
+      "new": 51
+    },
+    {
+      "offset": 16006,
+      "old": 3,
+      "new": 63
+    },
+    {
+      "offset": 16010,
+      "old": 3,
+      "new": 15
+    }
+  ]
+}

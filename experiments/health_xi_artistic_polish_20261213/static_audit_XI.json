@@ -1,0 +1,255 @@
+{
+  "rom_sha256": "82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe",
+  "baseline_sha256": "68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc",
+  "common_symbol_count": 543,
+  "moved_symbols": {
+    "DataEnd": [
+      "0xfe8c",
+      "0xff5e"
+    ],
+    "PrepEnd": [
+      "0xfc40",
+      "0xfc64"
+    ]
+  },
+  "changed_bytes_per_bank": [
+    0,
+    0,
+    47,
+    222
+  ],
+  "only_authorized_delta": true,
+  "bank0_1_exact": true,
+  "all_gateways_vectors_exact": true,
+  "new_allocated_bytes": {
+    "bank2": 36,
+    "bank3": 210
+  },
+  "remaining_contiguous_bytes": {
+    "bank2": 815,
+    "bank3": 50
+  },
+  "pointer_reads": 645120,
+  "mask_y_positions": 3584,
+  "bit_counts": {
+    "OwlMask": 84,
+    "OwlMask1": 88,
+    "OwlMask2": 92,
+    "DeathFragment": 56,
+    "DeathFragmentThin": 29,
+    "DeathFragmentVanish": 15,
+    "ShadeE": 79,
+    "ShadeS": 72,
+    "ShadeW": 79,
+    "ShadeN": 72,
+    "ShadeE1": 85,
+    "ShadeS1": 77,
+    "ShadeW1": 83,
+    "ShadeN1": 77
+  },
+  "pointer_ranges": {
+    "OwlMask": [
+      "0xf700",
+      "0xf75c"
+    ],
+    "OwlMask1": [
+      "0xf73e",
+      "0xf79a"
+    ],
+    "OwlMask2": [
+      "0xf77c",
+      "0xf7d8"
+    ],
+    "DeathFragment": [
+      "0xfa7c",
+      "0xfad8"
+    ],
+    "DeathFragmentThin": [
+      "0xfe8c",
+      "0xfee8"
+    ],
+    "DeathFragmentVanish": [
+      "0xff00",
+      "0xff5c"
+    ],
+    "ShadeE": [
+      "0xf800",
+      "0xf85c"
+    ],
+    "ShadeS": [
+      "0xf83e",
+      "0xf89a"
+    ],
+    "ShadeW": [
+      "0xf87c",
+      "0xf8d8"
+    ],
+    "ShadeN": [
+      "0xf900",
+      "0xf95c"
+    ],
+    "ShadeE1": [
+      "0xf93e",
+      "0xf99a"
+    ],
+    "ShadeS1": [
+      "0xf97c",
+      "0xf9d8"
+    ],
+    "ShadeW1": [
+      "0xfa00",
+      "0xfa5c"
+    ],
+    "ShadeN1": [
+      "0xfa3e",
+      "0xfa9a"
+    ]
+  },
+  "selector_cycles": {
+    "1": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "2": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "3": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "4": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "5": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "6": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "7": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "8": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "9": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "10": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "11": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "12": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "13": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "14": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "15": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "16": {
+      "old": 5,
+      "new": 10,
+      "delta": 5
+    },
+    "17": {
+      "old": 9,
+      "new": 25,
+      "delta": 16
+    },
+    "18": {
+      "old": 9,
+      "new": 25,
+      "delta": 16
+    },
+    "19": {
+      "old": 9,
+      "new": 25,
+      "delta": 16
+    },
+    "20": {
+      "old": 9,
+      "new": 24,
+      "delta": 15
+    },
+    "21": {
+      "old": 9,
+      "new": 24,
+      "delta": 15
+    },
+    "22": {
+      "old": 9,
+      "new": 24,
+      "delta": 15
+    },
+    "23": {
+      "old": 9,
+      "new": 24,
+      "delta": 15
+    },
+    "24": {
+      "old": 9,
+      "new": 18,
+      "delta": 9
+    },
+    "25": {
+      "old": 9,
+      "new": 18,
+      "delta": 9
+    },
+    "26": {
+      "old": 9,
+      "new": 18,
+      "delta": 9
+    },
+    "27": {
+      "old": 9,
+      "new": 18,
+      "delta": 9
+    },
+    "28": {
+      "old": 9,
+      "new": 18,
+      "delta": 9
+    }
+  },
+  "max_selector_delta": 16,
+  "no_new_ram_symbols": true,
+  "jsrs_old": 22,
+  "jsrs_new": 22,
+  "scope": "exhaustive changed pointer windows for all unsigned Y, unchanged old addresses, conditional selector worst-case delta; not a global legal-path RAM-liveness or WCET proof"
+}
