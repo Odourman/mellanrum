@@ -1,3 +1,9 @@
+## MAIN VIII – HEALTH XI, avgränsad slutbearbetning – 2026-12-13
+
+Användarens "ok, fortsätt" direkt efter rekommendationen om HEALTH XI tolkas som mandat för en isolerad laboratorieimplementation och teknisk kvalificering enligt [bindande arbetsorder](https://github.com/Odourman/mellanrum/blob/4d1392e03c516a946b61562ab71837139a122d9e/docs/MAIN_VIII_HEALTH_XI_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_ORDER_2026-12-13.md). Palett A, exakt 11 kantmaskbyten och progressiv 36f upplösning prövas; två CH1-tonbyten och eventuell Fm-profil jämförs separat. Bristningens geometri och CODA262:s coda behålls i denna kandidat, inte automatiskt slutligt konstnärligt godkända. Ingen ny renderer, bred design, FRI-etapp, produktionsintegration, cutover, merge eller release. CONTROL/FAST PREP/CODA262 och skyddade PR-versioner förblir frysta.
+
+---
+
 ## MAIN VIII – konstnärlig granskning – 2026-12-13
 
 Användaren klargjorde att föregående bildbeställning gällde WRONG TRACK!, inte MELLANRUM, men valde att fortsätta den konstnärliga granskningen av MELLANRUM. Efterföljande "Ok, fortsätt" tolkas som mandat för avgränsad granskning och konstnärliga förslag enligt [arbetsordern](https://github.com/Odourman/mellanrum/blob/6fc39b0bc29dda789c2fb03651d4ed7287765720/docs/MAIN_VIII_ARTISTIC_FINAL_POLISH_REVIEW_ORDER_2026-12-13.md). Inte acceptans av geometrisk Bristning, inte nytt native-mandat. CODA262 förblir fryst, renderingskampanjen avslutad. Inga ändrade spelregler eller andra projektbeslut.
