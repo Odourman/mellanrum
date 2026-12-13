@@ -1,3 +1,9 @@
+## MAIN VIII — owner contrast compromise A accepted (2026-12-13)
+
+[Owner decision](https://github.com/Odourman/mellanrum/blob/3ae732dcfde8ac6cf9686f15fc8593fb1a275a0f/docs/DECISIONS.md) supersedes pending contrast choice in [final intake](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md). Actual evidence and SHA unchanged; 1/79 limitation accepted artistically, not measured universal contrast PASS. HEALTH lab closed with bounded evidence; remaining art/audio and production authorization open.
+
+---
+
 ## MAIN VIII — HEALTH XI final three-gate intake (2026-12-13)
 
 [Locked publication](https://github.com/Odourman/mellanrum/tree/646b990b1245fa42f9fbd7d6c977d63549e6e12c/experiments/health_xi_final_three_gates_20261213), [Issue78](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7678114787), [MAIN intake](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md), [pixel ZIP](https://drive.google.com/file/d/1F66zZT_DGJ-SBl1czQslFYwfj4e1H0z4/view) SHA256 8c581ad2342d04972efb32514fc2a2fb935b946a58a6a6bbd3fbef92d206e7dc, [proof ZIP](https://drive.google.com/file/d/1XuMZt5gRPkB7aSBdixPKHGj2Alq_bQvO/view) SHA256 6b460fba9b80287426e0b258f502affd12ae8b46423330e4184df5dfe165cdaa, [report](https://drive.google.com/file/d/1ICaWI4O6XpZeQUr8D8_A9tEyrRMH7wUu/view). MAIN actual CRC/full manifest 2883,9 chunk identities,12 byte-identical reproduced JSON, actual frozen POLISH and coda trace1200/7200 PASS. Pixel contrast limitation1/79 actual; no unconditional contrast PASS or owner acceptance. No new native runs, complete model rerun or listening. HEALTH closure recommended, no new phase.
