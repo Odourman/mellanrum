@@ -1,3 +1,9 @@
+## MAIN VIII — focused hybrid Rupture renderer order (2026-12-13)
+
+[Owner-authorized bounded HEALTH X order](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). Pinned CODA262 lab base, source/evidence, primary art and 10B34 oracle specified in order; no new native evidence. Owner assent interpreted as option B only. Earlier diagnostic and negative results preserved; no production promotion.
+
+---
+
 ## MAIN VIII — CODA262 regression / hybrid evidence (2026-12-13)
 
 [Latest locked publication](https://github.com/Odourman/mellanrum/tree/aa71f8ef9d5d009ca92503e45d6de7ad9963d825/experiments/health_ix_coda_hybrid_20261213) [Prior engineering/art publication](https://github.com/Odourman/mellanrum/tree/a4d92f98c39eddcd2be8dd346cc6586d3f52d56e/experiments/fast_prep_engineering_art_20261213) [MAIN intake](https://github.com/Odourman/mellanrum/blob/c8e78a615d05a568197bb90ccbd4c9a8023b57c4/docs/MAIN_VIII_CODA262_INTAKE_AND_ARTISTIC_DECISION_GATE_2026-12-13.md). [Hybrid ZIP](https://drive.google.com/file/d/1zbO9bViGq3c7QtctpKqoLGbB4_F_v7BS/view) SHA256 c23f34879e069cd27de664b7119987749f8311901d204268a528b250beeb7dba; [prior ZIP](https://drive.google.com/file/d/1DHtrG4OgukTsxFowhqBb7cjBM8XhIQ5c/view) SHA256 d47ce28b3c0b7ad9c2e2750e8eec9af3a57ba6460134d66fa40ec219baa548e8. [CODA262 ROM](https://drive.google.com/file/d/1H30h2B03Z3djHkxSGSQFFFEu3ZpGHBrB/view) 16384B SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc; [video](https://drive.google.com/file/d/12R0daNebYL--5_lfjVZdlfrPWrBRRVC4/view) SHA256 1b55b4dd624dec6c0a66ed51a88340c905a750717b5a17ad71c7755c6265e33b. Actual MAIN CRC/full manifest1403+840, ROM/report/video identities, fatal oracle key/contact parity PASS; video sampled. No new MAIN native build/emulator/listening. CODA262 preferred lab candidate only, F and CONTROL frozen. No production authorization.
