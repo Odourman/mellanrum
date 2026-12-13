@@ -1,0 +1,12 @@
+# HEALTH IX delivery index — 2026-12-13
+PARTIAL / NO PRODUCT INTEGRATION / NO CUTOVER / NO MERGE / NO RELEASE.
+Frozen FAST PREP unchanged, original SHA256 2be71fb8cf318c4c51f51bd43ce80f54293f005b81331ede6ffeb14538c4b134.
+
+Authoritative complete report: [final report](https://drive.google.com/file/d/14U1DV_Rs9wDL7CGDZtNz2HcmemQ_pXzV/view), SHA256 39c754ac19191ccfdeed631c433f74da0d38211798820f3117d156427d89e48c, 10980 bytes. Earlier ENGINEERING_ART_REPORT.md is superseded by FINAL_REPORT (missing peak addendum).
+[Complete evidence/source ZIP](https://drive.google.com/file/d/1DHtrG4OgukTsxFowhqBb7cjBM8XhIQ5c/view), 12616437 bytes, SHA256 d47ce28b3c0b7ad9c2e2750e8eec9af3a57ba6460134d66fa40ec219baa548e8. 840 manifest entries; CRC, full path coverage, all SHA256 hashes passed on Drive readback. Includes exact symbolic sources, ROMs, failed variants, scripts, raw traces, results, full natural coda variant video and native PCM.
+[CODA262 ROM](https://drive.google.com/file/d/1H30h2B03Z3djHkxSGSQFFFEu3ZpGHBrB/view), 16384B SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc.
+[BITMAP4K diagnostic](https://drive.google.com/file/d/1CmdrgaIV4swKfOwW1i7IBG7axFgSLF4Q/view), 4096B SHA256 a3a99aa36a7ca4b7e36972f9f73ddde1647644cbf7ea6d9275bf19915ad9d51f.
+[BALL262 ROM](https://drive.google.com/file/d/1bzUqdJcxTClPvOyjAggijwnsLnpgiMaJ/view), 16384B SHA256 d2c836f871217ace067a8dc67ea4184fbe79b7ffe3ce19817c2831ca161c5143.
+[CODA262 full natural Gopher video](https://drive.google.com/file/d/12R0daNebYL--5_lfjVZdlfrPWrBRRVC4/view), 2449571B SHA256 1b55b4dd624dec6c0a66ed51a88340c905a750717b5a17ad71c7755c6265e33b.
+Native comparison images: [coda](https://drive.google.com/file/d/1IjRPSiJPiRdffh0FItoxSqz3VZ7t6cFt/view), [bitmap](https://drive.google.com/file/d/1cCcxk00eX0-NZX5gay-8IvY2xCA-h0mI/view), [ball](https://drive.google.com/file/d/1FZS_44qsr1FZDtf4WABb0OViGBYJHvoQ/view).
+F contact 1064/1064, 52718 raster samples; 15/15 negative rooms; 8/8 intrusions; 261/261 sampled audio profiles; 232 selected peak frames, 696 RIOT records, no TIMINT; conditional exhaustive geometry model no combined physical hazard overlap, 18968 shared vertical band cases. CODA262 natural Gopher 15/15, coda 1200/1200 raster, 1199/1199 exact recorded six-register samples. No new SHA Stella natural/full regression. No global WCET or full art acceptance. All evidence is laboratory-only.
