@@ -1,3 +1,9 @@
+## MAIN VIII — owner priority change: Bristningen (2026-12-13)
+
+[Source-only design order](https://github.com/Odourman/mellanrum/blob/63df844cd066a8af54121d56fbac455a844e466c/docs/MAIN_VIII_RUPTURE_PRIORITY_DESIGN_ORDER_2026-12-13.md). Explicit owner decision preserves current P1 speed and prioritizes hazard. Earlier speed study historical only, not active scope. PR82 unchanged, no native or implementation authorization.
+
+---
+
 ## MAIN VIII — source-only patrol revision feasibility (2026-12-13)
 
 [Order and model results](https://github.com/Odourman/mellanrum/blob/1fb43f17b7c02442c41c6fb7d5d9842980f13fb5/docs/MAIN_VIII_PRESENCE_REVISION_DESIGN_FEASIBILITY_ORDER_2026-12-13.md). Frozen PR82 actual ROM tables + symbols and effective 10B34 oracle used, baseline full edge/target/path/deflection/distance agreement. Local delivered model ZIP SHA2568b73f0628855e11a645584e425b1852c98844aaa4805f8c72016a95b7b253d32, script SHA256cd07c1c59e3e78f892b4bd585515b6967dfa017a4f7da609ba64be9f56e28472, result SHA25622d9dfefc228816b86717cb1ecfbe576c16973cb7231672bfde1df2117ba4340. No native claims. No new ROM authorization.
