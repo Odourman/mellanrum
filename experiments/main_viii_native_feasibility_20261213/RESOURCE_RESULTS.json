@@ -1,0 +1,390 @@
+{
+  "baseline": {
+    "sha256": "8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f536",
+      "LogicEnd": "f450",
+      "PrepEnd": "f778",
+      "DataEnd": "fe5a"
+    },
+    "code_data_envelopes_including_alignment": [
+      1334,
+      1104,
+      1912,
+      3674
+    ],
+    "total_envelope": 8024,
+    "contiguous_pre_gateway_bytes": [
+      2682,
+      2915,
+      2075,
+      310
+    ],
+    "bank_sha256": [
+      "3615d5c2f35b35852f7f345c9cd9f7d0fe967c0384304a07d3208ca1be1d4557",
+      "66a583ab704af23b15e0506cdef552af2c5ef1979ff029786887cd9140c35f14",
+      "dfc826d73ab113487c151e2b6191266aca634f7cb071e17e2b7ba94078721b19",
+      "647b647cc9fa00753c404a39591827b746db818573515d81dc9ed7f1c7e89369"
+    ]
+  },
+  "rupture": {
+    "sha256": "9a6a3cdc01b1db76c9a10901189e4e3d2cd9fff17ae80f2a97ebf6d83d81e52f",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f536",
+      "LogicEnd": "f450",
+      "PrepEnd": "f778",
+      "DataEnd": "ff01"
+    },
+    "code_data_envelopes_including_alignment": [
+      1334,
+      1104,
+      1912,
+      3841
+    ],
+    "total_envelope": 8191,
+    "contiguous_pre_gateway_bytes": [
+      2682,
+      2915,
+      2075,
+      143
+    ],
+    "bank_sha256": [
+      "3615d5c2f35b35852f7f345c9cd9f7d0fe967c0384304a07d3208ca1be1d4557",
+      "66a583ab704af23b15e0506cdef552af2c5ef1979ff029786887cd9140c35f14",
+      "8a343af4854dbbe32e37119e2d2b086cb1cbdd81bcfd9220a5afd102e705590f",
+      "a8426869b2143197991e72aa23175868771766287eface5756b488c9c65d71a2"
+    ]
+  },
+  "combined_unfolded": {
+    "sha256": "0b41ab63fe3f8f848343a91ad55c56c69c17db37ae2d4e071fc591a307495a20",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f5dd",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "ff3f"
+    },
+    "code_data_envelopes_including_alignment": [
+      1501,
+      1565,
+      2183,
+      3903
+    ],
+    "total_envelope": 9152,
+    "contiguous_pre_gateway_bytes": [
+      2515,
+      2454,
+      1804,
+      81
+    ],
+    "bank_sha256": [
+      "ac2a3734335799b93416f8a8e9f8aee98c2100b1192c3672026df8f1eef919ba",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "f3a2f0bf79807e9cd842d129341c75b9927675e6b7ab8129c03006f759502128"
+    ]
+  },
+  "combined_folded": {
+    "sha256": "0a21e0190fc8b8f133f3de556abc321a551815d88f17582bc5da0ac965f36e4c",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f5dd",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fdac"
+    },
+    "code_data_envelopes_including_alignment": [
+      1501,
+      1565,
+      2183,
+      3500
+    ],
+    "total_envelope": 8749,
+    "contiguous_pre_gateway_bytes": [
+      2515,
+      2454,
+      1804,
+      484
+    ],
+    "bank_sha256": [
+      "ac2a3734335799b93416f8a8e9f8aee98c2100b1192c3672026df8f1eef919ba",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "a5ca3ba7a424738d87625ce92bcf587582664c0845c3dbfd4e42d8bd435e533e"
+    ]
+  },
+  "combined_width": {
+    "sha256": "37a96d6f11b0e4b9cf853bc9f0d60f10f75056a6a8a05c274ed39e4679dad883",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f5dd",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fdb4"
+    },
+    "code_data_envelopes_including_alignment": [
+      1501,
+      1565,
+      2183,
+      3508
+    ],
+    "total_envelope": 8757,
+    "contiguous_pre_gateway_bytes": [
+      2515,
+      2454,
+      1804,
+      476
+    ],
+    "bank_sha256": [
+      "ac2a3734335799b93416f8a8e9f8aee98c2100b1192c3672026df8f1eef919ba",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "66ada6efe31bb7c995f3f0ab8e6e721d52b4d949aa0d6c86b43865d3b8326d6f"
+    ]
+  },
+  "combined_pulse": {
+    "sha256": "e3d83e7fe58fb7f85573478d23ab7358a9dc3092e6eeed91e299d5058c30c349",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f5dd",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fe08"
+    },
+    "code_data_envelopes_including_alignment": [
+      1501,
+      1565,
+      2183,
+      3592
+    ],
+    "total_envelope": 8841,
+    "contiguous_pre_gateway_bytes": [
+      2515,
+      2454,
+      1804,
+      392
+    ],
+    "bank_sha256": [
+      "ac2a3734335799b93416f8a8e9f8aee98c2100b1192c3672026df8f1eef919ba",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "d195a9ac480bc19a5351fdd128573faa39bc6580a17236bffcc0f04c5dca9e80"
+    ]
+  },
+  "final_lab": {
+    "sha256": "db13007d04e7ca97f2663bbba65ae508e8e1bafc67dc9a1c1ddc9a978889ad9c",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f708",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fe8c"
+    },
+    "code_data_envelopes_including_alignment": [
+      1800,
+      1565,
+      2183,
+      3724
+    ],
+    "total_envelope": 9272,
+    "contiguous_pre_gateway_bytes": [
+      2216,
+      2454,
+      1804,
+      260
+    ],
+    "bank_sha256": [
+      "b5e93efd474262799a9043fc619aebb9d7e88921dca2b2d8577962597caab25c",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "b34a641433e4e6d25ef650c56fc21e6acf07dfe98373d7e19e64e8625adbf680"
+    ]
+  },
+  "qualified_lab": {
+    "sha256": "cc886709a582273af80ac8731a7fabdf5ed80c0eff4608159492e5762c02a56f",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f708",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fe8c"
+    },
+    "code_data_envelopes_including_alignment": [
+      1800,
+      1565,
+      2183,
+      3724
+    ],
+    "total_envelope": 9272,
+    "contiguous_pre_gateway_bytes": [
+      2216,
+      2454,
+      1804,
+      260
+    ],
+    "bank_sha256": [
+      "b5e93efd474262799a9043fc619aebb9d7e88921dca2b2d8577962597caab25c",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "82db0c7b78d1d51c37d134b3adf00c6fc08a000c9dfeb9caff62d71aafa5b518",
+      "ac94429c3896536be75d385e4216d97e07c7656d07b7059eb89cde6b421dfda8"
+    ],
+    "envelope_delta_vs_control": [
+      466,
+      461,
+      271,
+      50
+    ],
+    "new_game_ram_envelope_bytes": 118,
+    "sampled_guard_addresses": "$f6-$fb",
+    "static_stack_analysis": "No PHA/PHP or interrupts in active source; SEI at reset. Longest source call chain bank1 Patrol->Step and bank3 RupturePosition->Position, 4 bytes FC-FF; text UnpackCode one level, arrays actual writes X=0..4, not all reserved stride. Source call-depth analysis plus bank1 opcode minimum SP FB; not an exhaustive native stack trace."
+  },
+  "top_prep_lab": {
+    "sha256": "7b16fce74c6dc4f12ae145446d00f13438c957e36a0d574cf6c04eeae8204141",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f708",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fe8c"
+    },
+    "code_data_envelopes_including_alignment": [
+      1800,
+      1565,
+      2183,
+      3724
+    ],
+    "total_envelope": 9272,
+    "contiguous_pre_gateway_bytes": [
+      2216,
+      2454,
+      1804,
+      260
+    ],
+    "bank_sha256": [
+      "b5e93efd474262799a9043fc619aebb9d7e88921dca2b2d8577962597caab25c",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "0b1d2974b7bddd07abab39cc10c21d16ed83103968f768196852e0bbb042478c"
+    ],
+    "envelope_delta_vs_control": [
+      466,
+      461,
+      271,
+      50
+    ],
+    "new_game_ram_envelope_bytes": 118,
+    "sampled_guard_addresses": "$f6-$fb",
+    "static_stack_analysis": "No PHA/PHP or interrupts in active source; SEI at reset. Longest source call chain bank1 Patrol->Step and bank3 RupturePosition->Position, 4 bytes FC-FF; text UnpackCode one level, arrays actual writes X=0..4, not all reserved stride. Source call-depth analysis plus bank1 opcode minimum SP FB; not an exhaustive native stack trace."
+  },
+  "dualwidth_lab": {
+    "sha256": "871f9ebaafb6cc4ae2a766a72cbb97a4a483852977d8890de34ae69368af2cf7",
+    "size": 16384,
+    "end_symbols": {
+      "MusicEnd": "f708",
+      "LogicEnd": "f61d",
+      "PrepEnd": "f887",
+      "DataEnd": "fe8c"
+    },
+    "code_data_envelopes_including_alignment": [
+      1800,
+      1565,
+      2183,
+      3724
+    ],
+    "total_envelope": 9272,
+    "contiguous_pre_gateway_bytes": [
+      2216,
+      2454,
+      1804,
+      260
+    ],
+    "bank_sha256": [
+      "b5e93efd474262799a9043fc619aebb9d7e88921dca2b2d8577962597caab25c",
+      "477ea7cf37efd32bcd998607b1b8c80a419c59a1f42011db71acbfceece8f9e7",
+      "d2b200a3b7acdc022f588848918ae0a28034455ca8c6e7442ca0c12372de1ae9",
+      "ff166ca00c6ffb98a45ef7cc0c389b3889c9bda77da2332143996e918d906f13"
+    ],
+    "envelope_delta_vs_control": [
+      466,
+      461,
+      271,
+      50
+    ],
+    "new_game_ram_envelope_bytes": 118,
+    "sampled_guard_addresses": "$f6-$fb",
+    "static_stack_analysis": "No PHA/PHP or interrupts in active source; SEI at reset. Longest source call chain bank1 Patrol->Step and bank3 RupturePosition->Position, 4 bytes FC-FF; text UnpackCode one level, arrays actual writes X=0..4, not all reserved stride. Source call-depth analysis plus bank1 opcode minimum SP FB; not an exhaustive native stack trace."
+  },
+  "Q_to_TOP_bank_diffs": [
+    0,
+    0,
+    1,
+    525
+  ],
+  "TOP_to_dualwidth_bank_diffs": [
+    0,
+    0,
+    0,
+    70
+  ],
+  "folded_bank3_envelope_recovery": 403,
+  "packed_mask_page_recovery_bytes": 512,
+  "packing_and_folding_savings_not_additive_to_final_net": true,
+  "top_prep_static_timers": {
+    "vblank": {
+      "min_cycles_to_underflow_from_INTIM_and_remn": 40,
+      "witness": {
+        "room": "14B",
+        "kind": "overlap",
+        "pose": [
+          17,
+          6,
+          3
+        ],
+        "phase": 0,
+        "vblank": [
+          0,
+          40,
+          false
+        ],
+        "top_prep": [
+          3,
+          29,
+          false
+        ],
+        "raster": 262,
+        "guard": true
+      },
+      "samples": 672
+    },
+    "top_prep": {
+      "min_cycles_to_underflow_from_INTIM_and_remn": 219,
+      "witness": {
+        "room": "12",
+        "kind": "initial",
+        "pose": [
+          26,
+          0,
+          1
+        ],
+        "phase": 0,
+        "vblank": [
+          4,
+          12,
+          false
+        ],
+        "top_prep": [
+          3,
+          27,
+          false
+        ],
+        "raster": 262,
+        "guard": true
+      },
+      "samples": 672
+    }
+  },
+  "nominal_frame_cpu_cycles": 19912,
+  "scope": "Envelope includes alignment, not an allocator or total free-space proof. Two separate waits have measured remaining count windows; not proof of worst all modes. FRI reserve is a planning requirement removed by owner; no physical 1248B deletion."
+}

@@ -1,0 +1,4 @@
+from gopher_harness import *
+import sys
+for i in map(int,sys.argv[1:] or [0,12,14]):
+ m=M[i];d={0xa6:0,0x85:i,0x84:i,0x80:m['owl'],0x81:m['hunter'],0x82:m['heading'],0x83:m['stone'],0x97:m['owl'],0x98:m['hunter'],0x99:m['heading'],0x93:i*6,0x87:0,0xb1:1,0x8b:240,0x88:0,0x89:0};cmd=['STEP FRAME']*4+poke(d)+['STEP FRAME']*2+['RAM','TV FRAME']+['TRACE STRICT $%02x'%x for x in [1,2,4,5,8,13,14,15,16,17,18,19,27,28,29,30,32,33,34,35,42,43]]+['ONTRACE TV','STEP FRAME','TV FRAME','CPU','RIOT TIMER','RAM'];s=go(cmd,'probe_'+m['id']);raster=re.findall(r'total: (\d+)',s);w=[(int(fr),int(sl),int(cl),int(v,16),reg) for fr,sl,cl,v,reg in re.findall(r'FR=(\d+) SL=(\d+) CL=([-\d]+)\nwrite 0x([0-9a-f]{2}) to 0x[0-9a-f]+ \((\w+)\)',s)];print(m['id'],raster,collections.Counter(x[-1] for x in w),[x for x in w if x[-1] in ('VBLANK','HMOVE','HMM0','HMM1','ENAM0','ENAM1')][:35],flush=True);print(s[-1800:],flush=True)

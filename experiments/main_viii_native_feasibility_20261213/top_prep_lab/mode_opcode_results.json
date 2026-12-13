@@ -1,0 +1,77 @@
+{
+  "sha256": "7b16fce74c6dc4f12ae145446d00f13438c957e36a0d574cf6c04eeae8204141",
+  "lookup_values": 65536,
+  "valid_codes": 14,
+  "suffixes": 15,
+  "wins": 120,
+  "code_screens": 105,
+  "coda_countdowns": 15,
+  "events": [
+    {
+      "map": "06",
+      "prefix": "SWE",
+      "duration": 18,
+      "blocking": false,
+      "latch_preserved": true
+    },
+    {
+      "map": "08",
+      "prefix": "SNE",
+      "duration": 24,
+      "blocking": false,
+      "latch_preserved": true
+    },
+    {
+      "map": "10B",
+      "prefix": "ESWEN",
+      "duration": 30,
+      "blocking": false,
+      "latch_preserved": true
+    },
+    {
+      "map": "11B",
+      "prefix": "NW",
+      "duration": 36,
+      "blocking": true,
+      "latch_preserved": true
+    },
+    {
+      "map": "12",
+      "prefix": "WNNN",
+      "duration": 24,
+      "blocking": true,
+      "latch_preserved": true
+    },
+    {
+      "map": "13",
+      "prefix": "SEN",
+      "duration": 42,
+      "blocking": true,
+      "latch_preserved": true
+    },
+    {
+      "map": "14B",
+      "prefix": "WSES",
+      "duration": 48,
+      "blocking": true,
+      "latch_preserved": true
+    },
+    {
+      "map": "15B",
+      "prefix": "NESW",
+      "duration": 36,
+      "blocking": true,
+      "latch_preserved": true
+    }
+  ],
+  "tail_age_direction_tests": 3376,
+  "tail_starts": 2144,
+  "fatal_tail_clear_tests": 0,
+  "hint_reset_tests": 844,
+  "idle_opcode_frames": 18000,
+  "worst_logic_cycles": [
+    1239,
+    null
+  ],
+  "min_sp": 251
+}

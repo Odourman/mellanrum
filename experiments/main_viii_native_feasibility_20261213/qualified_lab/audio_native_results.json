@@ -1,0 +1,26 @@
+{
+  "sha256": "cc886709a582273af80ac8731a7fabdf5ed80c0eff4608159492e5762c02a56f",
+  "coda_injected": [
+    {
+      "channel": 0,
+      "exact_frames": 1200,
+      "silent_final_frames": 100
+    },
+    {
+      "channel": 1,
+      "exact_frames": 1200,
+      "silent_final_frames": 100
+    }
+  ],
+  "coda_complete_frame_samples": {
+    "262": 1201
+  },
+  "campaign_title_idle_loop_frames": 3200,
+  "campaign_phase_offset": 3,
+  "campaign_complete_frame_samples": {
+    "262": 3201
+  },
+  "campaign_exact_register_frames": 3200,
+  "campaign_envelope": "4-frame quantization instead of 8-frame source ramps",
+  "coda_envelope": "source quantized to native AUDV via generated segment table"
+}

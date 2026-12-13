@@ -1,0 +1,22 @@
+from pathlib import Path
+import numpy as np,json,hashlib,collections
+from PIL import Image,ImageDraw
+R=Path(__file__).resolve().parent;B=R/'top_prep_lab';M=json.load(open(B/'locked_maps.json'));A=json.load(open(B/'art_g.json'))['sprites'];C=json.load(open(R/'oracle/inputs/FINAL_CAMPAIGN_DESIGN.json'));W=json.load(open(R/'oracle/results/witnesses.json'));rows=[]
+paths=sorted((B/'overlap_pixels').glob('batch*/capture_results.json'))+sorted((B/'overlap_pixels').glob('decimal*/capture_results.json'))+sorted((B/'overlap_pixels').glob('p1phase1_batch*/capture_results.json'));seen=set();replaced=[]
+for p in paths:
+ f=json.load(open(p));assert f['rom_sha256']==hashlib.sha256((B/'r3.bin').read_bytes()).hexdigest()
+ for rec in f['cases']:
+  key=(rec.get('presence_phase_seed',0),rec['case'])
+  if key in seen:
+   assert p.parent.name.startswith('decimal');old=next(r for r in rows if (r.get('presence_phase_seed',0),r['case'])==key);assert old['state'][0]==31 and old['owl_white_matching']==0;replaced.append(old);rows.remove(old)
+  seen.add(key);m=next(m for m in M if m['id']==rec['room']);mid=M.index(m);h=C['rooms'][mid]['hazard_cell'];s=rec['state'];assert (rec['kind']=='overlap')==(s[1]==h) or rec['kind']=='initial'
+  z=p.parent/'native'/rec['file'];assert hashlib.sha256(z.read_bytes()).hexdigest()==rec['sha256'];a=np.array(Image.open(z).convert('RGB'));assert a.shape==(228,320,3); assert np.array_equal(a[1:213,::2],a[1:213,1::2]);a=a[1:213,::2];
+  # Decimation only after proving duplicate pairs. Debugger beam marker lies below active field.
+  white=(a.min(2)>=185)&(a.max(2).astype(int)-a.min(2).astype(int)<=8);black=(a.max(2)<=8)
+  def region(v,cell): r,c=divmod(cell,8);return v[10+r*32+2:10+r*32+32,16+c*16:32+c*16]
+  def shape(name):
+   v=np.zeros((30,16),bool);v[:,5:13]=[[c=='#' for c in r] for r in A[name]];return v
+  owl=shape('OwlMask');sh0=shape('Shade'+'ESWN'[s[2]]);sh1=shape('Shade'+'ESWN'[s[2]]+'1');sh_union=sh0|sh1
+  ow=region(white,s[0]);pr=region(black,s[1]);hazwhite=region(white,h);hazblack=region(black,h);outside=hazblack&~sh_union if s[1]==h else hazblack
+  row={**rec,'owl_pixels_expected':int(owl.sum()),'owl_white_matching':int((owl&ow).sum()),'presence_match_best':max(float((pr&sh0).sum()/sh0.sum()),float((pr&sh1).sum()/sh1.sum())),'hazard_pale_pixels':int(hazwhite.sum()),'hazard_black_pixels':int(hazblack.sum()),'hazard_black_outside_presence_union':int(outside.sum()),'hazard_pale_rows':int(hazwhite.any(1).sum()),'path':str(z.relative_to(R))};rows.append(row)
+rows.sort(key=lambda x:(x.get('presence_phase_seed',0),x['case']));report={'rom_sha256':hashlib.sha256((B/'r3.bin').read_bytes()).hexdigest(),'cases':len(rows),'expected':1344,'negative_hex_injection_cases':replaced,'scope':'settled injected poses, 4 rupture phases with both P1 animation phase seeds; no moving P0/P1 overlap or full exact art oracle. Snapshot qualification: all 212 visible lines duplicate horizontal pairs. Presence fraction accepts best of two exact masks, hazard exclusive black counts outside union. White threshold neutral >=185. Marker outside active area excluded.','phase_seeds':dict(collections.Counter(r.get('presence_phase_seed',0) for r in rows)),'owl_exact_lit':sum(r['owl_pixels_expected']==r['owl_white_matching'] for r in rows),'owl_lt90pct':sum(r['owl_white_matching']<.90*r['owl_pixels_expected'] for r in rows),'presence_lt90pct':sum(r['presence_match_best']<.90 for r in rows),'presence_lt60pct':sum(r['presence_match_best']<.60 for r in rows),'hazard_no_pale':sum(r['hazard_pale_pixels']==0 for r in rows),'hazard_no_exclusive_black':sum(r['hazard_black_outside_presence_union']==0 for r in rows),'min_pale_pixels':min([r['hazard_pale_pixels'] for r in rows],default=0),'min_black_outside_presence':min([r['hazard_black_outside_presence_union'] for r in rows],default=0),'rows':rows};(B/'overlap_pixel_results.json').write_text(json.dumps(report,indent=2));print({k:v for k,v in report.items() if k not in ('rows','negative_hex_injection_cases')});print('low presence',[(r['case'],r['room'],r['presence_match_best']) for r in rows if r['presence_match_best']<.60][:20]);print('owl failed',[(r['case'],r['room'],r['owl_white_matching']) for r in rows if r['owl_white_matching']<.90*r['owl_pixels_expected']][:20]);print('no pale',[(r['case'],r['room']) for r in rows if not r['hazard_pale_pixels']][:20]);print('no exclusive black',[(r['case'],r['room']) for r in rows if not r['hazard_black_outside_presence_union']][:20])

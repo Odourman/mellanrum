@@ -1,0 +1,97 @@
+top_prep_lab
+break on PC->0x10d6 & Bank->3
+INTIM=0xdb remn=0x00 intv=TIM64T TIMINT=true
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x3c intv=TIM64T TIMINT=false
+PC=f219 A=02 X=00 Y=05 SP=ff SR=SV-BdIzC
+FR=0008 SL=090 CL=-44
+FR=0008 SL=093 CL=-53
+top: 29, bottom: 242, total: 94
+break on PC->0x10d6 & Bank->3
+INTIM=0xdb remn=0x00 intv=TIM64T TIMINT=true
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x10 intv=TIM64T TIMINT=false
+PC=f219 A=02 X=00 Y=04 SP=ff SR=SV-BdIzC
+FR=0010 SL=090 CL=-44
+FR=0010 SL=093 CL=-53
+top: 29, bottom: 242, total: 94
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x10 intv=TIM64T TIMINT=false
+PC=f219 A=02 X=00 Y=03 SP=ff SR=SV-BdIzC
+FR=0011 SL=312 CL=-44
+FR=0011 SL=315 CL=-53
+top: 29, bottom: 242, total: 316
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x14 remn=0x10 intv=TIM64T TIMINT=false
+PC=f219 A=01 X=00 Y=02 SP=ff SR=SV-BdIzc
+FR=0012 SL=279 CL=-44
+FR=0012 SL=282 CL=-53
+top: 29, bottom: 242, total: 283
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x0f intv=TIM64T TIMINT=false
+PC=f219 A=01 X=00 Y=01 SP=ff SR=SV-BdIzc
+FR=0013 SL=274 CL=-44
+FR=0013 SL=277 CL=-53
+top: 29, bottom: 242, total: 278
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x40 intv=TIM64T TIMINT=false
+PC=f219 A=00 X=00 Y=27 SP=ff SR=SV-BdIZC
+FR=0014 SL=270 CL=-44
+FR=0014 SL=273 CL=-53
+top: 29, bottom: 242, total: 274
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x40 intv=TIM64T TIMINT=false
+PC=f219 A=00 X=00 Y=26 SP=ff SR=SV-BdIZC
+FR=0015 SL=267 CL=-44
+FR=0015 SL=270 CL=-53
+top: 29, bottom: 242, total: 271
+break on PC->0x10d6 & Bank->3
+INTIM=0x00 remn=0x28 intv=TIM64T TIMINT=false
+PC=f0d6 A=00 X=00 Y=00 SP=ff SR=sv-BdIZc
+break on PC->0x112e & Bank->3
+INTIM=0x03 remn=0x1e intv=TIM64T TIMINT=false
+PC=f12e A=00 X=02 Y=1d SP=ff SR=sv-BdIZC
+break on PC->0x1219 & Bank->3
+INTIM=0x15 remn=0x01 intv=TIM64T TIMINT=false
+PC=f219 A=00 X=00 Y=25 SP=ff SR=SV-BdIZC
+FR=0016 SL=265 CL=-44
+FR=0016 SL=268 CL=-53
+top: 29, bottom: 242, total: 269

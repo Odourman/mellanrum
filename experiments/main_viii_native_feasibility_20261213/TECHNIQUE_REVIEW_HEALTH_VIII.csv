@@ -1,0 +1,32 @@
+Nr,Technique,Disposition,Actual evidence and boundary
+1,Sprite multiplexing,Partial,P0 and P1 reserved; missile overlay reuses separate objects without frame multiplex; no exact third sprite
+2,Mid-scanline GRP rewriting,Used,Actual GRP0/1 and timed PF traces; both sprites retained in rupture band
+3,Venetian blinds,Rejected for current lab,Not necessary for missile path; would risk U3 and P1 resolution; not a native trial
+4,Sprite flickering,Rejected,No alternating whole-frame object suppression; width pulse is per-scanline
+5,Dynamic playfield sprites,Used,"Existing terrain templates; static cells retained, negative tear not limited to 4 PF bits"
+6,Mid-frame sprite resizing,Used,NUSIZ1 and ENAM0 alternate per line; dualwidth diagnostic alternates NUSIZ0/1 with low copy bits zero
+7,Asymmetric playfield,Used,"Existing timed mirrored/right half PF writes; rupture kernels preserve interior geometry, some side art approximated"
+8,Two-line kernel,Used,Shared alternating core A/B; actual all 672 raster cases on Q TOP and dualwidth
+9,VDEL,Not selected,Cannot add independent third object; no native VDEL experiment
+10,HMOVE fine positioning,Used,Independent P0 P1 M0 M1 positions in VBLANK; actual start/motion captures
+11,Late HMOVE,Native trial rejected,Late strobe avoids some edge artifact but limited displacement; early variant 267 lines and HMOVE bar
+12,Raster color changes,Used,Stone-row13/15B special rupture kernel green/gray; event perimeter effects; actual render traces
+13,48-pixel six-digit score kernel,Not selected,"No score; four-digit UI retained, all 14 native code entries"
+14,Multiple display kernels,Used,Text/game/rupture/stone/independent liberation; four full campaign routes
+15,NUSIZ sprite duplication,Not selected,Copy bits held zero to preserve U3/P1; would create false blockers
+16,Sprite reflection,Retained,No changed normal masks; 704 packed-mask pointer checks; P1 normal animations
+17,Missile and ball reuse,Missiles used,"Both missiles active; ball shares PF color and no spare measured beam slots, not tested as third edge"
+18,Playfield score mode,Not selected,Color sharing with P0/P1 would alter terrain and stone; no new native trial
+19,Playfield priority switching,Reviewed,"Kept existing priority, actual static overlap images; moving triple overlap still unqualified"
+20,Hardware collision latches,Not selected,Oracle logical center contact is authoritative; 47144 actual bank1 opcode tests; 42 native witnesses
+21,RIOT timer scheduling,Used,Missed zero-window failure; Q 6 lines reallocated; TOP visible-border work and second timer; 672 dual-wait samples
+22,Stack/RAM mirroring,Used,"Mode scratch and coda event RAM alias; 118B game envelope, six guard bytes, SP FB bank1; static 2-level call depth"
+23,Undocumented 6502 opcodes,Not selected,"No illegals introduced; portability and timing risk, no native trial"
+24,Precomputed tables/cycle exact kernel,Used,"3 sprite masks per page, 512B page capacity, 403B folded bank3 envelope, note tables, clean DASM builds"
+25,Stack-based TIA register writes,Not selected,Four-byte existing stack high-water and low RAM guard; not needed in measured path
+26,Timing-based horizontal scrolling,Reviewed,"Fixed map coordinates; motion via HMOVE and interpolation, no terrain scrolling"
+27,SCABS automatic bank switching,Excluded,Standard F6 only
+28,Extra cartridge RAM/Superchip/Supercharger,Excluded,128B RIOT only
+29,DPC display chip,Excluded,Unmodified hardware
+30,DPC+/CDF/ARM,Excluded,Unmodified hardware
+supplement,Dynamic timer and raster qualification,Q PASS / TOP FAIL / MID bounded,"Q 376 unique shield/uncover native edges,14106 VSYNC samples262; TOP exact room02 missed INTIM zero; MID 30/5 split plus extra row fixes same witness, not fully qualified"

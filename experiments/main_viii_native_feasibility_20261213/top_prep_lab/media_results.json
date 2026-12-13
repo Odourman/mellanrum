@@ -1,0 +1,31 @@
+{
+  "sha256_rom": "7b16fce74c6dc4f12ae145446d00f13438c957e36a0d574cf6c04eeae8204141",
+  "video": "video_r3_20261213_003535.mp4",
+  "video_sha256": "8ff4334344997c63f4f7802361cd4a593f679eb86a6c9a5aed85ea43f1dbd18e",
+  "wav": "audio_r3_20261213_003534.wav",
+  "wav_sha256": "5f8f0a34799d04eb9a85dcda0d730441c6abd7870cf3c8f3df2842137584f2ed",
+  "wav_samples": 6674094,
+  "wav_rate": 31360,
+  "peak": 5461.0,
+  "rms": 1827.7964050739245,
+  "clipped": 0,
+  "video_frame_analysis": {
+    "frames": 12778,
+    "near_black_gt90pct": 1194,
+    "near_black_gt99pct": 460
+  },
+  "duration": "212.966667",
+  "streams": [
+    {
+      "codec": "h264",
+      "type": "video",
+      "duration": "212.966667"
+    },
+    {
+      "codec": "mp3",
+      "type": "audio",
+      "duration": "212.958000"
+    }
+  ],
+  "note": "Actual host recording; frame count and brightness only, not exact pixel or audio oracle."
+}

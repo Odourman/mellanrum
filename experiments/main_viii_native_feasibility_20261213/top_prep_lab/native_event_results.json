@@ -1,0 +1,146 @@
+[
+  {
+    "room": "06",
+    "frames": 18,
+    "raster_samples": 19,
+    "raster_counts": {
+      "262": 19
+    },
+    "guard": true,
+    "end_pose": [
+      22,
+      15,
+      3
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 112,
+    "ch1_nonzero_frames": 0
+  },
+  {
+    "room": "08",
+    "frames": 24,
+    "raster_samples": 25,
+    "raster_counts": {
+      "262": 25
+    },
+    "guard": true,
+    "end_pose": [
+      31,
+      45,
+      1
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 148,
+    "ch1_nonzero_frames": 0
+  },
+  {
+    "room": "10B",
+    "frames": 30,
+    "raster_samples": 31,
+    "raster_counts": {
+      "262": 31
+    },
+    "guard": true,
+    "end_pose": [
+      31,
+      22,
+      2
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 184,
+    "ch1_nonzero_frames": 6
+  },
+  {
+    "room": "11B",
+    "frames": 36,
+    "raster_samples": 37,
+    "raster_counts": {
+      "262": 37
+    },
+    "guard": true,
+    "end_pose": [
+      0,
+      9,
+      0
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 220,
+    "ch1_nonzero_frames": 8
+  },
+  {
+    "room": "12",
+    "frames": 24,
+    "raster_samples": 25,
+    "raster_counts": {
+      "262": 25
+    },
+    "guard": true,
+    "end_pose": [
+      0,
+      2,
+      0
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 148,
+    "ch1_nonzero_frames": 0
+  },
+  {
+    "room": "13",
+    "frames": 42,
+    "raster_samples": 43,
+    "raster_counts": {
+      "262": 43
+    },
+    "guard": true,
+    "end_pose": [
+      15,
+      6,
+      2
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 256,
+    "ch1_nonzero_frames": 24
+  },
+  {
+    "room": "14B",
+    "frames": 48,
+    "raster_samples": 49,
+    "raster_counts": {
+      "262": 49
+    },
+    "guard": true,
+    "end_pose": [
+      42,
+      44,
+      0
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 292,
+    "ch1_nonzero_frames": 8
+  },
+  {
+    "room": "15B",
+    "frames": 36,
+    "raster_samples": 37,
+    "raster_counts": {
+      "262": 37
+    },
+    "guard": true,
+    "end_pose": [
+      13,
+      29,
+      1
+    ],
+    "end_timer": 0,
+    "end_flags": 1,
+    "audio_writes": 220,
+    "ch1_nonzero_frames": 6
+  }
+]

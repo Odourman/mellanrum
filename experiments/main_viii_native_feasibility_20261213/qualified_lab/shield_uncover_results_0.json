@@ -1,0 +1,2056 @@
+[
+  {
+    "room": "02",
+    "state": [
+      47,
+      22,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      30,
+      1
+    ],
+    "actual": [
+      40,
+      30,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      47,
+      22,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      30,
+      1
+    ],
+    "actual": [
+      7,
+      30,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      0,
+      22,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      30,
+      1
+    ],
+    "actual": [
+      7,
+      30,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      0,
+      22,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      8,
+      30,
+      1
+    ],
+    "actual": [
+      8,
+      30,
+      1
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      31,
+      22,
+      2
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      21,
+      2
+    ],
+    "actual": [
+      47,
+      21,
+      2
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      31,
+      22,
+      2
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      26,
+      21,
+      2
+    ],
+    "actual": [
+      26,
+      21,
+      2
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      31,
+      22,
+      2
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      21,
+      2
+    ],
+    "actual": [
+      7,
+      21,
+      2
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      40,
+      22,
+      3
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      14,
+      3
+    ],
+    "actual": [
+      47,
+      14,
+      3
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      40,
+      22,
+      3
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      24,
+      14,
+      3
+    ],
+    "actual": [
+      24,
+      14,
+      3
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      7,
+      22,
+      3
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      14,
+      3
+    ],
+    "actual": [
+      47,
+      14,
+      3
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      7,
+      22,
+      3
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      14,
+      3
+    ],
+    "actual": [
+      0,
+      14,
+      3
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      47,
+      22,
+      3
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      14,
+      3
+    ],
+    "actual": [
+      40,
+      14,
+      3
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      47,
+      22,
+      3
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      14,
+      3
+    ],
+    "actual": [
+      7,
+      14,
+      3
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      24,
+      22,
+      3
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      14,
+      3
+    ],
+    "actual": [
+      40,
+      14,
+      3
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      45,
+      22,
+      3
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      14,
+      3
+    ],
+    "actual": [
+      47,
+      14,
+      3
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      45,
+      22,
+      3
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      14,
+      3
+    ],
+    "actual": [
+      40,
+      14,
+      3
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      45,
+      22,
+      3
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      5,
+      14,
+      3
+    ],
+    "actual": [
+      5,
+      14,
+      3
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      0,
+      22,
+      3
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      14,
+      3
+    ],
+    "actual": [
+      7,
+      14,
+      3
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "02",
+    "state": [
+      0,
+      22,
+      3
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      8,
+      14,
+      3
+    ],
+    "actual": [
+      8,
+      14,
+      3
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      7,
+      19,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      31,
+      27,
+      1
+    ],
+    "actual": [
+      31,
+      27,
+      1
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      7,
+      19,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      27,
+      1
+    ],
+    "actual": [
+      0,
+      27,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      0,
+      19,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      27,
+      1
+    ],
+    "actual": [
+      7,
+      27,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      0,
+      19,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      32,
+      27,
+      1
+    ],
+    "actual": [
+      32,
+      27,
+      1
+    ],
+    "settle_frames": 47,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      24,
+      19,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      31,
+      27,
+      1
+    ],
+    "actual": [
+      31,
+      27,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      24,
+      19,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      32,
+      27,
+      1
+    ],
+    "actual": [
+      32,
+      27,
+      1
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      24,
+      19,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      27,
+      1
+    ],
+    "actual": [
+      0,
+      27,
+      1
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      32,
+      19,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      34,
+      27,
+      1
+    ],
+    "actual": [
+      34,
+      27,
+      1
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      32,
+      19,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      27,
+      1
+    ],
+    "actual": [
+      0,
+      27,
+      1
+    ],
+    "settle_frames": 47,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      42,
+      19,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      27,
+      1
+    ],
+    "actual": [
+      47,
+      27,
+      1
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      42,
+      19,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      41,
+      27,
+      1
+    ],
+    "actual": [
+      41,
+      27,
+      1
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      42,
+      19,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      2,
+      27,
+      1
+    ],
+    "actual": [
+      2,
+      27,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      2,
+      19,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      27,
+      1
+    ],
+    "actual": [
+      7,
+      27,
+      1
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      2,
+      19,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      42,
+      27,
+      1
+    ],
+    "actual": [
+      42,
+      27,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      2,
+      19,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      27,
+      1
+    ],
+    "actual": [
+      0,
+      27,
+      1
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      26,
+      19,
+      3
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      31,
+      11,
+      3
+    ],
+    "actual": [
+      31,
+      11,
+      3
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      26,
+      19,
+      3
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      42,
+      11,
+      3
+    ],
+    "actual": [
+      42,
+      11,
+      3
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      26,
+      19,
+      3
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      24,
+      11,
+      3
+    ],
+    "actual": [
+      24,
+      11,
+      3
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "03",
+    "state": [
+      26,
+      19,
+      3
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      2,
+      11,
+      3
+    ],
+    "actual": [
+      2,
+      11,
+      3
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      2
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      35,
+      2
+    ],
+    "actual": [
+      40,
+      35,
+      2
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      2
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      35,
+      2
+    ],
+    "actual": [
+      7,
+      35,
+      2
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      2
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      1,
+      35,
+      2
+    ],
+    "actual": [
+      1,
+      35,
+      2
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      2
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      35,
+      2
+    ],
+    "actual": [
+      40,
+      35,
+      2
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      3,
+      36,
+      2
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      35,
+      2
+    ],
+    "actual": [
+      7,
+      35,
+      2
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      3,
+      36,
+      2
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      43,
+      35,
+      2
+    ],
+    "actual": [
+      43,
+      35,
+      2
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      3
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      28,
+      3
+    ],
+    "actual": [
+      47,
+      28,
+      3
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      3
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      28,
+      3
+    ],
+    "actual": [
+      40,
+      28,
+      3
+    ],
+    "settle_frames": 27,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      3
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      3,
+      28,
+      3
+    ],
+    "actual": [
+      3,
+      28,
+      3
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      40,
+      36,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      44,
+      1
+    ],
+    "actual": [
+      47,
+      44,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      40,
+      36,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      44,
+      1
+    ],
+    "actual": [
+      0,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      7,
+      36,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      44,
+      1
+    ],
+    "actual": [
+      47,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      7,
+      36,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      3,
+      44,
+      1
+    ],
+    "actual": [
+      3,
+      44,
+      1
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      44,
+      1
+    ],
+    "actual": [
+      47,
+      44,
+      1
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      44,
+      1
+    ],
+    "actual": [
+      40,
+      44,
+      1
+    ],
+    "settle_frames": 27,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      43,
+      36,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      3,
+      44,
+      1
+    ],
+    "actual": [
+      3,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      44,
+      1
+    ],
+    "actual": [
+      40,
+      44,
+      1
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      44,
+      1
+    ],
+    "actual": [
+      7,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      1,
+      44,
+      1
+    ],
+    "actual": [
+      1,
+      44,
+      1
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      44,
+      1
+    ],
+    "actual": [
+      40,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      45,
+      36,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      44,
+      1
+    ],
+    "actual": [
+      47,
+      44,
+      1
+    ],
+    "settle_frames": 23,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      45,
+      36,
+      1
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      44,
+      1
+    ],
+    "actual": [
+      40,
+      44,
+      1
+    ],
+    "settle_frames": 35,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      45,
+      36,
+      1
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      5,
+      44,
+      1
+    ],
+    "actual": [
+      5,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      3,
+      36,
+      1
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      44,
+      1
+    ],
+    "actual": [
+      7,
+      44,
+      1
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      3,
+      36,
+      1
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      43,
+      44,
+      1
+    ],
+    "actual": [
+      43,
+      44,
+      1
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      40,
+      36,
+      0
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      37,
+      0
+    ],
+    "actual": [
+      47,
+      37,
+      0
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      40,
+      36,
+      0
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      37,
+      0
+    ],
+    "actual": [
+      0,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      7,
+      36,
+      0
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      37,
+      0
+    ],
+    "actual": [
+      47,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      7,
+      36,
+      0
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      3,
+      37,
+      0
+    ],
+    "actual": [
+      3,
+      37,
+      0
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      0
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      37,
+      0
+    ],
+    "actual": [
+      40,
+      37,
+      0
+    ],
+    "settle_frames": 43,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      47,
+      36,
+      0
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      7,
+      37,
+      0
+    ],
+    "actual": [
+      7,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      0
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      1,
+      37,
+      0
+    ],
+    "actual": [
+      1,
+      37,
+      0
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      0,
+      36,
+      0
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      37,
+      0
+    ],
+    "actual": [
+      40,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      41,
+      36,
+      0
+    ],
+    "direction": "E",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      47,
+      37,
+      0
+    ],
+    "actual": [
+      47,
+      37,
+      0
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      41,
+      36,
+      0
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      40,
+      37,
+      0
+    ],
+    "actual": [
+      40,
+      37,
+      0
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      41,
+      36,
+      0
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      1,
+      37,
+      0
+    ],
+    "actual": [
+      1,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      1,
+      36,
+      0
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      41,
+      37,
+      0
+    ],
+    "actual": [
+      41,
+      37,
+      0
+    ],
+    "settle_frames": 55,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      1,
+      36,
+      0
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      0,
+      37,
+      0
+    ],
+    "actual": [
+      0,
+      37,
+      0
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      25,
+      36,
+      0
+    ],
+    "direction": "S",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      41,
+      37,
+      0
+    ],
+    "actual": [
+      41,
+      37,
+      0
+    ],
+    "settle_frames": 31,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      25,
+      36,
+      0
+    ],
+    "direction": "W",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      24,
+      37,
+      0
+    ],
+    "actual": [
+      24,
+      37,
+      0
+    ],
+    "settle_frames": 19,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  },
+  {
+    "room": "04",
+    "state": [
+      25,
+      36,
+      0
+    ],
+    "direction": "N",
+    "shield": false,
+    "uncover": true,
+    "kind": "safe",
+    "expected": [
+      1,
+      37,
+      0
+    ],
+    "actual": [
+      1,
+      37,
+      0
+    ],
+    "settle_frames": 39,
+    "win": false,
+    "pass": true,
+    "endpoint_raster": 262
+  }
+]

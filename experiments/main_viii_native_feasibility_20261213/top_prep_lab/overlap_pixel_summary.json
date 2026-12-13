@@ -1,0 +1,18 @@
+{
+  "rom_sha256": "7b16fce74c6dc4f12ae145446d00f13438c957e36a0d574cf6c04eeae8204141",
+  "cases": 1344,
+  "expected": 1344,
+  "scope": "settled injected poses, 4 rupture phases with both P1 animation phase seeds; no moving P0/P1 overlap or full exact art oracle. Snapshot qualification: all 212 visible lines duplicate horizontal pairs. Presence fraction accepts best of two exact masks, hazard exclusive black counts outside union. White threshold neutral >=185. Marker outside active area excluded.",
+  "phase_seeds": {
+    "0": 672,
+    "1": 672
+  },
+  "owl_exact_lit": 1344,
+  "owl_lt90pct": 0,
+  "presence_lt90pct": 0,
+  "presence_lt60pct": 0,
+  "hazard_no_pale": 0,
+  "hazard_no_exclusive_black": 0,
+  "min_pale_pixels": 24,
+  "min_black_outside_presence": 115
+}

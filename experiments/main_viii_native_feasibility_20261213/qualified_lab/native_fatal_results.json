@@ -1,0 +1,1178 @@
+[
+  {
+    "room": "01",
+    "state": [
+      0,
+      4,
+      0
+    ],
+    "direction": "S",
+    "contact_frame": 12,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      12,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      0,
+      4,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "room": "02",
+    "state": [
+      17,
+      0,
+      3
+    ],
+    "direction": "E",
+    "contact_frame": 18,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      18,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      0,
+      14,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "room": "02",
+    "state": [
+      17,
+      23,
+      1
+    ],
+    "direction": "E",
+    "contact_frame": 18,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      18,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      0,
+      14,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "room": "02",
+    "state": [
+      23,
+      14,
+      2
+    ],
+    "direction": "W",
+    "contact_frame": 2,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      2,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      0,
+      14,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "room": "02",
+    "state": [
+      46,
+      44,
+      2
+    ],
+    "direction": "N",
+    "contact_frame": 20,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      20,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      0,
+      14,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "room": "03",
+    "state": [
+      3,
+      27,
+      2
+    ],
+    "direction": "S",
+    "contact_frame": 12,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      12,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      14,
+      28,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "05",
+    "state": [
+      22,
+      13,
+      2
+    ],
+    "direction": "W",
+    "contact_frame": 10,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      10,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      7,
+      3,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      23,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      31,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      39,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      47,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      46,
+      2
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      38,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      30,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      22,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      4,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      14,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      5,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      3,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      6,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      6,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      4,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      7,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      23,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      15,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      36,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      28,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      20,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      12,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      16,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      9,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      12,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      10,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      24,
+      2
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      20,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      11,
+      0
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      28,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      8,
+      3
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      36,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "10B",
+    "state": [
+      42,
+      44,
+      1
+    ],
+    "direction": "N",
+    "contact_frame": 4,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      4,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      2,
+      37,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "13",
+    "state": [
+      25,
+      29,
+      0
+    ],
+    "direction": "E",
+    "contact_frame": 2,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      2,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      12,
+      23,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "room": "15B",
+    "state": [
+      24,
+      28,
+      0
+    ],
+    "direction": "E",
+    "contact_frame": 2,
+    "raster": [
+      262,
+      262,
+      262
+    ],
+    "timers": [
+      2,
+      0,
+      36,
+      1,
+      0
+    ],
+    "reload": [
+      26,
+      45,
+      3
+    ],
+    "pass": true
+  }
+]

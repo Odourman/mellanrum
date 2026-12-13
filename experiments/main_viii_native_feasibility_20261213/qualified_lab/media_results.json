@@ -1,0 +1,17 @@
+{
+  "video": "video_r3_20261213_002147.mp4",
+  "video_sha256": "c28828885cf2031b9c903c414fbc0c238970a550bbd51cd483f8974d2ee07778",
+  "wav": "audio_r3_20261213_002146.wav",
+  "wav_sha256": "e91a71c6b60bc75a95f9aeee57da47345539f22792238e71b345d2a0ef31a80d",
+  "wav_samples": 6525689,
+  "wav_rate": 31360,
+  "peak": 5461.0,
+  "rms": 1818.4883948097608,
+  "clipped": 0,
+  "video_frame_analysis": {
+    "frames": 12442,
+    "near_black_gt90pct": 1131,
+    "near_black_gt99pct": 400
+  },
+  "note": "Actual Gopher capture; host mux retiming, no exact pixel oracle for every encoded frame."
+}
