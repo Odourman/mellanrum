@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — separate VERIFICATION accepted; PACHINKO prepared (2026-12-13)
+
+**Phase:** SEPARATE_VERIFICATION_ACCEPTED_PASS_BOUNDED / PR82_FROZEN / GOPHER_GUI_CAPTURE_FAIL_EXCLUDED / PACHINKO_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / RD_XII_MAINTENANCE_STANDBY / NO_MERGE_CUTOVER_RELEASE.
+
+[MAIN intake and prepared PACHINKO order](https://github.com/Odourman/mellanrum/blob/c5ce483d121ffa263628edcbea41ce2f7f184783/docs/MAIN_VIII_SEPARATE_VERIFICATION_INTAKE_AND_PACHINKO_ORDER_2026-12-13.md). Live PR82 head2a4807612b193496eb534669199ce20634f63d70, 16384B SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe. Separate verification publication9ead385fd0423408302c766449063dbdcb41f6c1; MAIN actual2286 manifest,9 Git identities, exact embedded builds/CI,3 byte-identical reproduced analysis JSON PASS. New Stella15/15, separate Gopher DEBUG targeted tests accepted; new Gopher GUI156 TV-framed captures,2 missing,7/158 comparator and incomplete input recording FAIL, excluded from full-route credit; cause unknown, no reproduced product defect. Separate AI reviewer gate closed bounded, not separate human reviewer. Next separate PACHINKO upon owner forwarding. Human art/music/playability, physical NTSC, FRI decision as needed, merge/cutover/release remain open. No new ROM changes.
+
+---
+
 ## CURRENT — MAIN VIII — RD XII maintenance handoff and bounded technical verification (2026-12-13)
 
 **Phase:** RD_XII_MAINTENANCE_ROLE_ACCEPTED / PR82_FROZEN / TECHNICAL_VERIFICATION_PASS_BOUNDED / SEPARATE_REVIEWER_GATE_OPEN / PACHINKO_NOT_RUN / NO_NEW_IMPLEMENTATION / NO_MERGE_CUTOVER_RELEASE.
