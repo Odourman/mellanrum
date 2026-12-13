@@ -1,0 +1,38 @@
+[
+  {
+    "startup_bank": 0,
+    "raster_samples": [
+      36,
+      262,
+      262
+    ],
+    "errors": []
+  },
+  {
+    "startup_bank": 1,
+    "raster_samples": [
+      36,
+      262,
+      262
+    ],
+    "errors": []
+  },
+  {
+    "startup_bank": 2,
+    "raster_samples": [
+      36,
+      262,
+      262
+    ],
+    "errors": []
+  },
+  {
+    "startup_bank": 3,
+    "raster_samples": [
+      36,
+      262,
+      262
+    ],
+    "errors": []
+  }
+]

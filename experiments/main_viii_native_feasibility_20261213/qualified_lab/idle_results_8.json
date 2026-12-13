@@ -1,0 +1,24 @@
+[
+  {
+    "room": "09",
+    "frames": 1800,
+    "raster_endpoint": 262,
+    "guard_six_bytes": true,
+    "state": [
+      31,
+      39,
+      0
+    ]
+  },
+  {
+    "room": "10B",
+    "frames": 1800,
+    "raster_endpoint": 262,
+    "guard_six_bytes": true,
+    "state": [
+      2,
+      37,
+      3
+    ]
+  }
+]
