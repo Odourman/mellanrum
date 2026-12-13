@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — FAST PREP both natural routes accepted bounded (2026-12-13)
+
+**Phase:** F_NATURAL_BOTH_PASS / F_IDLE15_PASS_ENDPOINTS / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_QUALITY_OPEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII closure intake and remaining gates](https://github.com/Odourman/mellanrum/blob/a843c1466693e510f54d13e53642653177ac835c/docs/MAIN_VIII_FAST_PREP_CLOSURE_INTAKE_AND_REMAINING_GATES_2026-12-13.md). Exact F SHA256 2be71fb8cf318c4c51f51bd43ce80f54293f005b81331ede6ffeb14538c4b134 remains frozen lab base. Actual MAIN archive4051/4051 manifest, ROM/report/video hash checks PASS; logs confirm Gopher15/15 natural,135 sampled mask checkpoints,14 visible codes; prior same-SHA Stella15/15 and14 entered codes retained. Earlier room05 input timing failure boundedly closed; 37800 new idle frames endpoint-only; selected contact/FIRE/RESET priority PASS; remaining367 boundary coverage, critical negative routes, all-phase timing, joint moving overlap, full audio/visual fidelity open. ALTWIDTH diagnostic only. Continue original isolated HEALTH scope, no new phase or production promotion; FRI optional, no deletion.
+
+---
+
 ## CURRENT — MAIN VIII — HEALTH IX FAST PREP bounded lab acceptance (2026-12-13)
 
 **Phase:** FAST_PREP_ACCEPTED_AS_LAB_BASE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / MATHEMATICAL_DESIGN_CLOSED / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
