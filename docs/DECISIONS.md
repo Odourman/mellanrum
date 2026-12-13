@@ -1,3 +1,9 @@
+## MAIN VIII – Bristningen C först (2026-12-13)
+
+Användaren: "Ok, ändra så att c är förstahandsvalet." C är nu förstahandsval och ersätter tidigare D-först. D skjuts upp; ingen automatisk reservvariant. Kod- och resursrevisionen kvarstår. [Reviderad HEALTH-order](https://github.com/Odourman/mellanrum/blob/cc7e9d5147e46686f53cddad2548e72e56a8f2f3/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_C_ORDER_2026-12-13.md). Isolerat laboratorium endast efter användarens överlämning; ingen produktionsimplementation, merge eller release. PR82 fryst.
+
+---
+
 ## MAIN VIII – Bristningen D först, C reserv (2026-12-13)
 
 Användaren: "Jag tycker helst D, men C får duga om vi har lite plats." D är prioriterad konstnärlig riktning, C accepterad reserv om resurserna inte räcker. MAIN:s tidigare B/A-rekommendation är inte längre styrande; inget ägargodkännande av B/A som reserv. [Förberedd HEALTH-order](https://github.com/Odourman/mellanrum/blob/e905d6c3e9e029eae77c77e440cf7b69c5b3e919/docs/MAIN_VIII_HEALTH_RESOURCE_RECOVERY_AND_RUPTURE_D_C_ORDER_2026-12-13.md) kombinerar riktad kod/resursrevision med isolerad D/C-feasibility. Aktiveras genom att användaren överlämnar ordern; ingen produktionsimplementation, merge eller release. PR82 fryst.
