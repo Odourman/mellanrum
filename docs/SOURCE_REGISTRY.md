@@ -1,3 +1,9 @@
+## MAIN IX — GRAPHICS/AUDIO III intake and HEALTH XIII order (2026-12-14)
+
+[Design tree](https://github.com/Odourman/mellanrum/tree/7cadaaa1673ba51bb69d9af86b04be5213db09fa/design/MAIN_IX_20261214_ROOM_SCORE_AND_SUSTAINED_PRESENCE) · [full ZIP](https://drive.google.com/file/d/1T8kZEFMTEySHGVpwVrHXph7kVb5Y_52O/view) 23981796B SHA2562cd935fc1c06ff6310f310dd90a83f2d439bdce15f31f9506dda480b17b14bc3 · [source ZIP](https://drive.google.com/file/d/1c-newIPUkKlwWpgNvtd0qrrW1HBRqRaH/view) SHA2566dffc128b4e22444c6de9e3e361ffcd950cf43b6a3640ab4eb0c7f3ebbc1cb44. SOURCE_ONLY, supplier MODEL_PASS, MAIN report/publication/metadata checked; no independent raw archive or native test, missing sheet music declared. [Native lab order](https://github.com/Odourman/mellanrum/blob/642f4ed67f6b7c519ed640cc55397d7495de7bf2/docs/MAIN_IX_HEALTH_XIII_SCORE_AND_SUSTAINED_PRESENCE_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85); owner-forward required, exact lab source434638768bd00c74b7ba8e39e09299d42d53879f ROM SHA256dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54. No product integration authority.
+
+---
+
 ## MAIN VIII — GRAPHICS/AUDIO III sustained Presence design addendum (2026-12-14)
 
 [Addendum](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md); original music order0b6f3e839a6b62aa3d21d38a054da77bec5a8b30. Actual live source EventFrames/effectTimer and Drive metadata checked; eight private reference images recovered with verified manifest. No public notation copies, no product changes. Exact timings open for owner selection after models.
