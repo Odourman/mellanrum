@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — GRAPHICS/AUDIO III, music plus sustained Presence design (2026-12-14)
+
+**Phase:** GRAPHICS_AUDIO_III_TAKEOVER_ACCEPTED / OWNER_SUSTAINED_PRESENCE_DESIGN_DIRECTION / SOURCE_ONLY_ADDENDUM_PREPARED / OWNER_FORWARD_REQUIRED / UPC_CLOSURE_LAB_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
+
+[Addendum](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md). Original 15-room music order remains in force with proposed longer Presence event/audio study; exact proposed timing not approved for implementation. No extended control locks, forced waits, C rollback or coda alteration. Eight original sheet images recovered and private ZIP 724840B SHA25602e9b0923dcf3fcc23d9e7102352190be05456ae1292fbfb14b0f6fec8ba9ac3 checked 8/8; user forwards it. Actual live PR82 unchanged, lab ROM metadata matches dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54. No new ROM or native proof. Music and Presence concept audition before separate HEALTH authorization; seam/puzzle work deferred.
+
+---
+
 ## CURRENT — MAIN VIII — room music variation design before seam work (2026-12-14)
 
 **Phase:** OWNER_MUSIC_DESIGN_ASSENT / GRAPHICS_AUDIO_15_ROOM_SCORE_ORDER_PREPARED / OWNER_FORWARD_WITH_SHEETS_REQUIRED / SOURCE_ONLY / UPC_CLOSURE_LAB_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
