@@ -1,3 +1,9 @@
+## MAIN IX — HEALTH XV-B recovered evidence intake (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7711250761) · [Recovered report/ledger/index](https://github.com/Odourman/mellanrum/tree/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214) · [Drive evidence folder](https://drive.google.com/drive/folders/1fhTG3VIwDpw7cYMjEH6jhUNXAXCCztEE) · [CI49364571967](https://github.com/Odourman/mellanrum/actions/runs/49364571967). Test7498e681809b58cd3fd960174da613cb9d394f41, A1C source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Actual reconstructed archive81062042B SHA256d851439bd9d21f608f5c73fb85b2a51dc3c78d0bcb97bd3a9204e20e71da772d,16305/16305 manifest,94 embedded ZIP hash/CRC,2828 exact RGB pairs, actual diagnostic ROM byte diff/negative controls checked. 815 additional bank2 bytes bounded planning capacity, no allocations or later scope.
+
+---
+
 ## MAIN IX — HEALTH XV-B bank2 resource order (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/d76d712d83c206403782d4155da61ef574ecf928/docs/MAIN_IX_HEALTH_XV_B_BANK2_RESOURCE_RECOVERY_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709851627) · [A1C intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709531514). A1C source37d611642f0f6aff39724f3028f91d7220c7ca31 ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390; [source-only resource audit](https://github.com/Odourman/mellanrum/tree/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214). No new certified bytes, no historical waiver, no product changes.
