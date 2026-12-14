@@ -1,3 +1,9 @@
+## MAIN IX — exact approved DYAD11 score published (2026-12-14)
+
+[score.json](https://github.com/Odourman/mellanrum/blob/b3c88e7040da812f49fece2baec408f62c4d0423/design/MAIN_IX_20261214_BALANCED_DYAD_APPROVED/data/score.json), commit b3c88e7040da812f49fece2baec408f62c4d0423, blob b94fd79efcae40f16c198ccbcb5e583e6aea6f92, 114203B SHA25696b0bb7d5e90ef7ea438375747a5133e5aafbe6a9e9172bf127879a1b2c02f82. Lossless transfer from original compact ZIP verified via original Git blob hash and exact readback. Preserve UTF-8 bytes/no final newline. [Unblock](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7703265029). Full source ZIP remains local; score alone sufficient to resume existing generator. No new ROM proof.
+
+---
+
 ## MAIN IX — approved balanced dyad source and native lab (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/c912bdb9eaf76e0bb75c96a29f8c65c7af172743/docs/MAIN_IX_HEALTH_XIII_BALANCED_DYAD_NATIVE_LAB_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7702729209). Local authoritative full package MELLANRUM_DYAD_BALANCED_1_1_COMPLETE.zip 104597544B SHA256acc680d9391515c80da9fc80dcc6fb87d8cefc7684522820458647f17e007ccc, manifest07311fa079bb49f99f5ac25da9704b17047c098f45abef33fe2700c12830553c, exact score.json96b0bb7d5e90ef7ea438375747a5133e5aafbe6a9e9172bf127879a1b2c02f82. Compact owner-forward MELLANRUM_BALANCED_DYAD_NATIVE_HANDOFF.zip 89759B SHA256fca50e4db57a9f34c72a53dec7c0f91e95575461e98efb0fa59a2ee72caa1e4d (unchanged source/data subset). MAIN actually checked all payload hashes, actual score tuples and M1 live source; no native evidence, external ZIP publication pending. Model acceptance not release. Source registry is navigation, exact approved archive controls.
