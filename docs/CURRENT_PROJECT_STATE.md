@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — UP-Ccompact pixel closure accepted (2026-12-14)
+
+**Phase:** PIXEL_CLOSURE_ACCEPTED / LAB_TECHNICAL_PASS_BOUNDED / UPC_CLOSURE_LAB_FROZEN / FULL_STELLA_TIA_TRACE_INCONCLUSIVE / HEALTH_XII_SCOPE_CLOSED_BOUNDED / NEXT_SCOPE_OWNER_DECISION_PENDING / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/31752f6000bf8ea3dabfe3f59f636af3b7851ece/docs/MAIN_VIII_UP_CCOMPACT_PIXEL_CLOSURE_INTAKE_2026-12-14.md). Frozen new combined lab source 434638768bd00c74b7ba8e39e09299d42d53879f, ROM SHA256 dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54, 16384B NTSC F6. Bristningen C and resource recovery carried forward, UP-Ccompact preserved. Actual11206 manifest/16 Git identities/6 analysis replays/32 successful CI archives verified,755 visual pairs zero unexpected,69 historical failures reproduced,1064 fatal/376 shield,116925 scoped raster,1630 directed controls, coda1200x6 exact. Bank3 contiguous13B, bank2 disjoint13B, post-read margins15/32/58, no added RAM. Full Stella TIA trace INCONCLUSIVE and12 JPEG contrast failures remain; human/physical/independent gates separate. Recommend separate source-only seam/resource planning before native authorization. No new later work, music change, RD XII activation, product integration or release. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — UP-Ccompact pixel closure authorized (2026-12-14)
 
 **Phase:** OWNER_PIXEL_CLOSURE_ASSENT / HEALTH_XII_CORRECTION_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / STRICT_VISUAL_FAIL_RETAINED / C_LAB_FROZEN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
