@@ -1,0 +1,62 @@
+{
+  "locked_A1C": "74a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390",
+  "qualified_bounded_additional": 815,
+  "interval_inclusive": [
+    "FC64",
+    "FF92"
+  ],
+  "physical_ROM_inclusive": [
+    "2C64",
+    "2F92"
+  ],
+  "existing_by_bank": [
+    331,
+    339,
+    13,
+    4
+  ],
+  "proposed_qualified_by_bank": [
+    331,
+    339,
+    828,
+    4
+  ],
+  "gross_aggregate_not_interchangeable": 1502,
+  "page_parts": [
+    {
+      "range": "FC64-FCFF",
+      "bytes": 156
+    },
+    {
+      "range": "FD00-FDFF",
+      "bytes": 256
+    },
+    {
+      "range": "FE00-FEFF",
+      "bytes": 256
+    },
+    {
+      "range": "FF00-FF92",
+      "bytes": 147
+    }
+  ],
+  "page_aligned_only_from_FD00": 659,
+  "advisory_reserve_tail64": "FF53-FF92",
+  "net_bank2_new_after_64_reserve": 751,
+  "net_aligned_from_FD00_after_64_reserve": 595,
+  "allocated_to_future_work": 0,
+  "bank1_proposed_max_new_logic_data": 256,
+  "bank1_hold": 83,
+  "post_INTIM_safe_margins": {
+    "vblank": 16,
+    "top": 34,
+    "overscan": 29
+  },
+  "future_overscan_additional_target": 8,
+  "cross_bank_min_cpu_roundtrip_estimate": 14,
+  "all_TIA_compared_each": 40945,
+  "max_visible_cycles": 76,
+  "vector_entries": 4,
+  "full_physical_bus_coverage": "INCONCLUSIVE",
+  "historical_69_1184": "NOT_RUN"
+}

@@ -1,0 +1,7 @@
+bank,first_cpu,last_cpu,bytes,status
+0,FE65,FFAF,331,reported_reserve_protected_music
+1,FE60,FFB2,339,reported_reserve_existing_logic
+2,F099,F09D,5,reported_disjoint_reserve
+2,F1D9,F1E0,8,reported_disjoint_reserve
+2,FC64,FF92,815,qualified_bounded_pending_MAIN
+3,FF8C,FF8F,4,reported_reserve_protected_graphics
