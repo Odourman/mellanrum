@@ -1,3 +1,9 @@
+## MAIN VIII – UP-C kompakt: avgränsad pixelkorrigering godkänd (2026-12-14)
+
+Användaren: "ok, fortsätt" som svar på MAIN:s föreslagna korrigeringsmandat. HEALTH XII får slutföra avgränsad same-art native-korrigering av de rapporterade felen i 11B/14B och återstående regressioner. [Bindande order](https://github.com/Odourman/mellanrum/blob/1f7b92baa8dc09c25606ed89168b1ff53e724de5/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_PIXEL_CLOSURE_ORDER_2026-12-14.md). Bristningen C och UP-C kompakt samt resursåtervinningen skyddas; ingen sänkt pixeltröskel, automatisk reservdesign eller senare generell seam-/pusselrevision. Aktiveras genom användarens överlämning. Ingen produktionsintegration, merge eller release.
+
+---
+
 ## MAIN VIII – UP-C kompakt till HEALTH (2026-12-14)
 
 Användaren: "Ok, fortsätt" efter rekommendationen att kvalificera UP-C kompakt på exakt Bristningen C-bas. MAIN tolkar detta som val av design för avgränsat isolerat HEALTH-laboratorium, inte slutlig konstnärlig acceptans i native eller produktionsintegration. [Arbetsorder](https://github.com/Odourman/mellanrum/blob/82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_FEASIBILITY_ORDER_2026-12-14.md). Bristningen C och resursåtervinningen skyddas; inga automatiska reservvarianter. Befintliga åtta händelser, spelregler, P1, omstarter, musik och coda bevaras. PR82 och C-lab frysta. Ingen senare etapp, merge eller release auktoriserad.
