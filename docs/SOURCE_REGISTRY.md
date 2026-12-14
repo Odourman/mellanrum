@@ -1,3 +1,9 @@
+## MAIN IX — HEALTH XIV seam/resource audit intake (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7706813486) · [Report](https://github.com/Odourman/mellanrum/blob/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214/REPORT_HEALTH_XIV.md) · [Supplier](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7706653722) · [Drive ZIP](https://drive.google.com/file/d/1ok_sJlIAgd696dsf3vWJkauVHRBZx-HZ/view). Publication7050a8ea921b01c838478e196cf82b7f0064c3e5, ZIP161303B SHA256d07a0d34507135b520c1964e8a022491471d51b0c025012dd9820cc971d750e7, MAIN actual CRC+35/35 payload hashes and GitHub/Drive byte identity. Actual frozen ROM padding checked, no new certified reserve or native proof. A1 conditional plan only, separate owner authority required.
+
+---
+
 ## MAIN IX — HEALTH XIV seam/resource analysis (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/44c66c8980592f16427432dd99b1e80d332d22f5/docs/MAIN_IX_HEALTH_XIV_SEAM_RESOURCE_ANALYSIS_ORDER_2026-12-14.md) · [Issue86](https://github.com/Odourman/mellanrum/issues/86). [DYAD11 source](https://github.com/Odourman/mellanrum/tree/8788708635d089b954fc10a632d657e521a7d700/experiments/health_xiii_dyad11_20261214/candidate), [report/evidence](https://github.com/Odourman/mellanrum/tree/858d694cd1c0592ab21305d817ea0857b32e9bf1/experiments/health_xiii_dyad11_20261214), [historical seam research](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7441567653), [UPC intake](https://github.com/Odourman/mellanrum/blob/31752f6000bf8ea3dabfe3f59f636af3b7851ece/docs/MAIN_VIII_UP_CCOMPACT_PIXEL_CLOSURE_INTAKE_2026-12-14.md). Historical c48 result advisory only, no current native closure claim. SOURCE_ONLY, no ROM change.
