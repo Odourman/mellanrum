@@ -1,3 +1,9 @@
+## MAIN IX – musik och uthållig andra Närvaro till HEALTH XIII (2026-12-14)
+
+Användaren: "bra, fortsätt" efter MAIN IX:s mottagningsgranskning och preliminära val. Tolkas som avgränsat isolerat native-labmandat, inte slutlig mänsklig konstacceptans eller produktion. Fifteen Room Score, vågmodellen, B+ andningsbrus prioriterat och B jämförelse. Musiken fortsätter; brus underordnat. Bristningen C, UP-Ccompact, resursåtervinning, titel/coda, regler, gamla styrspärrar och P1-hastighet skyddas. [Arbetsorder](https://github.com/Odourman/mellanrum/blob/642f4ed67f6b7c519ed640cc55397d7495de7bf2/docs/MAIN_IX_HEALTH_XIII_SCORE_AND_SUSTAINED_PRESENCE_ORDER_2026-12-14.md), [Issue85](https://github.com/Odourman/mellanrum/issues/85); aktivering genom ägarens överlämning. B får inte automatiskt ersätta B+ som slutlig design. Ingen seam/pusselrevision, produktionsintegration, merge eller release.
+
+---
+
 ## MAIN VIII – Andra Närvaron: längre, avsiktligt upplevd störning (2026-12-14)
 
 Användaren: "Andra närvaron borde vara till och med ännu längre, annars tror man bara det är en bug." GRAPHICS/AUDIO III:s rollövertagande accepteras. [Tillägg till musikordern](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md) öppnar SOURCE_ONLY-design av längre, tidigare och sammanhängande visuella/ljudmässiga intrång; MAIN:s 5–20s och sen uthållig närvaro är förslag, inte slutligt godkända tidsvärden. Ingen förlängd styrspärr eller tvångsväntan. De tidigare kvalificerade grafiska uttrycken, Bristningen C, resursåtervinning, regler och coda skyddas. Notbilder återfunna (8) och paketerade privat för användarens överlämning, ingen publik kopia. Ingen ROM-implementation.
