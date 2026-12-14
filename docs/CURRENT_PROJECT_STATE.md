@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — UP-Ccompact pixel closure authorized (2026-12-14)
+
+**Phase:** OWNER_PIXEL_CLOSURE_ASSENT / HEALTH_XII_CORRECTION_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / STRICT_VISUAL_FAIL_RETAINED / C_LAB_FROZEN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
+
+[Correction order](https://github.com/Odourman/mellanrum/blob/1f7b92baa8dc09c25606ed89168b1ff53e724de5/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_PIXEL_CLOSURE_ORDER_2026-12-14.md). Start exact diagnostic source ff27310c855a0d96c64ddae3edd430c11df8cede, ROM SHA256d5366ed3fd6a7fe956d550e23a95f3d666a65f851c781cbe9f0d6b16da52dcd2; accepted C base ef2e27cf407e1566a440d11a0685af1ab0eb6720 SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. Both frozen. First close 69/612 visual failures, then remaining regression gaps; exact art and C carry-forward, no lowered criteria. Minimal local timing correction authorized, not broad seam campaign. No new ROM or native test by MAIN. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — UP-Ccompact native feasibility blocked (2026-12-14)
 
 **Phase:** HEALTH_UP_CCOMPACT_BUILD_PASS_ACCEPTED / TECHNICAL_PARTIAL_PASS_BOUNDED / STRICT_VISUAL_FAIL / LAB_BLOCKED / CORRECTION_AUTHORIZATION_PENDING / C_LAB_FROZEN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
