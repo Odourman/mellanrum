@@ -1,3 +1,9 @@
+## MAIN X — HEALTH XVI partial delivery receipt (2026-12-15)
+
+[MAIN receipt and continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7717003753) · [Supplier handoff](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716888401) · [Report](https://github.com/Odourman/mellanrum/blob/4462477e85ce001a082968c705e066b3984dcf5c/experiments/health_xvi_revision_iii_no_fire_20261214/REPORT_TO_MAIN_X.md) · [Evidence index](https://github.com/Odourman/mellanrum/blob/4462477e85ce001a082968c705e066b3984dcf5c/experiments/health_xvi_revision_iii_no_fire_20261214/EVIDENCE_INDEX.md) · [Drive evidence](https://drive.google.com/drive/folders/1KFJNIejs-tlXowgYUDA7Ni7FwEszxKfj). Diagnostic build ZIP614638B SHA256100d882c659256e8f6888832de9a4bb663317a5a11ec8847838b64d69e36cab0. DF SHA256a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284. MAIN read actual all five ZIPs, 3687 CRC entries/3682 manifest payloads PASS; mirrored build/scripts/MP4 bytes match; report text equal; actual ROM diff and separate audit allowlist match. Same-lab continuation, not final HEALTH pass or product authorization. No new native tests by MAIN. R2 remains dated orientation; current live state controls.
+
+---
+
 ## MAIN X — HEALTH Revision III / No-FIRE diagnostic qualification mandate (2026-12-14)
 
 [Binding order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716270442). Uses frozen III, A1C, PUSSEL LOGIK audit and [HEALTH XV-B resource ledger](https://github.com/Odourman/mellanrum/blob/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214/RESOURCE_LEDGER.json). Authorized isolated A1C/D/F/DF native lab only; no result, no product modification, no RD XII. R2 remains dated orientation; current live decisions supersede prior FIRE-pending and audit-pending wording. No package refresh required.
