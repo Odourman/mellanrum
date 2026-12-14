@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — HEALTH XIII score + sustained Presence (2026-12-14)
+
+**Phase:** GRAPHICS_AUDIO_III_SOURCE_ONLY_INTAKE / OWNER_BOUNDED_LAB_ASSENT / HEALTH_XIII_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NATIVE_NOT_RUN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
+
+[Order](https://github.com/Odourman/mellanrum/blob/642f4ed67f6b7c519ed640cc55397d7495de7bf2/docs/MAIN_IX_HEALTH_XIII_SCORE_AND_SUSTAINED_PRESENCE_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85). Design commit 7cadaaa1673ba51bb69d9af86b04be5213db09fa; archive metadata SHA256 2cd935fc1c06ff6310f310dd90a83f2d439bdce15f31f9506dda480b17b14bc3. MAIN checked report, publication and Drive metadata; not raw full ZIP or generator reproduction, not audition. B+ breathing preferred, B comparator, sustained wave. Frozen combined lab source434638768bd00c74b7ba8e39e09299d42d53879f ROM SHA256dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54. PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 unchanged. Supplier estimated overscan1727–1902/1728, not measured; RAM aliases and native contrast pending. Prior full Stella trace INCONCLUSIVE. No new ROM/build/test by MAIN, no seam/puzzle or product scope.
+
+---
+
 ## CURRENT — MAIN VIII — GRAPHICS/AUDIO III, music plus sustained Presence design (2026-12-14)
 
 **Phase:** GRAPHICS_AUDIO_III_TAKEOVER_ACCEPTED / OWNER_SUSTAINED_PRESENCE_DESIGN_DIRECTION / SOURCE_ONLY_ADDENDUM_PREPARED / OWNER_FORWARD_REQUIRED / UPC_CLOSURE_LAB_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
