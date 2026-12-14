@@ -1,3 +1,9 @@
+## MAIN IX — HEALTH XIV-A native order (2026-12-14)
+
+[Binding order](https://github.com/Odourman/mellanrum/blob/71a43531f1ca7497fd8d989a91af4a4d9be15c69/docs/MAIN_IX_HEALTH_XIV_A_NATIVE_SEAM_CLOSURE_ORDER_2026-12-14.md) · [Owner-authorized issue](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7707373090). [Source-only report/layout](https://github.com/Odourman/mellanrum/tree/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214). DYAD11 source8788708635d089b954fc10a632d657e521a7d700, ROM SHA2569b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea. No new ROM proof yet. A1 only, no bank2 recovery or later phase.
+
+---
+
 ## MAIN IX — HEALTH XIV seam/resource audit intake (2026-12-14)
 
 [MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7706813486) · [Report](https://github.com/Odourman/mellanrum/blob/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214/REPORT_HEALTH_XIV.md) · [Supplier](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7706653722) · [Drive ZIP](https://drive.google.com/file/d/1ok_sJlIAgd696dsf3vWJkauVHRBZx-HZ/view). Publication7050a8ea921b01c838478e196cf82b7f0064c3e5, ZIP161303B SHA256d07a0d34507135b520c1964e8a022491471d51b0c025012dd9820cc971d750e7, MAIN actual CRC+35/35 payload hashes and GitHub/Drive byte identity. Actual frozen ROM padding checked, no new certified reserve or native proof. A1 conditional plan only, separate owner authority required.
