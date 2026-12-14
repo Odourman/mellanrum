@@ -1,3 +1,9 @@
+## MAIN IX — HEALTH XV A1C final delivery intake (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709531514) · [Supplier](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7708939008) · [Evidence publication](https://github.com/Odourman/mellanrum/tree/2615008fedcca85a5ba07df095b455186f77d007/reports/health_xv_a1c_20261214) · [Drive evidence index](https://drive.google.com/file/d/1vABSuZtJH3wOb3zxK1c92bfoqOJfmgao/view). Source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Actual reconstructed archive51383991B SHA2560536153be48c0055c32ce815ee7d674ae5d6319dd3a9fa9cab0f617f990bf465,16127/16127 manifest verified by MAIN;1331 image pairs/8840 actual deltas,0 outside allowed area; raw audio48000 frames/288000 writes exact; live CI47/47. Actual bank3 tail4B supersedes erroneous earlier5B. Historical69/1184 NOT_RUN; no all-gates or release claim. Owner adoption/next mandate pending.
+
+---
+
 ## MAIN IX — A1C continuation and exact source lock (2026-12-14)
 
 [MAIN intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7708003886) · [A1C source](https://github.com/Odourman/mellanrum/tree/37d611642f0f6aff39724f3028f91d7220c7ca31/experiments/health_xiv_a_seam01_20261214) · [CI](https://github.com/Odourman/mellanrum/actions/runs/49347667287) · [Drive transfer](https://drive.google.com/file/d/1TY4UHkTAoQSewQGmvIrF2EG2DaTRVwJk/view). ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390, actual11/11 transfer blobs and binary delta verified. CI47 success metadata only, artifacts not MAIN audited. Existing mandate, no adoption or next phase.
