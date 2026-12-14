@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — HEALTH XV-B resource qualification order published (2026-12-14)
+
+**Phase:** HEALTH_XV_B_ORDER_PUBLISHED / OWNER_FORWARD_REQUIRED / BANK2_RECOVERY_NOT_RUN / A1C_LOCKED_LAB_INPUT / HISTORICAL_CONTROL_NOT_RUN / DYAD11_FROZEN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/blob/d76d712d83c206403782d4155da61ef574ecf928/docs/MAIN_IX_HEALTH_XV_B_BANK2_RESOURCE_RECOVERY_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709851627). A1C source37d611642f0f6aff39724f3028f91d7220c7ca31 ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Actual815 FF bytes bank2 FC64–FF92 confirmed, qualification pending. 687B existing total reserve, potential1502B only after full proof, bank-local not interchangeable. No product adoption or later scope.
+
+---
+
 ## CURRENT — MAIN IX — A1C native bounded MAIN intake (2026-12-14)
 
 **Phase:** A1C_NATIVE_PASS_BOUNDED_MAIN_REVIEWED / HISTORICAL_CONTROL_NOT_RUN / OWNER_ADOPTION_AND_NEXT_SCOPE_PENDING / DYAD11_FROZEN / PR82_FROZEN.
