@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — HEALTH XIV-A A1 native lab authorized (2026-12-14)
+
+**Phase:** OWNER_A1_NATIVE_AUTHORIZED / HEALTH_XIV_A_ORDER_PUBLISHED / OWNER_FORWARD_REQUIRED / NATIVE_A1_NOT_RUN / DYAD11_FROZEN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/blob/71a43531f1ca7497fd8d989a91af4a4d9be15c69/docs/MAIN_IX_HEALTH_XIV_A_NATIVE_SEAM_CLOSURE_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7707373090). Frozen source8788708635d089b954fc10a632d657e521a7d700, ROM SHA2569b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea. Exact SEAM01-only RGB delta, strict native proof, alternative lower cost within same gate. A1 projected 4B bank3 tail not measured; no other phase authorized. PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 draft/unmerged.
+
+---
+
 ## CURRENT — MAIN IX — HEALTH XIV source-only intake / A1 owner decision pending (2026-12-14)
 
 **Phase:** HEALTH_XIV_SOURCE_ONLY_MAIN_REVIEWED / A1_FEASIBILITY_PROPOSED / OWNER_NATIVE_AUTHORIZATION_PENDING / DYAD11_FROZEN / PR82_FROZEN.
