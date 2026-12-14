@@ -1,3 +1,9 @@
+## MAIN VIII – Andra Närvaron: längre, avsiktligt upplevd störning (2026-12-14)
+
+Användaren: "Andra närvaron borde vara till och med ännu längre, annars tror man bara det är en bug." GRAPHICS/AUDIO III:s rollövertagande accepteras. [Tillägg till musikordern](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md) öppnar SOURCE_ONLY-design av längre, tidigare och sammanhängande visuella/ljudmässiga intrång; MAIN:s 5–20s och sen uthållig närvaro är förslag, inte slutligt godkända tidsvärden. Ingen förlängd styrspärr eller tvångsväntan. De tidigare kvalificerade grafiska uttrycken, Bristningen C, resursåtervinning, regler och coda skyddas. Notbilder återfunna (8) och paketerade privat för användarens överlämning, ingen publik kopia. Ingen ROM-implementation.
+
+---
+
 ## MAIN VIII – musikvariation per rum före seam-arbetet (2026-12-14)
 
 Användaren vill granska musiken innan nästa grafikfas och beställer prompt till GRAPHICS/AUDIO. Bindande krav: F-dur/D-moll, 72 BPM, 4/4, Fadd9, Dm7, Bb6, Bb, Csus4, C samt enstaka F-moll. Användarens Twin Peaks-notbilder är analysreferens för 15 originalvariationer, inte mandat att kopiera melodier. [Designorder](https://github.com/Odourman/mellanrum/blob/0b6f3e839a6b62aa3d21d38a054da77bec5a8b30/docs/MAIN_VIII_GRAPHICS_AUDIO_ROOM_SCORE_VARIATIONS_ORDER_2026-12-14.md). SOURCE_ONLY, lyssningsprov före native-beslut. Befintlig avslutning, Bristningen C, UP-C kompakt, resursåtervinning och spelregler skyddas. Seam- och pusselarbete skjuts upp. Ingen ROM-ändring/integration/release.
