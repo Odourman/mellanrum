@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Owner selected Revision III / independent PUSSEL LOGIK authorized (2026-12-14)
+
+**Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / PUSSEL_LOGIK_SOURCE_ONLY_AUTHORIZED / OWNER_FORWARD_REQUIRED / INDEPENDENT_AUDIT_PENDING / FIRE_POLICY_PENDING / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN.
+
+[Independent audit order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715407697). Exact selected design f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0; no lethal timer or glide budget, only Bristningen contact forces restart, preserve existing nonlethal P2 lineage; no new soft implementation selected. A1C37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. PR82 draft frozen2a4807612b193496eb534669199ce20634f63d70. Independent audit includes raw ZIP reconstruction, independently derived graph/Markov/event verification, all 38 old ROM operands, terrain/protection and policy counterexamples. Human/native/physical acceptance separate; 69/1184 historical NOT_RUN and full bus/Stella INCONCLUSIVE unchanged. FIRE decision pending. No new ROM/build, HEALTH native feasibility, RD XII, merge or release authorization. No automatic later step.
+
+---
+
 ## CURRENT — MAIN X — Revision III bounded design intake / owner choice pending (2026-12-14)
 
 **Phase:** PUSSELDESIGN_III_MAIN_MODEL_CHECKED_BOUNDED / DESIGN_READY_FOR_OWNER_REVIEW_WITH_LIMITATIONS / OWNER_FINAL_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN.
