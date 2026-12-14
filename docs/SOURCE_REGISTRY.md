@@ -1,3 +1,9 @@
+## MAIN IX — final puzzle revision source-only order (2026-12-14)
+
+[Order](https://github.com/Odourman/mellanrum/blob/4e9d465ebf18d5e4dd2ef3e53657ea5eaa6c620b/docs/MAIN_IX_FINAL_PUZZLE_REVISION_ORDER_2026-12-14.md) · [Issue87](https://github.com/Odourman/mellanrum/issues/87) · [A1C locked input tree](https://github.com/Odourman/mellanrum/tree/37d611642f0f6aff39724f3028f91d7220c7ca31/experiments/health_xiv_a_seam01_20261214/candidate) · [XV-B resource intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7711250761) · [Prior owner-directed design scope](https://github.com/Odourman/mellanrum/blob/1fb43f17b7c02442c41c6fb7d5d9842980f13fb5/docs/MAIN_VIII_PRESENCE_REVISION_DESIGN_FEASIBILITY_ORDER_2026-12-13.md). SOURCE_ONLY, no new design canon or native proof yet.
+
+---
+
 ## MAIN IX — HEALTH XV-B recovered evidence intake (2026-12-14)
 
 [MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7711250761) · [Recovered report/ledger/index](https://github.com/Odourman/mellanrum/tree/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214) · [Drive evidence folder](https://drive.google.com/drive/folders/1fhTG3VIwDpw7cYMjEH6jhUNXAXCCztEE) · [CI49364571967](https://github.com/Odourman/mellanrum/actions/runs/49364571967). Test7498e681809b58cd3fd960174da613cb9d394f41, A1C source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Actual reconstructed archive81062042B SHA256d851439bd9d21f608f5c73fb85b2a51dc3c78d0bcb97bd3a9204e20e71da772d,16305/16305 manifest,94 embedded ZIP hash/CRC,2828 exact RGB pairs, actual diagnostic ROM byte diff/negative controls checked. 815 additional bank2 bytes bounded planning capacity, no allocations or later scope.
