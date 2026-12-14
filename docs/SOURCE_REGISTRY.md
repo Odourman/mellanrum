@@ -1,3 +1,9 @@
+## MAIN VIII — UP-Ccompact HEALTH feasibility order (2026-12-14)
+
+[Version-locked order](https://github.com/Odourman/mellanrum/blob/82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_FEASIBILITY_ORDER_2026-12-14.md); user assent to isolated qualification on exact protected C lineage. Selected design publication795553876eeed5299f3c0c152b20fd968cf65b8f. Live PR82 unchanged; C ROM and both design ZIP metadata confirmed. No new native evidence or product change by MAIN.
+
+---
+
 ## MAIN VIII — unseen Presence source-only intake (2026-12-14)
 
 [MAIN intake](https://github.com/Odourman/mellanrum/blob/3c19e6ddeccbc037d84d835f7079d925e0a630c5/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_INTAKE_2026-12-14.md); [immutable design](https://github.com/Odourman/mellanrum/tree/795553876eeed5299f3c0c152b20fd968cf65b8f/design/unseen-presence-c-base-20261214), [Issue84](https://github.com/Odourman/mellanrum/issues/84), [full ZIP](https://drive.google.com/file/d/1zd2Qm5ktXFq-gdN7fZ8UKbabCOx1Qkh1/view) SHA256614993f2690691284cd6e8b619c230da2b194486d99a2e6776eeb9d61bc77000, [source ZIP](https://drive.google.com/file/d/1Clg6Bd9c7RTba3tfuy52f14N5LIKyTbo/view) SHA256215afccd68f5430a7ebda719b8333770a48b6aca8b85d958ed9cbdb6dfc2071a. MAIN actual manifest and model/data reproduction PASS. Recommendation UP-Ccompact, owner choice pending, no native or implementation authority.
