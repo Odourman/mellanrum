@@ -1,3 +1,9 @@
+## MAIN X – refreshed ChatGPT project navigation package (2026-12-14)
+
+[Project instructions](https://github.com/Odourman/mellanrum/blob/7a817d7703bfd93ca1ec226f3d3d3d92f374daea/docs/project_sources/PROJECT_INSTRUCTIONS_2026-12-14.md) / [Drive](https://docs.google.com/document/d/1fTpOQGLlS9d_Hcl1piz1Agosujia5wzP/edit) 6044B SHA256 9da6eab5eb047c6a19469b13cc2cb63a12141e0276ca38066bf9179585ef095f, Git blob 1d047d3b93321f530b283221480319822c1816d0. [Master sources](https://github.com/Odourman/mellanrum/blob/072e9dfed2a4e55ab8aac88014dd58fbbbdf503d/docs/project_sources/MELLANRUM_PROJECT_SOURCES_MASTER_2026-12-14.md) / [Drive](https://docs.google.com/document/d/1K6ZbsNMoODm81dMdZdbetoVsPxI6SWbv/edit) 15407B SHA256 1b45cfdf58c799a1639482a7ffab673b13be6c7ac59aae2554f6e3ffcf9b2d95, Git blob fc8299cd4c99de0eb54be5ee367344629f405fb0. Local file SHA256 matched Drive metadata; local git hash-object matched GitHub blob for both. Replaces November 23 orientation package only; preserve history, no new canon, evidence or authority. ChatGPT Project settings/source attachment replacement must be done by owner; no direct access in MAIN X. Active PUSSELDESIGN III order remains unchanged.
+
+---
+
 ## MAIN X — Anti-random / P2 deadline SOURCE_ONLY trial order (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713878506). Design-only comparator; use immutable A1C and revisions I/II linked below, no new evidence/native artifact or approved canon. P2 timer not yet accepted. Owner forwarding required.
