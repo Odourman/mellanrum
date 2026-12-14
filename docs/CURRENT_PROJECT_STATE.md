@@ -1,3 +1,9 @@
+## CURRENT — MAIN IX — sparse dyad score audition (2026-12-14)
+
+**Phase:** OWNER_M1_MIX_FEEDBACK / GRAPHICS_AUDIO_III_DYAD_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / SOURCE_ONLY / NO_ROM_CHANGE. [Order](https://github.com/Odourman/mellanrum/blob/3d334744f381920879045ccbb8e1120163c90d2a/docs/MAIN_IX_GRAPHICS_AUDIO_III_MINIMAL_DYAD_SCORE_ORDER_2026-12-14.md). M1 source ba8c951c09ea37e6f51e234e6dc16a12c013f3df ROM SHA256 bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3 remains frozen, not final artistic acceptance. 15 distinct slow dyad variants, M1 volume1, no busyness, title/coda and Presence protected. No seam/puzzle/native phase or production scope. PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 unchanged.
+
+---
+
 ## CURRENT — MAIN IX — M1 targeted intake / owner listening pending (2026-12-14)
 
 **Phase:** M1_EXACT_BINARY_DELTA_MAIN_CHECKED / TARGETED_NATIVE_PASS_BOUNDED / OWNER_LISTENING_PENDING / PR82_FROZEN / NO_LATER_SCOPE.
