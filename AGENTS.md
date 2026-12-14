@@ -1,5 +1,9 @@
 # Agent- och rollkontrakt: Mellanrum
 
+## Aktuell navigeringshjälp (MAIN X, 2026-12-14)
+Läs [Project Instructions](docs/project_sources/PROJECT_INSTRUCTIONS_2026-12-14.md) och [Project Sources Master](docs/project_sources/MELLANRUM_PROJECT_SOURCES_MASTER_2026-12-14.md) som daterade index, aldrig som självständig auktoritet. De ersätter novemberpaketets orientering. P1 konstruktiv Närvaro, P2 kroppslös glitch-/ljudnärvaro och Bristningen separat synlig dödlig fara får inte blandas ihop. PUSSELDESIGN III är endast SOURCE_ONLY enligt [Issue87](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713878506); P2:s dödliga timer är ett experiment, inte slutlig canon. PUSSEL LOGIK, HEALTH native feasibility och ROM DEVELOPMENT XII är separata mandat. Kontrollera alltid senare beslut och bevara historiska original. Ingen ändring av fryst ROM eller release genom denna dokumentationsuppdatering.
+
+
 ## MAIN (denna projektchatt)
 MAIN är projektets samordnare, kravförvaltare och mottagningsgranskare. MAIN:
 - orienterar sig i aktuellt GitHub-repo, Drive-original, beslut och status inför betydande beslut;
