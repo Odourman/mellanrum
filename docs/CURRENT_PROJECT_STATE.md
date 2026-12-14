@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — FINAL PUZZLE REVISION source-only authorized (2026-12-14)
+
+**Phase:** GAME_DESIGN_FINAL_PUZZLE_REVISION_AUTHORIZED / OWNER_FORWARD_REQUIRED / DESIGN_RESULT_PENDING / A1C_LOCKED_LAB_INPUT / BANK2_RECOVERY_BOUNDED / DYAD11_FROZEN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/blob/4e9d465ebf18d5e4dd2ef3e53657ea5eaa6c620b/docs/MAIN_IX_FINAL_PUZZLE_REVISION_ORDER_2026-12-14.md) · [Issue87](https://github.com/Odourman/mellanrum/issues/87). A1C source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Design 15 rooms/14 passwords, explicit rules and full reachable/recoverable graph, HTML model, exact costed map data and later native test plan. No ROM/build/emulator work, no allocation or product adoption. XV-B 1502B aggregate not interchangeable, historical69/1184 NOT_RUN and full bus/Stella trace INCONCLUSIVE. Owner approves new design and later phases separately.
+
+---
+
 ## CURRENT — MAIN IX — HEALTH XV-B bounded resource intake (2026-12-14)
 
 **Phase:** BANK2_RESOURCE_RECOVERY_PASS_BOUNDED_MAIN_REVIEWED / PUBLICATION_RECOVERED_BY_MAIN / A1C_LOCKED_LAB_INPUT / OWNER_NEXT_SCOPE_PENDING / DYAD11_FROZEN / PR82_FROZEN.
