@@ -1,0 +1,472 @@
+{
+  "run": 49347667287,
+  "sha": "74a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390",
+  "base": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "native_counts": {
+    "suites": 270,
+    "raster": 116925,
+    "coda": 1200,
+    "controls": 3,
+    "equality": 367,
+    "idle_frames": 27000,
+    "stack": 27000,
+    "negative": 15,
+    "peak": 464,
+    "timer": 1392,
+    "fatal": 1064,
+    "shield": 376
+  },
+  "minimum_peak_ticks": {
+    "BlankWait": 346,
+    "TopPrepWait": 215,
+    "WaitTimer": 400
+  },
+  "audio_rooms": [
+    {
+      "room": "01",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3200
+      }
+    },
+    {
+      "room": "02",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3000,
+        "rest": 200
+      }
+    },
+    {
+      "room": "11B",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2738,
+        "noise": 96,
+        "rest": 366
+      }
+    },
+    {
+      "room": "12",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2594,
+        "rest": 499,
+        "noise": 107
+      }
+    },
+    {
+      "room": "13",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2359,
+        "rest": 280,
+        "noise": 561
+      }
+    },
+    {
+      "room": "14B",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2210,
+        "noise": 680,
+        "rest": 310
+      }
+    },
+    {
+      "room": "15B",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2620,
+        "noise": 408,
+        "rest": 172
+      }
+    },
+    {
+      "room": "03",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3000,
+        "rest": 200
+      }
+    },
+    {
+      "room": "04",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3096,
+        "noise": 4,
+        "rest": 100
+      }
+    },
+    {
+      "room": "05",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2899,
+        "noise": 43,
+        "rest": 258
+      }
+    },
+    {
+      "room": "06",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3099,
+        "noise": 28,
+        "rest": 73
+      }
+    },
+    {
+      "room": "07B",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2992,
+        "noise": 8,
+        "rest": 200
+      }
+    },
+    {
+      "room": "08",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 3099,
+        "noise": 1,
+        "rest": 100
+      }
+    },
+    {
+      "room": "09",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2997,
+        "noise": 45,
+        "rest": 158
+      }
+    },
+    {
+      "room": "10B",
+      "frames": 3200,
+      "register_writes": 19200,
+      "all_trace_equal": true,
+      "owners": {
+        "melody": 2995,
+        "noise": 39,
+        "rest": 166
+      }
+    }
+  ],
+  "archives": [
+    {
+      "name": "xiv-a-audio-0.zip",
+      "size": 222870,
+      "sha256": "20def23623ec4c38e3969016d61582b947709a73634eb590fb1c6c63f02ea120",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-1.zip",
+      "size": 226868,
+      "sha256": "e5c62a458e83eda4b3baec4c5fad64111716964ef115d531ff9c6f6823f824c5",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-10.zip",
+      "size": 231621,
+      "sha256": "b3b1fd2521d989b27b329a577532c7a19983392a0a92939b74796aa19c886571",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-11.zip",
+      "size": 231989,
+      "sha256": "f981a13d34d0a6b30afdc0e0a8e45575f525190cd24e05515bb34003716e82f8",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-12.zip",
+      "size": 242355,
+      "sha256": "b1863d6fc4d11bc00f331232f729c8fe384d5f5a87f338921b73a7f8f1342406",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-13.zip",
+      "size": 248022,
+      "sha256": "e552dba6445f3e9310f3daf64c542dad302c894c94cf04aac0863f7c2262d8bb",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-14.zip",
+      "size": 239983,
+      "sha256": "00a60ae7c9f20bd352c5d83194a707f018ad694b1b78c2b9bd7f1074e30f4576",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-2.zip",
+      "size": 226597,
+      "sha256": "c1454657d0bd0843952cb546f5f157e0774c6de44f8f1415ca02b7747f0f6b65",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-3.zip",
+      "size": 225537,
+      "sha256": "12760781037b4031f61383de445bbddcaa3350de65687412e60d6e531a5c1d33",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-4.zip",
+      "size": 229064,
+      "sha256": "1a0a5955f949743259b13b20eae905fd571a5a069979f3a417ce5f4e671fc864",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-5.zip",
+      "size": 229458,
+      "sha256": "827d86976b76abbebf170e6214f71dc148956ab5c9854e2174645b2d3b40b93d",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-6.zip",
+      "size": 228564,
+      "sha256": "5a5fff28b2f9bb753419370f71c8615a1d053c47420d109bccb6598b39643de3",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-7.zip",
+      "size": 226675,
+      "sha256": "cb6eac308913bb558c7acad199b1481ffd92a374ad588e57a6525fc35c29e0f3",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-8.zip",
+      "size": 229375,
+      "sha256": "90cabae595fc0922f850e1beedfdf6cb0aac53a43a58d96b8e4a651b5f4198fb",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-audio-9.zip",
+      "size": 229221,
+      "sha256": "4179523b39d98aca93c1d1fa028f5b4992e2605b5bf486914cf0213b838e4c65",
+      "entries": 7
+    },
+    {
+      "name": "xiv-a-native-0.zip",
+      "size": 186918,
+      "sha256": "38ef8626a7dff553b72c768570afa26682da3433ba0904948e08e64559039d7b",
+      "entries": 42
+    },
+    {
+      "name": "xiv-a-native-1.zip",
+      "size": 110835,
+      "sha256": "b73f9448231b9813a062f0e02dd63d4099f11399d66f511a956cd790e13f5acd",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-10.zip",
+      "size": 110853,
+      "sha256": "c36324cfe1c0a7c9f5348d0c701e4e27f874318915c31c05d1baf88f2a0527cd",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-11.zip",
+      "size": 110453,
+      "sha256": "d294c69ee6e416ebc8cf99ce7e64707744bef4aa97482f1533cf6b08e4af6e79",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-12.zip",
+      "size": 113182,
+      "sha256": "653b8d8920d5b6c6a7a763d2026517000a6a7a40497b59dbdc137b8234983375",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-13.zip",
+      "size": 112703,
+      "sha256": "89661b742d948b03dc9915edd867b9d1cc7e8528ed0bb7ca86f6ee88446e3035",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-14.zip",
+      "size": 111678,
+      "sha256": "e55cb5dc908693970bc3b46c4c2d15040f9ad08f3f4afe5fa7d33bc0d582644b",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-15.zip",
+      "size": 54548,
+      "sha256": "873726f43f55a964bb3d3e796bb8ca0541e4d5e4222749f68085913d296f52f2",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-16.zip",
+      "size": 54238,
+      "sha256": "ca674fc790a2a0f770f17e055b5a0fcf1dbce34c6366b26a3e976cfcbec54640",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-17.zip",
+      "size": 53985,
+      "sha256": "58b9ec78c035cf1302819b5ccff5f6d14cf7314f941cefc300ccddbfacbac9e8",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-18.zip",
+      "size": 53705,
+      "sha256": "3e253799e0ebc0fde3e087a0fc1e2b327dacf5e4414bc82f3044f13bb63ed1c2",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-19.zip",
+      "size": 54430,
+      "sha256": "abda1d326217102c0d2ab43cf244dd978719ed9d06fe0ef8dcaa8a7b021ceb40",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-2.zip",
+      "size": 109535,
+      "sha256": "5b0e4de58b731541b82a5160881d49bc21088e54317f9f90aff7cf2ab352f6f4",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-20.zip",
+      "size": 54741,
+      "sha256": "bc30755431b0c9c05c7620ea1345dcd5f3b386ae85bc918f551dc4f56f65fed2",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-21.zip",
+      "size": 53801,
+      "sha256": "c2e94c2483bd72b4c281c4a71a6e39972ac4ec74cff60ce909765ff8ad38a9ef",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-22.zip",
+      "size": 53803,
+      "sha256": "202d7110fe7275cdc90747ed681d08f8a77d66929e2e7e3a1dd46245117ffb01",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-23.zip",
+      "size": 53660,
+      "sha256": "8bedd9916c21323a36a7c0047d167511b358e689a7a84f58933db61a884e8c91",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-24.zip",
+      "size": 52150,
+      "sha256": "600017b6a0e4c088c90ed29789b8bbeed63b037cf4ccaab18326d7b9542024cc",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-25.zip",
+      "size": 53670,
+      "sha256": "760146898460f16ab8b5b7c391da79a67669c14fc3aa3130142f8ef9c847cffc",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-26.zip",
+      "size": 53557,
+      "sha256": "6ba4994c86f078ffb2036d785ad5df76234f7ff76c2ddc6477dd4c694bbe91d1",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-27.zip",
+      "size": 53238,
+      "sha256": "4206f7c8272e342ccc96626cdd07a34fdff10741249e63c73f9374133e30c027",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-28.zip",
+      "size": 53721,
+      "sha256": "cde2b9cf70b3b6ec9b20db9c3dff7f2fee5b123575c77af0ea09a82cb2c54d0c",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-29.zip",
+      "size": 52616,
+      "sha256": "84450f73d70a8396ecfa84a1fadbe1b142740129af09595dc44543d27239b044",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-3.zip",
+      "size": 111684,
+      "sha256": "1f5d82b6a4c8f12d2cc3bcfc0259aa2f682b1c6fc6fe55585c5326a795441a41",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-30.zip",
+      "size": 53500,
+      "sha256": "82f9aca05d0e0223c63054b19b9b24c997b94bc683b5180fd054edf941f4097e",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-31.zip",
+      "size": 53038,
+      "sha256": "452766e3c52342e5c3bb7b33970bb5057f55a583448c58eef56a88c4073e9df9",
+      "entries": 23
+    },
+    {
+      "name": "xiv-a-native-4.zip",
+      "size": 110527,
+      "sha256": "f2efcedc38ed1e735feced72273ccc99aaf1fdfdaefd37cdd58d4647b3fcc37c",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-5.zip",
+      "size": 112482,
+      "sha256": "3f4228ebeddc4b675d810aa6d659c70142aff15611a4039d005ef195e593c8ad",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-6.zip",
+      "size": 111230,
+      "sha256": "bc270f72116866adc3f6fd91d894ea0269c18125325df1fba00d34f5dc206eee",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-7.zip",
+      "size": 113414,
+      "sha256": "35f943ee0d90bb7c17cd6753fd7965748709a1c41d8e12ad0956cfbd6015ee2b",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-8.zip",
+      "size": 110274,
+      "sha256": "6f963da2357d8a885aba76a7b0ba4e701afce88ec938c8c6f8ba72cb0a97dc6b",
+      "entries": 32
+    },
+    {
+      "name": "xiv-a-native-9.zip",
+      "size": 111647,
+      "sha256": "49baeb6903bd49e40174ee0762a0a39c3d977fc62e528495b077e7884000d824",
+      "entries": 32
+    }
+  ],
+  "coda_exact_reference": true
+}

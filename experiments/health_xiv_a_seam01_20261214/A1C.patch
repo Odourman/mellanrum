@@ -1,0 +1,61 @@
+--- base/bank3.inc	2026-12-14 15:06:52.408426131 +0000
++++ A1C/bank3.inc	2026-12-14 17:22:50.194113773 +0000
+@@ -258,11 +258,13 @@
+  jmp NextRow
+ NextRow:
+  sta WSYNC
+- inc pfindex
+  dec rowsLeft
+  beq RowsDoneAfterSync
+- jmp RowSetupBody
++ inc pfindex
++ bne RowSetupBody ; legal pfindex 1..113, never zero
+ RowsDoneAfterSync:
++ lda title
++ beq FirstFast
+  ; First bottom-border scanline is the WSYNC already taken by NextRow.
+  ldy #0
+ BottomBorder:
+@@ -274,6 +276,7 @@
+  lda BottomPF1,y
+  and BottomLMask
+  sta PF1
++BottomPF2Part:
+  lda BottomPF2,y
+  sta PF2
+  lda BottomPF1,y
+@@ -296,12 +299,16 @@
+  jmp $ffb0
+ OverscanWait:
+  jmp $ffc6
+-OverscanFree: ds 2,$ff ; preserve gateway target
+-WaitTimer:
+- lda INTIM
+- bne WaitTimer
+- sta WSYNC
+- jmp FrameStart
++FirstFast:
++ lda #$10
++ sta.w PF0
++ lda #$04
++ and BottomLMask
++ sta PF1
++ ldy #0
++ sty GRP0
++ sty GRP1
++ jmp BottomPF2Part
+  align 16
+ Position:
+  sec
+@@ -572,6 +579,11 @@
+  sta.w ENAM0
+  sta ENAM1
+  jmp Rupture0StartSync
++WaitTimer:
++ lda INTIM
++ bne WaitTimer
++ sta WSYNC
++ jmp FrameStart
+ DataEnd:
+  if * > $ff90
+  err

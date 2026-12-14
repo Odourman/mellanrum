@@ -1,0 +1,212 @@
+{
+  "cue_native": {
+    "cases": 1052,
+    "pfindex_only": 2070,
+    "register_events": 6317,
+    "exact_register_value_order_time": true
+  },
+  "reveal_native": {
+    "cases": 4,
+    "pfindex_only": 6,
+    "register_events": 25,
+    "exact_register_value_order_time": true
+  },
+  "select_native": {
+    "cases": 24,
+    "pfindex_only": 71,
+    "register_events": 912,
+    "exact_register_value_order_time": true
+  },
+  "reset_native": {
+    "cases": 6,
+    "pfindex_only": 17,
+    "register_events": 156,
+    "exact_register_value_order_time": true
+  },
+  "old_events": [
+    {
+      "room": "06",
+      "cases": 90,
+      "audio_frames": 91,
+      "register_events": 728,
+      "pfindex_only": 0
+    },
+    {
+      "room": "08",
+      "cases": 98,
+      "audio_frames": 99,
+      "register_events": 792,
+      "pfindex_only": 0
+    },
+    {
+      "room": "10B",
+      "cases": 106,
+      "audio_frames": 107,
+      "register_events": 856,
+      "pfindex_only": 0
+    },
+    {
+      "room": "11B",
+      "cases": 96,
+      "audio_frames": 97,
+      "register_events": 776,
+      "pfindex_only": 0
+    },
+    {
+      "room": "12",
+      "cases": 84,
+      "audio_frames": 85,
+      "register_events": 680,
+      "pfindex_only": 0
+    },
+    {
+      "room": "13",
+      "cases": 116,
+      "audio_frames": 117,
+      "register_events": 936,
+      "pfindex_only": 0
+    },
+    {
+      "room": "14B",
+      "cases": 136,
+      "audio_frames": 137,
+      "register_events": 1096,
+      "pfindex_only": 0
+    },
+    {
+      "room": "15B",
+      "cases": 124,
+      "audio_frames": 125,
+      "register_events": 1000,
+      "pfindex_only": 0
+    }
+  ],
+  "event_routes": {
+    "rooms": 15,
+    "checkpoints": 157
+  },
+  "locks": {
+    "gopher": 900,
+    "stella": 730
+  },
+  "passwords": {
+    "rooms": 14,
+    "cases": 112,
+    "actual_codes": [
+      [
+        1,
+        "1908"
+      ],
+      [
+        2,
+        "1392"
+      ],
+      [
+        3,
+        "2719"
+      ],
+      [
+        4,
+        "9038"
+      ],
+      [
+        5,
+        "9180"
+      ],
+      [
+        6,
+        "9702"
+      ],
+      [
+        7,
+        "2091"
+      ],
+      [
+        8,
+        "3809"
+      ],
+      [
+        9,
+        "1820"
+      ],
+      [
+        10,
+        "3082"
+      ],
+      [
+        11,
+        "8290"
+      ],
+      [
+        12,
+        "8029"
+      ],
+      [
+        13,
+        "2930"
+      ],
+      [
+        14,
+        "9271"
+      ]
+    ]
+  },
+  "stella_route": {
+    "start": 1,
+    "title_visible": 2,
+    "input": 149,
+    "pixel_checkpoint": 135,
+    "NATURAL_FATAL_RELOAD_VISIBLE": 1,
+    "room_start": 15,
+    "code_visible": 14,
+    "room_win": 15,
+    "code_stable": 14,
+    "final_command": 1,
+    "coda": 6,
+    "GUI_ROUTE_PASS": 1,
+    "emulator_exit": 1
+  },
+  "gopher_route": {
+    "rooms": 15,
+    "stable_raster_checkpoints": 158,
+    "frames": 10417,
+    "manually_read_code_sheet": [
+      "1908",
+      "1392",
+      "2719",
+      "9038",
+      "9180",
+      "9702",
+      "2091",
+      "3809",
+      "1820",
+      "3082",
+      "8290",
+      "8029",
+      "2930",
+      "9271"
+    ]
+  },
+  "video": {
+    "sha256": "90d10196ec42d55e55438a8eaf4f245217f0c8e52b4012530dd7a3650b3e3608",
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 480,
+        "r_frame_rate": "60/1",
+        "duration": "174.066667",
+        "nb_frames": "10444"
+      },
+      {
+        "codec_type": "audio",
+        "sample_rate": "32000",
+        "r_frame_rate": "0/0",
+        "duration": "174.079000",
+        "nb_frames": "5441"
+      }
+    ],
+    "decoded": true,
+    "alignment": "Uniform PTS scale 1.0431112 to original WAV; presentation 60fps, original native TIA WAV without time stretch; not per-frame locked."
+  }
+}

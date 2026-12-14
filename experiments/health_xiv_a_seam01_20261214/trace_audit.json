@@ -1,0 +1,3627 @@
+{
+  "cases": 105,
+  "failed": 0,
+  "events": 371912,
+  "writes": 267850,
+  "moved": 336,
+  "last_grp_checks": 168,
+  "stack_events": 4178,
+  "bank_events": 1145,
+  "timer_events": 97386,
+  "min_sp": 251,
+  "fail": [],
+  "rows": [
+    {
+      "label": "01_ordinary_0",
+      "room": "01",
+      "mode": 0,
+      "events": [
+        3631,
+        3630
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 915,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_01_0",
+      "room": "01",
+      "mode": 0,
+      "events": [
+        3631,
+        3630
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 916,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_01_0",
+      "room": "01",
+      "mode": 0,
+      "events": [
+        3655,
+        3654
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "02_ordinary_0",
+      "room": "02",
+      "mode": 0,
+      "events": [
+        3620,
+        3619
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_02_0",
+      "room": "02",
+      "mode": 0,
+      "events": [
+        3587,
+        3586
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 872,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_02_0",
+      "room": "02",
+      "mode": 0,
+      "events": [
+        3622,
+        3621
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 907,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "03_ordinary_0",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3590,
+        3589
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_03_0",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3601,
+        3600
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 916,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_03_0",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3625,
+        3624
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "04_ordinary_0",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3630,
+        3629
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 914,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_04_0",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3631,
+        3630
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 916,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_04_0",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3655,
+        3654
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "05_ordinary_0",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3590,
+        3589
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_05_0",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3589,
+        3588
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_05_0",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3625,
+        3624
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "06_peak_0",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3539,
+        3538
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 853,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_06_0",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3578,
+        3577
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 893,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_06_0",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3603,
+        3602
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 918,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "07B_ordinary_0",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3601,
+        3600
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 915,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_07B_0",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3589,
+        3588
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_07B_0",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3623,
+        3622
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 938,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "08_peak_0",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3560,
+        3559
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 874,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_08_0",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3615,
+        3614
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 930,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_08_0",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3625,
+        3624
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "09_ordinary_0",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3609,
+        3608
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 893,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_09_0",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3619,
+        3618
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_09_0",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3655,
+        3654
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "10B_peak_0",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3598,
+        3597
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 882,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_10B_0",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3619,
+        3618
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_10B_0",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3655,
+        3654
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "11B_peak_0",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3624,
+        3623
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 908,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_11B_0",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3620,
+        3619
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 905,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_11B_0",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3655,
+        3654
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "12_peak_0",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3589,
+        3588
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 903,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_12_0",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3601,
+        3600
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 916,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_12_0",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3625,
+        3624
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "13_peak_0",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3551,
+        3550
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 894,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_13_0",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3559,
+        3558
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 904,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_13_0",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3594,
+        3593
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 939,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "14B_peak_0",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3606,
+        3605
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 889,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_14B_0",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3587,
+        3586
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 872,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_14B_0",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3622,
+        3621
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 907,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "15B_peak_0",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3557,
+        3556
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_contact_15B_0",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3560,
+        3559
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 905,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_death_15B_0",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3595,
+        3594
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 940,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_coda_trace_0",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3615,
+        3614
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 960,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_coda_trace_1",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3722,
+        3721
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 998,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_trace_2",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2909,
+        2909
+      ],
+      "tia_writes": 1848,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1049,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_trace_3",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2923,
+        2923
+      ],
+      "tia_writes": 1851,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1060,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_trace_4",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2926,
+        2926
+      ],
+      "tia_writes": 1851,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1063,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_1199",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3615,
+        3614
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 960,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_coda_boundary_1150",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3615,
+        3614
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 960,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_coda_boundary_1102",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3615,
+        3614
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 44,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 960,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "prior_coda_boundary_1101",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3720,
+        3719
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 996,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_1100",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3720,
+        3719
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 996,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_1002",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3722,
+        3721
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 998,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_1001",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3720,
+        3719
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 996,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_1000",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3720,
+        3719
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 996,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_802",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        3720,
+        3719
+      ],
+      "tia_writes": 2662,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 36,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 996,
+      "guard_writes": 0,
+      "stack_min": 253
+    },
+    {
+      "label": "prior_coda_boundary_801",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2909,
+        2909
+      ],
+      "tia_writes": 1848,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1049,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_800",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2909,
+        2909
+      ],
+      "tia_writes": 1848,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1049,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_799",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2909,
+        2909
+      ],
+      "tia_writes": 1848,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1049,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_401",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2923,
+        2923
+      ],
+      "tia_writes": 1851,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1060,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_101",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2923,
+        2923
+      ],
+      "tia_writes": 1851,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1060,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_100",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2923,
+        2923
+      ],
+      "tia_writes": 1851,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1060,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "prior_coda_boundary_2",
+      "room": "15B",
+      "mode": 2,
+      "events": [
+        2926,
+        2926
+      ],
+      "tia_writes": 1849,
+      "authorized_moved": 0,
+      "latches": [],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 0,
+      "bank_equal": true,
+      "bank_events": 10,
+      "timer_equal": true,
+      "timer_events": 1065,
+      "guard_writes": 0,
+      "stack_min": 255
+    },
+    {
+      "label": "03_ordinary_0_sustain_1",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "03_ordinary_0_sustain_2",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "03_ordinary_0_sustain_3",
+      "room": "03",
+      "mode": 0,
+      "events": [
+        3572,
+        3571
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "04_ordinary_0_sustain_1",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3627,
+        3626
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "04_ordinary_0_sustain_2",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3627,
+        3626
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "04_ordinary_0_sustain_3",
+      "room": "04",
+      "mode": 0,
+      "events": [
+        3613,
+        3612
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 897,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "05_ordinary_0_sustain_1",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "05_ordinary_0_sustain_2",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "05_ordinary_0_sustain_3",
+      "room": "05",
+      "mode": 0,
+      "events": [
+        3572,
+        3571
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "06_ordinary_0_sustain_1",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3564,
+        3563
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 878,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "06_ordinary_0_sustain_2",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3564,
+        3563
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 878,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "06_ordinary_0_sustain_3",
+      "room": "06",
+      "mode": 0,
+      "events": [
+        3550,
+        3549
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 864,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "07B_ordinary_0_sustain_1",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3597,
+        3596
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "07B_ordinary_0_sustain_2",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3597,
+        3596
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "07B_ordinary_0_sustain_3",
+      "room": "07B",
+      "mode": 0,
+      "events": [
+        3583,
+        3582
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 897,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "08_ordinary_0_sustain_1",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "08_ordinary_0_sustain_3",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3572,
+        3571
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "08_ordinary_0_sustain_2",
+      "room": "08",
+      "mode": 0,
+      "events": [
+        3586,
+        3585
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "09_ordinary_0_sustain_1",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3605,
+        3604
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 889,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "09_ordinary_0_sustain_3",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3591,
+        3590
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 875,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "09_ordinary_0_sustain_2",
+      "room": "09",
+      "mode": 0,
+      "events": [
+        3605,
+        3604
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 889,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "10B_ordinary_0_sustain_1",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3616,
+        3615
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "10B_ordinary_0_sustain_2",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3616,
+        3615
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "10B_ordinary_0_sustain_3",
+      "room": "10B",
+      "mode": 0,
+      "events": [
+        3602,
+        3601
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "11B_ordinary_0_sustain_1",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3627,
+        3626
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "11B_ordinary_0_sustain_2",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3627,
+        3626
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "11B_ordinary_0_sustain_3",
+      "room": "11B",
+      "mode": 0,
+      "events": [
+        3613,
+        3612
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 897,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "12_ordinary_0_sustain_1",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3597,
+        3596
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "12_ordinary_0_sustain_3",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3583,
+        3582
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 897,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "12_ordinary_0_sustain_2",
+      "room": "12",
+      "mode": 0,
+      "events": [
+        3597,
+        3596
+      ],
+      "tia_writes": 2615,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "13_ordinary_0_sustain_1",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3556,
+        3555
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "13_ordinary_0_sustain_3",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3542,
+        3541
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "13_ordinary_0_sustain_2",
+      "room": "13",
+      "mode": 0,
+      "events": [
+        3556,
+        3555
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "14B_ordinary_0_sustain_1",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3616,
+        3615
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "14B_ordinary_0_sustain_2",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3616,
+        3615
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 900,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "14B_ordinary_0_sustain_3",
+      "room": "14B",
+      "mode": 0,
+      "events": [
+        3602,
+        3601
+      ],
+      "tia_writes": 2645,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 886,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "15B_ordinary_0_sustain_1",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3567,
+        3566
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "15B_ordinary_0_sustain_2",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3567,
+        3566
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 911,
+      "guard_writes": 0,
+      "stack_min": 251
+    },
+    {
+      "label": "15B_ordinary_0_sustain_3",
+      "room": "15B",
+      "mode": 0,
+      "events": [
+        3553,
+        3552
+      ],
+      "tia_writes": 2585,
+      "authorized_moved": 4,
+      "latches": [
+        [
+          5,
+          "GRP0",
+          0,
+          0
+        ],
+        [
+          5,
+          "GRP1",
+          0,
+          0
+        ]
+      ],
+      "unexpected": [
+        [],
+        []
+      ],
+      "stack_equal": true,
+      "stack_events": 45,
+      "bank_equal": true,
+      "bank_events": 11,
+      "timer_equal": true,
+      "timer_events": 897,
+      "guard_writes": 0,
+      "stack_min": 251
+    }
+  ]
+}

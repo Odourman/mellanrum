@@ -1,0 +1,14 @@
+{
+  "A1": {
+    "cases": 1331,
+    "changed": 8840,
+    "unexpected": 0,
+    "pfindex_only": 1322
+  },
+  "A1C": {
+    "cases": 1331,
+    "changed": 8840,
+    "unexpected": 0,
+    "pfindex_only": 1322
+  }
+}
