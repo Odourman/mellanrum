@@ -1,0 +1,29 @@
+{
+  "status": "LAB_NATIVE_PASS_BOUNDED / MAIN_REVIEW_REQUIRED",
+  "source_commit": "c1d1cc9f7a513d572d64a788c98b47d8cd84cfdf",
+  "tested_source_symbols_commit": "7a038fdea47fabb1b15803dde2cc1a4b4be26840",
+  "score_input_commit": "3334dafb87db3918377959c2235e0dece05bc106",
+  "candidate_git_blobs_exact": 48,
+  "bplus_sha256": "79fb5737a85f2a67e71b1821536192d486f89778a8c3cb49a169dd2b1fa04b77",
+  "evidence": {
+    "drive_id": "12ObkATKhdsiSPA3X804DtZ3CeHsJdZGx",
+    "files": 9925,
+    "size": 73339563,
+    "sha256": "8630e6479bfa34879e8ab28a93ece53b14bd090d69b1b9a5735f10bfc61db4e2",
+    "manifest_sha256": "80144b860e69660774102bac32ed71d9c3b51f2ee90f87d716ae78592b9b4c91"
+  },
+  "ci": {
+    "full_native": 49204685558,
+    "score": 49204934119,
+    "full_shards": 32,
+    "score_shards": 45
+  },
+  "limits": [
+    "Stella full exact TIA trace inconclusive",
+    "Gopher JPEG classifier wrong viewport (decorative TV) 7/158; no pose-classifier pass; 14 codes manually exact; 15/15 natural Stella and 149 checkpoints",
+    "Ideal PF mask discrepancy retained; supplier design screenshot oracle 1067/1067",
+    "69 negative-control witnesses archived, not fresh execution",
+    "B and music-only comparison only, not full B qualification",
+    "Human artistic approval, independent verification, physical hardware separate"
+  ]
+}

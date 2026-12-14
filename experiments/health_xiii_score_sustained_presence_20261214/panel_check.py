@@ -1,0 +1,6 @@
+import sys
+from pathlib import Path
+R0=Path(__file__).parent.resolve();sys.argv=[sys.argv[0],'--rom-dir',str(R0/'Bplus'),'--oracle',str(R0/'prior/ci'),'--gopher',str(R0/'kit/kit/bin/gopher2600'),'--out',str(R0/'panel_check'),'--timeout','120']
+exec(compile((R0/'qualify.py').read_text().split('\nsuites=[]')[0],str(R0/'qualify.py'),'exec'))
+i=9;m=M[i];s=[m['owl'],m['hunter'],m['heading']];d=pose(i,s,1);d[0xb9]=50;d[0x8e]=1;d[0xb8]=11;d[0xba]=40
+cmd=step(4)+release()+sample(d)+traces((0,))+['STEP FRAME','RAM','TV FRAME','PANEL HOLD SELECT']+step(5)+['RAM','TV FRAME','PANEL RELEASE SELECT','PANEL HOLD RESET','STEP FRAME','RAM','TV FRAME','PANEL RELEASE RESET','STEP FRAME','RAM','TV FRAME'];r=run(cmd,'panel');args=a;a,b,c,d=r['ram']; checks={'select_no_reset':a[:6]==b[:6] and a[0x26]==b[0x26]==0 and b[0x39]>=a[0x39],'reset_title':c[0x26]==1 and c[4]==0 and c[0x39]==0,'release_title':d[0x26]==1,'clock_continues':a[0x38]==b[0x38]==c[0x38]==d[0x38] and d[0x3a]<a[0x3a],'guard':all(t[0x76:0x7c]==guard for t in (a,b,c,d)),'raster':set(r['ra'])=={262} and set(r['sync'])=={262}};ram_rows=[t.hex() for t in (a,b,c,d)];a=args;save('summary',{'pass':r['exit']==0 and all(checks.values()),'checks':checks,'ram':ram_rows,'raster':r['ra']})

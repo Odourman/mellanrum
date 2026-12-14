@@ -1,0 +1,290 @@
+[
+  {
+    "file": "B/art_g.json",
+    "git_blob": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "expected": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "pass": true
+  },
+  {
+    "file": "B/liberation.inc",
+    "git_blob": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "expected": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "pass": true
+  },
+  {
+    "file": "B/locked_maps.json",
+    "git_blob": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "expected": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "pass": true
+  },
+  {
+    "file": "B/logic.inc",
+    "git_blob": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "expected": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "pass": true
+  },
+  {
+    "file": "B/password_ui.inc",
+    "git_blob": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "expected": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "pass": true
+  },
+  {
+    "file": "B/prep.inc",
+    "git_blob": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "expected": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "pass": true
+  },
+  {
+    "file": "B/sprites_g.inc",
+    "git_blob": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "expected": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "pass": true
+  },
+  {
+    "file": "B/terrain_g.inc",
+    "git_blob": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "expected": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "pass": true
+  },
+  {
+    "file": "B/text_data_g.inc",
+    "git_blob": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "expected": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "pass": true
+  },
+  {
+    "file": "B/text_g.inc",
+    "git_blob": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "expected": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "pass": true
+  },
+  {
+    "file": "B/bank3.inc",
+    "git_blob": "a9198893a282ebacc0b255dbc4f065f746be51ef",
+    "expected": "a9198893a282ebacc0b255dbc4f065f746be51ef",
+    "pass": true
+  },
+  {
+    "file": "B/main.asm",
+    "git_blob": "f9444d5c22bb5cdae51a6c57feda23a9eb2eb29a",
+    "expected": "f9444d5c22bb5cdae51a6c57feda23a9eb2eb29a",
+    "pass": true
+  },
+  {
+    "file": "B/music_original.inc",
+    "git_blob": "9f3575f3eb601c42e65118e3b85b76226067857c",
+    "expected": "9f3575f3eb601c42e65118e3b85b76226067857c",
+    "pass": true
+  },
+  {
+    "file": "B/r3.bin",
+    "git_blob": "714eb34dad879d664a5d42faa4b49f3082498d00",
+    "expected": "714eb34dad879d664a5d42faa4b49f3082498d00",
+    "pass": true
+  },
+  {
+    "file": "B/r3.sym",
+    "git_blob": "6bd8bacaa410ebf6caaed16d9daf45ca0a77c1a9",
+    "expected": "6bd8bacaa410ebf6caaed16d9daf45ca0a77c1a9",
+    "pass": true
+  },
+  {
+    "file": "B/rupture.inc",
+    "git_blob": "5583467a91445a8aa583452db8f673b39b383187",
+    "expected": "5583467a91445a8aa583452db8f673b39b383187",
+    "pass": true
+  },
+  {
+    "file": "Bplus/art_g.json",
+    "git_blob": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "expected": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "pass": true
+  },
+  {
+    "file": "Bplus/liberation.inc",
+    "git_blob": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "expected": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "pass": true
+  },
+  {
+    "file": "Bplus/locked_maps.json",
+    "git_blob": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "expected": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "pass": true
+  },
+  {
+    "file": "Bplus/logic.inc",
+    "git_blob": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "expected": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "pass": true
+  },
+  {
+    "file": "Bplus/password_ui.inc",
+    "git_blob": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "expected": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "pass": true
+  },
+  {
+    "file": "Bplus/prep.inc",
+    "git_blob": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "expected": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "pass": true
+  },
+  {
+    "file": "Bplus/sprites_g.inc",
+    "git_blob": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "expected": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "pass": true
+  },
+  {
+    "file": "Bplus/terrain_g.inc",
+    "git_blob": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "expected": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "pass": true
+  },
+  {
+    "file": "Bplus/text_data_g.inc",
+    "git_blob": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "expected": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "pass": true
+  },
+  {
+    "file": "Bplus/text_g.inc",
+    "git_blob": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "expected": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "pass": true
+  },
+  {
+    "file": "Bplus/bank3.inc",
+    "git_blob": "a9198893a282ebacc0b255dbc4f065f746be51ef",
+    "expected": "a9198893a282ebacc0b255dbc4f065f746be51ef",
+    "pass": true
+  },
+  {
+    "file": "Bplus/main.asm",
+    "git_blob": "f9444d5c22bb5cdae51a6c57feda23a9eb2eb29a",
+    "expected": "f9444d5c22bb5cdae51a6c57feda23a9eb2eb29a",
+    "pass": true
+  },
+  {
+    "file": "Bplus/music_original.inc",
+    "git_blob": "711e88d4bbbb775a5f150392bf17b42d35c0b770",
+    "expected": "711e88d4bbbb775a5f150392bf17b42d35c0b770",
+    "pass": true
+  },
+  {
+    "file": "Bplus/r3.bin",
+    "git_blob": "c6288649a5d86ce45feb779885a25c9259bf9746",
+    "expected": "c6288649a5d86ce45feb779885a25c9259bf9746",
+    "pass": true
+  },
+  {
+    "file": "Bplus/r3.sym",
+    "git_blob": "79bdeb08c9889fd5c9916278e9a91fa5fcbc95b2",
+    "expected": "79bdeb08c9889fd5c9916278e9a91fa5fcbc95b2",
+    "pass": true
+  },
+  {
+    "file": "Bplus/rupture.inc",
+    "git_blob": "5583467a91445a8aa583452db8f673b39b383187",
+    "expected": "5583467a91445a8aa583452db8f673b39b383187",
+    "pass": true
+  },
+  {
+    "file": "music_only/art_g.json",
+    "git_blob": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "expected": "496b49e57e23bcf92c13afc3c980e3915a1c4c18",
+    "pass": true
+  },
+  {
+    "file": "music_only/liberation.inc",
+    "git_blob": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "expected": "480614e590e006f8c35bcb0ab2f2f61d522d56c7",
+    "pass": true
+  },
+  {
+    "file": "music_only/locked_maps.json",
+    "git_blob": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "expected": "4fa02907432c874ae8550fa29bcc700ce4c52889",
+    "pass": true
+  },
+  {
+    "file": "music_only/logic.inc",
+    "git_blob": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "expected": "f56b87a1cc66a06d3952fbadfb885eb5b454658b",
+    "pass": true
+  },
+  {
+    "file": "music_only/password_ui.inc",
+    "git_blob": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "expected": "5a6603f3f4874a654684b3b1823693501c6ca14a",
+    "pass": true
+  },
+  {
+    "file": "music_only/prep.inc",
+    "git_blob": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "expected": "8920cf947ceeb383fc8907b92c9de9799684b5ae",
+    "pass": true
+  },
+  {
+    "file": "music_only/sprites_g.inc",
+    "git_blob": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "expected": "8ee316de26ce5c16cb0bca7b8a2eaa9cef1cd299",
+    "pass": true
+  },
+  {
+    "file": "music_only/terrain_g.inc",
+    "git_blob": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "expected": "a9b72e2d4c40ce5525241d86c19eda5148794320",
+    "pass": true
+  },
+  {
+    "file": "music_only/text_data_g.inc",
+    "git_blob": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "expected": "f948c6559dac26f278e134491dcdc9b6bcd36d60",
+    "pass": true
+  },
+  {
+    "file": "music_only/text_g.inc",
+    "git_blob": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "expected": "6bbc7207eabf8d8fe209536e21725563cf564d8f",
+    "pass": true
+  },
+  {
+    "file": "music_only/bank3.inc",
+    "git_blob": "0d2b5e85985b9bd7e440ae52c013299c91b2d5ac",
+    "expected": "0d2b5e85985b9bd7e440ae52c013299c91b2d5ac",
+    "pass": true
+  },
+  {
+    "file": "music_only/main.asm",
+    "git_blob": "96b2f9998dea84429d51c5c37621f94a013d7100",
+    "expected": "96b2f9998dea84429d51c5c37621f94a013d7100",
+    "pass": true
+  },
+  {
+    "file": "music_only/music_original.inc",
+    "git_blob": "9ffab8ff8287dc3dc1d0bbf7a844a0ff20ce5fc1",
+    "expected": "9ffab8ff8287dc3dc1d0bbf7a844a0ff20ce5fc1",
+    "pass": true
+  },
+  {
+    "file": "music_only/r3.bin",
+    "git_blob": "33dd32bc9d7864c22d8b9205735f67f965659257",
+    "expected": "33dd32bc9d7864c22d8b9205735f67f965659257",
+    "pass": true
+  },
+  {
+    "file": "music_only/r3.sym",
+    "git_blob": "5ec8a496eee03f60c6f918c32afe32d4c3e0a2d8",
+    "expected": "5ec8a496eee03f60c6f918c32afe32d4c3e0a2d8",
+    "pass": true
+  },
+  {
+    "file": "music_only/rupture.inc",
+    "git_blob": "2a8b4da96d17c4dbd3cde5f3ae8a3fa17402359c",
+    "expected": "2a8b4da96d17c4dbd3cde5f3ae8a3fa17402359c",
+    "pass": true
+  }
+]

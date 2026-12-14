@@ -1,0 +1,94 @@
+[
+  {
+    "variant": "base",
+    "sha256": "dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54",
+    "bytes": 16384,
+    "second_build_exact": true,
+    "changed_bytes_per_bank": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "end_symbols": {
+      "MusicEnd": "0xf588",
+      "LogicEnd": "0xf61d",
+      "DataEnd": "0xff83"
+    },
+    "tail_bytes_to_gateway": [
+      2600,
+      2454,
+      13,
+      13
+    ]
+  },
+  {
+    "variant": "music_only",
+    "sha256": "82913a3154e85f48378d434289758255c11648b60554fe4cafe9545d6164711b",
+    "bytes": 16384,
+    "second_build_exact": true,
+    "changed_bytes_per_bank": [
+      2539,
+      0,
+      0,
+      0
+    ],
+    "end_symbols": {
+      "MusicEnd": "0xfb40",
+      "LogicEnd": "0xf61d",
+      "DataEnd": "0xff83"
+    },
+    "tail_bytes_to_gateway": [
+      1136,
+      2454,
+      13,
+      13
+    ]
+  },
+  {
+    "variant": "B",
+    "sha256": "0fb90682b76e300a0e47465c2c4fcf966469f6616ce1cd4c945238976fb6442e",
+    "bytes": 16384,
+    "second_build_exact": true,
+    "changed_bytes_per_bank": [
+      2987,
+      2693,
+      0,
+      15
+    ],
+    "end_symbols": {
+      "MusicEnd": "0xfd00",
+      "LogicEnd": "0xfef5",
+      "DataEnd": "0xff83"
+    },
+    "tail_bytes_to_gateway": [
+      688,
+      190,
+      13,
+      13
+    ]
+  },
+  {
+    "variant": "Bplus",
+    "sha256": "79fb5737a85f2a67e71b1821536192d486f89778a8c3cb49a169dd2b1fa04b77",
+    "bytes": 16384,
+    "second_build_exact": true,
+    "changed_bytes_per_bank": [
+      2987,
+      2693,
+      0,
+      15
+    ],
+    "end_symbols": {
+      "MusicEnd": "0xfd00",
+      "LogicEnd": "0xfef5",
+      "DataEnd": "0xff83"
+    },
+    "tail_bytes_to_gateway": [
+      688,
+      190,
+      13,
+      13
+    ]
+  }
+]
