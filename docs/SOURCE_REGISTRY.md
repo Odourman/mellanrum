@@ -1,3 +1,9 @@
+## MAIN IX — PUSSELDESIGN II final design intake (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713177782) · [Design publication](https://github.com/Odourman/mellanrum/tree/b14ac800937733ee28e07aceeb28e3f953c49ecb/design/pusseldesign-ii-geometry-20261214) · [Drive ZIP](https://drive.google.com/file/d/1Udj2WPe74341HPizu2GhBRE2dQYuQ2LS/view) · [HTML](https://drive.google.com/file/d/10mZ3qAG3dLh772vQD1aFBHpkzl8P2sBW/view). ZIP1916971B SHA25655731edbc1b2df955040f6e2c61a709dc6435aeceff6c103f68d27f743ae8f1f,51/51 manifest,3 exact GitHub/Drive artifacts, MAIN separate settled/event graph checks and JS tests PASS, actual36 old ROM byte values/table deltas,720 normal cell masks/72 alternate pairs/35 protected table ranges checked. SOURCE_ONLY, owner choice and independent PUSSEL LOGIK pending; no new native proof or implementation.
+
+---
+
 ## MAIN IX — PUSSELDESIGN II geometry and difficulty order (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/ccee51d573c226a5f70c420f7a8d672d7e6701bd/docs/MAIN_IX_PUSSELDESIGN_II_GEOMETRY_DIFFICULTY_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7712426531) · [First revision](https://github.com/Odourman/mellanrum/tree/5535bb53e33de4d79126528b6a844bce28932931/design/final-puzzle-revision-20261214) · [XV-B resource ledger](https://github.com/Odourman/mellanrum/blob/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214/RESOURCE_LEDGER.json). SOURCE_ONLY, no new canon or native proof.
