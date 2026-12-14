@@ -1,0 +1,7 @@
+gate,input,required_checks,pass_condition,status
+G0,frozen DYAD11 + explicit MAIN decision,"scope exact y203 allowed delta including guard, fresh toolchain SMOKE_PASS, 2x exact base and child builds","source/ROM identity, 16384, bank0-2 exact, approved branch only",NOT_AUTHORIZED_NOT_RUN
+G1,actual traces both emulators,"old PF0 c30/PF1 c40 vs new c21/c29; other beam timings, opposing masks, negative baseline ideal",all exact relevant TIA writes; no unexplained beam difference,NOT_AUTHORIZED_NOT_RUN
+G2,1331 images +71 M1 pairs + all 15 modes,"strict RGB intended seam y203 x4..7 and x36..39, sprites near bottom and all phases; old 69 negative witnesses",0 outside approved pixels; y209/y210-212 and coda exact,NOT_AUTHORIZED_NOT_RUN
+G3,full 32 shard gameplay oracle + natural Stella/Gopher,"1064 fatal/376 shield,15 negatives,27000 idle,1392 RIOT,1630 lock,850 events,14 passwords,15 rooms, stack bank reset all modes","262,<=76, positive 16/34/29, all legal path state exact except documented terminal scratch",NOT_AUTHORIZED_NOT_RUN
+G4,exact DYAD11 audio,"960 score,48000 frames all6 values+clock,1052 priority,title/coda 7200 values,noise/bass/audio PCM",zero unintended audio/clock delta,NOT_AUTHORIZED_NOT_RUN
+G5,independent Verification/Pachinko/hardware/owner,new exact SHA separate approval,no release until all mandatory approvals,NOT_AUTHORIZED_NOT_RUN

@@ -1,0 +1,31 @@
+id,original_technique,assessment,current_anchor,recommendation
+01,Sprite Multiplexing,PARTIAL_USE,"RowKLo/Hi, OwlRows/ShadeRows; P0/P1 clipped across rows, not free extra objects",Protect per-row scheduling; no new actors; new proof needed.
+02,Mid-scanline GRP Rewriting,REJECT_NEW,GRP0/1 once per normal line; existing cycle budget exact,Extra GRP rewrites would risk geometry and 76-cycle paths.
+03,Venetian Blinds,REJECT,Distinct 30-line masks and legibility,Alternating line omissions violate silhouettes and pixel oracle.
+04,Sprite Flickering,REJECT,U3/P1/marker must remain readable,No new alternating-frame objects; no resource gain established.
+05,Dynamic Playfield Sprites,USED,"PFLeft/Right1/2Ptr, 114 index tables, C/UPC masks",Protect masks; only approved local seam writes.
+06,Mid-frame Sprite Resizing,USED,Rupture NUSIZ/ENAM; preserve existing sizing,No broader NUSIZ changes; prior 69 failures from timing.
+07,Asymmetric Playfield,USED,"CTRLPF=1, PF2R c48 on all opposing paths",Keep c48; c47/49 controls only when separate scope and relevant.
+08,Two-Line Kernel,PARTIAL_USE,Rupture virtual paired 76-cycle paths,No new 2-line coarsening; each source line preserved.
+09,VDEL / Delayed Graphics,REJECT_NEW,No required VDEL ownership in current kernel,Would alter pipeline/first-last rows; no current defect evidence.
+10,HMOVE Fine Positioning,USED,"Position, HMOVE, HMCLR; C motion tables",Protect exact clocks and reset; no global shift.
+11,Late HMOVE Trick,REJECT,No spare cycle on rupture and Stone6,Unproven hardware and blanking behavior.
+12,Raster Color Changes,USED,"Green/Gray, RowColors, COLUBK/COLUPF",No palette compromise; compare exact RGB.
+13,48-Pixel / Six-Digit Score Kernel,REJECT,Current bank2 PF text/password,Extra sprite scheduling not useful for seam or puzzle.
+14,Multiple Display Kernels,USED,"9 field entries, text and liberation",Preserve all; mode-specific exit candidate only after gate.
+15,NUSIZ Sprite Duplication,REJECT_NEW,Existing rupture width settings not extra new sprites,No need for copies; would change occupancy.
+16,Sprite Reflection (REFP0/REFP1),REJECT_NEW,Explicit directional P1 and owl masks,"No proof bit-exact equivalence, may change art."
+17,Missile and Ball Reuse,USED_PARTIAL,"M0/M1 Bristning C, ball not assigned",No additional reuse in visible lines; ownership protected.
+18,Playfield Score Mode,REJECT,CTRLPF reflective not score; palette constraints,No score colors introduced.
+19,Playfield Priority Switching,REJECT_NEW,Current priority and collision feedback intentional,Would change overdraw; no source proof of benefit.
+20,Hardware Collision Latches,REJECT_NEW,Step / occupancy / fatal oracle,Game semantics based on cells not pixels; cannot replace rules.
+21,RIOT Timer Scheduling,USED,"TIM64T, INTIM, 28/7/27 timer phases","Protect post-read margins, not average observed ticks."
+22,Stack/RAM Mirroring,AUDIT_ONLY,6507 stack mirrors RIOT FC–FF; TXS once,"No allocation from mirroring/guard, no stack tricks."
+23,Undocumented 6502 Opcodes,REJECT,Current official-opcode listing,No silicon portability justification.
+24,Precomputed Tables and Cycle-Exact Kernels,USED,"Score/codebooks, terrain, Step, mask dispatch","Prefer data, preserve pages, conditional padding proof."
+25,Stack-Based TIA Register Tricks,REJECT,"No push/pull, depth2; stack guard","Would alter SP, TIA mirrors and reset contracts."
+26,Timing-Based Horizontal Scrolling,REJECT,Static field geometry/puzzles,No new scroll; changes gameplay/readability.
+27,SCABS – Automatic Bank Switching,REJECT,Standard F6 mandated,Nonstandard switching conflicts with platform constraint.
+28,Extra Cartridge RAM / Superchip / Supercharger,FORBIDDEN,128B RIOT only,No hardware expansion.
+29,DPC – Display Processor Chip,FORBIDDEN,6507/TIA/RIOT only,No special chip.
+30,"DPC+, CDF och ARM-coprocessorer",FORBIDDEN,Standard F6 only,No coprocessor/ARM.

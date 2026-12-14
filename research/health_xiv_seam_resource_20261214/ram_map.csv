@@ -1,0 +1,129 @@
+address,aliases,liveness_class,new_persistent_bytes_credited
+80,owl,persistent or phase-specific named state; preserve until proved otherwise,0
+81,shade,persistent or phase-specific named state; preserve until proved otherwise,0
+82,heading,persistent or phase-specific named state; preserve until proved otherwise,0
+83,stone,persistent or phase-specific named state; preserve until proved otherwise,0
+84,map,persistent or phase-specific named state; preserve until proved otherwise,0
+85,slot,persistent or phase-specific named state; preserve until proved otherwise,0
+86,Green,persistent or phase-specific named state; preserve until proved otherwise,0
+87,won,persistent or phase-specific named state; preserve until proved otherwise,0
+88,busy,persistent or phase-specific named state; preserve until proved otherwise,0
+89,phase,persistent or phase-specific named state; preserve until proved otherwise,0
+8A,fireprev,persistent or phase-specific named state; preserve until proved otherwise,0
+8B,joyprev,persistent or phase-specific named state; preserve until proved otherwise,0
+8C,moveDir,persistent or phase-specific named state; preserve until proved otherwise,0
+8D,animDir,persistent or phase-specific named state; preserve until proved otherwise,0
+8E,frame,persistent or phase-specific named state; preserve until proved otherwise,0
+8F,candidate,persistent or phase-specific named state; preserve until proved otherwise,0
+90,audioBass;blocker,explicit cross-phase alias logic/audio/render; not permanent free,0
+91,origin;presencePhase,explicit cross-phase alias logic/audio/render; not permanent free,0
+92,attempt,persistent or phase-specific named state; preserve until proved otherwise,0
+93,occIndex,persistent or phase-specific named state; preserve until proved otherwise,0
+94,harmonicBeat,explicit cross-phase alias logic/audio/render; not permanent free,0
+95,oldShade,persistent or phase-specific named state; preserve until proved otherwise,0
+96,oldHeading,persistent or phase-specific named state; preserve until proved otherwise,0
+97,renderOwl,persistent or phase-specific named state; preserve until proved otherwise,0
+98,renderShade,persistent or phase-specific named state; preserve until proved otherwise,0
+99,renderHeading,persistent or phase-specific named state; preserve until proved otherwise,0
+9A,row,persistent or phase-specific named state; preserve until proved otherwise,0
+9B,digits;optr,persistent or phase-specific named state; preserve until proved otherwise,0
+9C,digits+1;optr+1,persistent or phase-specific named state; preserve until proved otherwise,0
+9D,digits+2;hptr,persistent or phase-specific named state; preserve until proved otherwise,0
+9E,digits+3;hptr+1,persistent or phase-specific named state; preserve until proved otherwise,0
+9F,digits+4;pfindex,persistent or phase-specific named state; preserve until proved otherwise,0
+A0,owly;textIndex,persistent or phase-specific named state; preserve until proved otherwise,0
+A1,shadey;textPhase,persistent or phase-specific named state; preserve until proved otherwise,0
+A2,ox;textMode,persistent or phase-specific named state; preserve until proved otherwise,0
+A3,hx;textRow,persistent or phase-specific named state; preserve until proved otherwise,0
+A4,injoy;textFmt,persistent or phase-specific named state; preserve until proved otherwise,0
+A5,sound,persistent or phase-specific named state; preserve until proved otherwise,0
+A6,title,persistent or phase-specific named state; preserve until proved otherwise,0
+A7,attemptMask;winView,mode-dependent gameplay/editor/coda/render overlay,0
+A8,codaStage;owlFrame,mode-dependent gameplay/editor/coda/render overlay,0
+A9,fieldColor;Gray,mode-dependent gameplay/editor/coda/render overlay,0
+AA,rowsLeft,mode-dependent gameplay/editor/coda/render overlay,0
+AB,deathTimer;editDigits;warnFlag,mode-dependent gameplay/editor/coda/render overlay,0
+AC,contactTimer;editDigits+1;hurtPending,mode-dependent gameplay/editor/coda/render overlay,0
+AD,editDigits+2;effectTimer;hurtDelay,mode-dependent gameplay/editor/coda/render overlay,0
+AE,contactFlag;editDigits+3;eventFlags,mode-dependent gameplay/editor/coda/render overlay,0
+AF,cursor;eventCount,mode-dependent gameplay/editor/coda/render overlay,0
+B0,deflect;errorFlag,mode-dependent gameplay/editor/coda/render overlay,0
+B1,armed,persistent or phase-specific named state; preserve until proved otherwise,0
+B2,menuChoice;rayTime,mode-dependent gameplay/editor/coda/render overlay,0
+B3,codeHigh,persistent or phase-specific named state; preserve until proved otherwise,0
+B4,codaLo,persistent or phase-specific named state; preserve until proved otherwise,0
+B5,codaHi,persistent or phase-specific named state; preserve until proved otherwise,0
+B6,codeLow,persistent or phase-specific named state; preserve until proved otherwise,0
+B7,prevFire,persistent or phase-specific named state; preserve until proved otherwise,0
+B8,musicPage,persistent or phase-specific named state; preserve until proved otherwise,0
+B9,musicParity,persistent or phase-specific named state; preserve until proved otherwise,0
+BA,musicRem,persistent or phase-specific named state; preserve until proved otherwise,0
+BB,sfxID,persistent or phase-specific named state; preserve until proved otherwise,0
+BC,phaseMax,persistent or phase-specific named state; preserve until proved otherwise,0
+BD,MotionPtr;numLo;posCell,mode/phase renderer/text/position scratch; requires def-use proof,0
+BE,MotionPtr+1;numHi;posDir,mode/phase renderer/text/position scratch; requires def-use proof,0
+BF,numDigit;posElapsed;TopLMask,mode/phase renderer/text/position scratch; requires def-use proof,0
+C0,posX;TextL1;TopRMask,mode/phase renderer/text/position scratch; requires def-use proof,0
+C1,BottomLMask;posY;TextL1+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+C2,BottomRMask;maskBase;TextL1+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+C3,maskBlank;TextL1+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+C4,OwlRows;TextL1+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+C5,OwlRows+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+C6,OwlRows+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+C7,OwlRows+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+C8,OwlRows+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+C9,OwlRows+5,mode/phase renderer/text/position scratch; requires def-use proof,0
+CA,ShadeRows,mode/phase renderer/text/position scratch; requires def-use proof,0
+CB,ShadeRows+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+CC,ShadeRows+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+CD,ShadeRows+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+CE,ShadeRows+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+CF,ShadeRows+5;TextL2,mode/phase renderer/text/position scratch; requires def-use proof,0
+D0,PFLeft1Ptr;TextL2+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+D1,PFLeft1Ptr+1;TextL2+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+D2,PFLeft2Ptr;TextL2+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+D3,PFLeft2Ptr+1;TextL2+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+D4,PFRight1Ptr,mode/phase renderer/text/position scratch; requires def-use proof,0
+D5,PFRight1Ptr+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+D6,PFRight2Ptr,mode/phase renderer/text/position scratch; requires def-use proof,0
+D7,PFRight2Ptr+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+D8,StoneK,mode/phase renderer/text/position scratch; requires def-use proof,0
+D9,StoneK+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+DA,RowKernel,mode/phase renderer/text/position scratch; requires def-use proof,0
+DB,RowKernel+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+DC,StoneRow,mode/phase renderer/text/position scratch; requires def-use proof,0
+DD,StoneXMode,mode/phase renderer/text/position scratch; requires def-use proof,0
+DE,RowXColor;TextR1,mode/phase renderer/text/position scratch; requires def-use proof,0
+DF,RowKLo;TextR1+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+E0,RowKLo+1;TextR1+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+E1,RowKLo+2;TextR1+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+E2,RowKLo+3;TextR1+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+E3,RowKLo+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+E4,RowKLo+5,mode/phase renderer/text/position scratch; requires def-use proof,0
+E5,RowKHi,mode/phase renderer/text/position scratch; requires def-use proof,0
+E6,RowKHi+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+E7,RowKHi+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+E8,RowKHi+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+E9,RowKHi+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+EA,RowKHi+5,mode/phase renderer/text/position scratch; requires def-use proof,0
+EB,RowColors,mode/phase renderer/text/position scratch; requires def-use proof,0
+EC,RowColors+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+ED,RowColors+2;TextR2,mode/phase renderer/text/position scratch; requires def-use proof,0
+EE,RowColors+3;TextR2+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+EF,RowColors+4;TextR2+2,mode/phase renderer/text/position scratch; requires def-use proof,0
+F0,RowColors+5;TextR2+3,mode/phase renderer/text/position scratch; requires def-use proof,0
+F1,RuptureRow;TextR2+4,mode/phase renderer/text/position scratch; requires def-use proof,0
+F2,RuptureK,mode/phase renderer/text/position scratch; requires def-use proof,0
+F3,RuptureK+1,mode/phase renderer/text/position scratch; requires def-use proof,0
+F4,RuptureX,mode/phase renderer/text/position scratch; requires def-use proof,0
+F5,RupturePhase,mode/phase renderer/text/position scratch; requires def-use proof,0
+F6,,"stack guard; text overlays possible through F1, not free",0
+F7,,"stack guard; text overlays possible through F1, not free",0
+F8,,"stack guard; text overlays possible through F1, not free",0
+F9,,"stack guard; text overlays possible through F1, not free",0
+FA,,"stack guard; text overlays possible through F1, not free",0
+FB,,"stack guard; text overlays possible through F1, not free",0
+FC,,"JSR/RTS stack reservation, no allocation",0
+FD,,"JSR/RTS stack reservation, no allocation",0
+FE,,"JSR/RTS stack reservation, no allocation",0
+FF,,"JSR/RTS stack reservation, no allocation",0

@@ -1,0 +1,179 @@
+[
+  {
+    "label": "06_peak_0",
+    "archive_image": "pix_DYAD_00/native/06_peak_0.png",
+    "sha256": "45300ac5e6608ce1c337b5bb82a90761a14070e19f8c7e283544b2c14776ce2f",
+    "witnesses": [
+      {
+        "type": "bottom_ideal",
+        "room": "06",
+        "label": "06_peak_0",
+        "y": "203",
+        "x_cc": "4",
+        "nominal_cc": "72",
+        "expected_occupied": "False",
+        "actual": "[True, True, True, True, True, True, True, True]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/06_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "06",
+        "label": "06_peak_0",
+        "y": "203",
+        "x_cc": "36",
+        "nominal_cc": "104",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/06_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "06",
+        "label": "06_peak_0",
+        "y": "209",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/06_peak_0.png"
+      }
+    ]
+  },
+  {
+    "label": "08_peak_0",
+    "archive_image": "pix_DYAD_00/native/08_peak_0.png",
+    "sha256": "7d5ebe2cc4968c5deb7c029d8cea66ae80aa16518a49923c20f28e7504465002",
+    "witnesses": [
+      {
+        "type": "bottom_ideal",
+        "room": "08",
+        "label": "08_peak_0",
+        "y": "203",
+        "x_cc": "36",
+        "nominal_cc": "104",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/08_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "08",
+        "label": "08_peak_0",
+        "y": "210",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "False",
+        "actual": "[True, True, True, True, True, True, True, True]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/08_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "08",
+        "label": "08_peak_0",
+        "y": "211",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "False",
+        "actual": "[True, True, True, True, True, True, True, True]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/08_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "08",
+        "label": "08_peak_0",
+        "y": "212",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "False",
+        "actual": "[True, True, True, True, True, True, True, True]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/08_peak_0.png"
+      }
+    ]
+  },
+  {
+    "label": "10B_peak_0",
+    "archive_image": "pix_DYAD_00/native/10B_peak_0.png",
+    "sha256": "ca5a3cf0f0d33288d2ec4bac2d8997e21d5b374d34935774dbe59b6bbb756598",
+    "witnesses": [
+      {
+        "type": "bottom_ideal",
+        "room": "10B",
+        "label": "10B_peak_0",
+        "y": "203",
+        "x_cc": "36",
+        "nominal_cc": "104",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/10B_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "10B",
+        "label": "10B_peak_0",
+        "y": "209",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/10B_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "10B",
+        "label": "10B_peak_0",
+        "y": "210",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/10B_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "10B",
+        "label": "10B_peak_0",
+        "y": "211",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/10B_peak_0.png"
+      },
+      {
+        "type": "bottom_ideal",
+        "room": "10B",
+        "label": "10B_peak_0",
+        "y": "212",
+        "x_cc": "16",
+        "nominal_cc": "84",
+        "expected_occupied": "True",
+        "actual": "[False, False, False, False, False, False, False, False]",
+        "mask": "[True, True, True, True, True, True, True, True]",
+        "mismatches": "8",
+        "image": "pix_DYAD_00/native/10B_peak_0.png"
+      }
+    ]
+  }
+]

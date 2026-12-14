@@ -1,0 +1,210 @@
+{
+  "status": "SOURCE_ONLY / ARCHIVED_GEOMETRY_AUDIT_COMPLETE_BOUNDED / MAIN_DECISION_REQUIRED",
+  "source_commit": "8788708635d089b954fc10a632d657e521a7d700",
+  "rom_sha256": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "new_ROM_builds": 0,
+  "new_emulator_runs": 0,
+  "archive_crc_sha_verified_payloads": 9206,
+  "git_blobs_verified": 16,
+  "coverage": {
+    "images": 1331,
+    "checked_images": 1310,
+    "checked_pixels": 37292460,
+    "mismatched_pixels": 0,
+    "center_checked_pixels": 2033820,
+    "center_mismatched_pixels": 0,
+    "images_with_mismatch": 0,
+    "skipped_mode_or_background": 21
+  },
+  "border_coverage": {
+    "images": 1310,
+    "top_ambiguous_frames": 190,
+    "top_pixels": 1160690,
+    "top_mismatches": 0,
+    "bottom_ideal_pixels": 2896160,
+    "bottom_ideal_mismatches": 18388,
+    "bottom_timed_pixels": 2896160,
+    "bottom_timed_mismatches": 0,
+    "setup_pixels": 2373616,
+    "setup_mismatches": 0,
+    "side_pixels": 13138680,
+    "side_mismatches": 0
+  },
+  "seams": [
+    {
+      "id": "SEAM-01a",
+      "pixels": 1240,
+      "rooms": [
+        "06",
+        "07B"
+      ],
+      "classification": "source-requested geometry discrepancy"
+    },
+    {
+      "id": "SEAM-01b",
+      "pixels": 5300,
+      "rooms": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07B",
+        "08",
+        "09",
+        "10B",
+        "12",
+        "13",
+        "14B",
+        "15B"
+      ],
+      "classification": "source-requested geometry discrepancy"
+    },
+    {
+      "id": "SEAM-02",
+      "pixels": 3952,
+      "rooms": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07B",
+        "08",
+        "09",
+        "10B",
+        "11B",
+        "13",
+        "14B",
+        "15B"
+      ],
+      "classification": "source-requested geometry discrepancy"
+    },
+    {
+      "id": "SEAM-03",
+      "pixels": 7896,
+      "rooms": [
+        "08",
+        "10B",
+        "13",
+        "14B",
+        "15B"
+      ],
+      "classification": "previously protected reference compatibility"
+    }
+  ],
+  "A1": {
+    "status": "SOURCE_ONLY_UNEXECUTED_LAYOUT_ESTIMATE",
+    "bank": 3,
+    "old": {
+      "NextRow": "F1CA",
+      "BottomBorder": "F1D7",
+      "BottomPF2_part": "F1E9",
+      "BottomEndSync": "F1F8",
+      "OverscanWait": "F214",
+      "OverscanFree": "F217-F218",
+      "WaitTimer": "F219-F222",
+      "align_padding": "F223-F22F",
+      "Position": "F230",
+      "DataEnd": "FF82",
+      "gateway": "FF90"
+    },
+    "proposed": {
+      "NextRow": "F1CA",
+      "NextBand_branch": "F1CE",
+      "RowsDoneAfterSync": "F1D6",
+      "BottomBorder": "F1D8",
+      "BottomPF2_part": "F1EA",
+      "BottomEndSync": "F1F9",
+      "OverscanWait": "F215",
+      "NextBand": "F218-F21C",
+      "FirstFast": "F21D-F22F",
+      "Position": "F230",
+      "WaitTimer": "FF82-FF8B",
+      "DataEnd": "FF8C",
+      "gateway": "FF90",
+      "FFD3_JMP_operand": "FF82"
+    },
+    "new_instruction_bytes": 25,
+    "old_wait_loop_bytes_relocated": 10,
+    "gross_new_plus_relocated": 35,
+    "raw_local_slots_consumed": {
+      "old_overscan_free": 2,
+      "old_alignment": 13,
+      "old_tail": 10
+    },
+    "remaining_bank3_tail": 4,
+    "new_RAM_bytes": 0,
+    "new_bank_switches": 0,
+    "new_JSR": 0,
+    "cycles": {
+      "old_first": {
+        "GRP0": 20,
+        "GRP1": 23,
+        "PF0": 30,
+        "PF1L": 40,
+        "PF2": 47,
+        "PF1R": 57,
+        "WSYNC_bound": 73
+      },
+      "A1_play_first": {
+        "PF0": 21,
+        "PF1L": 29,
+        "GRP0": 34,
+        "GRP1": 37,
+        "PF2": 47,
+        "PF1R": 57,
+        "WSYNC_bound": 73
+      },
+      "A1_protected_nonPLAY_first": {
+        "GRP0": 20,
+        "GRP1": 23,
+        "PF0": 30,
+        "PF1L": 40,
+        "PF2": 47,
+        "PF1R": 57,
+        "WSYNC_bound": 73
+      },
+      "old_row_setup_entry": 15,
+      "A1_nonfinal_row_setup_entry": 17,
+      "A1_nonfinal_row_setup_bound": 70,
+      "steady_bottom_bound": 74
+    },
+    "required_checks": [
+      "Exact layout and assembler listing; no new branch page-crossing beyond explicitly charged ones",
+      "Prove actual sprite base <=160 or >=192 and preceding GRP0/1 zero, not just mask table",
+      "Protect C/UPC and all other RGB; allowed delta y203 x4..7 and x36..39 only if source-requested bits differ; explicit MAIN permission for PLAY guard/contact/death/won seam delta",
+      "PFindex final increment omitted only if all uses and mode transition overlays proven; update debugger adapter explicitly",
+      "A1 is not a built ROM. Reject if 13-byte alignment or reserved two bytes cannot safely be reused or timing/geometry changes",
+      "Preserve exact coda and non-PLAY images; nonfinal +2 cycles requires directed coverage all modes",
+      "Preserve F6 gateway targets except deliberate FFD3 WaitTimer relocation with equal cycles"
+    ]
+  },
+  "reported_reserves_bytes": [
+    331,
+    339,
+    13,
+    14
+  ],
+  "new_qualified_free_bytes": 0,
+  "bank2_tail_source_candidate_bytes": 815,
+  "protected_music_padding_bytes": 533,
+  "new_permanent_RAM_bytes": 0,
+  "recommended_puzzle_bank1_cap": 256,
+  "recommended_extra_worst_overscan_cycles": 8,
+  "post_intim_cycles": [
+    16,
+    34,
+    29
+  ],
+  "known_limits": [
+    "new proof based on archived images and static code, not native execution",
+    "full Stella all-TIA trace INCONCLUSIVE",
+    "21 non-PLAY images excluded from geometry",
+    "occluded pixels excluded from geometry",
+    "historical G archive Drive 404, full report retrieved",
+    "layout A1 not assembled or tested",
+    "no independent verification or hardware PASS"
+  ]
+}

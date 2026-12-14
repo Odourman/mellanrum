@@ -1,0 +1,479 @@
+{
+  "source_sha": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "banks": [
+    {
+      "bank": 0,
+      "total": 4096,
+      "non_FF": 3702,
+      "FF": 394,
+      "zero": 1101,
+      "main_extent_end": 65125
+    },
+    {
+      "bank": 1,
+      "total": 4096,
+      "non_FF": 3661,
+      "FF": 435,
+      "zero": 551,
+      "main_extent_end": 65120
+    },
+    {
+      "bank": 2,
+      "total": 4096,
+      "non_FF": 3154,
+      "FF": 942,
+      "zero": 1191,
+      "main_extent_end": 64612
+    },
+    {
+      "bank": 3,
+      "total": 4096,
+      "non_FF": 3929,
+      "FF": 167,
+      "zero": 1475,
+      "main_extent_end": 65410
+    }
+  ],
+  "ranges": [
+    {
+      "bank": 0,
+      "start": "FE65",
+      "end_exclusive": "FFB0",
+      "bytes": 331,
+      "FF": 331,
+      "zero": 0,
+      "other": 0,
+      "status": "reported contiguous reserve"
+    },
+    {
+      "bank": 1,
+      "start": "FE60",
+      "end_exclusive": "FFB3",
+      "bytes": 339,
+      "FF": 339,
+      "zero": 0,
+      "other": 0,
+      "status": "reported contiguous reserve"
+    },
+    {
+      "bank": 2,
+      "start": "F099",
+      "end_exclusive": "F09E",
+      "bytes": 5,
+      "FF": 5,
+      "zero": 0,
+      "other": 0,
+      "status": "reported disjoint reserve"
+    },
+    {
+      "bank": 2,
+      "start": "F1D9",
+      "end_exclusive": "F1E1",
+      "bytes": 8,
+      "FF": 8,
+      "zero": 0,
+      "other": 0,
+      "status": "reported disjoint reserve"
+    },
+    {
+      "bank": 2,
+      "start": "FC64",
+      "end_exclusive": "FF93",
+      "bytes": 815,
+      "FF": 815,
+      "zero": 0,
+      "other": 0,
+      "status": "raw tail, not certified free"
+    },
+    {
+      "bank": 3,
+      "start": "FF82",
+      "end_exclusive": "FF90",
+      "bytes": 14,
+      "FF": 14,
+      "zero": 0,
+      "other": 0,
+      "status": "reported contiguous reserve"
+    },
+    {
+      "bank": 3,
+      "start": "F217",
+      "end_exclusive": "F219",
+      "bytes": 2,
+      "FF": 2,
+      "zero": 0,
+      "other": 0,
+      "status": "explicit reserved padding, preserve gateway"
+    },
+    {
+      "bank": 3,
+      "start": "F223",
+      "end_exclusive": "F230",
+      "bytes": 13,
+      "FF": 0,
+      "zero": 13,
+      "other": 0,
+      "status": "alignment, not certified free"
+    },
+    {
+      "bank": 0,
+      "start": "F72A",
+      "end_exclusive": "F800",
+      "bytes": 214,
+      "FF": 0,
+      "zero": 214,
+      "other": 0,
+      "status": "score padding, protected, conditional data reuse only"
+    },
+    {
+      "bank": 0,
+      "start": "F82A",
+      "end_exclusive": "F900",
+      "bytes": 214,
+      "FF": 0,
+      "zero": 214,
+      "other": 0,
+      "status": "score padding, protected, conditional data reuse only"
+    },
+    {
+      "bank": 0,
+      "start": "FCC6",
+      "end_exclusive": "FCD1",
+      "bytes": 11,
+      "FF": 0,
+      "zero": 11,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FCD7",
+      "end_exclusive": "FCE2",
+      "bytes": 11,
+      "FF": 0,
+      "zero": 11,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FCE8",
+      "end_exclusive": "FCF3",
+      "bytes": 11,
+      "FF": 0,
+      "zero": 11,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FD06",
+      "end_exclusive": "FD18",
+      "bytes": 18,
+      "FF": 0,
+      "zero": 18,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FD2B",
+      "end_exclusive": "FD3D",
+      "bytes": 18,
+      "FF": 0,
+      "zero": 18,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FD50",
+      "end_exclusive": "FD62",
+      "bytes": 18,
+      "FF": 0,
+      "zero": 18,
+      "other": 0,
+      "status": "score padding, protected"
+    },
+    {
+      "bank": 0,
+      "start": "FD75",
+      "end_exclusive": "FD87",
+      "bytes": 18,
+      "FF": 0,
+      "zero": 18,
+      "other": 0,
+      "status": "score padding, protected"
+    }
+  ],
+  "bank2_tail_direct_refs": [],
+  "bank2_tail_conservative_indexed_crossings": [
+    [
+      "0x20b1",
+      "lda",
+      "OwlMaskHiXI,x",
+      "0xfc5e"
+    ],
+    [
+      "0x20b6",
+      "lda",
+      "OwlMaskLoXI,x",
+      "0xfc58"
+    ],
+    [
+      "0x290c",
+      "lda",
+      "LibLandPF2,x",
+      "0xfb80"
+    ],
+    [
+      "0x2911",
+      "lda",
+      "LibLandRight2,x",
+      "0xfbc0"
+    ],
+    [
+      "0x2920",
+      "lda",
+      "LibLandRight1,x",
+      "0xfc00"
+    ]
+  ],
+  "bank2_indirect_instruction_operands": [],
+  "symbol_readers": {
+    "ScorePair0": [
+      "lda ScorePair0,x"
+    ],
+    "ScorePair1": [
+      "lda ScorePair1,x"
+    ],
+    "ScoreC0": [
+      "lda ScoreC0,x"
+    ],
+    "ScoreF0": [
+      "lda ScoreF0,x"
+    ],
+    "ScoreV0": [
+      "lda ScoreV0,x"
+    ],
+    "ScoreC1": [
+      "lda ScoreC1,x"
+    ],
+    "ScoreF1": [
+      "lda ScoreF1,x"
+    ],
+    "ScoreV1": [
+      "lda ScoreV1,x",
+      "lda ScoreV1,x"
+    ],
+    "ScoreR1": [
+      "lda ScoreR1,x"
+    ],
+    "pfindex": [
+      "sta pfindex",
+      "ldx pfindex",
+      "inc pfindex",
+      "sta pfindex",
+      "pfindex=$9f"
+    ],
+    "rowsLeft": [
+      "sta rowsLeft",
+      "dec rowsLeft",
+      "rowsLeft=$aa",
+      "sta rowsLeft",
+      "sbc rowsLeft",
+      "dec rowsLeft"
+    ],
+    "RupturePhase": [
+      "sta RupturePhase ; dead after Position; reference PF1 latch high bit",
+      "and RupturePhase",
+      "bit RupturePhase",
+      "RupturePhase=$f5",
+      "sta RupturePhase",
+      "lda RupturePhase",
+      "sta RupturePhase ; reference latch, event path overwrites from restore table",
+      "sta RupturePhase"
+    ]
+  },
+  "score_pair_max": 41,
+  "decoded_instruction_records": 2240,
+  "gateways": [
+    [
+      0,
+      "FFB0",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      0,
+      "FFC9",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      0,
+      "FFD0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      0,
+      "FFD3",
+      "4c03f0",
+      "jmp",
+      "$f003"
+    ],
+    [
+      0,
+      "FFE0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      0,
+      "FFE3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      1,
+      "FFB3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      1,
+      "FFC0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      1,
+      "FFC3",
+      "4c03f0",
+      "jmp",
+      "$f003"
+    ],
+    [
+      1,
+      "FFE0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      1,
+      "FFE3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      2,
+      "FF93",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      2,
+      "FF96",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      2,
+      "FFB0",
+      "2cf7ff",
+      "bit",
+      "$fff7"
+    ],
+    [
+      2,
+      "FFE0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      2,
+      "FFE3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      3,
+      "FF90",
+      "2cf8ff",
+      "bit",
+      "$fff8"
+    ],
+    [
+      3,
+      "FF99",
+      "4c5cf0",
+      "jmp",
+      "VBlankContinue"
+    ],
+    [
+      3,
+      "FFB0",
+      "2cf7ff",
+      "bit",
+      "$fff7"
+    ],
+    [
+      3,
+      "FFB3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ],
+    [
+      3,
+      "FFC3",
+      "4c03f0",
+      "jmp",
+      "$f003"
+    ],
+    [
+      3,
+      "FFC6",
+      "2cf6ff",
+      "bit",
+      "$fff6"
+    ],
+    [
+      3,
+      "FFD3",
+      "4c19f2",
+      "jmp",
+      "WaitTimer"
+    ],
+    [
+      3,
+      "FFE0",
+      "2cf9ff",
+      "bit",
+      "$fff9"
+    ],
+    [
+      3,
+      "FFE3",
+      "4c00f0",
+      "jmp",
+      "$f000"
+    ]
+  ],
+  "newly_certified_free_RAM": 0,
+  "raw_padding_not_liveness_proof": true
+}

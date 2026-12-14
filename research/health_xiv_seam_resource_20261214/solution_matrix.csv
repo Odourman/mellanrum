@@ -1,0 +1,11 @@
+rank,id,action,bank,gross_bytes,net_bytes,new_ram,worst_cycle_delta,decision,risk
+0,P0,preserve all unaffected kernels and art,all,0,0,0,0,RECOMMEND_NOW_NOOP,no new change
+1,A1,PLAY-only first bottom row fast dispatch,3,35,25,0,+2 on nonfinal row setup; final bound unchanged,PROPOSE_SEPARATE_NATIVE_LAB,"exact layout, late GRP, guard art, pfindex alias, gateway relocation; 4 tail B left"
+2,A0,only reorder NextRow,3,0,0,0,-5 first row,REJECT_INCOMPLETE,still too late for PF0/PF1 bit2
+3,B,restore bit7 on Y6 for SEAM02,3,>=11 plus mode guard,>=11 plus guard,0,+2 existing late paths -> 76 lower-bound,DEFER_SEPARATE_SCOPE,coda guard and space unsolved; must not modify SEAM03
+4,SEAM03,retain approved reference-latch compatibility,3,0,0,0,0,PRESERVE,new artist/oracle decision required
+5,R1,bank2 raw tail conditional proof,2,815,"<=815 candidate, 0 credited",0,0 data-only; cross-bank gateway >=14,PRIORITIZE_LATER_SOURCE_PROOF,"no direct refs, legal index assumptions, bus/reset/canary"
+6,R2,score padding conditional in-place reuse,0,533,"<=533 candidate, 0 credited",0,0 if no changed accesses,LOCKED_NO_CHANGE,audio protected; separate owner scope
+7,R3,Step Cell4 arithmetic/packing,1,48,unknown,0,likely increase; calculate per path,DEFER,"141120 oracle and worst path, preserve registers"
+8,R4,cross-bank decoder,0/1/2,unknown,unknown,unknown,>=14 gateway + decode,REJECT_PRIORITY,"timing, RAM, stack"
+9,R5,generic ROM zero/FF sweep or global PF timing,all,unknown,0 credited,unknown,unknown,REJECT,live data and page crossings

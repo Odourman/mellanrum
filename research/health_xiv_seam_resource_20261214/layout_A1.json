@@ -1,0 +1,16 @@
+{
+  "status": "SOURCE_ONLY_UNEXECUTED_LAYOUT_ESTIMATE",
+  "bank": 3,
+  "old": {"NextRow":"F1CA","BottomBorder":"F1D7","BottomPF2_part":"F1E9","BottomEndSync":"F1F8","OverscanWait":"F214","OverscanFree":"F217-F218","WaitTimer":"F219-F222","align_padding":"F223-F22F","Position":"F230","DataEnd":"FF82","gateway":"FF90"},
+  "proposed": {"NextRow":"F1CA","NextBand_branch":"F1CE","RowsDoneAfterSync":"F1D6","BottomBorder":"F1D8","BottomPF2_part":"F1EA","BottomEndSync":"F1F9","OverscanWait":"F215","NextBand":"F218-F21C","FirstFast":"F21D-F22F","Position":"F230","WaitTimer":"FF82-FF8B","DataEnd":"FF8C","gateway":"FF90","FFD3_JMP_operand":"FF82"},
+  "new_instruction_bytes":25,
+  "old_wait_loop_bytes_relocated":10,
+  "gross_new_plus_relocated":35,
+  "raw_local_slots_consumed":{"old_overscan_free":2,"old_alignment":13,"old_tail":10},
+  "remaining_bank3_tail":4,
+  "new_RAM_bytes":0,
+  "new_bank_switches":0,
+  "new_JSR":0,
+  "cycles": {"old_first":{"GRP0":20,"GRP1":23,"PF0":30,"PF1L":40,"PF2":47,"PF1R":57,"WSYNC_bound":73},"A1_play_first":{"PF0":21,"PF1L":29,"GRP0":34,"GRP1":37,"PF2":47,"PF1R":57,"WSYNC_bound":73},"A1_protected_nonPLAY_first":{"GRP0":20,"GRP1":23,"PF0":30,"PF1L":40,"PF2":47,"PF1R":57,"WSYNC_bound":73},"old_row_setup_entry":15,"A1_nonfinal_row_setup_entry":17,"A1_nonfinal_row_setup_bound":70,"steady_bottom_bound":74},
+  "required_checks":["Exact layout and assembler listing; no new branch page-crossing beyond explicitly charged ones", "Prove actual sprite base <=160 or >=192 and preceding GRP0/1 zero, not just mask table", "Protect C/UPC and all other RGB; allowed delta y203 x4..7 and x36..39 only if source-requested bits differ; explicit MAIN permission for PLAY guard/contact/death/won seam delta", "PFindex final increment omitted only if all uses and mode transition overlays proven; update debugger adapter explicitly", "A1 is not a built ROM. Reject if 13-byte alignment or reserved two bytes cannot safely be reused or timing/geometry changes", "Preserve exact coda and non-PLAY images; nonfinal +2 cycles requires directed coverage all modes", "Preserve F6 gateway targets except deliberate FFD3 WaitTimer relocation with equal cycles"]
+}
