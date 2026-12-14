@@ -1,3 +1,9 @@
+## MAIN IX — sparse dyad score source-only trial (2026-12-14)
+
+[Order](https://github.com/Odourman/mellanrum/blob/3d334744f381920879045ccbb8e1120163c90d2a/docs/MAIN_IX_GRAPHICS_AUDIO_III_MINIMAL_DYAD_SCORE_ORDER_2026-12-14.md). M1 ROM metadata and original score report checked live; 15-room sustained dyad audition only. [M1 audio](https://drive.google.com/file/d/1FFmzOS2IXqETeY7uJcj-5C4uxPYMWw7x/view) is native comparison, not new design output. No new ROM or native proof. Earlier M1 exact binary-delta intake unchanged.
+
+---
+
 ## MAIN IX — M1 exact volume delta intake (2026-12-14)
 
 [Report](https://github.com/Odourman/mellanrum/blob/54834858e641bb2b7f9116cb025f0e7914010a9e/experiments/health_xiii_v6_m1_20261214/REPORT_M1.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7694299917) · [CI](https://github.com/Odourman/mellanrum/actions/runs/49254389884) · [ROM](https://drive.google.com/file/d/1-vDajlDfJgLMIEbt-OGruDk1aiyR9qOd/view) sourceba8c951c09ea37e6f51e234e6dc16a12c013f3df SHA256bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3 · [A/B audio](https://drive.google.com/file/d/1FFmzOS2IXqETeY7uJcj-5C4uxPYMWw7x/view) · [longplay](https://drive.google.com/file/d/1uXCELIjHyOkTPxyizicJeEAIHDmN1edz/view) · [split evidence index](https://github.com/Odourman/mellanrum/blob/54834858e641bb2b7f9116cb025f0e7914010a9e/experiments/health_xiii_v6_m1_20261214/EVIDENCE_INDEX.json) archive37316891B SHA2564dba5c177f0155b9114f76945540dbff0be124d44d308cfe780838e5cb5d2955. MAIN actual GitHub ROM byte diff and source compare exact, CI15/15, media metadata checked; no full raw archive/native rerun or perceptual evaluation. Human approval pending.
