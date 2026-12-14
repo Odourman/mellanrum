@@ -1,3 +1,9 @@
+## MAIN X — HEALTH Revision III / No-FIRE diagnostic qualification mandate (2026-12-14)
+
+[Binding order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716270442). Uses frozen III, A1C, PUSSEL LOGIK audit and [HEALTH XV-B resource ledger](https://github.com/Odourman/mellanrum/blob/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214/RESOURCE_LEDGER.json). Authorized isolated A1C/D/F/DF native lab only; no result, no product modification, no RD XII. R2 remains dated orientation; current live decisions supersede prior FIRE-pending and audit-pending wording. No package refresh required.
+
+---
+
 ## MAIN X — Explicit FIRE policy confirmation (2026-12-14)
 
 [Owner instruction / MAIN record](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716205160). No voluntary gameplay FIRE restart; prior FIRE-pending language in R2 and earlier records superseded only in that scope. Independent audit receipt and all immutable source identities remain unchanged. No new ROM or implementation evidence. R2 remains dated orientation; read live decision/status first. No complete source-package replacement needed for this decision.
