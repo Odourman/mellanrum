@@ -1,8 +1,7 @@
 # Agent- och rollkontrakt: Mellanrum
 
-## Aktuell navigeringshjälp (MAIN X, 2026-12-14)
-Läs [Project Instructions](docs/project_sources/PROJECT_INSTRUCTIONS_2026-12-14.md) och [Project Sources Master](docs/project_sources/MELLANRUM_PROJECT_SOURCES_MASTER_2026-12-14.md) som daterade index, aldrig som självständig auktoritet. De ersätter novemberpaketets orientering. P1 konstruktiv Närvaro, P2 kroppslös glitch-/ljudnärvaro och Bristningen separat synlig dödlig fara får inte blandas ihop. PUSSELDESIGN III är endast SOURCE_ONLY enligt [Issue87](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713878506); P2:s dödliga timer är ett experiment, inte slutlig canon. PUSSEL LOGIK, HEALTH native feasibility och ROM DEVELOPMENT XII är separata mandat. Kontrollera alltid senare beslut och bevara historiska original. Ingen ändring av fryst ROM eller release genom denna dokumentationsuppdatering.
-
+## Aktuell navigeringshjälp (MAIN X R2, 2026-12-14)
+Läs [Project Instructions](docs/project_sources/2026-12-14_MAIN_X_R2/PROJECT_INSTRUCTIONS.txt) och [sex Project Sources](docs/project_sources/2026-12-14_MAIN_X_R2/PROJECT_SOURCES/00_START_HERE.md) som daterade index, aldrig som självständig auktoritet. R2 ersätter novemberpaketet och tidigare MAIN X MASTER som aktiv orientering; historiken bevaras. Ägaren har valt exakt Revision III utan dödlig timer/glidbudget. P1 konstruktiv Närvaro, P2 kroppslös icke-dödlig glitch-/ljudnärvaro, Bristningen separat synlig dödlig kontaktfara. FIRE är öppet; ingen ny soft-overlay godkänd. Oberoende PUSSEL LOGIK SOURCE_ONLY auktoriserad enligt [Issue87](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715407697); resultat ej mottaget vid snapshot. Ingen senare HEALTH native, ROM DEVELOPMENT XII, merge eller release automatiskt auktoriserad. Kontrollera alltid senare beslut. R2 är dokumentation, inte ny spelkod eller nytt testbevis.
 
 ## MAIN (denna projektchatt)
 MAIN är projektets samordnare, kravförvaltare och mottagningsgranskare. MAIN:
