@@ -1,3 +1,9 @@
+## MAIN VIII — UP-Ccompact blocked native intake (2026-12-14)
+
+[MAIN intake and proposed bounded correction](https://github.com/Odourman/mellanrum/blob/79397aed11e393328aad6c070778e053fcfb3825/docs/MAIN_VIII_UP_CCOMPACT_BLOCKED_INTAKE_2026-12-14.md); [supplier report](https://github.com/Odourman/mellanrum/blob/b31e159dc2fbcb3141e59dec130ae606ec1588d8/experiments/health_xii_up_ccompact_20261214/REPORT_TO_MAIN_VIII.md), [Issue84](https://github.com/Odourman/mellanrum/issues/84#issuecomment-7683833534), [evidence ZIP](https://drive.google.com/file/d/1JpHUB8S62XOHpGOnPqJTOYZX-LEhZ_Xj/view) SHA256d932cb9cfa1945f2c2b410b4b4448f20088cfecfd0cc513148936e904dc73bdd. Diagnostic ROM SHA256d5366ed3fd6a7fe956d550e23a95f3d666a65f851c781cbe9f0d6b16da52dcd2, source ff27310c855a0d96c64ddae3edd430c11df8cede. MAIN actual4771 manifest/15 Git identities/4 analysis replays exact. Strict visual FAIL retained, correction authorization pending; no product authority.
+
+---
+
 ## MAIN VIII — UP-Ccompact HEALTH feasibility order (2026-12-14)
 
 [Version-locked order](https://github.com/Odourman/mellanrum/blob/82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_FEASIBILITY_ORDER_2026-12-14.md); user assent to isolated qualification on exact protected C lineage. Selected design publication795553876eeed5299f3c0c152b20fd968cf65b8f. Live PR82 unchanged; C ROM and both design ZIP metadata confirmed. No new native evidence or product change by MAIN.
