@@ -1,3 +1,13 @@
+## CURRENT — MAIN IX — HEALTH XV resumes XIV-A qualification (2026-12-14)
+
+**Phase:** HEALTH_XV_ADMINISTRATIVE_CONTINUATION / A1C_BINARY_IDENTITY_MAIN_PASS / CI47_SUCCESS_METADATA / NATIVE_FINAL_DELIVERY_PENDING / DYAD11_FROZEN / PR82_FROZEN.
+
+MAIN IX — HEALTH XV administrative continuation intake, 2026-12-14. Existing XIV-A mandate unchanged: https://github.com/Odourman/mellanrum/issues/86#issuecomment-7707373090 . A1C exact source 37d611642f0f6aff39724f3028f91d7220c7ca31, test-only HEAD3672f4d5e261fe3325fd48e007fc5669a362931c, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390, Git blob3230d085ecc6e3ae233132d20be43e02dd7d1b3e. MAIN downloaded actual Drive source-transfer JSON 132600B SHA2568272dbbf05d43b85587db63826ce8cb983fdb42bf9dfdf2abc920ec2e56bb3de, decoded 11/11 files, all Git blob hashes match live tree, actual ROM SHA verified. Actual baseline/candidate ROM byte comparison 0/0/0/110 differences, bank3 contiguous tail5 FF bytes vs14 (9 consumed); 16 candidate blobs, only bank3.inc, r3.bin, r3.sym differ. Reported net23 instruction bytes and 1331/1331 pixel pairs/8840 corrected pixels are predecessor evidence not MAIN replayed. Live CI49347667287 now COMPLETED SUCCESS attempt1,47/47 jobs and47 nonexpired artifacts (32 native,15 audio) listed. Retrieve and audit actual artifacts, not unnecessarily rerun successful same-SHA jobs; close remaining local native G0–G4 and exact media/trace/resource proof, fresh actual approved toolchain SMOKE_PASS for restored environment. No MAIN native runs or full CI artifact read yet. Preserve DYAD11, PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 draft/unmerged. Continue only A1C/SEAM01, no XIV-B, SEAM02/03, puzzles, product changes or release. Administrative handoff not independent verification or adoption.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7708003886).
+
+---
+
 ## CURRENT — MAIN IX — HEALTH XIV-A A1 native lab authorized (2026-12-14)
 
 **Phase:** OWNER_A1_NATIVE_AUTHORIZED / HEALTH_XIV_A_ORDER_PUBLISHED / OWNER_FORWARD_REQUIRED / NATIVE_A1_NOT_RUN / DYAD11_FROZEN / PR82_FROZEN.
