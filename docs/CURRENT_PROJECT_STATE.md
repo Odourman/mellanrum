@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — balanced dyad native lab authorized (2026-12-14)
+
+**Phase:** OWNER_BALANCED_DYAD_MODEL_ACCEPTED / OWNER_BOUNDED_NATIVE_LAB_ASSENT / HEALTH_XIII_DYAD11_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NATIVE_NOT_RUN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/blob/c912bdb9eaf76e0bb75c96a29f8c65c7af172743/docs/MAIN_IX_HEALTH_XIII_BALANCED_DYAD_NATIVE_LAB_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7702729209). Complete approved local ZIP104597544B SHA256acc680d9391515c80da9fc80dcc6fb87d8cefc7684522820458647f17e007ccc CRC and126/126 MAIN rechecked; compact ZIP89759B SHA256fca50e4db57a9f34c72a53dec7c0f91e95575461e98efb0fa59a2ee72caa1e4d 62/62. 960 steps,42 pairs,6 bass/19 upper tuples, volume1/1, modeled1194 vs2402 noise frames. New ROM not built. Local packages owner-forward, external binary publication pending. M1 sourceba8c951c09ea37e6f51e234e6dc16a12c013f3df SHA256bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3 and PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 unchanged. No later scope.
+
+---
+
 ## CURRENT — MAIN IX — sparse dyad score audition (2026-12-14)
 
 **Phase:** OWNER_M1_MIX_FEEDBACK / GRAPHICS_AUDIO_III_DYAD_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / SOURCE_ONLY / NO_ROM_CHANGE. [Order](https://github.com/Odourman/mellanrum/blob/3d334744f381920879045ccbb8e1120163c90d2a/docs/MAIN_IX_GRAPHICS_AUDIO_III_MINIMAL_DYAD_SCORE_ORDER_2026-12-14.md). M1 source ba8c951c09ea37e6f51e234e6dc16a12c013f3df ROM SHA256 bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3 remains frozen, not final artistic acceptance. 15 distinct slow dyad variants, M1 volume1, no busyness, title/coda and Presence protected. No seam/puzzle/native phase or production scope. PR82 HEAD2a4807612b193496eb534669199ce20634f63d70 unchanged.
