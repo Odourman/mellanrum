@@ -1,3 +1,9 @@
+## MAIN X — Revision III owner selection / independent audit mandate (2026-12-14)
+
+[Binding PUSSEL LOGIK order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715407697). Exact III design and source identities remain those in the bounded intake below; owner selected untimed III, no lethal P2 timer or glide limit. New mandate is SOURCE_ONLY independent audit, not a result or native qualification. FIRE unresolved; owner forwarding required; no new product artifacts or release.
+
+---
+
 ## MAIN X — PUSSELDESIGN III bounded design intake (2026-12-14)
 
 [MAIN review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715292657) · [Design commit](https://github.com/Odourman/mellanrum/tree/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii) · [Supplier handoff](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7714797626) · [Drive ZIP](https://drive.google.com/file/d/1BrWMvJib91RFLRO6QzzQMgO1VmgO8fvo/view) 6426416B SHA25648f56ec184c3ed65426c41553d9804dd3f23ba0e98a37601d91b1cd58c01cd2b · [HTML](https://drive.google.com/file/d/1A41jhLrv1gqDdFFTpbxbMW9x1zOfLE8J/view) 42649B SHA256a7200bda087cda9f2a7c005a633bfe625eeae03cad672d4c565b2ea86f0031ba · [Report](https://github.com/Odourman/mellanrum/blob/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii/REPORT_TO_MAIN_X_PUSSELDESIGN_III.md) 14226B SHA2564de6450bcdbc9e04a89149bab9b3e6b00773edf515121e26178d81cd394fee96. MAIN actual GitHub/Drive HTML/report text equal, Drive SHA metadata confirmed, separate coordinate/Markov/event graphs PASS bounded; no own binary ZIP reconstruction/manifest or native rerun. Owner final selection pending. No new canon.
