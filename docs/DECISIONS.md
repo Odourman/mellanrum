@@ -1,3 +1,9 @@
+## MAIN IX – godkänd tvåtonsmusik 1/1 och avgränsat native-lab (2026-12-14)
+
+Ägaren accepterar den balanserade ljudmodellen ("Bra!") och auktoriserar föreslaget isolerat HEALTH XIII-lab ("Ok, Följ dina rekommendationer"). Samtliga 15 exakta rumsvariationer bevaras, bas/aktiv överstämma 1/1, basgolv1 under stark Närvaro; befintlig bruspolicy och cues bevaras, lägre brusförekomst en känd risk. [Order](https://github.com/Odourman/mellanrum/blob/c912bdb9eaf76e0bb75c96a29f8c65c7af172743/docs/MAIN_IX_HEALTH_XIII_BALANCED_DYAD_NATIVE_LAB_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7702729209). M1/V6/C/UPC och PR82 frysta; ingen produktionsintegration eller senare fas.
+
+---
+
 ## MAIN IX – gles tvåtonsmusik med 15 individuella variationer (2026-12-14)
 
 Användaren upplever M1 fortfarande som rörig och godkänner ett försök med långsamma tvåtonsvoicings, under förutsättning att rumsvariation kvarstår. [SOURCE_ONLY-order](https://github.com/Odourman/mellanrum/blob/3d334744f381920879045ccbb8e1120163c90d2a/docs/MAIN_IX_GRAPHICS_AUDIO_III_MINIMAL_DYAD_SCORE_ORDER_2026-12-14.md). Samma harmoniska grund, 72 BPM, ingen aktiv melodi, variation genom statiska ackordtoner, register, klang och pauser. M1 och tidigare frysta kandidater skyddas. Lyssningsprov före separat native-mandat. Ingen produktionsintegration.
