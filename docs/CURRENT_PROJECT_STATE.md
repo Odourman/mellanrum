@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — HEALTH Revision III / No-FIRE feasibility authorized (2026-12-14)
+
+**Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / HEALTH_NATIVE_FEASIBILITY_AUTHORIZED_LAB_ONLY / OWNER_FORWARD_REQUIRED / HEALTH_RESULT_PENDING / PRODUCT_FROZEN / RD_XII_NOT_AUTHORIZED.
+
+[Binding HEALTH order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716270442). Isolated A1C baseline rebuild, D exact 38 existing replacements (bank1 23/bank3 15), F narrow no-gameplay-FIRE-restart, DF combined. Official shared toolchain actual SMOKE_PASS, exact baseline binary, resource/raster/bank/stack/RAM/TIA/input/15-room regression matrix, evidence and source-linked diagnostic ROMs. No changes to frozen A1C 37d611642f0f6aff39724f3028f91d7220c7ca31 / ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390, selected III f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0, independent audit 5f34151d13c6038e2f7faeaeb864116bfc7872c3, PR82 draft head2a4807612b193496eb534669199ce20634f63d70. No product integration, RD XII, merge/release. Human/native final/physical acceptance, historical69/1184 NOT_RUN and full Stella all-TIA/exhaustive dummy bus INCONCLUSIVE retained; no new tests claimed. Owner forwards to specialist, MAIN receives result before next gate.
+
+---
+
 ## CURRENT — MAIN X — Owner confirmed no gameplay FIRE restart (2026-12-14)
 
 **Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / TECHNICAL_QUALIFICATION_AUTHORIZATION_PENDING / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
