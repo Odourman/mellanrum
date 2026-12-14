@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — FRI deferred by owner; campaign-only HEALTH closure (2026-12-15)
+
+**Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / HEALTH_PARTIAL_CONTINUATION_ACCEPTED_AS_CHECKPOINT / SAME_DF_FROZEN / FRI_DEFERRED_BY_OWNER / CAMPAIGN_TECHNICAL_CLOSURE_OPEN / RD_XII_NOT_AUTHORIZED / NO_PRODUCT_EDIT.
+
+[Owner decision and continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7717795571) closes FRI_SCOPE_OWNER_DECISION_REQUIRED. Separate FRI SKOG deferred until campaign completed, not PASS or permanently removed; historical assets/absence evidence preserved. Matrix row28 DEFERRED_BY_OWNER. Exact DF SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, 16384B NTSC F6, continuation commit465c19797dadd17191c1eb517743da9d7cabf93b. Same HEALTH lab continues within original #7716270442, #7717003753 and MAIN intake #7717668099 except separate FRI qualification. All campaign technical obligations remain: valid observer/bus/TIA/69 indirect sites, legal-state WCET/RIOT/stack/RAM, input/lock/shield/contact and transient idle, remaining protected visual/audio oracles, frame-locked AV. Prior bounded evidence retained, historical69/1184 NOT_RUN and full Stella all-TIA/exhaustive dummy bus INCONCLUSIVE not waived. Human/physical/independent final separate. PR82 draft/unmerged head2a4807612b193496eb534669199ce20634f63d70. No new ROM or resource allocation, no RD XII, merge/release. Owner forwards continuation to HEALTH XVI.
+
+---
+
 ## CURRENT — MAIN X — HEALTH XVI continuation received; FRI scope decision pending (2026-12-15)
 
 **Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / HEALTH_PARTIAL_CONTINUATION_ACCEPTED_AS_CHECKPOINT / SAME_DF_FROZEN / INHERITED_FRI_MODE_ABSENT / FRI_SCOPE_OWNER_DECISION_REQUIRED / CAMPAIGN_TECHNICAL_CLOSURE_OPEN / RD_XII_NOT_AUTHORIZED / NO_PRODUCT_EDIT.
