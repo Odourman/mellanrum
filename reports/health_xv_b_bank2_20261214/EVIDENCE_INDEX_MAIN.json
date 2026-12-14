@@ -1,0 +1,86 @@
+{
+  "status": "MAIN_RECOVERED_PUBLICATION / RESOURCE_RECOVERY_PASS_BOUNDED",
+  "a1c_source": "37d611642f0f6aff39724f3028f91d7220c7ca31",
+  "a1c_rom_sha256": "74a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390",
+  "test_commit": "7498e681809b58cd3fd960174da613cb9d394f41",
+  "ci_run": 49364571967,
+  "archive": {
+    "size": 81062042,
+    "sha256": "d851439bd9d21f608f5c73fb85b2a51dc3c78d0bcb97bd3a9204e20e71da772d",
+    "payloads": 16305,
+    "manifest_sha256": "5425e90aa04795b63133307d7650718e29566bc67296eb93c1369d0ded908ef1",
+    "parts": [
+      {
+        "part": 0,
+        "drive_id": "12YOfvUx5Ae4ZveZtZOf1LFXzbH69UzjL",
+        "url": "https://drive.google.com/file/d/12YOfvUx5Ae4ZveZtZOf1LFXzbH69UzjL/view?usp=drivesdk",
+        "size": 19000000,
+        "sha256": "f924b02bf2080edf132cf628ad5fb86b3684ab8943e4036068f55bf2853c7dc8",
+        "provider_match": true
+      },
+      {
+        "part": 1,
+        "drive_id": "1w30SLtOe0ZgwiGDV7uag0mmV2ZxMCONk",
+        "url": "https://drive.google.com/file/d/1w30SLtOe0ZgwiGDV7uag0mmV2ZxMCONk/view?usp=drivesdk",
+        "size": 19000000,
+        "sha256": "76bcf959c1d8aa8507948302bdcd96aa826a36328d7c41937405372b6f7ade1b",
+        "provider_match": true
+      },
+      {
+        "part": 2,
+        "drive_id": "1Rc5f4D_HfCKq_wn6WR7fIBDG3iVVuRhV",
+        "url": "https://drive.google.com/file/d/1Rc5f4D_HfCKq_wn6WR7fIBDG3iVVuRhV/view?usp=drivesdk",
+        "size": 19000000,
+        "sha256": "9cd2c435fc6cb0c0285bde0f1b34253aeb373704f7d23c2afe7febbac5c1ebae",
+        "provider_match": true
+      },
+      {
+        "part": 3,
+        "drive_id": "1m8blTPWyxulqb4suVahc1EjoFw8dDDYX",
+        "url": "https://drive.google.com/file/d/1m8blTPWyxulqb4suVahc1EjoFw8dDDYX/view?usp=drivesdk",
+        "size": 19000000,
+        "sha256": "b8d4603aec442a5b67a7736670bc9bea26136c9234027cfed3a4392acc8ab956",
+        "provider_match": true
+      },
+      {
+        "part": 4,
+        "drive_id": "1IrV_AWdsS8UpzdFDfZOoS2sfWX21emcR",
+        "url": "https://drive.google.com/file/d/1IrV_AWdsS8UpzdFDfZOoS2sfWX21emcR/view?usp=drivesdk",
+        "size": 5062042,
+        "sha256": "79b87a5b999fafd6342b1642230828078a25424f57b11fd8cf078551e570511c",
+        "provider_match": true
+      }
+    ]
+  },
+  "report": {
+    "git_blob": "689409a53dfeaa477106ddbe40a6f3d6a9f901fd",
+    "sha256": "deec4de53ccb758fef5d92b9b05557243c56db102ed36f33928de1a8254451db",
+    "drive_id": "1aiAXf5v1Vom-5uy_zBPwyQqN1OCYjKNT"
+  },
+  "ledger": {
+    "git_blob": "415d9e506d7b033b3d7959a8943f921eccd98496",
+    "sha256": "9706e60f84af2591aed5dcfd8c940704c49f646cdc6a793124e4394ef4df40dd",
+    "drive_id": "1olCtS8F1aK4jZDEP2VwSg1GVaJw4rNzd"
+  },
+  "main_checks": {
+    "archive_crc": "PASS",
+    "manifest": "16305/16305",
+    "embedded_ci_crc_hash": "94/94",
+    "actual_RGB_pairs": "2828/2828",
+    "raw_range_logs_equal": true,
+    "negative_consumed_reads": 64,
+    "negative_PF1_differences": 64,
+    "bank_diff_canaries": [
+      0,
+      0,
+      815,
+      0
+    ]
+  },
+  "limitations": [
+    "No new MAIN emulator run or independent Verification",
+    "Static CFG and full raw audio/gameplay reanalysis not independently rerun by MAIN",
+    "Historical69/1184 NOT_RUN; full physical dummy bus and Stella all-TIA INCONCLUSIVE",
+    "No product adoption/allocation or next-phase authorization"
+  ]
+}
