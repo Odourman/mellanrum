@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — M1 targeted intake / owner listening pending (2026-12-14)
+
+**Phase:** M1_EXACT_BINARY_DELTA_MAIN_CHECKED / TARGETED_NATIVE_PASS_BOUNDED / OWNER_LISTENING_PENDING / PR82_FROZEN / NO_LATER_SCOPE.
+
+M1 sourceba8c951c09ea37e6f51e234e6dc16a12c013f3df ROM SHA256bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3. Actual MAIN GitHub byte comparison 20 authorized changes,16364 identical, source exact; CI49254389884 all15 success, Drive media metadata matches. [Supplier report](https://github.com/Odourman/mellanrum/blob/54834858e641bb2b7f9116cb025f0e7914010a9e/experiments/health_xiii_v6_m1_20261214/REPORT_M1.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7694299917). Supplier paired24000 frames,13301 intended AUDV1 changes,2402 noise frames unchanged,71 pixel pairs,528 RIOT pairs, coda7200 exact. MAIN has not rerun native tests or audited1184 payloads, listened or completed full V6 intake. Full Stella trace INCONCLUSIVE; complete V6 suite not rerun. M1 separate protected audition candidate; V6/C/UPC and PR82 remain frozen. No later scope.
+
+---
+
 ## CURRENT — MAIN IX — B+ V6 delivery / melody-only follow-up (2026-12-14)
 
 **Phase:** HEALTH_XIII_V6_BOUNDED_DELIVERY / MAIN_FULL_INTAKE_PENDING / OWNER_MELODY_VOLUME_ASSENT / M1_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / M1_NOT_RUN / PR82_FROZEN.
