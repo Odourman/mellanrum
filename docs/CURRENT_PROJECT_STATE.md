@@ -1,3 +1,13 @@
+## CURRENT — MAIN IX — HEALTH XIV source-only intake / A1 owner decision pending (2026-12-14)
+
+**Phase:** HEALTH_XIV_SOURCE_ONLY_MAIN_REVIEWED / A1_FEASIBILITY_PROPOSED / OWNER_NATIVE_AUTHORIZATION_PENDING / DYAD11_FROZEN / PR82_FROZEN.
+
+MAIN IX bounded SOURCE_ONLY intake, 2026-12-14. Actual GitHub and Drive analysis ZIP bytes compared equal, 161303B, SHA256 d07a0d34507135b520c1964e8a022491471d51b0c025012dd9820cc971d750e7, local CRC and 35/35 manifest PASS. Read report, A1 layout, resource audit, 30 trick rows, 128 RAM rows, border witness/defect inventory and annotated archived screenshots; actual DYAD11 16384B ROM read confirms bank2 FC64–FF92 815 consecutive FF bytes and bank3 FF82–FF8F 14 FF, F217–F218 FF and F223–F22F 13 zero align. Raw padding is not proof of safe reuse. A1 hand-calculated +25 instruction bytes net, 10 relocated WaitTimer bytes, 4B bank3 tail predicted, not assembled. Recommend separately authorized A1/SEAM01-only native lab, exact allowed y203 x4..7 and x36..39 geometry delta ONLY where approved mask requests it, including title=0 guarded/contact/death/won cases; require user assent before changed oracle. Particular risks: terminal pfindex increment removed in all affected modes, nonfinal row setup +2 cycles, late GRP clear requires actual legal state and latch proof, relocated WaitTimer/gateway targets/page timings; preserve all remaining RGB, audio and gameplay. Do not spend remaining reserve on unproven SEAM02 or alter protected SEAM03. 815B bank2 candidate separately assess after A1, not credited as bank1/3 capacity; 533B score padding locked. Puzzle design budget advisory max256B bank1, >=83B contingency, +8 worst overscan cycles, zero VBLANK/top/visible extra and zero new persistent RAM. Historical G ZIP inaccessible per supplier, full report retrieved; no MAIN replay of 1331 original images or full 9206-file prior archive, no new assembler/emulator execution. Source-only findings accepted bounded, not native pass or full art acceptance. DYAD11 and PR82 draft/unmerged unchanged. Stop pending owner decision on A1 lab; no other authorization.
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7706813486) · [Report](https://github.com/Odourman/mellanrum/blob/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214/REPORT_HEALTH_XIV.md).
+
+---
+
 ## CURRENT — MAIN IX — HEALTH XIV source-only seam/resource analysis authorized (2026-12-14)
 
 **Phase:** DYAD11_FROZEN_COMMON_REFERENCE / OWNER_DEFERRED_AUDIO_WORK / HEALTH_XIV_SOURCE_ONLY_AUTHORIZED / OWNER_FORWARD_REQUIRED / NATIVE_SEAM_NOT_RUN / PR82_FROZEN.
