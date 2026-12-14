@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Revision III bounded design intake / owner choice pending (2026-12-14)
+
+**Phase:** PUSSELDESIGN_III_MAIN_MODEL_CHECKED_BOUNDED / DESIGN_READY_FOR_OWNER_REVIEW_WITH_LIMITATIONS / OWNER_FINAL_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN.
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715292657) · [Design](https://github.com/Odourman/mellanrum/tree/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii) · [Drive HTML](https://drive.google.com/file/d/1A41jhLrv1gqDdFFTpbxbMW9x1zOfLE8J/view). Exact III f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0 one commit from A1C37d611642f0f6aff39724f3028f91d7220c7ca31, 10 added design files only. Live PR82 open/draft head2a4807612b193496eb534669199ce20634f63d70. Actual MAIN coordinate model and sparse Markov solution reproduce all 4 campaign shortest and hazard-aware expected counts, event-state totals and 0 safe dead states/bypass; exact old HTML maps and protected fields checked. MAIN recommends III no lethal timer, preserve nonlethal P2, owner choice pending; 02/04 human review and FIRE choice open. Supplier archive/raw terrain/MC/browser evidence not independently rerun. Human/native/independent NOT_RUN, timer INCONCLUSIVE; historical69/1184 NOT_RUN and full bus/Stella INCONCLUSIVE unchanged. No later implementation/merge/release.
+
+---
+
 ## CURRENT — MAIN X — Anti-random / P2 deadline design trial (2026-12-14)
 
 **Phase:** PUSSELDESIGN_III_SOURCE_ONLY_TRIAL_AUTHORIZED / OWNER_FORWARD_REQUIRED / DESIGN_RESULT_PENDING / OWNER_FINAL_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_LOCKED / FIRST_AND_SECOND_REVISION_FROZEN / PR82_FROZEN.
