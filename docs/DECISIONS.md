@@ -1,3 +1,9 @@
+## MAIN X – Ägarbeslut: FRI SKOG skjuts upp (2026-12-15)
+
+Ägaren: "ja, vi skjuter upp tills kampanj är klar". [Bindande beslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7717795571) efter MAIN:s mottagningsgranskning #7717668099. Separat FRI SKOG är DEFERRED_BY_OWNER / OUT_OF_CURRENT_CAMPAIGN_SCOPE, inte godkänt eller permanent avskaffat. Bevara samtliga historiska FRI-original, MEL-037/040, A/B-referenser och testbevis; coda är inte FRI. Ingen FRI-implementation eller ny resursallokering. Endast separat FRI-kvalificering i tidigare HEALTH-order skjuts upp; alla övriga kampanjkrav kvarstår. Samma redan auktoriserade HEALTH XVI fortsätter på fryst DF. Ingen RD XII, merge, release eller produktändring genom detta beslut.
+
+---
+
 ## MAIN X – HEALTH Revision III / No-FIRE native feasibility (2026-12-14)
 
 Ägarens "ok, fortsätt" efter förslag om teknisk kvalificering auktoriserar avgränsad HEALTH-lab enligt [arbetsorder](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716270442). Tillåt isolerade diagnostiska A1C-rebuild, D (38 exakta tabellbyten), F (endast borttagen frivillig FIRE-omstart), DF (kombinerat), bygge och emulatorprov. Bevara frysta original och all skyddad mekanik, P1/P2/Bristningen, neutral-/mixed-input-spärr, titel/meny/lösenord/RESET/progression, musik/FRI/coda. Ingen ny timer/glidbudget/soft-overlay, ny geometri, permanent RAM eller automatiskt disponerad reserv. Ingen produktintegration, RD XII, merge eller release. Resultat ska granskas av MAIN före separat nästa mandat.
