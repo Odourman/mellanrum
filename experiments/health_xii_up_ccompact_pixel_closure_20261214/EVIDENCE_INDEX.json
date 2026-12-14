@@ -1,0 +1,41 @@
+{
+  "status": "PIXEL_GATE_PASS / LAB_TECHNICAL_PASS_BOUNDED / MAIN_REVIEW_REQUIRED",
+  "binding_order": "1f7b92baa8dc09c25606ed89168b1ff53e724de5",
+  "source_commit": "434638768bd00c74b7ba8e39e09299d42d53879f",
+  "rom_sha256": "dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54",
+  "bytes": 16384,
+  "ci": {
+    "run": 49190692188,
+    "attempt": 2,
+    "shards_passed": 32,
+    "shards": 32
+  },
+  "pixel": {
+    "original": 612,
+    "extended": 143,
+    "unexpected": 0
+  },
+  "evidence": {
+    "drive_id": "1DqFqyEoxlXKtAWVk3dKkvYO6V-2yt2Ms",
+    "bytes": 29820582,
+    "payload_files": 11206,
+    "sha256": "2638656f17f6ecff55a3cd0aff4300aeaa1ddd00ae6318cd36d2817cb898d4cf",
+    "manifest_sha256": "461c26feb00d4728ccfa537e6e12172ce492c922aadca5284e40143e4e960a9c"
+  },
+  "media": {
+    "rom": "1mzV-PP6Zpr4RydJyIMnBAOJfxMKYIYi_",
+    "longplay": "1pQVxl8IdEYs-FGKAHAsuZVFpS1y6vKUt",
+    "clips": "1OPUgImkjChigm_yj1UWxGU7wwjSx6ldH",
+    "witnesses": "1MI_65-TqOVuIvaYabAk3ZBl3y2m7lRTL"
+  },
+  "report": {
+    "drive_id": "1K4PYHQmJJ2IYw5duo1bFk1vacajr20X-",
+    "sha256": "e0cf09940d2a0f9733ce3d208ad90fb6d51f5cbbdaf8abcef73f41bc8630f508"
+  },
+  "limitations": [
+    "Full Stella exact TIA write trace INCONCLUSIVE; Gopher full relevant-register trace PASS; actual Stella lossless pixel and control tests PASS.",
+    "12 Gopher JPEG contrast threshold samples retained as failures.",
+    "Physical and independent verification NOT_RUN",
+    "No production integration or later improvement authorized"
+  ]
+}

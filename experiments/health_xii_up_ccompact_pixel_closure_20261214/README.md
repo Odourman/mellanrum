@@ -1,0 +1,3 @@
+# HEALTH XII UP-C compact pixel closure
+
+Bounded laboratory qualification, not product integration. See REPORT_TO_MAIN_VIII.md and EVIDENCE_INDEX.json. Complete raw archive (including reproduction scripts, ROM listings, manifest and original failure witnesses): https://drive.google.com/file/d/1DqFqyEoxlXKtAWVk3dKkvYO6V-2yt2Ms/view . Verify archive SHA-256 and then `sha256sum -c MANIFEST.sha256`. Follow REPRODUCE.md inside the archive. Native CI: https://github.com/Odourman/mellanrum/actions/runs/49190692188 . Full Stella write trace remains inconclusive; MAIN review required. All earlier candidates frozen.
