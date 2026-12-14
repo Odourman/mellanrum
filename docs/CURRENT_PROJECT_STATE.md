@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — B+ V6 delivery / melody-only follow-up (2026-12-14)
+
+**Phase:** HEALTH_XIII_V6_BOUNDED_DELIVERY / MAIN_FULL_INTAKE_PENDING / OWNER_MELODY_VOLUME_ASSENT / M1_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / M1_NOT_RUN / PR82_FROZEN.
+
+V6 source2d90c880ecbcbaa2d13c74b139ccafc25b8080f5 ROM SHA256ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee; report and CI49210829528 success and Drive metadata checked by MAIN, not full raw intake. Supplier bounded post-INTIM16/34/29, 1331 pixel pairs, 15/15 natural. Full Stella trace INCONCLUSIVE, cabinet classifier limitation, human review pending. [Narrow M1 order](https://github.com/Odourman/mellanrum/blob/7f4e506effde98910552c7225471f64ae4837ee7/docs/MAIN_IX_HEALTH_XIII_MELODY_VOLUME_CORRECTION_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7693561147). Exactly 20 melody volume bytes 02→01 proposed, no other ROM changes; no new native evidence yet. V6, C/UPC and PR82 remain frozen; no later seam/puzzle/product phase.
+
+---
+
 ## CURRENT — MAIN IX — HEALTH XIII score + sustained Presence (2026-12-14)
 
 **Phase:** GRAPHICS_AUDIO_III_SOURCE_ONLY_INTAKE / OWNER_BOUNDED_LAB_ASSENT / HEALTH_XIII_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NATIVE_NOT_RUN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
