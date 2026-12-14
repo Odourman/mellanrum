@@ -1,0 +1,84 @@
+{
+  "status": "LAB_BUILD_PASS / NATIVE_TECHNICAL_PASS_BOUNDED / STRICT_VISUAL_FAIL / LAB_FEASIBILITY_BLOCKED / MAIN_REVIEW_REQUIRED",
+  "binding_order": "82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2",
+  "source_commit": "ff27310c855a0d96c64ddae3edd430c11df8cede",
+  "base_commit": "ef2e27cf407e1566a440d11a0685af1ab0eb6720",
+  "base_rom_sha256": "543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1",
+  "rom_sha256": "d5366ed3fd6a7fe956d550e23a95f3d666a65f851c781cbe9f0d6b16da52dcd2",
+  "rom_bytes": 16384,
+  "files": [
+    {
+      "name": "MELLANRUM_UPC_COMPACT_EVIDENCE.zip",
+      "drive_id": "1JpHUB8S62XOHpGOnPqJTOYZX-LEhZ_Xj",
+      "bytes": 15826240,
+      "sha256": "d932cb9cfa1945f2c2b410b4b4448f20088cfecfd0cc513148936e904dc73bdd",
+      "payloads": 4771
+    },
+    {
+      "name": "MELLANRUM_UPC_REPORT_TO_MAIN_VIII.md",
+      "drive_id": "1wJPU3BjI8VoTWJJYZ7rTkMIxUL94TciP",
+      "bytes": 11036,
+      "sha256": "893c7b1de8f4fd580fde4384bee6db5daac31644e9580171a7a5e877abd8be64"
+    },
+    {
+      "name": "MELLANRUM_UPC_COMPACT_LAB.bin",
+      "drive_id": "1MlUof4VuRS4OyrJJOgk_H80yAwdAuVib",
+      "bytes": 16384,
+      "sha256": "d5366ed3fd6a7fe956d550e23a95f3d666a65f851c781cbe9f0d6b16da52dcd2"
+    },
+    {
+      "name": "MELLANRUM_UPC_COMPACT_LONGPLAY.mp4",
+      "drive_id": "1_L4PZ9OCRqQ9X-rboM3Dj64jXgOdBLXa",
+      "bytes": 2096690,
+      "sha256": "d40efa1b60883f7f3293b2095cf749192d21e4e7bdd7804b950c59c0024d9c2a"
+    },
+    {
+      "name": "MELLANRUM_UPC_EIGHT_EVENTS.zip",
+      "drive_id": "1TWAhdZIxPZPlHPdvfubvTRMGP-J_5fo3",
+      "bytes": 546675,
+      "sha256": "b5c2f366a4b244309bc427de15959995c7937fc7b88d3757cc6e15160f3899ba"
+    },
+    {
+      "name": "MELLANRUM_UPC_VISUAL_FAILURES.png",
+      "drive_id": "1OR4mxzpnXqID3NL66qTlDVnjQh2eqn55",
+      "bytes": 23949,
+      "sha256": "2294ffcd9975e5454491bd083bef00f7ec64ff638c61487a04d37ab7efa9dbab"
+    }
+  ],
+  "results": {
+    "smoke": "PASS",
+    "reproducible_builds": 2,
+    "bank3_tail_bytes": 54,
+    "bank2_additional_disjoint_bytes": 13,
+    "ram_additional": 0,
+    "post_INTIM_margin_cycles": {
+      "vblank": 15,
+      "top_prep": 43,
+      "overscan": 58
+    },
+    "stella_rooms": 15,
+    "stella_actual_password_entries": 14,
+    "negative_rooms": 15,
+    "peak_cases": 464,
+    "peak_timer_samples": 1392,
+    "peak_raster_samples": 19488,
+    "idle_frames": 14400,
+    "event_directed_cases_per_rom": 850,
+    "event_audio_frame_records_per_rom": 858,
+    "coda_register_values_exact": 7200,
+    "stella_directed_pairs": 612,
+    "strict_pass": 543,
+    "strict_fail": 69,
+    "strict_fail_by_room": {
+      "11B": 41,
+      "14B": 28
+    },
+    "unexpected_displayed_pixels": 1184
+  },
+  "not_run": [
+    "full previous fatal and shield matrices",
+    "full lock-edge control/reset trace matrix",
+    "physical hardware",
+    "independent Verification/Pachinko"
+  ]
+}
