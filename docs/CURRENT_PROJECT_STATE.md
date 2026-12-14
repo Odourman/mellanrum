@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — UP-Ccompact selected for HEALTH feasibility (2026-12-14)
+
+**Phase:** OWNER_UP_CCOMPACT_LAB_ASSENT / HEALTH_XII_UP_CCOMPACT_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_INTEGRATION.
+
+[HEALTH order](https://github.com/Odourman/mellanrum/blob/82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_FEASIBILITY_ORDER_2026-12-14.md). Mandatory exact C source ef2e27cf407e1566a440d11a0685af1ab0eb6720, ROM SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. Qualified recovery protected, UP-Ccompact design estimates164..176B, actual native NOT_RUN. Isolated native feasibility only upon owner forwarding. All eight existing event timings, C animation, P1/game/restart/death, audio/coda protected. No automatic RIM fallback, no seam/puzzle work or integration. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — unseen Presence design intake on C (2026-12-14)
 
 **Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED / UP_CCOMPACT_RECOMMENDED / OWNER_VISUAL_SELECTION_PENDING / NATIVE_FEASIBILITY_NOT_RUN / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_IMPLEMENTATION.
