@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Owner confirmed no gameplay FIRE restart (2026-12-14)
+
+**Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / TECHNICAL_QUALIFICATION_AUTHORIZATION_PENDING / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
+
+[Explicit owner decision](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716205160) closes FIRE_POLICY_OWNER_DECISION_REQUIRED. Exact III f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0, no lethal timer/glide budget, no voluntary gameplay FIRE restart (including glides/locks), existing non-gameplay FIRE and physical RESET preserved, no new mixed input semantics or P2 soft overlay. Bristningen contact only forced room restart. Independent audit 5f34151d13c6038e2f7faeaeb864116bfc7872c3 accepted with limitations per [MAIN receipt](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716159712). Next proposed gate: technical qualification for exact 38 existing data replacements and narrow FIRE restart removal; separate owner authorization required. No product modifications or new native runs. Human/native/physical acceptance, I ZIP audit readback, historical69/1184 NOT_RUN and full Stella all-TIA/exhaustive dummy bus INCONCLUSIVE remain. RD XII, merge, release not authorized.
+
+---
+
 ## CURRENT — MAIN X — Independent PUSSEL LOGIK audit accepted at design-model scope (2026-12-14)
 
 **Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / FIRE_POLICY_OWNER_DECISION_REQUIRED / A1C_AND_REV_I_II_III_FROZEN / PR82_FROZEN / NO_IMPLEMENTATION.
