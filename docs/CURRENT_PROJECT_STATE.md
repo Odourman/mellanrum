@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — unseen Presence design intake on C (2026-12-14)
+
+**Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED / UP_CCOMPACT_RECOMMENDED / OWNER_VISUAL_SELECTION_PENDING / NATIVE_FEASIBILITY_NOT_RUN / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_IMPLEMENTATION.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/3c19e6ddeccbc037d84d835f7079d925e0a630c5/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_INTAKE_2026-12-14.md). Actual full/source manifests116/102,4 Git identities,88 archived C PNGs,14 reference source SHA, generator replay byte-identical; 16 ROM masks,384 original and72 alternate pointer entries,60 restored border bytes checked. UP-Ccompact estimated164..176B,44..56B left; no build/native proof. C base ef2e27cf407e1566a440d11a0685af1ab0eb6720 SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1 and resource recovery protected. Existing eight events and audio unchanged; owner choice and separate HEALTH authorization pending, no automatic RIM fallback. Seam and puzzle revision deferred. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — C protected, unseen Presence design next (2026-12-14)
 
 **Phase:** OWNER_C_CARRY_FORWARD / UNSEEN_PRESENCE_SOURCE_ONLY_DESIGN_ORDER_PREPARED / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_NEW_NATIVE_OR_PRODUCT_IMPLEMENTATION.
