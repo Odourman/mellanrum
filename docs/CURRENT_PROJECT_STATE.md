@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — HEALTH XVI partial receipt; same-SHA continuation (2026-12-15)
+
+**Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / HEALTH_PARTIAL_HOLD_ACCEPTED_AS_CHECKPOINT / SAME_LAB_CONTINUES / FREEZE_DF / RD_XII_NOT_AUTHORIZED / NO_PRODUCT_EDIT.
+
+[MAIN receipt and continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7717003753); original order #7716270442 remains binding; supplier #7716888401. Diagnostic DF SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, 16384B F6, isolated commit4462477e85ce001a082968c705e066b3984dcf5c. MAIN actual ROM diffs0/38/3/41, DF exact disjoint union, 38 matches independent audit, all archived repeat binaries/symbols equal; official SMOKE_PASS log read, five archives CRC3687/3687 manifest3682/3682, GitHub/Drive mirrored raw match. Scoped supplier BUILD_PASS and DEVELOPER_EMULATOR_PASS retained, not full acceptance; 120 controller room completions reported, raw coda oracle exclusion/seeded trace and idle checkpoint limits disclosed. Remaining WCET/INTIM/raster/all-TIA/bus/stack/RAM, boundary inputs and P1 shield/contact/locks, SDL instrumentation, visual/music original oracles, FRI and complete native AV mandatory. Full video OOM; streaming or bounded chunks prescribed. Freeze existing candidate; no fresh design or product work. Human/physical/independent final NOT_RUN, prior69/1184 NOT_RUN and full Stella all-TIA/exhaustive dummy bus INCONCLUSIVE. PR82 draft/open/unmerged head2a4807612b193496eb534669199ce20634f63d70. No RD XII, merge, release. Owner forwards continuation to HEALTH XVI; no new phase.
+
+---
+
 ## CURRENT — MAIN X — HEALTH Revision III / No-FIRE feasibility authorized (2026-12-14)
 
 **Phase:** REVISION_III_OWNER_SELECTED_UNTIMED / INDEPENDENT_DESIGN_MODEL_PASS_WITH_LIMITATIONS_ACCEPTED_BY_MAIN / FIRE_GAMEPLAY_RESTART_REJECTED_BY_OWNER / HEALTH_NATIVE_FEASIBILITY_AUTHORIZED_LAB_ONLY / OWNER_FORWARD_REQUIRED / HEALTH_RESULT_PENDING / PRODUCT_FROZEN / RD_XII_NOT_AUTHORIZED.
