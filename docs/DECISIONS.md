@@ -1,3 +1,9 @@
+## MAIN VIII – UP-C kompakt till HEALTH (2026-12-14)
+
+Användaren: "Ok, fortsätt" efter rekommendationen att kvalificera UP-C kompakt på exakt Bristningen C-bas. MAIN tolkar detta som val av design för avgränsat isolerat HEALTH-laboratorium, inte slutlig konstnärlig acceptans i native eller produktionsintegration. [Arbetsorder](https://github.com/Odourman/mellanrum/blob/82ee8b6e3cdfd97fafa2d3ffca6717ea8f3697f2/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_FEASIBILITY_ORDER_2026-12-14.md). Bristningen C och resursåtervinningen skyddas; inga automatiska reservvarianter. Befintliga åtta händelser, spelregler, P1, omstarter, musik och coda bevaras. PR82 och C-lab frysta. Ingen senare etapp, merge eller release auktoriserad.
+
+---
+
 ## MAIN VIII – Bristningen C skyddas, andra Närvaron nästa (2026-12-14)
 
 Användaren: "ok, fortsätt. Men kom ihåg C". MAIN tolkar fortsättningen som godkännande av nästa avgränsade konstnärliga designuppdrag, inte native- eller produktionsimplementation. Bristningen C och HEALTH XII:s resursoptimering ska bevaras i vidareutvecklingen och senare integration; exakt C-källcommit ef2e27cf407e1566a440d11a0685af1ab0eb6720, ROM SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1. Ingen återgång till äldre PR82 som utvecklingsbas. [Ny designorder](https://github.com/Odourman/mellanrum/blob/3ac449e4c81641a72706f6b707cf0ea21d89ee2c/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_ORDER_C_BASE_2026-12-14.md). PR82 och C-lab förblir frysta; ingen ny ROM, merge eller release.
