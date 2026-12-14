@@ -105,3 +105,5 @@ jobs:
             evidence/**/*.script
             evidence/**/*.log
           retention-days: 30
+
+# Native adapter allowlist updated for exact v6 ROM identities.
