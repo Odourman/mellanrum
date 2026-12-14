@@ -1,3 +1,9 @@
+## MAIN VIII — room score source-only design order (2026-12-14)
+
+[Version-locked design order](https://github.com/Odourman/mellanrum/blob/0b6f3e839a6b62aa3d21d38a054da77bec5a8b30/docs/MAIN_VIII_GRAPHICS_AUDIO_ROOM_SCORE_VARIATIONS_ORDER_2026-12-14.md); actual current music_original.inc and prior art/audio README checked on pinned sources. Owner-supplied sheet images to be forwarded privately to specialist; no public reproduction. No new ROM or native evidence.
+
+---
+
 ## MAIN VIII — UP-Ccompact pixel closure bounded acceptance (2026-12-14)
 
 [MAIN intake](https://github.com/Odourman/mellanrum/blob/31752f6000bf8ea3dabfe3f59f636af3b7851ece/docs/MAIN_VIII_UP_CCOMPACT_PIXEL_CLOSURE_INTAKE_2026-12-14.md); [supplier final report](https://github.com/Odourman/mellanrum/blob/b00a762695b0295967268e9f49b1aeae73a4e9a9/experiments/health_xii_up_ccompact_pixel_closure_20261214/REPORT_TO_MAIN_VIII.md), [Issue84](https://github.com/Odourman/mellanrum/issues/84#issuecomment-7684721054), [CI](https://github.com/Odourman/mellanrum/actions/runs/49190692188), [evidence ZIP](https://drive.google.com/file/d/1DqFqyEoxlXKtAWVk3dKkvYO6V-2yt2Ms/view) SHA2562638656f17f6ecff55a3cd0aff4300aeaa1ddd00ae6318cd36d2817cb898d4cf. New exact lab source434638768bd00c74b7ba8e39e09299d42d53879f, [ROM](https://drive.google.com/file/d/1mzV-PP6Zpr4RydJyIMnBAOJfxMKYIYi_/view) SHA256dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54. [Longplay](https://drive.google.com/file/d/1pQVxl8IdEYs-FGKAHAsuZVFpS1y6vKUt/view). Bounded lab acceptance, Stella full write trace remains incomplete, prior diagnostic FAIL retained. C/UP-Ccompact mandatory combined reference; no later implementation authority.
