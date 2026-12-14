@@ -1,3 +1,9 @@
+## MAIN X – HEALTH Revision III / No-FIRE native feasibility (2026-12-14)
+
+Ägarens "ok, fortsätt" efter förslag om teknisk kvalificering auktoriserar avgränsad HEALTH-lab enligt [arbetsorder](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716270442). Tillåt isolerade diagnostiska A1C-rebuild, D (38 exakta tabellbyten), F (endast borttagen frivillig FIRE-omstart), DF (kombinerat), bygge och emulatorprov. Bevara frysta original och all skyddad mekanik, P1/P2/Bristningen, neutral-/mixed-input-spärr, titel/meny/lösenord/RESET/progression, musik/FRI/coda. Ingen ny timer/glidbudget/soft-overlay, ny geometri, permanent RAM eller automatiskt disponerad reserv. Ingen produktintegration, RD XII, merge eller release. Resultat ska granskas av MAIN före separat nästa mandat.
+
+---
+
 ## MAIN X – Ägarens uttryckliga FIRE-beslut (2026-12-14)
 
 Ägaren: "Ja ingen fire knapp som startar om. Det har jag redan skrivit". FIRE får inte frivilligt starta om rummet under pusselspel, glidning eller händelselås. Tidigare väntande FIRE-beslut är avslutat; tidigare R2-snapshot och status är historiska i denna del. Bevara befintliga FIRE-funktioner utanför pusselspelet, fysisk RESET och befintlig riktnings-/neutralspärr; ingen ny mixed-input-semantik antagen. Bristningens dödliga kontakt förblir enda framtvingade rumsomstart. Exakt Revision III utan dödlig timer/glidbudget och befintlig icke-dödlig P2-linje kvarstår. [Ägarbeslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716205160). Oberoende PUSSEL LOGIK-granskning accepterad på designmodell/statisk nivå med begränsningar enligt [MAIN-mottagning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7716159712). Ingen implementation, HEALTH native feasibility, RD XII, merge eller release auktoriserad genom detta beslut.
