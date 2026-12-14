@@ -1,3 +1,9 @@
+## MAIN IX – melodivolym 1 på B+ V6 (2026-12-14)
+
+Användaren upplever melodistämman som för hög och godkänner MAIN:s förslag med "Ok, fortsätt". Endast ScoreV1:s 20 värden $02→$01; befintlig paus och $01 bevaras. Bas, brus, cues, tondata, grafik, regler, titel/coda oförändrade. Separat HEALTH XIII-lab V6-M1, inte ändring av fryst V6. [Order](https://github.com/Odourman/mellanrum/blob/7f4e506effde98910552c7225471f64ae4837ee7/docs/MAIN_IX_HEALTH_XIII_MELODY_VOLUME_CORRECTION_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7693561147). Aktiveras genom ägarens överlämning. Ingen senare fas eller produktionsintegration.
+
+---
+
 ## MAIN IX – musik och uthållig andra Närvaro till HEALTH XIII (2026-12-14)
 
 Användaren: "bra, fortsätt" efter MAIN IX:s mottagningsgranskning och preliminära val. Tolkas som avgränsat isolerat native-labmandat, inte slutlig mänsklig konstacceptans eller produktion. Fifteen Room Score, vågmodellen, B+ andningsbrus prioriterat och B jämförelse. Musiken fortsätter; brus underordnat. Bristningen C, UP-Ccompact, resursåtervinning, titel/coda, regler, gamla styrspärrar och P1-hastighet skyddas. [Arbetsorder](https://github.com/Odourman/mellanrum/blob/642f4ed67f6b7c519ed640cc55397d7495de7bf2/docs/MAIN_IX_HEALTH_XIII_SCORE_AND_SUSTAINED_PRESENCE_ORDER_2026-12-14.md), [Issue85](https://github.com/Odourman/mellanrum/issues/85); aktivering genom ägarens överlämning. B får inte automatiskt ersätta B+ som slutlig design. Ingen seam/pusselrevision, produktionsintegration, merge eller release.
