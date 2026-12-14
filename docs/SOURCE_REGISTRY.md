@@ -1,3 +1,9 @@
+## MAIN VIII — unseen Presence source-only intake (2026-12-14)
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/3c19e6ddeccbc037d84d835f7079d925e0a630c5/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_INTAKE_2026-12-14.md); [immutable design](https://github.com/Odourman/mellanrum/tree/795553876eeed5299f3c0c152b20fd968cf65b8f/design/unseen-presence-c-base-20261214), [Issue84](https://github.com/Odourman/mellanrum/issues/84), [full ZIP](https://drive.google.com/file/d/1zd2Qm5ktXFq-gdN7fZ8UKbabCOx1Qkh1/view) SHA256614993f2690691284cd6e8b619c230da2b194486d99a2e6776eeb9d61bc77000, [source ZIP](https://drive.google.com/file/d/1Clg6Bd9c7RTba3tfuy52f14N5LIKyTbo/view) SHA256215afccd68f5430a7ebda719b8333770a48b6aca8b85d958ed9cbdb6dfc2071a. MAIN actual manifest and model/data reproduction PASS. Recommendation UP-Ccompact, owner choice pending, no native or implementation authority.
+
+---
+
 ## MAIN VIII — C carry-forward and unseen Presence design order (2026-12-14)
 
 [New source-only order](https://github.com/Odourman/mellanrum/blob/3ac449e4c81641a72706f6b707cf0ea21d89ee2c/docs/MAIN_VIII_UNSEEN_PRESENCE_DESIGN_ORDER_C_BASE_2026-12-14.md), binding user C-preservation decision recorded. Exact C source and ROM pinned via HEALTH XII final intake; live PR82 unchanged, C Drive metadata confirmed. Design only, no native evidence or ROM changes in this step.
