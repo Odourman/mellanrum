@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — DYAD11 exact score input recovered (2026-12-14)
+
+**Phase:** HEALTH_XIII_BASE_REBUILD_AND_BASS_DIAGNOSTIC_REPORTED_PASS / EXACT_SCORE_GITHUB_READBACK_PASS / OWNER_FORWARD_REQUIRED / DYAD11_BUILD_AND_QUALIFICATION_NOT_RUN / PR82_FROZEN.
+
+[Exact approved score](https://github.com/Odourman/mellanrum/blob/b3c88e7040da812f49fece2baec408f62c4d0423/design/MAIN_IX_20261214_BALANCED_DYAD_APPROVED/data/score.json) · [Input unblock](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7703265029). MAIN read actual original compact ZIP, CRC and62/62 hashes, extracted score114203B SHA25696b0bb7d5e90ef7ea438375747a5133e5aafbe6a9e9172bf127879a1b2c02f82, Git blob b94fd79efcae40f16c198ccbcb5e583e6aea6f92 matches original bytes and live readback, 15x64/42 pairs. Cross-chat attachment no longer needed for score. HEALTH reported diagnostics1590 cases/318 dips fixed; not MAIN-reproduced. Full archive publication remains pending, no product changes. Existing order unchanged; no later phase.
+
+---
+
 ## CURRENT — MAIN IX — balanced dyad native lab authorized (2026-12-14)
 
 **Phase:** OWNER_BALANCED_DYAD_MODEL_ACCEPTED / OWNER_BOUNDED_NATIVE_LAB_ASSENT / HEALTH_XIII_DYAD11_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NATIVE_NOT_RUN / PR82_FROZEN.
