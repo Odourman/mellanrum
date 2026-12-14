@@ -1,3 +1,11 @@
+## CURRENT — MAIN VIII — UP-Ccompact native feasibility blocked (2026-12-14)
+
+**Phase:** HEALTH_UP_CCOMPACT_BUILD_PASS_ACCEPTED / TECHNICAL_PARTIAL_PASS_BOUNDED / STRICT_VISUAL_FAIL / LAB_BLOCKED / CORRECTION_AUTHORIZATION_PENDING / C_LAB_FROZEN / PR82_FROZEN / NO_PRODUCT_INTEGRATION.
+
+[MAIN blocked intake](https://github.com/Odourman/mellanrum/blob/79397aed11e393328aad6c070778e053fcfb3825/docs/MAIN_VIII_UP_CCOMPACT_BLOCKED_INTAKE_2026-12-14.md). Frozen diagnostic source ff27310c855a0d96c64ddae3edd430c11df8cede, ROM SHA256d5366ed3fd6a7fe956d550e23a95f3d666a65f851c781cbe9f0d6b16da52dcd2. Actual 4771 manifest,15 Git blobs,4 analysis replays exact; 543/612 pixel PASS,69 FAIL (11B41/14B28),1184 unexpected pixels. 54B bank3 reserve,15/43/58 bounded post-read cycles, no new RAM, 858 event audio records and1200x6 coda exact. Recommend separately authorized minimal same-art renderer correction; no new work activated. C accepted base ef2e27cf407e1566a440d11a0685af1ab0eb6720 SHA256543b459718c8c5f28ae13a8c073ecbfd416e1f44bde3218bee438439f1e14be1 and recovery protected, not superseded by failed lab. Full fatal/shield and lock-edge regression gaps remain. PR82 HEAD unchanged; no later seam/puzzle work, RD XII activation, integration or release. Earlier PR82 PACHINKO intake remains separate.
+
+---
+
 ## CURRENT — MAIN VIII — UP-Ccompact selected for HEALTH feasibility (2026-12-14)
 
 **Phase:** OWNER_UP_CCOMPACT_LAB_ASSENT / HEALTH_XII_UP_CCOMPACT_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / C_LAB_FROZEN / PR82_FROZEN / RD_XII_STANDBY / NO_PRODUCT_INTEGRATION.
