@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Anti-random / P2 deadline design trial (2026-12-14)
+
+**Phase:** PUSSELDESIGN_III_SOURCE_ONLY_TRIAL_AUTHORIZED / OWNER_FORWARD_REQUIRED / DESIGN_RESULT_PENDING / OWNER_FINAL_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_LOCKED / FIRST_AND_SECOND_REVISION_FROZEN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713878506). Owner preferences and interpretation in DECISIONS. Compare untimed topology, P2 real-time deadline and glide budget; no mandatory safe-state restart in underlying untimed graph, timed exception experimental only. P1/P2/Bristningen distinct. Exact A1C37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390; I5535bb53e33de4d79126528b6a844bce28932931; IIb14ac800937733ee28e07aceeb28e3f953c49ecb; PR82 draft frozen2a4807612b193496eb534669199ce20634f63d70. No final selection, implementation, native work, merge or release. Historical69/1184 NOT_RUN; full Stella all-TIA/exhaustive dummy bus INCONCLUSIVE. Existing evidence not superseded.
+
+---
+
 ## CURRENT — MAIN IX — Revision II MAIN reviewed / owner choice pending (2026-12-14)
 
 **Phase:** REVISION_II_DESIGN_READY_MAIN_MODEL_CHECKED / OWNER_FINAL_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_LOCKED / FIRST_REVISION_FROZEN / PR82_FROZEN.
