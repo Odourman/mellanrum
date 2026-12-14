@@ -1,3 +1,9 @@
+## MAIN IX — Final puzzle revision design intake (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7712300351) · [Design publication](https://github.com/Odourman/mellanrum/tree/5535bb53e33de4d79126528b6a844bce28932931/design/final-puzzle-revision-20261214) · [Drive ZIP](https://drive.google.com/file/d/1Pp7uwARBshUL4vymyIP-6-FvlhHIiZbX/view) · [HTML](https://drive.google.com/file/d/1L0i2HtYnFHibhxHTCfkUPmITG7VA4S4X/view). ZIP1090849B SHA256a5855b5af899c7355997d5c7859e4c1a2630fdff5e89f8455871964888904ad2,32/32 manifest,3 exact GitHub/Drive artifacts, MAIN separate settled/event graph checks and JS model rerun PASS. SOURCE_ONLY, human acceptance and independent PUSSEL LOGIK pending; no new native proof or implementation.
+
+---
+
 ## MAIN IX — final puzzle revision source-only order (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/4e9d465ebf18d5e4dd2ef3e53657ea5eaa6c620b/docs/MAIN_IX_FINAL_PUZZLE_REVISION_ORDER_2026-12-14.md) · [Issue87](https://github.com/Odourman/mellanrum/issues/87) · [A1C locked input tree](https://github.com/Odourman/mellanrum/tree/37d611642f0f6aff39724f3028f91d7220c7ca31/experiments/health_xiv_a_seam01_20261214/candidate) · [XV-B resource intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7711250761) · [Prior owner-directed design scope](https://github.com/Odourman/mellanrum/blob/1fb43f17b7c02442c41c6fb7d5d9842980f13fb5/docs/MAIN_VIII_PRESENCE_REVISION_DESIGN_FEASIBILITY_ORDER_2026-12-13.md). SOURCE_ONLY, no new design canon or native proof yet.
