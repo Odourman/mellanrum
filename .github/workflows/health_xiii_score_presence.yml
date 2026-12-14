@@ -37,16 +37,16 @@ jobs:
             sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y --no-install-recommends libsdl2-2.0-0 libgl1
           fi
           if ldd work/gopher2600 | grep 'not found'; then exit 1; fi
-          echo '8be4546b982563cd23b927bbd0931cbdd47a28dd0b3ce253677e4790cf181c43  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v5/r3.bin' | sha256sum -c
-          echo '6e21a24af1d6e9161739d54c20e10a1bcc6abaddf94a071982291a071fce3b33  experiments/health_xiii_score_presence_20261214/candidates/B_v5/r3.bin' | sha256sum -c
+          echo 'ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6/r3.bin' | sha256sum -c
+          echo 'c479fefdcc216ceb78fb63f8f9e2bb6885591dc0dcff8d9b98c6d075b7a24fae  experiments/health_xiii_score_presence_20261214/candidates/B_v6/r3.bin' | sha256sum -c
           echo 'd96a2164f1890ab9741f453783e8f63cd3a8762a528699d58d6c5d325a0ade5a  experiments/health_xiii_score_presence_20261214/candidates/music_v4/r3.bin' | sha256sum -c
-      - name: Full Bplus v5 native regression
+      - name: Full Bplus v6 native regression
         run: |
           set -euo pipefail
           if [ "${{ matrix.shard }}" = 0 ]; then
-            python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v5 --oracle work/oracle --gopher work/gopher2600 --out evidence/control --suite control --timeout 120
+            python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6 --oracle work/oracle --gopher work/gopher2600 --out evidence/control --suite control --timeout 120
           fi
-          python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v5 --oracle work/oracle --gopher work/gopher2600 --out evidence --shard ${{ matrix.shard }} --shards 32 --timeout 900 | tee evidence/run.log
+          python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6 --oracle work/oracle --gopher work/gopher2600 --out evidence --shard ${{ matrix.shard }} --shards 32 --timeout 900 | tee evidence/run.log
           python3 -c 'import json; d=json.load(open("evidence/shard_summary.json")); assert d["pass"], d'
       - uses: actions/upload-artifact@v4
         if: always()
@@ -87,14 +87,14 @@ jobs:
             sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y --no-install-recommends libsdl2-2.0-0 libgl1
           fi
           if ldd work/gopher2600 | grep 'not found'; then exit 1; fi
-          echo '8be4546b982563cd23b927bbd0931cbdd47a28dd0b3ce253677e4790cf181c43  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v5/r3.bin' | sha256sum -c
-          echo '6e21a24af1d6e9161739d54c20e10a1bcc6abaddf94a071982291a071fce3b33  experiments/health_xiii_score_presence_20261214/candidates/B_v5/r3.bin' | sha256sum -c
+          echo 'ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6/r3.bin' | sha256sum -c
+          echo 'c479fefdcc216ceb78fb63f8f9e2bb6885591dc0dcff8d9b98c6d075b7a24fae  experiments/health_xiii_score_presence_20261214/candidates/B_v6/r3.bin' | sha256sum -c
           echo 'd96a2164f1890ab9741f453783e8f63cd3a8762a528699d58d6c5d325a0ade5a  experiments/health_xiii_score_presence_20261214/candidates/music_v4/r3.bin' | sha256sum -c
-      - name: 1600-frame exact score trace B and Bplus v5
+      - name: 1600-frame exact score trace B and Bplus v6
         run: |
           set -euo pipefail
           for v in B Bplus; do
-            python3 experiments/health_xiii_score_presence_20261214/score_native.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/${v}_v5 --gopher work/gopher2600 --design experiments/health_xiii_score_presence_20261214/design/data --out evidence/$v --mode $v --room ${{ matrix.room }} --frames 1600
+            python3 experiments/health_xiii_score_presence_20261214/score_native.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/${v}_v6 --gopher work/gopher2600 --design experiments/health_xiii_score_presence_20261214/design/data --out evidence/$v --mode $v --room ${{ matrix.room }} --frames 1600
           done
       - uses: actions/upload-artifact@v4
         if: always()
