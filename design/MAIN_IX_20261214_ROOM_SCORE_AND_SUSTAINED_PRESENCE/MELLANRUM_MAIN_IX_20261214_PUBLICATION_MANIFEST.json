@@ -1,0 +1,84 @@
+{
+  "classification": "SOURCE_ONLY",
+  "base_commit": "434638768bd00c74b7ba8e39e09299d42d53879f",
+  "rom_sha256": "dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54",
+  "full_archive": {
+    "name": "MELLANRUM_MAIN_IX_20261214_COMPLETE.zip",
+    "bytes": 23981796,
+    "sha256": "2cd935fc1c06ff6310f310dd90a83f2d439bdce15f31f9506dda480b17b14bc3"
+  },
+  "parts": [
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_AUDIO_COMPARISONS.zip",
+      "bytes": 1252701,
+      "sha256": "c2678daa45b4cd24fe2dd90f763fd0c40634397128a46d4556d9a6ac4080d622",
+      "git_blob_sha1": "852c8905d8b1860a942821d958676061b4def36a"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_MUSIC_01_08.zip",
+      "bytes": 2099041,
+      "sha256": "a905b91ddc947394a75d3ed774588e516d5577990c19ebe0ec44e10606ea2c0c",
+      "git_blob_sha1": "6eec2213fe952e036cc216fbfe75393e3c032dd3"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_MUSIC_09_15.zip",
+      "bytes": 1834555,
+      "sha256": "f47d603adde9d713bee003357f5ae36b58a9c6ae3add51da094d6bc9f06c98da",
+      "git_blob_sha1": "ccc7cc4a586e71c26242a1d6d67db0a641308e2d"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_MUSIC_MEDLEY.mp3",
+      "bytes": 2000516,
+      "sha256": "32628f91295f53d8508b1a4755bb635f5e0b8079bc31f62c8e23276cbfb9988f",
+      "git_blob_sha1": "879190376d3a2e8ce961907c84a5d1db5285481c"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_PLATEAU_ALTERNATIVES.zip",
+      "bytes": 992420,
+      "sha256": "39707cea931a3d113a69cf5b65ec322f285b08d4a695617a9f97371977721d08",
+      "git_blob_sha1": "6f7db7156b6be90eac2d8e5952ce159af47ca19e"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_PRESENCE_01_07.zip",
+      "bytes": 1395694,
+      "sha256": "a5a9ce4a971f9fb2356d6a3cfd1b7cdb94eb4e928ad5d3cb3316cb5b34b60d9d",
+      "git_blob_sha1": "fd264eea4f3508dd09e04e879bf52a6bbc962ae2"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_PRESENCE_08_12.zip",
+      "bytes": 2073542,
+      "sha256": "f24f24e3c4e66c54f728ce6b052dd2f82dc60da6de2df907f39beaed9711eefa",
+      "git_blob_sha1": "63763efcc22d1f82ec924b1be34efff928a2ba17"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_PRESENCE_13_15.zip",
+      "bytes": 2061453,
+      "sha256": "b094552f6792b56b4d0ab5818bc7d6fe17c438c15882bd87a7eec8e6d9aa6ffe",
+      "git_blob_sha1": "3b5e0667b7e8792df01948371a59656d1aca91bf"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_PRESENCE_MEDLEY.mp4",
+      "bytes": 7099164,
+      "sha256": "a0e7113b2463630b864a1fb979fdcbe00696163a96a2c295e9549d1b29980aa8",
+      "git_blob_sha1": "93941d5b1fc6d6e3a5adcfd6cce107860d98b193"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_REPORT.md",
+      "bytes": 26515,
+      "sha256": "0c816fc3e6e76b6c91131e61b50eb76c6ed9ef866cf22a3e4a3f1e3910e450a7",
+      "git_blob_sha1": "55b59d6e0a74776b0b40ed54a14c673dfbdbfd3b"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_SHA256SUMS.txt",
+      "bytes": 53003,
+      "sha256": "4d6cf8ae3c5e15eac8f619575a49b51cb24c4ed102ce5f4c37533d4db66aee9e",
+      "git_blob_sha1": "7e6b5a92b6ccc081089334232644b9a362c82cc3"
+    },
+    {
+      "name": "MELLANRUM_MAIN_IX_20261214_SOURCE.zip",
+      "bytes": 4733483,
+      "sha256": "6dffc128b4e22444c6de9e3e361ffcd950cf43b6a3640ab4eb0c7f3ebbc1cb44",
+      "git_blob_sha1": "823d0e8acaeaca4984eb8196e4432901b17a03e4"
+    }
+  ]
+}
