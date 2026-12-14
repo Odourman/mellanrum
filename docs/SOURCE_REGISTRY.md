@@ -1,3 +1,9 @@
+## MAIN IX — DYAD11 native bounded delivery (2026-12-14)
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7704969799) · [Report](https://github.com/Odourman/mellanrum/blob/858d694cd1c0592ab21305d817ea0857b32e9bf1/experiments/health_xiii_dyad11_20261214/REPORT_DYAD11.md) · [CI](https://github.com/Odourman/mellanrum/actions/runs/49318474100) · [Evidence index](https://github.com/Odourman/mellanrum/blob/858d694cd1c0592ab21305d817ea0857b32e9bf1/experiments/health_xiii_dyad11_20261214/EVIDENCE_INDEX.json). Source8788708635d089b954fc10a632d657e521a7d700; publication858d694cd1c0592ab21305d817ea0857b32e9bf1; ROM SHA2569b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea. [ROM](https://drive.google.com/file/d/1YiwCsJcs6onw19XUEAEhA_8-nLVEi29V/view), [audio](https://drive.google.com/file/d/1-G66jVFHqbMBIPp-Y6xqCghdS2z0xoMG/view), [video](https://drive.google.com/file/d/1NVaUrt-FaAiP8GIH_Nmm4FjtW5TAwbyk/view). Archive61347466B SHA2568c66136c9f9aff337fb5029959320c7916bd55785b18e9d75fae3b7479374705,9206 payloads supplier-verified; MAIN metadata only for Drive; actual binary score decode960/960 and delta1574/0/0/0 checked, CI46 success/1 cancelled. No independent rerun or release.
+
+---
+
 ## MAIN IX — exact approved DYAD11 score published (2026-12-14)
 
 [score.json](https://github.com/Odourman/mellanrum/blob/b3c88e7040da812f49fece2baec408f62c4d0423/design/MAIN_IX_20261214_BALANCED_DYAD_APPROVED/data/score.json), commit b3c88e7040da812f49fece2baec408f62c4d0423, blob b94fd79efcae40f16c198ccbcb5e583e6aea6f92, 114203B SHA25696b0bb7d5e90ef7ea438375747a5133e5aafbe6a9e9172bf127879a1b2c02f82. Lossless transfer from original compact ZIP verified via original Git blob hash and exact readback. Preserve UTF-8 bytes/no final newline. [Unblock](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7703265029). Full source ZIP remains local; score alone sufficient to resume existing generator. No new ROM proof.
