@@ -1,3 +1,11 @@
+## CURRENT — MAIN IX — PUSSELDESIGN II geometry revision authorized (2026-12-14)
+
+**Phase:** PUSSELDESIGN_II_SOURCE_ONLY_AUTHORIZED / OWNER_FORWARD_REQUIRED / DESIGN_RESULT_PENDING / A1C_LOCKED / FIRST_REVISION_FROZEN / PR82_FROZEN.
+
+[Order](https://github.com/Odourman/mellanrum/blob/ccee51d573c226a5f70c420f7a8d672d7e6701bd/docs/MAIN_IX_PUSSELDESIGN_II_GEOMETRY_DIFFICULTY_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7712426531). A1C source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. First revision5535bb53e33de4d79126528b6a844bce28932931 preserved. Target weak rooms, exact data-only map feasibility, three-way model, no new mechanics or ROM; no human/independent/native PASS. Historical69/1184 NOT_RUN and full bus/Stella trace INCONCLUSIVE. Owner final selection and later scope separate.
+
+---
+
 ## CURRENT — MAIN IX — Final puzzle revision MAIN reviewed / human gate (2026-12-14)
 
 **Phase:** DESIGN_READY_FOR_HUMAN_REVIEW_MAIN_MODEL_CHECKED / OWNER_DESIGN_DECISION_PENDING / PUSSEL_LOGIK_NOT_AUTHORIZED / A1C_LOCKED / DYAD11_FROZEN / PR82_FROZEN.
