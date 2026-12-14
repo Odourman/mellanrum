@@ -1,3 +1,9 @@
+## MAIN VIII — GRAPHICS/AUDIO III sustained Presence design addendum (2026-12-14)
+
+[Addendum](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md); original music order0b6f3e839a6b62aa3d21d38a054da77bec5a8b30. Actual live source EventFrames/effectTimer and Drive metadata checked; eight private reference images recovered with verified manifest. No public notation copies, no product changes. Exact timings open for owner selection after models.
+
+---
+
 ## MAIN VIII — room score source-only design order (2026-12-14)
 
 [Version-locked design order](https://github.com/Odourman/mellanrum/blob/0b6f3e839a6b62aa3d21d38a054da77bec5a8b30/docs/MAIN_VIII_GRAPHICS_AUDIO_ROOM_SCORE_VARIATIONS_ORDER_2026-12-14.md); actual current music_original.inc and prior art/audio README checked on pinned sources. Owner-supplied sheet images to be forwarded privately to specialist; no public reproduction. No new ROM or native evidence.
