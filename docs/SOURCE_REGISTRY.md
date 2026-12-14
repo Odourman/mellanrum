@@ -1,3 +1,9 @@
+## MAIN X — Anti-random / P2 deadline SOURCE_ONLY trial order (2026-12-14)
+
+[Order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713878506). Design-only comparator; use immutable A1C and revisions I/II linked below, no new evidence/native artifact or approved canon. P2 timer not yet accepted. Owner forwarding required.
+
+---
+
 ## MAIN IX — PUSSELDESIGN II final design intake (2026-12-14)
 
 [MAIN review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7713177782) · [Design publication](https://github.com/Odourman/mellanrum/tree/b14ac800937733ee28e07aceeb28e3f953c49ecb/design/pusseldesign-ii-geometry-20261214) · [Drive ZIP](https://drive.google.com/file/d/1Udj2WPe74341HPizu2GhBRE2dQYuQ2LS/view) · [HTML](https://drive.google.com/file/d/10mZ3qAG3dLh772vQD1aFBHpkzl8P2sBW/view). ZIP1916971B SHA25655731edbc1b2df955040f6e2c61a709dc6435aeceff6c103f68d27f743ae8f1f,51/51 manifest,3 exact GitHub/Drive artifacts, MAIN separate settled/event graph checks and JS tests PASS, actual36 old ROM byte values/table deltas,720 normal cell masks/72 alternate pairs/35 protected table ranges checked. SOURCE_ONLY, owner choice and independent PUSSEL LOGIK pending; no new native proof or implementation.
