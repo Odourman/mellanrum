@@ -1,3 +1,9 @@
+## MAIN IX – M1 avgränsad teknisk mottagning (2026-12-14)
+
+HEALTH XIII:s M1-leverans accepteras inom volymuppdragets scope. MAIN jämförde faktiskt båda GitHub-ROM:ernas 16384 byte och full music_original.inc: exakt 20 godkända 02→01 på offset3389,3390,3392–3409, paus oförändrad, övriga byte och ljudkälltext identiska. Live CI15/15 och Drive metadata kontrollerade. [Rapport](https://github.com/Odourman/mellanrum/blob/54834858e641bb2b7f9116cb025f0e7914010a9e/experiments/health_xiii_v6_m1_20261214/REPORT_M1.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7694299917). M1 skyddas som separat lyssningskandidat; ägarens konstnärliga godkännande och full V6/M1-intag kvarstår. Ingen senare fas, produktion eller release auktoriserad.
+
+---
+
 ## MAIN IX – melodivolym 1 på B+ V6 (2026-12-14)
 
 Användaren upplever melodistämman som för hög och godkänner MAIN:s förslag med "Ok, fortsätt". Endast ScoreV1:s 20 värden $02→$01; befintlig paus och $01 bevaras. Bas, brus, cues, tondata, grafik, regler, titel/coda oförändrade. Separat HEALTH XIII-lab V6-M1, inte ändring av fryst V6. [Order](https://github.com/Odourman/mellanrum/blob/7f4e506effde98910552c7225471f64ae4837ee7/docs/MAIN_IX_HEALTH_XIII_MELODY_VOLUME_CORRECTION_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7693561147). Aktiveras genom ägarens överlämning. Ingen senare fas eller produktionsintegration.
