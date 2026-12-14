@@ -1,3 +1,9 @@
+## MAIN IX — approved balanced dyad source and native lab (2026-12-14)
+
+[Order](https://github.com/Odourman/mellanrum/blob/c912bdb9eaf76e0bb75c96a29f8c65c7af172743/docs/MAIN_IX_HEALTH_XIII_BALANCED_DYAD_NATIVE_LAB_ORDER_2026-12-14.md) · [Issue85](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7702729209). Local authoritative full package MELLANRUM_DYAD_BALANCED_1_1_COMPLETE.zip 104597544B SHA256acc680d9391515c80da9fc80dcc6fb87d8cefc7684522820458647f17e007ccc, manifest07311fa079bb49f99f5ac25da9704b17047c098f45abef33fe2700c12830553c, exact score.json96b0bb7d5e90ef7ea438375747a5133e5aafbe6a9e9172bf127879a1b2c02f82. Compact owner-forward MELLANRUM_BALANCED_DYAD_NATIVE_HANDOFF.zip 89759B SHA256fca50e4db57a9f34c72a53dec7c0f91e95575461e98efb0fa59a2ee72caa1e4d (unchanged source/data subset). MAIN actually checked all payload hashes, actual score tuples and M1 live source; no native evidence, external ZIP publication pending. Model acceptance not release. Source registry is navigation, exact approved archive controls.
+
+---
+
 ## MAIN IX — sparse dyad score source-only trial (2026-12-14)
 
 [Order](https://github.com/Odourman/mellanrum/blob/3d334744f381920879045ccbb8e1120163c90d2a/docs/MAIN_IX_GRAPHICS_AUDIO_III_MINIMAL_DYAD_SCORE_ORDER_2026-12-14.md). M1 ROM metadata and original score report checked live; 15-room sustained dyad audition only. [M1 audio](https://drive.google.com/file/d/1FFmzOS2IXqETeY7uJcj-5C4uxPYMWw7x/view) is native comparison, not new design output. No new ROM or native proof. Earlier M1 exact binary-delta intake unchanged.
