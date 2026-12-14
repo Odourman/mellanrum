@@ -1,3 +1,13 @@
+## CURRENT — MAIN IX — DYAD11 bounded intake / native listening pending (2026-12-14)
+
+**Phase:** DYAD11_EXACT_BINARY_SCORE_MAIN_CHECKED / NATIVE_LAB_PASS_BOUNDED / OWNER_NATIVE_LISTENING_PENDING / PR82_FROZEN / NO_LATER_SCOPE.
+
+Source8788708635d089b954fc10a632d657e521a7d700, ROM SHA2569b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea, 16384B. MAIN IX bounded intake 2026-12-14: actual M1 and DYAD11 GitHub 16384B ROM blobs compared, 1574 deltas bank0 only (operand offset1371 01→00 and score tables1792–3462), no outside delta. Direct binary decoding at pair tables1792/2048, room tables2304+64r, codebooks3264/3281/3298/3315/3352/3389/3426: 960/960 exact approved tuples. 16 candidate tree blobs compared, only music_original.inc and r3.bin changed; code prefix exact except SBC #0, BreathCode exact; publication blob same d7f59388039ba98fec245468097846ce3c66169b. Live Actions49318474100 head8c083d272826d90d9f2adb75e8d49baade4da030 completed CANCELLED, 46 success/1 cancelled audio(7) during restore, exact room08 local native substitute reported by HEALTH not MAIN-reproduced. Drive ROM/audio/video/index and four archive parts metadata match evidence index; no full archive reassembly or independent native rerun/listening by MAIN. Supplier 48000 score/bass frames, 1331 pixel pairs, 1052 sound priority, 72 changed overscan timestamps (not exact effect timing), positive previous bounds; reduced breath1194 vs2402 first-loop,826 second-loop; A/V approximate, full Stella trace INCONCLUSIVE. Accept bounded technical audition candidate only, not product or independent verification. Owner audition pending. M1 and PR82 draft/unmerged head2a4807612b193496eb534669199ce20634f63d70 remain frozen. No later scope.
+
+[MAIN review](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7704969799) · [Supplier](https://github.com/Odourman/mellanrum/issues/85#issuecomment-7704435287) · [ROM](https://drive.google.com/file/d/1YiwCsJcs6onw19XUEAEhA_8-nLVEi29V/view) · [A/B](https://drive.google.com/file/d/1-G66jVFHqbMBIPp-Y6xqCghdS2z0xoMG/view) · [Video](https://drive.google.com/file/d/1NVaUrt-FaAiP8GIH_Nmm4FjtW5TAwbyk/view).
+
+---
+
 ## CURRENT — MAIN IX — DYAD11 exact score input recovered (2026-12-14)
 
 **Phase:** HEALTH_XIII_BASE_REBUILD_AND_BASS_DIAGNOSTIC_REPORTED_PASS / EXACT_SCORE_GITHUB_READBACK_PASS / OWNER_FORWARD_REQUIRED / DYAD11_BUILD_AND_QUALIFICATION_NOT_RUN / PR82_FROZEN.
