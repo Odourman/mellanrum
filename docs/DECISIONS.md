@@ -1,3 +1,9 @@
+## MAIN VIII – musikvariation per rum före seam-arbetet (2026-12-14)
+
+Användaren vill granska musiken innan nästa grafikfas och beställer prompt till GRAPHICS/AUDIO. Bindande krav: F-dur/D-moll, 72 BPM, 4/4, Fadd9, Dm7, Bb6, Bb, Csus4, C samt enstaka F-moll. Användarens Twin Peaks-notbilder är analysreferens för 15 originalvariationer, inte mandat att kopiera melodier. [Designorder](https://github.com/Odourman/mellanrum/blob/0b6f3e839a6b62aa3d21d38a054da77bec5a8b30/docs/MAIN_VIII_GRAPHICS_AUDIO_ROOM_SCORE_VARIATIONS_ORDER_2026-12-14.md). SOURCE_ONLY, lyssningsprov före native-beslut. Befintlig avslutning, Bristningen C, UP-C kompakt, resursåtervinning och spelregler skyddas. Seam- och pusselarbete skjuts upp. Ingen ROM-ändring/integration/release.
+
+---
+
 ## MAIN VIII – UP-C kompakt: avgränsad pixelkorrigering godkänd (2026-12-14)
 
 Användaren: "ok, fortsätt" som svar på MAIN:s föreslagna korrigeringsmandat. HEALTH XII får slutföra avgränsad same-art native-korrigering av de rapporterade felen i 11B/14B och återstående regressioner. [Bindande order](https://github.com/Odourman/mellanrum/blob/1f7b92baa8dc09c25606ed89168b1ff53e724de5/docs/MAIN_VIII_HEALTH_XII_UP_CCOMPACT_PIXEL_CLOSURE_ORDER_2026-12-14.md). Bristningen C och UP-C kompakt samt resursåtervinningen skyddas; ingen sänkt pixeltröskel, automatisk reservdesign eller senare generell seam-/pusselrevision. Aktiveras genom användarens överlämning. Ingen produktionsintegration, merge eller release.
