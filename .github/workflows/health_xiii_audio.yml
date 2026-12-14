@@ -1,0 +1,48 @@
+name: HEALTH XIII native score and sustained phase traces
+on:
+  push:
+    branches: ['experiments/health-xiii-score-sustained-presence-20261214']
+    paths: ['.github/workflows/health_xiii_audio.yml', 'experiments/health_xiii_score_sustained_presence_20261214/score_trace.py', 'experiments/health_xiii_score_sustained_presence_20261214/design/data/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      max-parallel: 25
+      matrix:
+        variant: [music_only,B,Bplus]
+        room: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore approved Gopher exact binary
+        working-directory: experiments/health_xiii_score_sustained_presence_20261214
+        run: |
+          set -euo pipefail
+          mkdir -p kit/kit/bin
+          curl -fL --retry 5 --retry-all-errors https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o kit/kit/bin/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  kit/kit/bin/gopher2600' | sha256sum -c
+          chmod +x kit/kit/bin/gopher2600
+          if ldd kit/kit/bin/gopher2600 | grep 'not found'; then sudo apt-get install -y --no-install-recommends libsdl2-2.0-0 libgl1 || (sudo apt-get update -o Acquire::Retries=3 && sudo apt-get install -y --no-install-recommends libsdl2-2.0-0 libgl1); fi
+          ! ldd kit/kit/bin/gopher2600 | grep 'not found'
+      - name: Trace idle score and cosmetic clock for full loops
+        working-directory: experiments/health_xiii_score_sustained_presence_20261214
+        run: |
+          set -euo pipefail
+          n=1600
+          if [ ${{ matrix.room }} -ge 12 ]; then n=3200; fi
+          python3 score_trace.py ${{ matrix.variant }} ${{ matrix.room }} "$n"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xiii-score-${{ matrix.variant }}-${{ matrix.room }}
+          path: |
+            experiments/health_xiii_score_sustained_presence_20261214/score_native/**/test.script
+            experiments/health_xiii_score_sustained_presence_20261214/score_native/**/run.log
+            experiments/health_xiii_score_sustained_presence_20261214/score_native/**/trace.json
+          retention-days: 30
