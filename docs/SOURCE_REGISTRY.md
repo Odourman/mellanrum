@@ -1,3 +1,9 @@
+## MAIN IX — HEALTH XV-B bank2 resource order (2026-12-14)
+
+[Order](https://github.com/Odourman/mellanrum/blob/d76d712d83c206403782d4155da61ef574ecf928/docs/MAIN_IX_HEALTH_XV_B_BANK2_RESOURCE_RECOVERY_ORDER_2026-12-14.md) · [Issue](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709851627) · [A1C intake](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709531514). A1C source37d611642f0f6aff39724f3028f91d7220c7ca31 ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390; [source-only resource audit](https://github.com/Odourman/mellanrum/tree/7050a8ea921b01c838478e196cf82b7f0064c3e5/research/health_xiv_seam_resource_20261214). No new certified bytes, no historical waiver, no product changes.
+
+---
+
 ## MAIN IX — HEALTH XV A1C final delivery intake (2026-12-14)
 
 [MAIN review](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7709531514) · [Supplier](https://github.com/Odourman/mellanrum/issues/86#issuecomment-7708939008) · [Evidence publication](https://github.com/Odourman/mellanrum/tree/2615008fedcca85a5ba07df095b455186f77d007/reports/health_xv_a1c_20261214) · [Drive evidence index](https://drive.google.com/file/d/1vABSuZtJH3wOb3zxK1c92bfoqOJfmgao/view). Source37d611642f0f6aff39724f3028f91d7220c7ca31, ROM SHA25674a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390. Actual reconstructed archive51383991B SHA2560536153be48c0055c32ce815ee7d674ae5d6319dd3a9fa9cab0f617f990bf465,16127/16127 manifest verified by MAIN;1331 image pairs/8840 actual deltas,0 outside allowed area; raw audio48000 frames/288000 writes exact; live CI47/47. Actual bank3 tail4B supersedes erroneous earlier5B. Historical69/1184 NOT_RUN; no all-gates or release claim. Owner adoption/next mandate pending.
