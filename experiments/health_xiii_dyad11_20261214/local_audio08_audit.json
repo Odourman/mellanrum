@@ -1,0 +1,34 @@
+{
+  "room": "08",
+  "first_noise": 1,
+  "second_noise": 0,
+  "m1_noise": 33,
+  "first_owners": {
+    "melody": 1549,
+    "noise": 1,
+    "rest": 50
+  },
+  "second_owners": {
+    "melody": 1550,
+    "rest": 50
+  },
+  "m1_owners": {
+    "melody": 1436,
+    "noise": 33,
+    "rest": 131
+  },
+  "paired_audio_write_timing_deltas": {
+    "AUDC0": 0,
+    "AUDF0": 0,
+    "AUDV0": 0,
+    "AUDC1": 832,
+    "AUDF1": 832,
+    "AUDV1": 832
+  },
+  "actual_trace_events": [
+    14400,
+    28800
+  ],
+  "dyad_bass_one": 3200,
+  "source": "local exact Gopher2600 v0.55.0; not CI artifact"
+}

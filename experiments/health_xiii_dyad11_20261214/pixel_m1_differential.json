@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "pairs": 71,
+  "pixel_identical": 71,
+  "ram_deltas": {
+    "0x90": 4,
+    "0xbf": 7
+  }
+}

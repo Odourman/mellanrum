@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "reveal_pairs": 4,
+  "reveal_exact_writes": 25,
+  "select_pairs": 24,
+  "select_ram_scratch_deltas": {
+    "144": 12
+  }
+}

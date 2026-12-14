@@ -1,0 +1,68 @@
+{
+  "pass": true,
+  "sha256": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "source_commit": "8788708635d089b954fc10a632d657e521a7d700",
+  "codebook_pairs": 42,
+  "bass_tuples": 6,
+  "upper_tuples": 19,
+  "exact_decoded_steps": 960,
+  "step_cases": 141120,
+  "changed_bytes_per_bank": [
+    1574,
+    0,
+    0,
+    0
+  ],
+  "identical_symbol_table": true,
+  "only_changed_instruction_operand": "bank0 F55B immediate SBC 1->0",
+  "reserve_bank0_1_3": [
+    331,
+    339,
+    14
+  ],
+  "bank2_disjoint_reserve_unchanged": 13,
+  "legal_phase_budgets": {
+    "game_vblank": {
+      "bound": 1772,
+      "budget": 1792,
+      "margin": 20
+    },
+    "text_vblank": {
+      "bound": 588,
+      "budget": 2752,
+      "margin": 2164
+    },
+    "liberation_vblank": {
+      "bound": 465,
+      "budget": 1792,
+      "margin": 1327
+    },
+    "game_overscan": {
+      "bound": 1695,
+      "budget": 1728,
+      "margin": 33
+    },
+    "text_overscan": {
+      "bound": 1695,
+      "budget": 2368,
+      "margin": 673
+    },
+    "top_prep": {
+      "bound": 410,
+      "budget": 448,
+      "margin": 38
+    }
+  },
+  "post_intim_cycles": [
+    16,
+    34,
+    29
+  ],
+  "no_new_stack_ram_banks": true,
+  "scorec1_possible_page_cross": true,
+  "scratch_after_audio": [
+    144,
+    189,
+    191
+  ]
+}

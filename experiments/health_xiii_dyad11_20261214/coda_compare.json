@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "exact_values": 7200,
+  "frames": 1200,
+  "roms": [
+    "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+    "bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3"
+  ],
+  "last100_silence": true
+}

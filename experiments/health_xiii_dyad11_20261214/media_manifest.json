@@ -1,0 +1,692 @@
+[
+  {
+    "room": "01",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      147,
+      3347
+    ],
+    "actual_room_start_checkpoint": 127,
+    "actual_room_wait_end_checkpoint": 3427,
+    "estimated_source_samples": [
+      77027,
+      1753801
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1915.959979842988,
+    "peak": 3854,
+    "sha256": "13ea962bbb208d15aed0f1d3a88462eb1a1a6665da4234df93c283f212acae83",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "01",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      147,
+      3347
+    ],
+    "actual_room_start_checkpoint": 127,
+    "actual_room_wait_end_checkpoint": 3428,
+    "estimated_source_samples": [
+      77027,
+      1753801
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1291.9104131521385,
+    "peak": 2047,
+    "sha256": "a3b62caf9d2204bdb114c25e0ae5a747f44a16bc59c198e48f5e2f5c549d0524",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "02",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      3553,
+      6753
+    ],
+    "actual_room_start_checkpoint": 3532,
+    "actual_room_wait_end_checkpoint": 6833,
+    "estimated_source_samples": [
+      1861743,
+      3538518
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1977.902334846604,
+    "peak": 3854,
+    "sha256": "e707a771633417c90de0d249833f45f6a6c343cefbd564dc58f3241def7d747c",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "02",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      3553,
+      6753
+    ],
+    "actual_room_start_checkpoint": 3533,
+    "actual_room_wait_end_checkpoint": 6833,
+    "estimated_source_samples": [
+      1861743,
+      3538518
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1262.8826830548496,
+    "peak": 2047,
+    "sha256": "cc11a284780ebb5f0c4a14ae75599359b06d3baea7b43bb7b542eca12c744cda",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "03",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      7003,
+      10203
+    ],
+    "actual_room_start_checkpoint": 6982,
+    "actual_room_wait_end_checkpoint": 10283,
+    "estimated_source_samples": [
+      3669516,
+      5346290
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2060.5200357109734,
+    "peak": 3854,
+    "sha256": "dd223d8cb705b49322647b0b55778004f97bca340dc415a7f13da6680e9e05be",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "03",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      7003,
+      10203
+    ],
+    "actual_room_start_checkpoint": 6983,
+    "actual_room_wait_end_checkpoint": 10283,
+    "estimated_source_samples": [
+      3669516,
+      5346290
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1262.0127025800496,
+    "peak": 2047,
+    "sha256": "fb28cc92ce286f292eb1e7a9329695fdcf0ab028f76835a3b7f5ddb8c3ca11d8",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "04",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      10541,
+      13741
+    ],
+    "actual_room_start_checkpoint": 10521,
+    "actual_room_wait_end_checkpoint": 13819,
+    "estimated_source_samples": [
+      5523399,
+      7200174
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 2032.9249035407236,
+    "peak": 3854,
+    "sha256": "f6d0cc34938c3194031ca9b7e37717c4697c92bb07717687be38c99a2d02e73b",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "04",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      10541,
+      13741
+    ],
+    "actual_room_start_checkpoint": 10520,
+    "actual_room_wait_end_checkpoint": 13820,
+    "estimated_source_samples": [
+      5523399,
+      7200174
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1280.1216669045152,
+    "peak": 2047,
+    "sha256": "52460854449a5f7b3a44f73c0f4a4ce4ff726245dfe42a1845236d45cbf8c1c1",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "05",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      14186,
+      17386
+    ],
+    "actual_room_start_checkpoint": 14166,
+    "actual_room_wait_end_checkpoint": 17466,
+    "estimated_source_samples": [
+      7433350,
+      9110124
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2047.8022220887601,
+    "peak": 3854,
+    "sha256": "644f8ecf7f7b04fec62122b01565c8df50d1716f4fe4d1ec4100e87c56394542",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "05",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      14186,
+      17386
+    ],
+    "actual_room_start_checkpoint": 14162,
+    "actual_room_wait_end_checkpoint": 17462,
+    "estimated_source_samples": [
+      7433350,
+      9110124
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1270.6124998644127,
+    "peak": 2047,
+    "sha256": "971a80539e3b9c26eb1d834ed66d45a9705df1d95f8a95227c3b236dc1d7a3ca",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "06",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      17838,
+      21038
+    ],
+    "actual_room_start_checkpoint": 17818,
+    "actual_room_wait_end_checkpoint": 21119,
+    "estimated_source_samples": [
+      9346969,
+      11023743
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2054.7999066490975,
+    "peak": 3854,
+    "sha256": "f29b6469da31d2c6b27371a37529a772535e0c7b441c7a88d730bfd65670f46c",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "06",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      17838,
+      21038
+    ],
+    "actual_room_start_checkpoint": 17815,
+    "actual_room_wait_end_checkpoint": 21115,
+    "estimated_source_samples": [
+      9346969,
+      11023743
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1277.2128289806699,
+    "peak": 2978,
+    "sha256": "466473a719b276feaad7e32c4d1f192dfa7f42ea561f76d10821a8688a56a8fb",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "07B",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      21517,
+      24717
+    ],
+    "actual_room_start_checkpoint": 21497,
+    "actual_room_wait_end_checkpoint": 24797,
+    "estimated_source_samples": [
+      11274735,
+      12951509
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2054.2011769904334,
+    "peak": 3854,
+    "sha256": "d9e81c0054b75b74b6d9340c780a57106a46f0fe99cc372aae918256916a01a1",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "07B",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      21517,
+      24717
+    ],
+    "actual_room_start_checkpoint": 21494,
+    "actual_room_wait_end_checkpoint": 24794,
+    "estimated_source_samples": [
+      11274735,
+      12951510
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1263.7029553241834,
+    "peak": 2978,
+    "sha256": "cffded95b965c37f760058351a4180344443ff4de6d2a20172cbeccef2307b23",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "08",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      25231,
+      28431
+    ],
+    "actual_room_start_checkpoint": 25209,
+    "actual_room_wait_end_checkpoint": 28509,
+    "estimated_source_samples": [
+      13220841,
+      14897616
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 2052.2728882994056,
+    "peak": 3854,
+    "sha256": "776ce2acbff0be781c08184edf4544c8a51e4b68cf4cea522e29c7d5f6915a36",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "08",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      25231,
+      28431
+    ],
+    "actual_room_start_checkpoint": 25211,
+    "actual_room_wait_end_checkpoint": 28511,
+    "estimated_source_samples": [
+      13220841,
+      14897616
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1260.488960060419,
+    "peak": 2047,
+    "sha256": "66e7816b53207d49ceda7a0393206827c653d779e9af6c0be8031e242534666e",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "09",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      28995,
+      32195
+    ],
+    "actual_room_start_checkpoint": 28975,
+    "actual_room_wait_end_checkpoint": 32275,
+    "estimated_source_samples": [
+      15193147,
+      16869921
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2040.9409903397961,
+    "peak": 3854,
+    "sha256": "75c9fda0c3e1a1a70778804caf06720a7f8ac0f85c9ffa4eeee101d550bff5af",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "09",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      28995,
+      32195
+    ],
+    "actual_room_start_checkpoint": 28973,
+    "actual_room_wait_end_checkpoint": 32273,
+    "estimated_source_samples": [
+      15193147,
+      16869922
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1269.9112495174952,
+    "peak": 2047,
+    "sha256": "01c1f3ead037cd800677c97be731a32fccfa5ae17c4b187bc459397013ab565b",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "10B",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      32857,
+      36057
+    ],
+    "actual_room_start_checkpoint": 32837,
+    "actual_room_wait_end_checkpoint": 36141,
+    "estimated_source_samples": [
+      17216804,
+      18893578
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 2056.2287198325257,
+    "peak": 3854,
+    "sha256": "5287406b7eeccaabe4c31f2163d1aff59e8ae723390a1dcf81c526affb34c2b4",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "10B",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      32857,
+      36057
+    ],
+    "actual_room_start_checkpoint": 32835,
+    "actual_room_wait_end_checkpoint": 36134,
+    "estimated_source_samples": [
+      17216804,
+      18893579
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1263.3543273326347,
+    "peak": 2047,
+    "sha256": "207d4419a2c3d3eb5f4bcfeb577e4a329a4c3a4b23c7ce4c59867781edd90761",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "11B",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      36772,
+      39972
+    ],
+    "actual_room_start_checkpoint": 36752,
+    "actual_room_wait_end_checkpoint": 40052,
+    "estimated_source_samples": [
+      19268233,
+      20945007
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1926.9835300023183,
+    "peak": 3854,
+    "sha256": "305e6ea1ab4e0c85f252771ea313847eb1f6fb98543df33733dad4b9327916d9",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "11B",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      36772,
+      39972
+    ],
+    "actual_room_start_checkpoint": 36750,
+    "actual_room_wait_end_checkpoint": 40051,
+    "estimated_source_samples": [
+      19268233,
+      20945007
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1249.8586051890377,
+    "peak": 2978,
+    "sha256": "4e6ced1875c3c1266f107f2604454458c8f526cba3018d944df00e30602ec9fe",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "12",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      40767,
+      43967
+    ],
+    "actual_room_start_checkpoint": 40741,
+    "actual_room_wait_end_checkpoint": 44042,
+    "estimated_source_samples": [
+      21361581,
+      23038355
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1983.4806912134247,
+    "peak": 3854,
+    "sha256": "44cfe13587a47754b85f8daccac507c9cbf4bb8f7e4036b8befdee9ea2455d42",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "12",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      40767,
+      43967
+    ],
+    "actual_room_start_checkpoint": 40747,
+    "actual_room_wait_end_checkpoint": 44047,
+    "estimated_source_samples": [
+      21361581,
+      23038355
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1242.719507651315,
+    "peak": 2978,
+    "sha256": "9cf32a41e98fd91a2b69de515524aa4d0063c3b8a738a98011c6dc5699ee5f57",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "13",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      44731,
+      47931
+    ],
+    "actual_room_start_checkpoint": 44700,
+    "actual_room_wait_end_checkpoint": 48001,
+    "estimated_source_samples": [
+      23438685,
+      25115459
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1922.1833214616436,
+    "peak": 3854,
+    "sha256": "076324f196cd22968498b8b9a3382a76ba2d695d03997acfd28dd39050618064",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "13",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      44731,
+      47931
+    ],
+    "actual_room_start_checkpoint": 44711,
+    "actual_room_wait_end_checkpoint": 48011,
+    "estimated_source_samples": [
+      23438685,
+      25115459
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1263.595080624934,
+    "peak": 2978,
+    "sha256": "968efdaa758f83a9ceaee1113b231adc9e2fd9c46e8b416bf3fe1d35c9eb13fc",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "14B",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      48890,
+      52090
+    ],
+    "actual_room_start_checkpoint": 48865,
+    "actual_room_wait_end_checkpoint": 52167,
+    "estimated_source_samples": [
+      25617967,
+      27294742
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1920.8528980630913,
+    "peak": 3854,
+    "sha256": "2f835a623bd0903f145f9b81a25071ac2245a9bb830ad7b2016bf460e414a349",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "14B",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      48890,
+      52090
+    ],
+    "actual_room_start_checkpoint": 48870,
+    "actual_room_wait_end_checkpoint": 52170,
+    "estimated_source_samples": [
+      25617967,
+      27294742
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1255.3136674673685,
+    "peak": 2978,
+    "sha256": "bbf21e3562a9e08e207a31f8665016e76f168e783d6ab50c8b1d65299efc47ba",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "15B",
+    "variant": "M1",
+    "nominal_absolute_native_frames": [
+      52987,
+      56187
+    ],
+    "actual_room_start_checkpoint": 52958,
+    "actual_room_wait_end_checkpoint": 56258,
+    "estimated_source_samples": [
+      27764762,
+      29441537
+    ],
+    "sample_rate": 31360,
+    "samples": 1676775,
+    "duration_s": 53.46859056122449,
+    "rms": 1939.4790681099305,
+    "peak": 3854,
+    "sha256": "17c6b21741202e5ade4360f0c8d1e58d37d04e9e3326646c3681fcce06f86fc8",
+    "source_wav_sha256": "3b9349b34a2be9f1e07bfe70905d3017756949d9461b5606c8e33bac3c48ca6b",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  },
+  {
+    "room": "15B",
+    "variant": "DYAD11",
+    "nominal_absolute_native_frames": [
+      52987,
+      56187
+    ],
+    "actual_room_start_checkpoint": 52967,
+    "actual_room_wait_end_checkpoint": 56269,
+    "estimated_source_samples": [
+      27764763,
+      29441537
+    ],
+    "sample_rate": 31360,
+    "samples": 1676774,
+    "duration_s": 53.46855867346939,
+    "rms": 1268.1748436258376,
+    "peak": 2978,
+    "sha256": "e4a2599cb66e1771bdf7e99aa3de8f217957397ea172012e691556182bd9982a",
+    "source_wav_sha256": "3b4706d31efe9566707b41dbd6a5a19dc548c9bd749a18ef4271e4e694bc9e4a",
+    "gain_unchanged": true,
+    "pcm_lossless_verified": true
+  }
+]

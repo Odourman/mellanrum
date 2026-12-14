@@ -1,0 +1,849 @@
+{
+  "run": 49318474100,
+  "candidate_sha256": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "m1_sha256": "bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3",
+  "verified_artifacts": 46,
+  "native_counts": {
+    "suites": 270,
+    "raster": 116925,
+    "coda": 1200,
+    "controls": 3,
+    "equality": 367,
+    "idle_frames": 27000,
+    "stack": 27000,
+    "negative": 15,
+    "peak": 464,
+    "timer": 1392,
+    "fatal": 1064,
+    "shield": 376
+  },
+  "minimum_peak_ticks": {
+    "BlankWait": 346,
+    "TopPrepWait": 215,
+    "WaitTimer": 400
+  },
+  "audio_room_count": 14,
+  "audio_rooms": [
+    {
+      "room": "01",
+      "first_noise": 0,
+      "second_noise": 0,
+      "m1_noise": 0,
+      "first_owners": {
+        "melody": 1600
+      },
+      "second_owners": {
+        "melody": 1600
+      },
+      "m1_owners": {
+        "melody": 900,
+        "rest": 700
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 0,
+        "AUDF1": 0,
+        "AUDV1": 0
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "02",
+      "first_noise": 0,
+      "second_noise": 0,
+      "m1_noise": 0,
+      "first_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "second_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "m1_owners": {
+        "rest": 500,
+        "melody": 1100
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 0,
+        "AUDF1": 0,
+        "AUDV1": 0
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "03",
+      "first_noise": 0,
+      "second_noise": 0,
+      "m1_noise": 34,
+      "first_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "second_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "m1_owners": {
+        "melody": 1324,
+        "noise": 34,
+        "rest": 242
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 325,
+        "AUDF1": 325,
+        "AUDV1": 325
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "04",
+      "first_noise": 4,
+      "second_noise": 0,
+      "m1_noise": 45,
+      "first_owners": {
+        "melody": 1546,
+        "noise": 4,
+        "rest": 50
+      },
+      "second_owners": {
+        "melody": 1550,
+        "rest": 50
+      },
+      "m1_owners": {
+        "rest": 217,
+        "noise": 45,
+        "melody": 1338
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 628,
+        "AUDF1": 628,
+        "AUDV1": 628
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "05",
+      "first_noise": 43,
+      "second_noise": 0,
+      "m1_noise": 35,
+      "first_owners": {
+        "melody": 1449,
+        "noise": 43,
+        "rest": 108
+      },
+      "second_owners": {
+        "melody": 1450,
+        "rest": 150
+      },
+      "m1_owners": {
+        "melody": 1367,
+        "noise": 35,
+        "rest": 198
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 422,
+        "AUDF1": 422,
+        "AUDV1": 422
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "06",
+      "first_noise": 28,
+      "second_noise": 0,
+      "m1_noise": 59,
+      "first_owners": {
+        "melody": 1549,
+        "noise": 28,
+        "rest": 23
+      },
+      "second_owners": {
+        "melody": 1550,
+        "rest": 50
+      },
+      "m1_owners": {
+        "melody": 1418,
+        "noise": 59,
+        "rest": 123
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 786,
+        "AUDF1": 786,
+        "AUDV1": 786
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "07B",
+      "first_noise": 8,
+      "second_noise": 0,
+      "m1_noise": 31,
+      "first_owners": {
+        "melody": 1492,
+        "noise": 8,
+        "rest": 100
+      },
+      "second_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "m1_owners": {
+        "melody": 1485,
+        "noise": 31,
+        "rest": 84
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 538,
+        "AUDF1": 538,
+        "AUDV1": 538
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "08",
+      "first_noise": 1,
+      "second_noise": 0,
+      "m1_noise": 33,
+      "first_owners": {
+        "melody": 1549,
+        "noise": 1,
+        "rest": 50
+      },
+      "second_owners": {
+        "melody": 1550,
+        "rest": 50
+      },
+      "m1_owners": {
+        "melody": 1436,
+        "noise": 33,
+        "rest": 131
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 832,
+        "AUDF1": 832,
+        "AUDV1": 832
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200,
+      "source": "local exact Gopher2600 v0.55.0; not CI artifact"
+    },
+    {
+      "room": "09",
+      "first_noise": 45,
+      "second_noise": 0,
+      "m1_noise": 61,
+      "first_owners": {
+        "melody": 1497,
+        "noise": 45,
+        "rest": 58
+      },
+      "second_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "m1_owners": {
+        "melody": 1455,
+        "noise": 61,
+        "rest": 84
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 757,
+        "AUDF1": 757,
+        "AUDV1": 757
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "10B",
+      "first_noise": 39,
+      "second_noise": 0,
+      "m1_noise": 59,
+      "first_owners": {
+        "melody": 1495,
+        "noise": 39,
+        "rest": 66
+      },
+      "second_owners": {
+        "melody": 1500,
+        "rest": 100
+      },
+      "m1_owners": {
+        "melody": 1478,
+        "noise": 59,
+        "rest": 63
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 842,
+        "AUDF1": 842,
+        "AUDV1": 842
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "11B",
+      "first_noise": 96,
+      "second_noise": 0,
+      "m1_noise": 239,
+      "first_owners": {
+        "melody": 1363,
+        "noise": 96,
+        "rest": 141
+      },
+      "second_owners": {
+        "melody": 1375,
+        "rest": 225
+      },
+      "m1_owners": {
+        "rest": 354,
+        "noise": 239,
+        "melody": 1007
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 1352,
+        "AUDF1": 1352,
+        "AUDV1": 1352
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "12",
+      "first_noise": 107,
+      "second_noise": 0,
+      "m1_noise": 251,
+      "first_owners": {
+        "melody": 1294,
+        "rest": 199,
+        "noise": 107
+      },
+      "second_owners": {
+        "melody": 1300,
+        "rest": 300
+      },
+      "m1_owners": {
+        "melody": 1081,
+        "noise": 251,
+        "rest": 268
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 1372,
+        "AUDF1": 1372,
+        "AUDV1": 1372
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "13",
+      "first_noise": 277,
+      "second_noise": 284,
+      "m1_noise": 619,
+      "first_owners": {
+        "melody": 1185,
+        "rest": 138,
+        "noise": 277
+      },
+      "second_owners": {
+        "melody": 1174,
+        "noise": 284,
+        "rest": 142
+      },
+      "m1_owners": {
+        "melody": 666,
+        "rest": 315,
+        "noise": 619
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 1300,
+        "AUDF1": 1300,
+        "AUDV1": 1300
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "14B",
+      "first_noise": 354,
+      "second_noise": 326,
+      "m1_noise": 560,
+      "first_owners": {
+        "melody": 1104,
+        "noise": 354,
+        "rest": 142
+      },
+      "second_owners": {
+        "melody": 1106,
+        "noise": 326,
+        "rest": 168
+      },
+      "m1_owners": {
+        "rest": 239,
+        "noise": 560,
+        "melody": 801
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 1178,
+        "AUDF1": 1199,
+        "AUDV1": 1199
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    },
+    {
+      "room": "15B",
+      "first_noise": 192,
+      "second_noise": 216,
+      "m1_noise": 376,
+      "first_owners": {
+        "melody": 1312,
+        "noise": 192,
+        "rest": 96
+      },
+      "second_owners": {
+        "melody": 1308,
+        "noise": 216,
+        "rest": 76
+      },
+      "m1_owners": {
+        "melody": 1041,
+        "noise": 376,
+        "rest": 183
+      },
+      "paired_audio_write_timing_deltas": {
+        "AUDC0": 0,
+        "AUDF0": 0,
+        "AUDV0": 0,
+        "AUDC1": 1416,
+        "AUDF1": 1416,
+        "AUDV1": 1416
+      },
+      "actual_trace_events": [
+        14400,
+        28800
+      ],
+      "dyad_bass_one": 3200
+    }
+  ],
+  "archives": [
+    {
+      "name": "dyad11-native-0.zip",
+      "size": 185657,
+      "sha256": "a2e1fb339c3afe0344346c1e88e4b1c36d8aa53607c44bb6b27c718477c2d38a",
+      "crc_pass": true,
+      "entries": 42
+    },
+    {
+      "name": "dyad11-native-1.zip",
+      "size": 110838,
+      "sha256": "d822ff2ef8d9c4991038cd7101b7686dfcec757a376aea8189ad50cfb31b3892",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-2.zip",
+      "size": 109530,
+      "sha256": "d644ed96f663b5594759822b197ed71d2969c7a7b73ebe92d07e0740e15fdb80",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-3.zip",
+      "size": 111676,
+      "sha256": "9fa7a5cdd8a9bd31e48e992d626de8a12d6f695f0d66fe7c2ec919251401ce7a",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-4.zip",
+      "size": 110520,
+      "sha256": "6dcb55cc8a3a4acecfced8fe3d1357201025377af2793de43763d90d83d867c9",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-5.zip",
+      "size": 112463,
+      "sha256": "8ed078c46d45322fde4e86a3bf1288710e3d8ad7021789426207f73913e23a7d",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-6.zip",
+      "size": 111220,
+      "sha256": "37044fe3f10c7a45c0e5058d1bcb6a526175a8de9fda4ae7e6affbd953f5632c",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-7.zip",
+      "size": 113417,
+      "sha256": "7a77faec81b2b41f6eb59748a9e0e70c265bf2bf8faedc7da4b7abaf3669aee7",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-8.zip",
+      "size": 110263,
+      "sha256": "61d0858c03270bffbcd42f57142cc7f4cb2703ef655cf4045693e4b5959f97bf",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-9.zip",
+      "size": 111634,
+      "sha256": "5c067ba3bb8ed2340ffa896fe24f6963afad84132d1a90a0aad46d93959e4b1b",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-10.zip",
+      "size": 110833,
+      "sha256": "0f83804bfb94f73f949697e33ebfce8b1a5d611e6e459c23d4a2e7dfbf9465c5",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-11.zip",
+      "size": 110436,
+      "sha256": "2e52cbb0bf5020f5043d05f60cfd819b738e7a9b8d028cea46f8eb47368ce824",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-12.zip",
+      "size": 113165,
+      "sha256": "37bc36bbad2406069e2bd1d6a723532c893f8a1813edc9e1cbca5690b515c68c",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-13.zip",
+      "size": 112686,
+      "sha256": "fbdf6bcaf2594d23e0627adfcfddf74bca0b095c641f234039222214cb0ea02e",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-14.zip",
+      "size": 111674,
+      "sha256": "daa28a2b70a53d61950e303f6112645ae1148c09707f272e3ba14a5e3fe43dbb",
+      "crc_pass": true,
+      "entries": 32
+    },
+    {
+      "name": "dyad11-native-15.zip",
+      "size": 54538,
+      "sha256": "b300b1e346bc4f9966e09c5b6c0683ed25a925e8b784f7367fa91e9a681b1d9e",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-16.zip",
+      "size": 54228,
+      "sha256": "37f17cb7f7d62adc1340947fa499b5bf1f12b1cc329ad3f78d2bacda3732ee73",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-17.zip",
+      "size": 53975,
+      "sha256": "07667ae8c5ef9dda54ad1b3ec11b8f7b0319701723cb9c3e1ea3bc4863c0f702",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-18.zip",
+      "size": 53695,
+      "sha256": "35bc217beffc3efbf0428dacac812ac797ff72a34d29d7325c0c96a7764a4ee9",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-19.zip",
+      "size": 54428,
+      "sha256": "b4a9263069384af8c03b91a6a71fd80ab88590adca9fae1430436eeacf78f031",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-20.zip",
+      "size": 54739,
+      "sha256": "1175c294ff008c8fd960b71f99dcf0afcbca103798078ed2d0bdcfb5615b599f",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-21.zip",
+      "size": 53793,
+      "sha256": "97da6eff6001ef28a3749c92eadd8ff019c16fedbbb09b0c4dcfe8194f51b627",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-22.zip",
+      "size": 53793,
+      "sha256": "6d2e8336ccbf8f5fe3adbe1c6701a53f46f42c6475cd3bde04f458d1cb571a52",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-23.zip",
+      "size": 53650,
+      "sha256": "623fa3592a206e5fc47d3c4ab112473d8120e0e80c59e0a64a96564c1e226763",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-24.zip",
+      "size": 52140,
+      "sha256": "c0c62b64d409add3073df4631ee3c48cc383fa10a90ebad17e0fed7c238f2705",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-25.zip",
+      "size": 53664,
+      "sha256": "802d881452a1763b28bda0e6ac6c9990dea2cc4e8f0d475f68cd0344b8b021ee",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-26.zip",
+      "size": 53543,
+      "sha256": "147ae3e990a983a556b0edb8b540aebf80219f3bad08776d6529b2751a9c014f",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-27.zip",
+      "size": 53220,
+      "sha256": "c04db9539bdae5bf6535c55129b1fc70d7a803af498e5556157feda004292772",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-28.zip",
+      "size": 53707,
+      "sha256": "ad2351b30e18e61eda875df7327a9a1ecf5a7a45006b3c62119a3df4f410a997",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-29.zip",
+      "size": 52617,
+      "sha256": "3a3f1e78ebc820d71c0b07e7e51574b8a1a61965091af40faa07a67966b190f5",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-30.zip",
+      "size": 53491,
+      "sha256": "f629132cb9d934665406f4b13b1a0544a9e673c3a0cd1cf0ba3e038031d6fa7c",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-native-31.zip",
+      "size": 53029,
+      "sha256": "14ae2a4e13a4e6b233fe6d99267391b17efd61d2c2907e5cfd2f1e874b774395",
+      "crc_pass": true,
+      "entries": 23
+    },
+    {
+      "name": "dyad11-audio-0.zip",
+      "size": 172631,
+      "sha256": "261d441920c5188dc2002817e4ea7775da4c7557d581cbaa658fa37a9a7962c7",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-1.zip",
+      "size": 174963,
+      "sha256": "2fa4f1da40b1aa0550e8959db1f6024b63b11fe3f057586d6364ebcebc68316d",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-2.zip",
+      "size": 175367,
+      "sha256": "06c14e27d1cca1a45a6c3ea0070487e06fb6135b8a77170ce681f5b8e9358d4c",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-3.zip",
+      "size": 175274,
+      "sha256": "1fdf05d9895debd53ad9d1048213cc2198d4f7015ed9c3f2c7251a4bb8a8a822",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-4.zip",
+      "size": 177232,
+      "sha256": "f535b00f30da951f674a77019f9c21081817e2a682c278f80db636b0def93545",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-5.zip",
+      "size": 177708,
+      "sha256": "f4852a69854747c3eacfac74ab731de82309f0e80fef8b6c5e58ca3ef446edd2",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-6.zip",
+      "size": 176598,
+      "sha256": "33e357c851b54edcb412a96eed25af54140d43c026f17a7c5195372f64e72f65",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-8.zip",
+      "size": 177173,
+      "sha256": "4dcbbdfbe905c295711da53bfad8d73c54d2195204bba773b954bb1ac6f9f61e",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-9.zip",
+      "size": 177563,
+      "sha256": "82dd3d5e365a787b512a28fc61ff7dc8b3f13e30f6a6c1a162e8a6a3c54da1ef",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-10.zip",
+      "size": 179115,
+      "sha256": "13e449719670a1df9c73454274cbb367f4626f7d236b4163e5b69557947266ef",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-11.zip",
+      "size": 179321,
+      "sha256": "a1b1cec96334e40deeae6f755ea0890b2611488481a43f6eb47ac27dd76405f0",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-12.zip",
+      "size": 186734,
+      "sha256": "14c4ff3e5b9672204d59d32693644421a960d057519eded87f12118a8df143c0",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-13.zip",
+      "size": 190416,
+      "sha256": "0b4917ce2ddf69c1bba940454fea97acdcdd0555453ba79d6d7e89094e27fa53",
+      "crc_pass": true,
+      "entries": 7
+    },
+    {
+      "name": "dyad11-audio-14.zip",
+      "size": 184480,
+      "sha256": "d259a65600bbf4c6122e53c0ff7718dceaf458fee5be68f6e8e76a331ce7b44d",
+      "crc_pass": true,
+      "entries": 7
+    }
+  ],
+  "audio_rooms_total": 15,
+  "total_m1_noise": 2402,
+  "total_dyad_first_noise": 1194,
+  "total_dyad_second_noise": 826,
+  "total_dyad_bass_one": 48000
+}

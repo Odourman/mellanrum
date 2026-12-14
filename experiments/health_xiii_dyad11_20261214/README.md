@@ -1,3 +1,3 @@
-# Isolated DYAD11 lab candidate
+# HEALTH XIII — B+ V6-DYAD11
 
-Local two-build PASS, 960 score steps exact. SHA256 9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea. Native and media qualification in progress; no product integration or later scope. M1 frozen.
+`DYAD11_EXACT_SCORE_PASS / NATIVE_LAB_PASS_BOUNDED / MAIN_REVIEW_REQUIRED`. Exact source commit 8788708635d089b954fc10a632d657e521a7d700, test-only 8c083d272826d90d9f2adb75e8d49baade4da030. ROM 16384B F6 NTSC SHA256 9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea. Exact approved score 960/960. 1331/1331 pixels, 48000/48000 DYAD music frames bass=1, full native gameplay shards 32/32 and 14/15 audio CI plus exact local room08 native evidence. Natural 15/15 rooms Stella and Gopher, 14 actual passwords. [Report](REPORT_DYAD11.md) and [full 4-part evidence index](EVIDENCE_INDEX.json), archive SHA256 8c66136c9f9aff337fb5029959320c7916bd55785b18e9d75fae3b7479374705, 9206 payloads CRC/SHA and actual Drive readback exact. [Reproduction](REPRODUCE.md). No independent/physical/owner listening acceptance. M1 and prior candidates frozen. No later scope, integration, merge or release.

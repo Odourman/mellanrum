@@ -1,0 +1,83 @@
+{
+  "archive": "MELLANRUM_DYAD11_EVIDENCE.zip",
+  "bytes": 61347466,
+  "sha256": "8c66136c9f9aff337fb5029959320c7916bd55785b18e9d75fae3b7479374705",
+  "payload_files": 9206,
+  "manifest_sha256": "314c38a2ff903fdf6d38cc528ead1dd19560ad173e80651cb075e5da42a842f4",
+  "all_crc_sha_verified": true,
+  "parts": [
+    {
+      "name": "MELLANRUM_DYAD11_EVIDENCE.zip.part000",
+      "readback_name": "MELLANRUM_DYAD11_EVIDENCE.zip.part000",
+      "id": "1DdSdCz7lcwjjtx5dKZqdlf4J5c9pRaQr",
+      "url": "https://drive.google.com/file/d/1DdSdCz7lcwjjtx5dKZqdlf4J5c9pRaQr/view",
+      "bytes": 19000000,
+      "sha256": "fb95fb6c79470fea1fec1025da36406ad64f7c81b9155b8934eff1f52cfb3a83",
+      "actual_readback_exact": true
+    },
+    {
+      "name": "MELLANRUM_DYAD11_EVIDENCE.zip.part001",
+      "readback_name": "MELLANRUM_DYAD11_EVIDENCE.zip.part001.bin",
+      "id": "1FfbidFrBYYZa33SMnyfIfTCySHrnIxzc",
+      "url": "https://drive.google.com/file/d/1FfbidFrBYYZa33SMnyfIfTCySHrnIxzc/view",
+      "bytes": 19000000,
+      "sha256": "af3f065e064354ca8e560976f7663ca526d95149d22c0645460c282827a8a95b",
+      "actual_readback_exact": true
+    },
+    {
+      "name": "MELLANRUM_DYAD11_EVIDENCE.zip.part002",
+      "readback_name": "MELLANRUM_DYAD11_EVIDENCE.zip.part002.bin",
+      "id": "1_Uu1Id9xCbySv1n_Phd32QNwj__ymIlh",
+      "url": "https://drive.google.com/file/d/1_Uu1Id9xCbySv1n_Phd32QNwj__ymIlh/view",
+      "bytes": 19000000,
+      "sha256": "d2ad5b6facd74800eaad08627c94c30dfac3e31fd6b54bb395192dda7691a783",
+      "actual_readback_exact": true
+    },
+    {
+      "name": "MELLANRUM_DYAD11_EVIDENCE.zip.part003",
+      "readback_name": "MELLANRUM_DYAD11_EVIDENCE.zip.part003.bin",
+      "id": "12QRetl9Jg0b8Aa84AiUBb587NXB96_Si",
+      "url": "https://drive.google.com/file/d/12QRetl9Jg0b8Aa84AiUBb587NXB96_Si/view",
+      "bytes": 4347466,
+      "sha256": "8c9be4c97ca33ed5d1b1f1cddf8dd26e7356493fb2a1df659f752b9f7573bfbb",
+      "actual_readback_exact": true
+    }
+  ],
+  "actual_readback_reassembly_sha256": "8c66136c9f9aff337fb5029959320c7916bd55785b18e9d75fae3b7479374705",
+  "media": [
+    {
+      "name": "MELLANRUM_BPLUS_V6_DYAD11.bin",
+      "id": "1YiwCsJcs6onw19XUEAEhA_8-nLVEi29V",
+      "url": "https://drive.google.com/file/d/1YiwCsJcs6onw19XUEAEhA_8-nLVEi29V/view",
+      "bytes": 16384,
+      "sha256": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+      "actual_readback_exact": true
+    },
+    {
+      "name": "MELLANRUM_DYAD11_AUDIO_AB.zip",
+      "id": "1-G66jVFHqbMBIPp-Y6xqCghdS2z0xoMG",
+      "url": "https://drive.google.com/file/d/1-G66jVFHqbMBIPp-Y6xqCghdS2z0xoMG/view",
+      "bytes": 5475786,
+      "sha256": "dbcab9d9182e47ef04545d2c6fdb25e60febf120a324be9e9e505be88de6374d",
+      "actual_readback_exact": true
+    },
+    {
+      "name": "MELLANRUM_BPLUS_V6_DYAD11_LONGPLAY.mp4",
+      "id": "1NVaUrt-FaAiP8GIH_Nmm4FjtW5TAwbyk",
+      "url": "https://drive.google.com/file/d/1NVaUrt-FaAiP8GIH_Nmm4FjtW5TAwbyk/view",
+      "bytes": 7757375,
+      "sha256": "53232f24ceb0e502050157ab6144aa420ad129724dfe96e5153d3ac380cb733a",
+      "actual_readback_exact": true
+    }
+  ],
+  "report": {
+    "id": "1FufocODnoXPMllABrGVLti2Eg2_dt8kj",
+    "bytes": 10162,
+    "sha256": "c4d05eca50d3436aa1af52272b13fd22b58d1733ab43f087551bc1079a075847",
+    "metadata_verified": true
+  },
+  "source_commit": "8788708635d089b954fc10a632d657e521a7d700",
+  "test_commit": "8c083d272826d90d9f2adb75e8d49baade4da030",
+  "ci_run": 49318474100,
+  "reassemble": "Download 4 parts; remove trailing .bin if present, concatenate in numerical order, verify SHA256; extract and sha256sum -c MANIFEST.sha256."
+}
