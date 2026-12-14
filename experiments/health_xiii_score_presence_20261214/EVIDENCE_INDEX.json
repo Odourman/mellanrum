@@ -1,0 +1,111 @@
+{
+  "bytes": 118838069,
+  "sha256": "0d1c84a617ced0b8af71fbf83345cfc07311e3c6a483af8b7bff6b20f9b244f5",
+  "payload_files": 14461,
+  "manifest_sha256": "2942adabc2a04b66104a7e9855db090a3eb072fd3c0986e0d56bf46ef643e8e8",
+  "crc_and_all_payloads_verified": true,
+  "parts": [
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part000",
+      "bytes": 20000000,
+      "sha256": "586d98f38bfd2bbebd76b11e01770437061dae73e2cf901a053ce17c9d7d9d07",
+      "drive_id": "13PyaGkMlooH_2LAAn7yGaGyG9lqonSiY",
+      "drive_url": "https://drive.google.com/file/d/13PyaGkMlooH_2LAAn7yGaGyG9lqonSiY/view",
+      "metadata_sha256_size_exact": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part001",
+      "bytes": 20000000,
+      "sha256": "41241571297c122664c2137a95aa491a12ff9bafa9887a2f21322cf56b0c9958",
+      "drive_id": "1jInNMJEXV3dOtKNL-DLVNsjjrmsZF4Gj",
+      "drive_url": "https://drive.google.com/file/d/1jInNMJEXV3dOtKNL-DLVNsjjrmsZF4Gj/view",
+      "metadata_sha256_size_exact": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part002",
+      "bytes": 20000000,
+      "sha256": "d17894cfe1749452b8b9accd32cace63fd8f403c4a8fc8d8b7fde7d1b2af9c85",
+      "drive_id": "1d3zR44i47GePOdJ5Yqo7WBnbsvcgM7rh",
+      "drive_url": "https://drive.google.com/file/d/1d3zR44i47GePOdJ5Yqo7WBnbsvcgM7rh/view",
+      "metadata_sha256_size_exact": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part003",
+      "bytes": 20000000,
+      "sha256": "d0fd7c7ea17f0183919bd7e729f701202a22481451647b7d1400c37e23b5d568",
+      "drive_id": "1UKE3OzcAt0k4ZgDrzPQ4uSq5mOUNJOGn",
+      "drive_url": "https://drive.google.com/file/d/1UKE3OzcAt0k4ZgDrzPQ4uSq5mOUNJOGn/view",
+      "metadata_sha256_size_exact": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part004",
+      "bytes": 20000000,
+      "sha256": "b0035d17548e6e05ca8301cc83048488a3a59f2ecd8f552394439feb0dc4e607",
+      "drive_id": "1_-uCYlAylnqrddJWWUp-WoTzn6wcjsJZ",
+      "drive_url": "https://drive.google.com/file/d/1_-uCYlAylnqrddJWWUp-WoTzn6wcjsJZ/view",
+      "metadata_sha256_size_exact": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part005",
+      "bytes": 18838069,
+      "sha256": "3f9a5854b1edb2f7fdf1d0faa7f54494ff4bcc8ad27e8b8e3005e3b4bb82bc8f",
+      "drive_id": "1DOZBy-z2LQZPDsrfm6Xc7c7korxySP7U",
+      "drive_url": "https://drive.google.com/file/d/1DOZBy-z2LQZPDsrfm6Xc7c7korxySP7U/view",
+      "metadata_sha256_size_exact": true
+    }
+  ],
+  "restore_command": "cat MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part* > MELLANRUM_HEALTH_XIII_EVIDENCE.zip",
+  "status": "LAB_NATIVE_PASS_BOUNDED / BPLUS_V6_RECOMMENDED / MAIN_REVIEW_REQUIRED",
+  "source_commit": "2d90c880ecbcbaa2d13c74b139ccafc25b8080f5",
+  "test_commit": "222a441f43622f9e5c192a30cb0affcdf0b29e46",
+  "source_blob_readback": "48/48 exact",
+  "ci_artifact_readback": "62/62 exact size/SHA256 and CRC",
+  "ci_run": 49210829528,
+  "binding_order": "642f4ed67f6b7c519ed640cc55397d7495de7bf2",
+  "base_commit": "434638768bd00c74b7ba8e39e09299d42d53879f",
+  "base_rom_sha256": "dcad231dd38d2af13eace9d9f4b7dfe76471d07151bf4766e14e990bed54da54",
+  "media": {
+    "MELLANRUM_HEALTH_XIII_BPLUS_V6.bin": {
+      "drive_id": "1betDZ0cd5ezvyOcFdWlirfhuyxtC7txW",
+      "url": "https://drive.google.com/file/d/1betDZ0cd5ezvyOcFdWlirfhuyxtC7txW/view",
+      "size": 16384,
+      "sha256": "ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee"
+    },
+    "MELLANRUM_HEALTH_XIII_B_V6.bin": {
+      "drive_id": "1jyYLO6yNSnEOjlmLopRgxdvrUFoc47xw",
+      "url": "https://drive.google.com/file/d/1jyYLO6yNSnEOjlmLopRgxdvrUFoc47xw/view",
+      "size": 16384,
+      "sha256": "c479fefdcc216ceb78fb63f8f9e2bb6885591dc0dcff8d9b98c6d075b7a24fae"
+    },
+    "MELLANRUM_HEALTH_XIII_MUSIC_ONLY.bin": {
+      "drive_id": "1xWTLWsu-3895JKx5x38Fc7Q7oHuAP_qz",
+      "url": "https://drive.google.com/file/d/1xWTLWsu-3895JKx5x38Fc7Q7oHuAP_qz/view",
+      "size": 16384,
+      "sha256": "d96a2164f1890ab9741f453783e8f63cd3a8762a528699d58d6c5d325a0ade5a"
+    },
+    "MELLANRUM_HEALTH_XIII_BPLUS_V6_LONGPLAY.mp4": {
+      "drive_id": "1akprKjlfy9JaRisBg1rDODOkd5lU81zN",
+      "url": "https://drive.google.com/file/d/1akprKjlfy9JaRisBg1rDODOkd5lU81zN/view",
+      "size": 6620422,
+      "sha256": "9a93270e3639fba2aa5234adc068aa9b3c2bcac6ac856910945a3e325c255f8e"
+    },
+    "MELLANRUM_HEALTH_XIII_VIDEO_CLIPS.zip": {
+      "drive_id": "1IwewRFLVsrqnodV6kNCPpVAniEljLeX9",
+      "url": "https://drive.google.com/file/d/1IwewRFLVsrqnodV6kNCPpVAniEljLeX9/view",
+      "size": 6217626,
+      "sha256": "ca206102c3b0cd988436967a74af49c700af5b8d3ce55cae013d3c834903bdda"
+    },
+    "MELLANRUM_HEALTH_XIII_AUDIO_B_VS_BPLUS.zip": {
+      "drive_id": "14uj0WI6X2XvDJMZqd0L8Wuya3mUi35r8",
+      "url": "https://drive.google.com/file/d/14uj0WI6X2XvDJMZqd0L8Wuya3mUi35r8/view",
+      "size": 3732358,
+      "sha256": "56ae16b8b0da93c061686ed02e1d8e4c2833ab0ce25cdddfdfd2ff65250eaa2f"
+    }
+  },
+  "limitations": [
+    "Full exact Stella TIA write trace INCONCLUSIVE; fresh Gopher relevant full traces and Stella pixel/input tests PASS.",
+    "Native Gopher CRT cabinet output caused prior plain-image classifier FAIL 151/158; manual code/start review, 158/158 raster samples, actual Stella route separately.",
+    "Natural Gopher recording drops frames and internally stretches audio; corrected presentation uses untouched original WAV as source and approximate video time mapping, no exact frame sync.",
+    "No exhaustive FRI/SELECT/cold-reset state space or physical hardware/independent Verification/Pachinko/human perceptual approval."
+  ]
+}
