@@ -1,0 +1,107 @@
+name: HEALTH XIII score presence native qualification
+on:
+  push:
+    branches: ['experiments/health-xiii-score-presence-20261214']
+    paths: ['.github/workflows/health_xiii_score_presence.yml','experiments/health_xiii_score_presence_20261214/candidates/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore approved native inputs
+        run: |
+          set -euo pipefail
+          mkdir -p work/oracle evidence
+          cat experiments/health_xiii_score_presence_20261214/input/part-*.bin >work/input.zip
+          echo '02f2255b1d969d544625325ebfa49349b55a2199aeb9f82412cc0c996a3ff377  work/input.zip' | sha256sum -c
+          unzip -q work/input.zip -d work
+          (cd work && sha256sum -c SHA256SUMS.txt)
+          echo '58d98ef91393e4475c6efafb329de735ef40afbdcec37852fd2eeffe79ac8002  work/oracle.zip' | sha256sum -c
+          unzip -q work/oracle.zip -d work/oracle
+          curl -fL --retry 5 --retry-all-errors https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o work/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  work/gopher2600' | sha256sum -c
+          chmod +x work/gopher2600
+          if ldd work/gopher2600 | grep 'not found'; then
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y --no-install-recommends libsdl2-2.0-0 libgl1
+          fi
+          if ldd work/gopher2600 | grep 'not found'; then exit 1; fi
+          echo '6dd597b38b6b54e4b5577506e384327e5d3f254788407bd4367a266fd2d2b77c  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v4/r3.bin' | sha256sum -c
+          echo 'eabfb5c061eb4c5bd582b8a3e5d774a95bea999780ad6b82fbb3510991a80d7b  experiments/health_xiii_score_presence_20261214/candidates/B_v4/r3.bin' | sha256sum -c
+          echo 'd96a2164f1890ab9741f453783e8f63cd3a8762a528699d58d6c5d325a0ade5a  experiments/health_xiii_score_presence_20261214/candidates/music_v4/r3.bin' | sha256sum -c
+      - name: Full Bplus native regression
+        run: |
+          set -euo pipefail
+          if [ "${{ matrix.shard }}" = 0 ]; then
+            python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v4 --oracle work/oracle --gopher work/gopher2600 --out evidence/control --suite control --timeout 120
+          fi
+          python3 experiments/health_xiii_score_presence_20261214/qualify.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v4 --oracle work/oracle --gopher work/gopher2600 --out evidence --shard ${{ matrix.shard }} --shards 32 --timeout 900 | tee evidence/run.log
+          python3 -c 'import json; d=json.load(open("evidence/shard_summary.json")); assert d["pass"], d'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h13-native-${{ matrix.shard }}
+          path: |
+            evidence/**/*.json
+            evidence/**/*.script
+            evidence/**/*.log
+          retention-days: 30
+  audio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        room: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore approved native inputs
+        run: |
+          set -euo pipefail
+          mkdir -p work/oracle evidence
+          cat experiments/health_xiii_score_presence_20261214/input/part-*.bin >work/input.zip
+          echo '02f2255b1d969d544625325ebfa49349b55a2199aeb9f82412cc0c996a3ff377  work/input.zip' | sha256sum -c
+          unzip -q work/input.zip -d work
+          (cd work && sha256sum -c SHA256SUMS.txt)
+          echo '58d98ef91393e4475c6efafb329de735ef40afbdcec37852fd2eeffe79ac8002  work/oracle.zip' | sha256sum -c
+          unzip -q work/oracle.zip -d work/oracle
+          curl -fL --retry 5 --retry-all-errors https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o work/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  work/gopher2600' | sha256sum -c
+          chmod +x work/gopher2600
+          if ldd work/gopher2600 | grep 'not found'; then
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y --no-install-recommends libsdl2-2.0-0 libgl1
+          fi
+          if ldd work/gopher2600 | grep 'not found'; then exit 1; fi
+          echo '6dd597b38b6b54e4b5577506e384327e5d3f254788407bd4367a266fd2d2b77c  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v4/r3.bin' | sha256sum -c
+          echo 'eabfb5c061eb4c5bd582b8a3e5d774a95bea999780ad6b82fbb3510991a80d7b  experiments/health_xiii_score_presence_20261214/candidates/B_v4/r3.bin' | sha256sum -c
+          echo 'd96a2164f1890ab9741f453783e8f63cd3a8762a528699d58d6c5d325a0ade5a  experiments/health_xiii_score_presence_20261214/candidates/music_v4/r3.bin' | sha256sum -c
+      - name: 1600-frame exact score trace all three variants
+        run: |
+          set -euo pipefail
+          for v in music B Bplus; do
+            python3 experiments/health_xiii_score_presence_20261214/score_native.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/${v}_v4 --gopher work/gopher2600 --design experiments/health_xiii_score_presence_20261214/design/data --out evidence/$v --mode $v --room ${{ matrix.room }} --frames 1600
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: h13-audio-${{ matrix.room }}
+          path: |
+            evidence/**/*.json
+            evidence/**/*.script
+            evidence/**/*.log
+          retention-days: 30
