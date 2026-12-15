@@ -1,3 +1,9 @@
+## MAIN XI — Generous hidden glide budget reconsideration (2026-12-15)
+
+[Owner feedback and MAIN assessment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301) · [III historical glide-budget comparator](https://github.com/Odourman/mellanrum/blob/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii/REPORT_TO_MAIN_X_PUSSELDESIGN_III.md) · [IV campaign model delivery](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749221942). Prior same-room reset result does not qualify backward glide budget. No new simulation, allocation, runtime change or specialist mandate.
+
+---
+
 ## MAIN XI — PUSSELDESIGN IV delivery intake (2026-12-15)
 
 [MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749681276) · [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749221942) · [immutable IV](https://github.com/Odourman/mellanrum/tree/08c30ad3e9b65255e63dacd5bd160795ef430268/design/pusseldesign_iv) · [Drive folder](https://drive.google.com/drive/folders/1bY06mBN8PNTSyFT1bWEA1Ynaf2WdntEF) · [ZIP](https://drive.google.com/file/d/1W-TUDBys5IcEvUsLvQXts-IxwKY2yPNq/view)1453591B SHA256b45c8bbc8c07fc964b8d2b9fc6dc91dc886a0a5eb06ae558f2b5cec4722f44be · [player](https://drive.google.com/file/d/1Bqy_LGGANRBJICg7maemxBydZ5w1s_0Z/view) · [analyst](https://drive.google.com/file/d/1zcY8jEq0EL3WA2AUPy7ASfQvoHPs6IU4/view) · [report](https://drive.google.com/file/d/1OigTWTvEPZvLOzNgEIuQdp4bMjg9WOU8/view). MAIN verified comparison, report text identity and metadata, not raw archive, independent model or browser rerun. Design reviewed with limitations; exact owner selection and later mandates pending. VST-01 independent scope unchanged.
