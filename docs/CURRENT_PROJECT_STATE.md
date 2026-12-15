@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Refined owner playtest feedback; on-demand code feasibility proposed (2026-12-15)
+
+**Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_PLAYTEST_FEEDBACK_REFINED / CORNER_HUD_REJECTED / ON_DEMAND_CODE_FEASIBILITY_PROPOSED / EXISTING_FLIGHT_ANIMATION_AT_REST_REQUESTED / P1_MANIPULATION_PROTECTED / PRESENTATION_SCOPE_AUTHORIZATION_PENDING / INDEPENDENT_VERIFICATION_NOT_YET_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[Owner feedback and MAIN source review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722851042) supersedes previous corner HUD/three-mask animation proposal. Current-room password on demand via button proposed, preferably neutral FIRE hold at settled play and release returns same state; exact implementation and pause/audio policy not yet selected. Existing text renderer reads next-room index and overlaps gameplay scratch; current room code slot-1 only for slot>=1; preserve all14 valid codes and room01 no valid code. Preserve FIRE no-restart decision, physical RESET, neutral rearm/mixed rejection, no interruption of glide/death/contact/lock, no P1 step or gameplay exploit. Existing two-mask flight animation to continue while stationary, no new wing pattern. P2 background tonal shifts perceived but not understood; investigate coordinated stronger sound/music with visual cues, no unnecessary geometry changes or new locks/timers. Owner positively reports deliberate P1 manipulation; preserve action-driven patrol/speed/shield/deflection. PR88 draft frozen head89772b524f2920eff055fe9b687c61e409ff5da5, runtime6732ce51169404105368a0c6a81c7a73544c22a1, DF SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284. No new ROM/build/native lab, resource allocation, independent Verification/Pachinko or merge/release authorized by feedback alone. Prior bounded evidence remains valid for exact DF, no final human acceptance. Recommend separately authorized bounded presentation feasibility next.
+
+---
+
 ## CURRENT — MAIN X — Owner playtest feedback; presentation review pending (2026-12-15)
 
 **Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_PLAYTEST_FEEDBACK_RECEIVED / PRESENTATION_CHANGE_SCOPE_PENDING / INDEPENDENT_VERIFICATION_NOT_YET_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
