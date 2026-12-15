@@ -1,3 +1,9 @@
+## MAIN X — GRAPHICS/AUDIO IV presentation assignment (2026-12-15)
+
+[Owner decision and binding SOURCE_ONLY assignment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7723083028) follows #7722706130 and #7722851042; hole/occlusion and stronger purely AV P2 approved, exact art and phase proposals pending. [Frozen candidate build/source ZIP](https://drive.google.com/file/d/1CM26hBPrwYcm7Ysm_Ar0lclNjwTgh3FK/view)367500B SHA256233ad3b28a7dfb6335fca58667aaab74a9b9e72472f42bf7f1b8bc0cc7b4a657, [exact runtime](https://github.com/Odourman/mellanrum/tree/6732ce51169404105368a0c6a81c7a73544c22a1/rom/src), [native same-SHA reference AV](https://drive.google.com/file/d/1HrQED8HxDxD1rjeOjAdWlqvkuCFUh-HQ/view), [prior P2 addendum](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md), [bank ledger](https://github.com/Odourman/mellanrum/blob/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214/RESOURCE_LEDGER.json). No new candidate or native evidence, no product edit; live decisions control over dated R2.
+
+---
+
 ## MAIN X — Refined owner playtest feedback (2026-12-15)
 
 [Refined feedback and source review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722851042) supersedes earlier corner HUD and proposed three-mask cycle in #7722706130. Actual frozen [runtime source](https://github.com/Odourman/mellanrum/tree/6732ce51169404105368a0c6a81c7a73544c22a1/rom/src): main.asm FreshFire/GamePriority/OwlDone/Patrol; text_g.inc existing CodeHiUI/CodeLoUI and TextScreen/PackCode; prep.inc current flight-mask phase; music_original.inc P2 audio. On-demand code and same-flight animation at rest desired; P1 manipulation positive qualitative owner feedback, P2 tonal changes visible but not understood. Exact UI and AV proposals pending scope/feasibility authorization; no new native evidence, ROM or allocation.
