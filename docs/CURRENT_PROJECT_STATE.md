@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Generous room budgets / backward-room expiry preferred for design evaluation (2026-12-15)
+
+**Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_P2_RARER_SHORTER_LATE_WARNING_DIRECTION / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / EXACT_RULES_PENDING / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Owner preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411); prior feedback #7748480253, prior timer model #7714797626, existing untimed rule #7715407697. Backward-room expiry design not yet adopted as runtime canon. No new PUSSELDESIGN IV or native mandate; preserve VST-01 order #7748362892.
+
+---
+
 ## CURRENT — MAIN XI — P2 exposure reduction and room deadline question reopened (2026-12-15)
 
 **Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_P2_RARER_SHORTER_LATE_WARNING_DIRECTION / ROOM_DEADLINE_REOPENED_DESIGN_ONLY / EXPIRY_RULE_NOT_SELECTED / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
