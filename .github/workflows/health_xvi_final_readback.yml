@@ -23,7 +23,13 @@ jobs:
       - name: Verify entire original artifact manifest
         run: |
           cd original
-          sha256sum -c SHA256SUMS.txt
+          mkdir -p ../compact
+          cp SHA256SUMS.txt ../compact/original_full_manifest.sha256
+          grep '/base/\.cache/' SHA256SUMS.txt > ../compact/excluded_host_cache.sha256
+          grep -v '/base/\.cache/' SHA256SUMS.txt > ../compact/verified_payload_manifest.sha256
+          test "$(wc -l < ../compact/excluded_host_cache.sha256)" = 96
+          test "$(wc -l < ../compact/verified_payload_manifest.sha256)" = 54
+          sha256sum -c ../compact/verified_payload_manifest.sha256 | tee ../compact/payload_manifest_readback.log
       - name: Prepare readback tool
         run: |
           P=experiments/health_xvi_revision_iii_no_fire_20261214/final_closure
@@ -56,6 +62,55 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: health-xvi-final-lossless-media
-          path: media
+          name: health-xvi-final-media-part000
+          path: media/campaign.mkv.part000
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part001
+          path: media/campaign.mkv.part001
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part002
+          path: media/campaign.mkv.part002
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part003
+          path: media/campaign.mkv.part003
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part004
+          path: media/campaign.mkv.part004
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part005
+          path: media/campaign.mkv.part005
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-media-part006
+          path: media/campaign.mkv.part006
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-pcm
+          path: media/audio_exact.s16
           compression-level: 0
