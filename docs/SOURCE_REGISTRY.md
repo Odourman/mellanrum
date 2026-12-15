@@ -1,3 +1,9 @@
+## MAIN X — SAFE_RENDER_FRY research and owner endorsement (2026-12-15)
+
+[Owner endorsement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741629309) · [FRY research](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741564654) · [R3 order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7740494349). Actual upstream [Stella 6.7.1 Console.cxx](https://github.com/stella-emu/stella/blob/bbef85b3da5ea0f0b6a8d06df5eea7b603bbec94/src/emucore/Console.cxx) blob4d98ab73170369ff3c27bfc9cde28563faf14b0e inspected; raw fry mutates actual memory/register address space, not approved for MELLANRUM. Owner selects visual simulation only, R3 exact candidate and technical proof pending. No new native evidence or product change.
+
+---
+
 ## MAIN X — R3 P2 visual collapse direction, R2 landing accepted (2026-12-15)
 
 [Owner feedback and R3 SOURCE_ONLY continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7740494349) supersedes previous P2 A/B recommendation and edge-only restriction for visual model exploration; exact risk policy pending. [R2 reviewed design](https://github.com/Odourman/mellanrum/tree/c3a6fcde4d804f3f23eaa36f044e59f6c0a0a8ef/design/graphics_audio_iv_20261215/R2), [actual R2 ZIP](https://drive.google.com/file/d/1SE12rWTMN7v2GVHRkWXFiR8it1xjQL2k/view)1577594B SHA2563a1cee8d0e7dc4bcf3f3985e9e57bbc0a07d25ee0994f0b5d06ea8c4553bb0d1 live metadata rechecked; [prior MAIN static review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7740173432). Actual [DF renderer source](https://github.com/Odourman/mellanrum/tree/6732ce51169404105368a0c6a81c7a73544c22a1/rom/src), UnseenActive, PresencePublish, FillRowPointers, RupturePosition consulted. No R3 artifact or native evidence yet. Owner approval covers R2 EARTH/landing model, not P2 or release. HEALTH XVII pending separate mandate after new visual model selection.
