@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — independent targeted P2 correction recheck authorized (2026-12-16)
+
+**Phase:** RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_SELECTED_FOR_AUDIT / P2_CORRECTION_INDEPENDENT_SOURCE_ONLY_RECHECK_AUTHORIZED / RECHECK_RESULT_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding recheck](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753186507); [MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753098245); correction920f2cf97c1a3f6390310ffda77a40c311b10709. Existing independent PUSSEL LOGIK checks exact correction and own scheduler/transition oracles, original/corrected natural witness, legacy arbitration, terminal/FIRE behavior, bounded exposure and raw/browser evidence. No broad repeat of puzzle calibration. No product edits or ROM/build/emulator; human/native/art acceptance pending. VST-01 #7748362892 unchanged. Owner forwards to existing independent specialist; later phases require separate mandate.
+
+---
+
 ## CURRENT — MAIN XI — P2 exposure correction reviewed bounded; independent recheck pending (2026-12-16)
 
 **Phase:** P2_01_CORRECTED_MODEL_BOUNDED_MAIN_REVIEWED / RECOMMEND_VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES / RETAIN_EXACT_EXPLORE75 / OWNER_INDEPENDENT_RECHECK_AUTHORIZATION_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
