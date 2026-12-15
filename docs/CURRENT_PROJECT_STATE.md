@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — PUSSELDESIGN IV INVISIBLE DEADLINE authorized (2026-12-15)
+
+**Phase:** PUSSELDESIGN_IV_SOURCE_ONLY_AUTHORIZED / OWNER_INVISIBLE_TIMER_P2_ONLY_WARNING / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / DESIGN_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding design order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748650664); prior owner #7748567299/#7748546411/#7748480253. Exact III maps; reuse prior model/audit and VST frame evidence; no time HUD, model late P2 warnings and campaign-level backward expulsion, exploit/think-time calibration, offline prototype. Exact rules and owner acceptance pending. HEALTH XVII #7748362892 unchanged, independent parallel scope; owner forwards both orders as needed. No new ROM/build or native design work, no product changes. FRI deferred; PUSSEL LOGIK/HEALTH XVIII/RD XIII not authorized.
+
+---
+
 ## CURRENT — MAIN XI — Invisible room timer / P2 sole time-pressure signal (2026-12-15)
 
 **Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_INVISIBLE_TIMER_P2_ONLY_WARNING / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / EXACT_RULES_PENDING / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
