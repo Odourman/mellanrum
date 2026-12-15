@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — SAFE_RENDER_FRY artistic direction selected; R3 SOURCE_ONLY continues (2026-12-15)
+
+**Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / OWNER_SAFE_RENDER_FRY_DIRECTION_SELECTED / GRAPHICS_AUDIO_IV_R3_SOURCE_ONLY_CONTINUATION / OWNER_P2_MODEL_REVIEW_PENDING / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[Owner endorsement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741629309); [R3 binding order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7740494349); [FRY research](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741564654). Reversible apparent whole-field corruption via valid render-only masks/pointers, not actual RAM/TIA corruption or palette-only flashes. Restore normal rendering from live state, no rewind/reload. Exact R3 masks/schedule, hidden lethal risk and fit unresolved. R2 art protected; wing and FIRE requirements unchanged. DF runtime6732ce51169404105368a0c6a81c7a73544c22a1, SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, PR88 draft head89772b524f2920eff055fe9b687c61e409ff5da5 confirmed. No new native/build/product changes/allocation or later phase authorized. Owner forwards continuation.
+
+---
+
 ## CURRENT — MAIN X — Owner approves R2 landing; P2 visual collapse R3 requested (2026-12-15)
 
 **Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / R2_P2_VISUAL_INSUFFICIENT_BY_OWNER / GRAPHICS_AUDIO_IV_R3_SOURCE_ONLY_CONTINUATION / OWNER_P2_MODEL_REVIEW_PENDING / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
