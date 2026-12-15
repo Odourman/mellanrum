@@ -1,0 +1,577 @@
+## MAIN VIII – användarbeslut om Närvarons sammansmältning (alternativ A) – 2026-12-13
+
+Efter att ha sett faktiska POLISH/Stella-bilder, diskuterat alternativ A och fått förklarat att den synliga Närvaron fortfarande rör sig och påverkar pusslet enligt oförändrade regler, svarade användaren "ja" på MAIN:s rekommendation att behålla effekten. MAIN tolkar detta i sitt omedelbara samtalssammanhang som acceptans av alternativ A: den synliga Närvarons visuella sammansmältning med Bristningen bevaras som en avsiktlig surrealistisk egenskap. Det är en konstnärlig acceptans av en känd begränsning, inte ett påstående om universell maskkontrast eller människotestad läsbarhet. Uppmätt sämsta kontrast är 1/79 maskpixlar i dokumenterade överlapp; ingen faktisk avaktivering, rörelseändring eller ändrad kollisionsregel. Se [MAIN:s granskning](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md) och [HEALTH XI:s slutbevis](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7678114787).
+
+Ingen kontrastkorrigering eller ny renderer beställs. MAIN avslutar HEALTH:s öppna laboratorieutredning med accepterad avgränsad teknisk evidens och denna uttryckliga konstnärliga kompromiss. POLISH (SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe) samt CONTROL, FAST PREP och CODA262 förblir frysta. Övrig konstnärlig och musikalisk slutacceptans, mänsklig spelbarhetsbedömning, separat ROM DEVELOPMENT-mandat, oberoende Verification/Pachinko, fysisk hårdvarukvalificering och releasebeslut återstår. Inget nytt implementationsmandat, ingen FRI-etapp, produktionsintegration, cutover, merge eller release följer av detta beslut.
+
+---
+
+## MAIN VIII – HEALTH XI, avgränsad slutbearbetning – 2026-12-13
+
+Användarens "ok, fortsätt" direkt efter rekommendationen om HEALTH XI tolkas som mandat för en isolerad laboratorieimplementation och teknisk kvalificering enligt [bindande arbetsorder](https://github.com/Odourman/mellanrum/blob/4d1392e03c516a946b61562ab71837139a122d9e/docs/MAIN_VIII_HEALTH_XI_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_ORDER_2026-12-13.md). Palett A, exakt 11 kantmaskbyten och progressiv 36f upplösning prövas; två CH1-tonbyten och eventuell Fm-profil jämförs separat. Bristningens geometri och CODA262:s coda behålls i denna kandidat, inte automatiskt slutligt konstnärligt godkända. Ingen ny renderer, bred design, FRI-etapp, produktionsintegration, cutover, merge eller release. CONTROL/FAST PREP/CODA262 och skyddade PR-versioner förblir frysta.
+
+---
+
+## MAIN VIII – konstnärlig granskning – 2026-12-13
+
+Användaren klargjorde att föregående bildbeställning gällde WRONG TRACK!, inte MELLANRUM, men valde att fortsätta den konstnärliga granskningen av MELLANRUM. Efterföljande "Ok, fortsätt" tolkas som mandat för avgränsad granskning och konstnärliga förslag enligt [arbetsordern](https://github.com/Odourman/mellanrum/blob/6fc39b0bc29dda789c2fb03651d4ed7287765720/docs/MAIN_VIII_ARTISTIC_FINAL_POLISH_REVIEW_ORDER_2026-12-13.md). Inte acceptans av geometrisk Bristning, inte nytt native-mandat. CODA262 förblir fryst, renderingskampanjen avslutad. Inga ändrade spelregler eller andra projektbeslut.
+
+---
+
+## MAIN VIII – riktad hybridrenderer, alternativ B – 2026-12-13
+
+Användarens "ok, fortsätt" direkt efter MAIN:s rekommendation av alternativ B tolkas som godkännande av ett avgränsat isolerat native-laboratorieuppdrag för Bristningens renderer. [Bindande arbetsorder](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). CODA262, FAST PREP, CONTROL och skyddade PR-versioner förblir frysta. Ingen acceptans av befintlig geometrisk Bristning, ingen bred kampanjombyggnad, FRI-etapp, produktionsintegration, cutover, merge eller release. HEALTH X är arbetsorderns föreslagna namn, inte en automatiskt skapad chatt. Konstnärliga kompromisser och senare steg kräver separat ägarbeslut.
+
+---
+
+## MAIN VIII – 10B och GRAPHICS/AUDIO – 2026-12-12
+
+Användarens "Ok, ge mig prompten åt graphics" som svar på MAIN:s föregående rekommendation tolkas som acceptans av cell34 i 10B (övriga14 behålls inför praktiskt prov) och nästa konstnärliga uppdrag. [Arbetsorder och explicit design-delta](https://github.com/Odourman/mellanrum/blob/432693b6347c1abf7071ecd7d5672f6b7c2056d9/docs/MAIN_VIII_GRAPHICS_AUDIO_RUPTURE_LIBERATION_ORDER_2026-12-12.md). Originalkontrakt och gamla modellresultat för cell29 bevaras; reviderat orakel och berörda vittnen måste kvalificeras före native-integration. Föreslagen kort perceptibel restsignal för icke-blockerande intrång prövas inom konstnärligt scope utan ny kontrollåsning. Kampanj först, FRI separat/valfritt. Ingen ROM-implementation, HEALTH-aktivering, cutover eller release.
+
+---
+
+## MAIN VIII – huvudkampanj prioriteras framför FRI SKOG – användarbeslut 2026-12-12
+
+Användaren: "Vi kan offra upp fri skog om det behövs. Huvud spelet är viktigast. Sedan kan vi bestämma hur fri skog ska vara, eller om det ens ska vara."
+
+Bindande prioritering: huvudkampanjens spelmässiga, konstnärliga och tekniska kvalitet har företräde. Den tidigare planeringsreserven för FRI SKOG (1248 B, inklusive 96 B i bank 3) är inte längre ett obligatoriskt resurskrav för kampanjens framtida kvalificering. Resurser får planeras för huvudkampanjen först; FRI SKOG kan förenklas, skjutas upp eller utgå efter separat ägarbeslut när den faktiska resursbilden är känd. Detta är inte ett definitivt borttagningsbeslut. Bevara frysta referenser och tidigare FRI-underlag; inga produktändringar, radering, ändrad hårdvarugräns, ny implementation, specialistaktivering, cutover eller release härmed. Övriga skyddade kampanjkrav och granskningsgrindar kvarstår.
+
+---
+
+## MAIN VII Bristningen, två Närvaror och befrielsen – designintag 2026-12-12
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md). Matematiskt underlag accepterat med avgränsning, exakta15 faropositioner/36f död/8 intrång/1200f coda/ny F-durkomposition rekommenderas som granskningsförslag, inte slutlig canon. Logiskt centruminträde måste göras visuellt begripligt; 162 P1-överlapp kräver läsbarhetsbevis. Ingen fysisk pixelkontakt- eller ljudacceptans. PUSSEL LOGIK nästa separat aktiverade uppdrag, GRAPHICS/AUDIO därefter, HEALTH separat. Ingen ROM, FRI, cutover eller release.
+
+---
+
+## MAIN VII musik och abstrakt fara – användarförtydligande 2026-12-12
+
+Användaren anger F-dur som musikaliskt centrum med d-mollpassager, ca72 BPM/4/4, F/Dm/Bb/C och lånat Fm, Twin Peaks-inspirerad harmonik. Bokstavlig eld avvisas uttryckligen. [Bindande konstnärligt förtydligande och designaddendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md). Befintlig Music B D-F-Bb-C-basgång skyddad som referens; exakt nytt arrangemang ej beslutat. Faran är fortsatt kontaktletal även vid passage, men ska gestaltas abstrakt, inte som skogsbrand. "Bristningen" endast MAIN-förslag. Ingen ROM-ändring eller ny aktivering.
+
+---
+
+## MAIN VII nya konstnärliga inriktningen – 2026-12-12
+
+Användaren föredrar Glöden som farlig punkt även vid passage, bekräftar att synlig och äldre osynlig Närvaro ska samexistera, och accepterar den föreslagna spektakulära avslutningens inriktning. [Samlat designunderlag](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Exakta faropositioner, kontaktsemantik, intrång och codaoriginal återstår; ingen ny implementation eller slutligt artgodkännande. CONTROL fryst, äldre DAMAGE ej adopterad, FRI separat.
+
+---
+
+## MAIN VII slutlig native-skogjämförelse – intag 2026-12-12
+
+[MAIN:s reproducerade granskning](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Accepterar teknisk jämförelse avgränsat och behåller exakt CONTROL. B/C avråds, C2 diagnostisk reserv, inte ny slutgrafik. Sammanfogningar0/26/261/0 reproducerade från arkiverade Stella-bilder; ljudfiler exakt lika. Föreslår avsluta fyrabitars kosmetiska studier; konstnärlig slutacceptans och eventuell ny arkitektur kräver ägarbeslut. FRI SKOG nästa separata designfråga; äldre MEL-037/040 ska förenas med nuvarande kampanjmeny. DAMAGE fortsatt experiment. Ingen ny implementation eller release.
+
+---
+
+## MAIN VII skogsarkitektur – intag 2026-12-12
+
+[MAIN:s faktiska modellgranskning och förberedd order](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). SOURCE_ONLY accepterad, P:s interna träd inte konstnärligt godkända (186/81 beräknade sammanfogade rasterradsförekomster). P perimeter-only och full P föreslås som avgränsade diagnostiska jämförelser mot fryst CONTROL. Q/R eller ändrad geometri kräver nytt beslut. Skademekanik REVISE, DAMAGE fryst, ingen WARNING-implementation. Separat aktivering krävs; ingen ROM, cutover eller release.
+
+---
+
+## MAIN VII oberoende skadegranskning – intag 2026-12-12
+
+[MAIN:s reproduktion](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md). Accepterar PUSSEL LOGIK:s REVISE: matematisk modell godkänd, inte styrkt spelmässigt mervärde. CONTROL kvar som referens, DAMAGE fryst experiment. Omedelbar skada avråds. Ingen ny kartrevision; lokal feedback och praktisk jämförelse endast efter separat auktorisation. Ingen slutlig regeländring, ROM eller senare etapp.
+
+---
+
+## MAIN VII oberoende skadegranskning och renderingsstudie, 2026-12-11
+
+Användaren accepterar fortsatt arbete ("ok, fortsätt"). [Förberedda parallella arbetsorder](https://github.com/Odourman/mellanrum/blob/c2248a0f1c74982226d85803f931418ade1f9314/docs/MAIN_VII_INDEPENDENT_DAMAGE_AND_FOREST_ARCHITECTURE_GATE_2026-12-11.md): PUSSEL LOGIK granskar exakt DAMAGE oberoende; GRAPHICS/AUDIO undersöker alternativa TIA-renderingsprinciper och lokal varningsfeedback utan ROM-ändring. CONTROL/DAMAGE frysta; ingen slutlig skaderegel eller konstnärlig kompromiss godkänd. HEALTH senare separat, FRI separat, ingen release.
+
+---
+
+## MAIN VII CONTROL/DAMAGE – intag 2026-12-11
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). CONTROL och DAMAGE accepteras endast som avgränsade frysta laboratoriekandidater; CONTROL arbetsreferens för harmoniskt ljud, DAMAGE experiment utan canonändring. Egen modell och faktiska ROM-data verifierade. Skog och glänta fortfarande otillräckliga; röd helskärmsvarning avråds, lokal ugglefeedback föreslås ej godkänd. Ägarens spel/ljudbedömning och separat oberoende skadegranskning rekommenderas före ytterligare arbete. Ingen senare aktivering, FRI, cutover eller release.
+
+---
+
+## MAIN VII konstnärlig och harmonisk slutpolering – förberett lab, 2026-12-11
+
+Användaren frågar efter hot mot ugglan och ursprunglig tonart, och svarar "ok fortsätt" på föreslagen labbinriktning. [Avgränsad HEALTH-order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md). Musik B:s CH0 skyddas, CH1 harmoniska effekter prövas; skada vid två konsekutiva kontakter endast experiment, ingen ändring av godkänd grundregel eller slutlig canon. Bevara 15 kartor/14 koder, U3, grå sten och svart Närvaro. Fryst Integrated kvar. Ingen senare etapp, FRI eller release aktiverad.
+
+---
+
+## MAIN VII integrerad kampanj – mottagningsgranskning 2026-12-11
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Accepterar tekniskt avgränsad laboratoriekandidat på exakt SHA 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696, fryses. HEALTH rapporterar uttrycklig aktivering av laboratorieordern. Ingen ny ägaracceptans av grafik, förändrad centergeometri eller slutprodukt antas. Mänskligt spelprov och FRI SKOG separat; ingen senare etapp aktiverad. Ingen produktionsövergång, merge eller release.
+
+---
+
+## MAIN VII fast kampanj – designintag, 2026-12-11
+
+[MAIN:s granskning](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Exakt15 kartor och14 koder rekommenderas efter egna modellkontroller och PUSSEL LOGIK:s oberoende granskning. Ägarens tidigare övergripande inriktning kvarstår, men överlämnad beslutstext är uttryckligen ett förslag och inte utfärdad auktorisation. Samordnad HEALTH-order förberedd, kräver exakt ägargodkännande och separat aktivering. Ingen implementation, FRI SKOG eller release.
+
+---
+
+## MAIN VII svart Närvaro och skogsram – grafikintag, 2026-12-10
+
+[MAIN:s faktiska modellgranskning](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Svart negativ P1 godtagbar konstnärlig arbetsriktning, F2 fyrsidig ram målbild men inte slutgodkänd eller native-kvalificerad. F1 för ofullständig. F2 har10702 dekorationspixlar i aktiva cellområden över23 modeller; 1111 avser redan upptagna hela cellfotavtryck. Enpixelmask/free RGB ej direkt PF. Bevara grå sten/U3/Music B/logisk geometri. Samordna med redan godkänd riktning fasta15 rum/fyrsiffriga koder/inga poäng, exakt banurval väntar. Ingen implementation aktiverad.
+
+---
+
+## Användarbeslut – fasta banor och fyrsiffriga bankoder, 2026-12-10
+
+Efter diskussionen om fasta banor utan poäng och invändningen mot svårnedskrivna symbolkoder accepterar användaren fyrsiffriga numeriska bankoder ("Ja, låter bättre."). MAIN tolkar detta i sitt sammanhang som godkänd inriktning:15 fasta rum/3 akter, inga poäng/rekord/randomisering, fri lokal omstart, bankod för nästa rum. Exakt karturval, kodvärden och UI-kontrakt återstår. [Förberedd PUSSELDESIGN-order](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Tidigare R3/G1 frysta som historiska referenser; ingen implementation eller senare specialist aktiverad.
+
+---
+
+## Användarens visuella beslut och förslag om progression, 2026-12-10
+
+Användaren accepterar svart negativ Närvaro och återinförd skogsram. Grå sten, U3, Music B och godkänd kartgeometri skyddade. Användaren föredrar antingen poäng med randomisering eller fasta banor med kod; MAIN rekommenderar 15 fasta rum med bankoder och utan poäng. Exakt banval och lösenordsmodell ännu inte uttryckligen godkända; befintlig R3-poäng/256-kodcanon ändras inte genom förslaget. [Förberedda arbetsorder och designförslag](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). Ingen implementation aktiverad.
+
+---
+
+## MAIN VII G1 native färgintag, 2026-12-10
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). G1 SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf accepteras som fryst integrerad laboratoriekandidat. Grå sten och gröna barrträd samtidigt tekniskt godkänt i avgränsade statiska prov, inte slutlig grafikacceptans. MAIN reproducerade46 bildjämförelser/1413120 färgklockor,46 arkiverade COLUPF-spår/9936 skrivningar/123128 terrängfärgklockor utan avvikelse; bank0–2 och U3-masker exakt G. Två lokala trädtrimningar, ljus kontur-Närvaro och coda ej ägargodkända; gläntan fortfarande svag. Rekommendera ägarens faktiska video-/spelbedömning före separat aktivering av eventuell riktad polering eller dynamisk kvalificering. Ingen produktionsövergång eller senare specialistaktivering.
+
+---
+
+## MAIN VII Track B godkänd källrekonstruktion, 2026-12-10
+
+[MAIN:s faktiska reproduktion](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Rekonstruerad underhållbar Visual G-källa be54c503b259da5d7a7f42f185ee339379b4b055, publication6c46feee0427023582128da8877538b531771365, accepteras för nästa isolerade lab. MAIN två rena DASM-byggen exakt G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, faktisk SMOKE_PASS, generator/dataaudit PASS. Originalförfattarens symboler saknas fortfarande; funktionell rekonstruktion, inte originalåterfynd. Källgrinden stängd, G1 färglab redo för separat ägaraktivering enligt tidigare arbetsorder. Grå/icke-grön sten och gröna träd, U3/Music B/R3 skyddade. Ingen slutlig artacceptans, ny ROM, produktionsövergång eller senare specialistaktivering.
+
+---
+
+## MAIN VII grå sten – grafikintag, 2026-12-10
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). G1 uppfyller icke-grön sten i modellen och rekommenderas som arbetsoriginal, ej slutligt konstnärligt godkänd. G2 glöd frivillig och okvalificerad. 18/23 kartor,234/299 stenrader med färgkonflikt reproducerade från PF-data. Kräv separat native färgprov efter HEALTH:s underhållbara G-källrekonstruktion och uttrycklig aktivering. Ingen ändrad R3-mekanik, U3/Music B, ROM/HTML eller senare etapp.
+
+---
+
+## Användarbeslut – stenens färg, 2026-12-10
+
+"Stenen ska inte vara grön... Det fungerar inte." Bindande färgkrav i alla akter och tillstånd. Sten i glänta och exakt landningsregel bevaras. Neutral grå sten är MAIN:s rekommendation, inte godkänd exakt färg. [A30-intag och förberedd rättningsgrind](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). A30/A5 ej slutgodkända; delad COLUPF och native-kapacitet måste lösas. Ingen implementation auktoriserad.
+
+---
+
+## MAIN VII riktat grafikintag, 2026-12-09
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Grafikpaketets integritet och 69 statiska kartkontroller godkända i modell, A endast rekommenderad arbetsreferens. B/C har osynlig Närvaro i angivna akter; GitHub A-export har51/60 ogiltiga W-byte, ZIP korrekt. Ingen slutlig artacceptans. Begär avgränsad rättning efter separat aktivering, förbättra träd/sten/skugga; bevara godkänd sten-i-glänta-inriktning, U3/Music B/R3. HEALTH källrekonstruktion separat. Ingen HTML-/ROM-integration eller senare etapp aktiverad.
+
+---
+
+## Användarbeslut – stenen i gläntan / MAIN VII, 2026-12-09
+
+"Jag accepterar korrigeringarna, särskilt att stenen ska bevaras som centralt motiv och placeras i en gläntlik målgestalt." Godkänd konstnärlig inriktning inom R3: stenen behåller exakt befintlig icke-blockerande målruta och landningsregel; gläntan är visuell gestaltning, ingen separat utgång eller ny mekanik. Slutlig sprite/palett/animation ännu ej vald. Ugglan och Music B/HF-Q01 samt alla23 kartor/15 rum/256 koder/poängregler skyddade. [Samordnad arbetsorder](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md): förbered GRAPHICS/AUDIO designalternativ parallellt med separat HEALTH symbolisk G-rekonstruktion, därefter separat integration av vald grafik i befintlig HTML, praktiska spelprov, sedan native efter källgrind. Ingen specialist aktiverad genom dokumentationen, ingen ROM-/HTML-ändring eller release.
+
+---
+
+## MAIN VII Visual G recovery intake, 2026-12-09
+
+[Actual recovery review](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Freeze recovered G exact ROM SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d as experimental candidate, not product or approved art. Prior symbolic AV parent retained. Recommend owner video review and separate maintainable source reconstruction before further native work; no invented source provenance, later specialist or release approval.
+
+---
+
+## Användarens AV-bedömning, 2026-12-09
+
+"Videon är förfärlig ut, men ugglan är bra och ljudet är bättre." Visuell presentation underkänd; nuvarande uggla uppskattad och ska skyddas; ljudet förbättrat relativt tidigare, inte slutgodkänt. [Förberedd riktad HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). MAIN rekommenderar grafisk omarbetning och isolering av bildblandning före full slutkvalificering, bevara R3 och Music B/HF-Q01. Ingen ny specialist aktiverad.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII AV-restaureringsintag, 2026-12-09
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/6b08d7cec89d8b0dd83af2da9068ca67d8e94d88/docs/MAIN_VII_REPLAY_R3_AV_RESTORATION_INTAKE_2026-12-09.md). Ny isolerad ROM SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3 accepterad av MAIN som primär fryst teknisk AV-restaureringskandidat, inte konstnärligt slutgodkänd. Music B:s tonala grunddata och HF-Q01 opkodskontroll reproducerade; CH1 och vissa dynamikval anpassade, ej full S-ljudparitet. R3-regler/kartor skyddade; tidigare diagonalavvikelse korrigerad i opkodstest. Titeln innehåller ytterligare ord i strid med MEL-032, trädens silhuetter/Närvaron och videoövergångarnas bildblandning öppna. Ägarens tidigare godkännande av poäng och randomisering är inte automatiskt godkännande av ny titel/UI. Rekommendera ägarens lyssnings-/bildgranskning och riktad fortsatt HEALTH inom befintligt scope, efter separat aktivering. Full maskinkvalificering och human/independent/physical NOT_RUN/partiella. Inga nya designbeslut, produktionsändringar, merge/release eller senare specialistaktiveringar.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII R3 native lab-intag, 2026-12-09
+
+[MAIN:s mottagningsgranskning och förberedd HEALTH-fortsättning](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md). HEALTH:s isolerade experiment c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe, ROM SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8, accepteras av MAIN enbart som teknisk checkpoint för native spellogik. Alla23 kartor/256 koder/poänglogik i avgränsade tester; MAIN har reproducerat opcode-test och granskat297 arkiverade bilder. Music B och slutpresentation saknas, AV_REJECTED_FOR_PRODUCT kvarstår. Konkret inputavvikelse: $50→$70 (diagonal, släpp ned) accepterar drag utan ny riktning. Frys checkpoint och äldre PR76/77/79/80. Fortsätt återstående HEALTH-scope efter användarens aktivering, musikåterställning först, därefter AV/HUD/input och full maskinkvalificering. Ingen ny designcanon, human/independent/physical PASS, produktionsändring, cutover, merge eller release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## Användarens audiovisuella invändning / MAIN VII, 2026-12-09
+
+Användaren underkänner PR80-videons ljud och visuella utseende: tidigare ackord/basgång saknas. [MAIN:s faktiska AV-granskning och återställningsgrind](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md). Music B, THE HARMONIC FOREST, är tidigare valt i PR68, korrigerad fasreferens PR69 och bevarad i PR77/S. Ingen ny komposition eller försämring av skyddad art godkänd. PR80 har diagnostisk konstant ton/brus, ej Music B. 8511/8511 kodade videobildrutor analyserade maskinellt,291/291 halvsekundsintervall i råljudet dominant490Hz; äldre S varierar. AV_REJECTED_FOR_PRODUCT, tekniska avgränsade PR80-testresultat kvarstår. Skärp förberedda HEALTH-grinden: obligatorisk autentisk återställning av Music B, titel/tre aktpaletter, koniferer, läsbar Närvaro/sten/U3, mjuk rörelse, actual emulator AV evidence. Godkända R3-kartor/regler och tidigare PR76/77/79/80 frysta. Ingen ny produktimplementation/merge/release eller automatisk specialistaktivering.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII prototypintag – Replay R3, 2026-12-09
+
+[MAIN granskningsrapport](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md). PUSSELDESIGN:s uttryckligen aktiverade HTML-uppdrag är levererat på separat designcommit f7dd99f0dc94d481d4f3af3b7026382286717340. MAIN accepterar exakta HTML-bytes som spelbar designprototyp för praktiska spelprov, inte slutlig produkt eller konstnärlig canon. Tidigare ägarbeslut om R3-regler, kartor och poängmodell kvarstår; inga nya kart-/regeländringar. Mänskligt spelprov och fysisk telefon NOT_RUN, native fit INCONCLUSIVE. FRI SKOG och slutlig grafik/ljud/presentation kvarstår. Ingen senare specialist aktiverad, ingen ROM-implementation, cutover, merge eller release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## Användarbeslut och MAIN VII slutintag – Replay R3, 2026-12-09
+
+[Oberoende slutgranskning](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7545325289); [användarens godkännande](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7546878767), "Jag godkänner också", dokumenterat av PUSSEL LOGIK. Godkänner exakt granskad Replay R3 som designkandidat: reviderade 14B/15B,23 kartkonfigurationer,15 rum/tre akter,256 kampanjkoder och tidigare godkänd effektivitetspoäng. MAIN accepterar oberoende modellbevis och avslutar bred teoretisk pusseldesign. [Slutintag och förberedd prototyporder](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md). Nästa separata auktorisation: PUSSELDESIGN komplett offline HTML med poäng/randomisering, inte native ROM. Mänskligt spelprov NOT_RUN, native fit INCONCLUSIVE. Exakt R3 originaldata och äldre R1/PR76/77/79/80 skyddas; ej slutlig konstnärlig acceptans, cutover, merge eller release. Föreslagen runtime-testkontrakt inte automatiskt godkänd UI-canon. Ingen ny specialist aktiverad.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII Replay R3 intake, 2026-12-09
+
+[MAIN review and prepared final PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md). Live Issue #78 specialist records and original R3 report attest owner direction: future Mellan skuggorna efficiency score, 500 base plus up to500 bonus, 25 per extra valid move over individual map L, floor500, blocked/waiting free, no refund on local FIRE, max15000, no timing bonus; 256-code architecture and targeted 14B/15B refinement. This records the reported later design scope, not retroactive changes to frozen no-score R1 or old ROMs. MAIN accepts R3 bounded model evidence, recommends both new final variants, preserves old variants and the other21 configurations. Exact R3 selection, runtime score/selection UI contract and scored/randomized prototype remain separately gated. Independent R3 review pending; no new specialist activation, product implementation, cutover, merge or release. Prior owner-approved controls remain unless explicitly superseded within scope.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII R1 campaign intake, 2026-12-09
+
+[MAIN review and prepared PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md). Accept R1 bounded model evidence and controlled-browser reproduction as a frozen design candidate for further review, not owner final canon. Separate human pilot and PUSSEL LOGIK authorization required; early room02 recovery and room06 learning risk, art/title/FRI/coda/music remain open. No modifications to R1 or PR76/77/79/80, no native implementation, cutover, merge or release. No new specialist activated.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VII R2-intag, 2026-12-08
+
+[MAIN VII review and prepared order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md). User's "Ok, fortsätt" authorizes the proposed MAIN R2 intake and preparation only. MAIN accepts R2 as reproducible bounded design evidence; recommends A as provisional working reference, B reserve, no final artistic acceptance. Readability risks trees/Presence, title proposal not owner-approved (MEL-032), smooth animation, real campaign row-fit and native music/timing remain open. No new canon, specialist activation, product implementation, cutover, merge or release. PUSSELDESIGN full campaign order prepared for separate user activation. PR80 preferred frozen technical base; PR79 reserve and F/S protected.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI technical intake 2026-12-08 — PR80
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md). Accept row-dictionary renderer feasibility within tested domain; PR80 frozen preferred technical development reference, PR79 working fallback, F/S protected. No full arbitrary map/music B fit or global WCET claim. 51 unique row-vector limit for existing group, enforce compiler gate on actual future maps; no art/map degradation solely for compression. Recommend GRAPHICS/AUDIO design-only as next separately authorized stage; actual authored campaign and later exact-SHA technical proof needed. No new canon, automatic implementation, merge or release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI technical intake 2026-12-08 — PR79
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md). Accept new-mechanic core feasibility within actual tested scope. PR79 frozen technical reserve, not final product/canon cutover. Recommend targeted completion of existing HEALTH feasibility: scalable rendering/memory/audio budget for full game, actual timing and machine safety; not additional design research or later-stage product integration. Owner's scope of 7 exact prototype maps, direct glide, constructive Presence, local restart unchanged. F/S protected. Separate GRAPHICS/AUDIO/campaign/production authority required. No merge/release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## Användarbeslut 2026-12-08 — Mellan skuggorna
+
+Användaren: "Ja, fortsätt", som svar på MAIN VI:s förslag att godkänna Mellan skuggorna som ny utvecklingsinriktning utan slutligt byte av tidigare mekanik, och låta HEALTH kvalificera separat native Atari-prototyp. Godkänt scope: direkt glidriktning, konstruktiv rörlig Närvaro, exakt SPELPROV-baseline med 7 kartor och 5 rum per provomgång, fyra förhandskontrollerade kampanjkombinationer, lokal FIRE-omstart, ingen tidspress/poäng/sparfunktion. 15 rum/3 akter för framtida full produkt, inte auktoriserad i detta labb. Befintliga F/S och övriga ROM-versioner skyddas; tidigare beslut gäller de äldre mekanikerna. Inte slutlig canon/cutover eller release. [HEALTH-arbetsorder](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md).
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI researchintag 2026-12-07
+
+[MAIN intake and X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md). Research accepted as actionable advisory evidence, not production/canon acceptance. D, T2, B and F must be compared in actual 1x; no automatic D adoption. First qualify old code reuse and joint budget, then isolate palett/marker/affordance deltas and integrate only safe improvements. Existing X gates preserved incl 216000×15 idle (research's lower count does not replace them). Red/blue compass decision unchanged. PR76 remains frozen primary; no new product change or automatic activation, no release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## Användarbeslut 2026-12-07 — kompassfärg
+
+Användaren önskade först trädens färg för Wordless-kompassens pilar, men återkallade det uttryckligen: "Nej låt dem vara. Blåa och röda". Senaste beslut gäller. Bevara PR76:s röda/blå kompassfärg och fasformer. Tidigare färgorder bedfcfb59aee45c04189744b03c553491df5f899 är superseded i detta avseende. [Korrigerad slutpoleringsorder](https://github.com/Odourman/mellanrum/blob/4b02d7861dbc35e966bff38c8248bdeb93b9a640/docs/MAIN_VI_TO_ROM_DEVELOPMENT_X_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_2026-12-07.md). Ingen produktändring genom MAIN, ingen merge/release.
+
+---
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-07 — Wordless F
+
+[MAIN-intag](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md). MAIN accepterar WORDLESS_RULE_LEARNING_DEVELOPER_PASS_BOUNDED, PR76 primär fryst kandidat, PR75/C4/C2/G reserver. SELECT frivillig återställning, aldrig ett krav för lagligt pussel; ingen auktoriserad borttagning. Ord­lös kompass visar regler, inte lösning, men mänsklig begriplighet och sten/spegelträdens affordance är ännu öppna. Inga nya kartor, flygregler eller artcanon beslutade. Ingen produktändring av MAIN; separat mandat för ytterligare implementation, oberoende slutgrindar och release.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-06 — PR75 fullkampanjintag
+
+[MAIN:s intag](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md). MAIN accepterar `FULL_CAMPAIGN_CHECKPOINT_WITH_LIMITATIONS` som bevis för en avgränsat utvecklartestad fullkampanj. PR75 fryst primärt fullkampanjobjekt; C4/C2/G reserv. Inte ny designcanon, inte fullständig art/teknisk acceptans eller release. Användarens IX-mandat har använts; rekommendera riktad slutpolering med särskild konifergeometri och läsbar markör, tekniska risker avgränsade. Ingen ny bred arkitektur/HEALTH-kampanj. Bevara PURE, U3, två distinkta symboler, musik B, 16KiB F6. Ägaren beslutar om konstnärliga kompromisser; ingen ny produktimplementation av MAIN. Ny exakt final-SHA måste senare genomgå oberoende VERIFICATION/PACHINKO, mänsklig/fysisk acceptans, separat merge/release.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-06 — oberoende C4 GO
+
+[Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). MAIN accepterar `C4_ARCHITECTURE_QUALIFIED_FOR_CAMPAIGN_DEVELOPMENT_BOUNDED` inom verifierad domän. C4 blir föredragen fryst utvecklingsbas; C2/G skyddade reserver. Detta är inte ett nytt designägarbeslut, ny canon, slutlig teknisk acceptans eller implementationstillstånd. Rekommendera separat användarauktorisation av ROM DEVELOPMENT IX för full kampanj och godkänd konstnärlig återställning. Varje nytillkommet rum, ändrad path och resursåteranvändning måste kvalificeras. Inga påståenden om certifierade fria 336B eller universell 62-cycle slack. Ingen merge/tagg/release, ingen generell ny HEALTH-kampanj. Slutliga oberoende och mänskliga/fysiska grindar består.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-06 — C4 arkitekturintag
+
+[MAIN:s granskningsrapport](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut, inte ett nytt användarbeslut eller ändrad designcanon. C4:s verkliga dataarkitektur accepteras inom visad domän; C4 primärt kvalificeringsobjekt, C2/G frysta reserver. Full kampanj, full fit, global WCET, bankreachability och global liveness inte godkända. Rekommendera avgränsad oberoende C4-verifiering före separat ägarauktorisation av Full Campaign & Artistic Restoration. Ingen produktändring, merge eller release godkänns här.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-06 — C2 oberoende verifiering
+
+[MAIN:s intag](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). Detta är tekniskt mottagningsbeslut och rekommendation, inte ny canon eller användarauktorisation.
+
+- C2:s ändrade decoderintegration accepteras inom verifierad domän. Global bank1-reachability, WCET, RAM-liveness och 15-rumsfit är inte godkända. C2 och G frysta; ingen release eller merge.
+- Rekommendera avgränsat architecture/resource readiness-uppdrag till ROM DEVELOPMENT VIII först efter separat användarauktorisation. Stäng konkreta säkerhets-/kapacitetsrisker; ändra inte spelregler eller godkända original. Full Campaign & Artistic Restoration får inte aktiveras genom detta dokument.
+- Ingen ny oberoende fullmotor-PASS, fysisk eller konstnärlig acceptans. Kvarvarande final-SHA-grindar består. Äldre status nedan är historik, bevarad ordagrant.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-06 — C2 mottagningsgranskning
+
+[Granskningsunderlag](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) / [Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit). Detta är inte ett nytt designägarbeslut eller ändrad canon.
+- HEALTH VIII:s specifika laboratorielösning har mottagits och tekniskt accepterats med reservationer för den avgränsade bank1-integration som användaren därefter auktoriserade. ROM DEVELOPMENT VII har levererat C2; `DECODER_INTEGRATION_INCONCLUSIVE` kvarstår. Tidigare 5-december S0-blockering är historik.
+- MAIN rekommenderar fryst C2 som nästa kvalificeringsobjekt, med G som fortsatt skyddad fallback. Inga produktändringar, merge/release eller full 15-rumsintegration auktoriseras här.
+- Nästa riktade tekniska kvalificering och eventuella korrigeringar ska ha uttryckligt avgränsat mandat. Full Campaign & Artistic Restoration kräver separat senare auktorisation. Tidigare oberoende tester gäller sina exakta SHA; C2:s oberoende tester återstår.
+
+---
+
+# HISTORISKT REGISTER — bevarat
+
+# Beslutsregister – Mellanrum
+
+## MAIN VI aktuell avgränsning, 2026-12-05 — statusreconciliation, inte ny canon
+
+Användaren bad MAIN att granska och uppdatera Google Drive och GitHub samt ange nästa steg. Detta är dokumentations-/samordningsmandat, inte produktimplementation. Se [aktuell status](CURRENT_PROJECT_STATE.md), [samlad intagsrapport](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) och [Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit). Registrera inte en ny MEL-canonregel för en specialistrekommendation.
+
+- Historiskt MEL-056 gav ett tidigare avgränsat implementationsmandat. Användarens efterföljande "Avbryt" 2026-11-23 stoppade fortsatt utveckling. Senare uttryckliga arbetsorder har varit scopebundna undantag, inte generell återaktivering av MEL-056.
+- Skydda PR67/68/69/70/72. G, PR72, är MAIN:s primära frysta fyrarumsutvecklingskandidat, inte godkänd release eller slutlig canon. PURE:s 15-rumsdesign har endast genomförbarhetsimplementation 03/08/11/15. Musik B och HF-Q01-fasen skyddas.
+- MAIN:s tekniska dispositionsintag (inte nya användarbeslut): RESEARCH_ACTIONABLE_WITH_LIMITATIONS; PACHINKO_PASS_WITH_LIMITATIONS och ROOT_CAUSE_CONFIRMED_BOUNDED för reproducerade fall; AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS för exekverat ljudscope. Ingen universell fullmotor-PASS. Direct cross-instance restore fortsatt FAIL som exakt replayinstrument.
+- Nästa befintliga scoped uppdrag: HEALTH VIII isolerad liveness/bank1/legacy-resource-diagnostik, inte produktkod. Slutleverans ännu ej påträffad. ROM DEVELOPMENT VII bank1 integration, full campaign/art restoration, merge/tagg/release kräver separata uttryckliga användarbeslut. GitHub-dokumentation startar ingen specialistchatt.
+- Inga ändringar av tidigare godkända spelregler, original, art eller produktkällor i denna statusuppdatering. Tidigare beslut nedan återges oförändrade; läs dem i tids-/scopeordning.
+
+---
+
+# HISTORISKT BESLUTSREGISTER — bevarat original
+
+# Beslutsregister – Mellanrum
+
+Endast uttryckliga designägarbeslut ändrar canon. Registrera varje ändring med datum, källa, omfattning, status och `supersedes`. Tekniskt förslag är inte godkänd regel.
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-001 | 2026-11-22 | Spelets namn är "Mellanrum" | APPROVED | Användarens projektstart |
+| MEL-002 | 2026-11-22 | Nytt fristående Atari 2600-projekt | APPROVED | Användarens projektstart och projektkontext |
+| MEL-003 | 2026-11-22 | GitHub `Odourman/mellanrum` är projektets repository | APPROVED | Användarens URL |
+| MEL-004 | 2026-11-22 | Skapa en projektmapp i Google Drive | APPROVED | Användarens begäran |
+| MEL-005 | 2026-11-22 | Använd GitHub Actions i arbetsflödet | APPROVED | Användarens begäran; CI-resultat är inte självständig ROM-verifiering |
+| MEL-006 | 2026-11-22 | MAIN ansvarar för samordning, status och uppdrag | APPROVED_FOR_PROJECT_SETUP | Användarens uttryckliga fråga om MAIN-roll |
+| MEL-007 | 2026-11-22 | V5 med skog/barrträd, uggla och sten som senast diskuterat designförslag | PROPOSED_SOURCE_INTAKE | Kräv faktisk V5-källfil och versionsgranskning före fastställd canon |
+| MEL-008 | 2026-11-22 | Oidentifierbar hotfull närvaro som nytt speldesignlager | OPEN | Användaren bad om konstnärlig värdering; inte automatiskt implementerad |
+| MEL-009 | 2026-11-22 | 16 KiB F6/NTSC som första tekniska profil | WORKING_ASSUMPTION | Kandidat från design/research, måste godkännas mot spelspecifikation |
+| MEL-010 | 2026-11-22 | Auktorisation att börja gameplay-ROM | NOT_AUTHORIZED | Kräver särskilt uppdrag efter designintag |
+
+**Ingen av MEL-007 till MEL-010 får beskrivas som slutligt godkänd bara för att de står i registret.**
+
+Vid ett nytt beslut: skriv `MEL-011` osv. Ändra inte historiska rader i tysthet; ange datum, källhänvisning och exakt ersatt regel.
+
+## Nya granskningstransaktioner: 2026-11-22 (V5.1)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-011 | 2026-11-22 | V5.1 ersätter V5 som **föreslagen designbas för granskning** | PROPOSED_SUPERSESSION | Användarens V5.1-handoff; V5.1-paketets ZIP och `LAS_MIG_FORST.md` ännu ej åtkomliga |
+| MEL-012 | 2026-11-22 | Närvaron i III-03 till III-05: varning, två aktiva tick, FIRE-kapning och en autonom stenvändning | PROPOSED_IN_V5_1 | V5.1-kritisk avhandling, §10 och inledande revision; MEL-008 kvarstår historiskt OPEN tills accept |
+| MEL-013 | 2026-11-22 | Materialalfabetet exakt barrträd, uggla, sten; ingen fjärde kroppslig fiende | PROPOSED_IN_V5_1 | V5.1 kap. 1–3, 15A |
+| MEL-014 | 2026-11-22 | Tre akter, 15 rum, spegling/eko/fas och ljud som konstnärlig mekanik utan musikspel | PROPOSED_IN_V5_1 | V5.1 kap. 5, 10–21, 62–65 |
+| MEL-015 | 2026-11-22 | MAIN:s V5.1-granskning är preliminärt **positiv men INTE accept** | REVIEWED_WITH_OPEN_GAPS | `docs/MAIN_V5_1_REVIEW_2026-11-22.md`, ofullständigt källa/ZIP-intag |
+| MEL-016 | 2026-11-22 | ROM-implementation förblir spärrad i detta uppdrag | NOT_AUTHORIZED | Uttrycklig användarinstruktion; MEL-010 oförändrat |
+
+**Viktigt:** V5.1 kan vara bättre än V5 och ändå sakna formell projektacceptans. Det gamla versionsförslaget är inte automatiskt raderat; besluten gäller endast det nämnda granskningsskedet. Själva grafiken, Python-källorna, testerna, manifestet och händelseordningen kan inte slutgranskas före det faktiska ZIP-intaget.
+
+## Produktionsinriktning efter GRAPHICS-överlämning, 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-017 | 2026-11-22 | Efter att MAIN mottagit och granskat GRAPHICS-underlaget ska MAIN utfärda **en sammanhållen fullspelsorder** till ROM DEVELOPMENT, i stället för många separata implementeringsauktorisationer | USER_DIRECTED / FUTURE_CONDITIONAL | Användarens uttryckliga uppdrag 2026-11-22. Ingen sådan order skickad ännu |
+| MEL-018 | 2026-11-22 | ROM DEVELOPMENT ska få stort handlingsutrymme att improvisera kreativa och tekniska lösningar, utan att stanna för varje icke-kritisk osäkerhet | USER_DIRECTED / FOR_FUTURE_ORDER | Gäller inom målet att göra ett färdigt spel; bevara uttryckliga grundkrav och redovisa avvikelser |
+| MEL-019 | 2026-11-22 | Ett enda produktionsmandat innebär inte falska PASS eller att utvecklaren blir sin egen oberoende verifierare | PROCESS_BOUNDARY | ROM DEVELOPMENT ska själv testa och dokumentera; separat VERIFICATION bedömer dess resultat |
+
+**Tolkning av tidigare MEL-010/MEL-016:** de historiska raderna gällde avsaknad av dåtidens ROM-startorder. Användaren har nu beslutat om en *framtida*, villkorad **fullproduktionsorder** efter GRAPHICS-intag. Ingen implementation har påbörjats i detta MAIN-steg och ingen faktisk ROM-order har ännu skickats. I den framtida prompten är däremot hela spelet i scope, utan behov av MAIN-mikrotillstånd mellan interna arbetsfaser.
+
+## GRAPHICS-handoff och fullspelsorder, 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-020 | 2026-11-22 | GRAPHICS V5.1 huvudriktning `GITTERSKOG / BILDMELLANRUM` mottagen och accepterad som visuellt produktionsmål | VISUAL_DIRECTION_ACCEPTED_FOR_IMPLEMENTATION | Användarens GRAPHICS-handoff, MAIN:s granskning av 34-sidig avhandling; ZIP-data ännu inte egen bytevalidering |
+| MEL-021 | 2026-11-22 | 25 masker, 15 rum, 48 HUD-kombinationer, 20/20 tester och 15/15 rumslösningar är ännu endast rapporterade av GRAPHICS | GRAPHICS_REPORTED / MAIN_NOT_REPRODUCED | `docs/MAIN_GRAPHICS_V5_1_INTAKE_2026-11-22.md`; avhandlingens avsnitt M nämner även 23 genererade masker |
+| MEL-022 | 2026-11-22 | Användarens uttryckliga kommande enda fullproduktionsuppdrag är nu formulerat och publicerat till ROM DEVELOPMENT | FULL_GAME_ORDER_READY_FOR_HANDOFF | `docs/ROM_DEVELOPMENT_FULL_GAME_ORDER_2026-11-22.md`. Ingen kodexekvering eller ROM-produktion startad av MAIN |
+| MEL-023 | 2026-11-22 | Independent Verification förblir separat från ROM DEVELOPMENT:s utvecklartester | PROCESS_BOUNDARY_CONFIRMED | Användarens instruktion och GRAPHICS V5.1-handoff |
+
+**Tolkning:** Ett publicerat uppdragsdokument ger ROM DEVELOPMENT ett användarauktoriserat sammanhållet mandat **när uppdraget överlämnas**, utan efterföljande mikrogates. Det innebär inte att MAIN har utfört utveckling eller att källa/grafikpaket är bytevaliderade.
+
+## ROM DEVELOPMENT PR #4 handoff / independent verification gate, 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-024 | 2026-11-22 | Full-game candidate accepted **for independent verification only**: Draft PR #4, exact head `8bdecde79a6bc1ecb804484d5d257f4f1a99b052` | CANDIDATE_REVIEWED / NOT_MERGED | User's ROM DEVELOPMENT handoff; MAIN inspected PR and CI logs |
+| MEL-025 | 2026-11-22 | Real native DASM builds 4,096 B standard NTSC 4K ROM; SHA-256 `ec791333da37613ec99ea70b2a983ecc1666b4e576211ece41a8e40bd14cbaed` independently matched against downloaded current-head CI artifact | BUILD_PASS / MAIN_HASH_MATCH | CI run `45064977045`; no independent gameplay implied |
+| MEL-026 | 2026-11-22 | Stella boot smoke at exact PR head has four nonblank captured PNGs of title/gameplay; full 15-room real emulator run not established | STELLA_BOOT_SMOKE_PASS / GAMEPLAY_NOT_RUN | CI run `45064977006`, artifact `14769984347`, MAIN directly inspected images |
+| MEL-027 | 2026-11-22 | Independent Verification required before merge or release; scope documented in Issue #5 and Verification handoff | VERIFICATION_PENDING / RELEASE_BLOCKED | `docs/MAIN_TO_VERIFICATION_PR4_2026-11-22.md`; no independent PASS yet |
+| MEL-028 | 2026-11-22 | Simplified mirrored title and coda, omitted optional PF Presence seam/M1 mark and reduced animation explicitly require artistic conformance review | OPEN_ART_CONFORMANCE | Developer report; these deviations not necessarily full-graphics-accept |
+
+Historical ROM_NOT_AUTHORIZED entries referred to work **before** the later full-game order. That later user authorization was actually exercised by ROM DEVELOPMENT; the current gate concerns independent validation and release, **not a need for another implementation micro-authorization**.
+
+## ROM-kandidat, Pachinko och verifikationsgräns – 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-024 | 2026-11-22 | ROM DEVELOPMENT har överlämnat 4K NTSC-kandidat, PR #4 head `8bdecde`, SHA `ec791333da37613ec99ea70b2a983ecc1666b4e576211ece41a8e40bd14cbaed` | DEVELOPER_BUILD_PASS / DRAFT_PR | Verifierat i GitHub Actions run 45064977045, ej release eller merge |
+| MEL-025 | 2026-11-22 | Stella boot/screenshot smoke för samma head, fyra bilder, är godkänt endast som uppstartsevidens | STELLA_BOOT_SMOKE_PASS / FULL_GAMEPLAY_NOT_RUN | Run 45064977006 och fyra arkiverade PNG; ingen 15-rums manual replay |
+| MEL-026 | 2026-11-22 | MAIN utfärdar separat Pachinko-diagnostiskt stresstestuppdrag för oförändrad PR #4-kandidat | HANDOFF_READY / NOT_RUN | `docs/MAIN_TO_PACHINKO_STRESS_TEST_2026-11-22.md`, Issue #6; user begär 'be nu Pachinko chatten' |
+| MEL-027 | 2026-11-22 | Pachinko genomför bred flödes-/edge-case-stress, men fattar inga independent Verification- eller releasebeslut | SEPARATE_DIAGNOSTIC_ROLE | Användarens inriktning, Issue #6; independent Verification Issue #5 |
+
+**Historisk korrigering:** de första FAIL-körningarna (t.ex. `bb700a8`, run 45064295977, bytejämförelse vid byte 2911) är äldre än nuvarande lyckade `8bdecde`-CI. De får inte felaktigt förvandlas till nuvarande FAIL eller döljas ur historiken.
+
+## PACHINKO rapport mottagen – 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-029 | 2026-11-22 | PACHINKO har avslutat en omfattande diagnostisk delkampanj mot oförändrad PR #4 SHA `8bdecde...`: rapporterade 2 400 modellexekveringar / 69 747 tick / noll ROM–modell-avvikelser / 152 adversariella fall | PACHINKO_DIAGNOSTIC_PARTIAL_WITH_EVIDENCE | [Pachinko report](PACHINKO_STRESS_TEST_REPORT_2026-11-22.md); fulla 150-posters bevis-ZIP finns inte hos MAIN, därför inte MAIN_REPRODUCED |
+| MEL-030 | 2026-11-22 | GitHub diagnostic Stella-körning 45069826844 på diagnostik-HEAD `e6e8f304...` SUCCESS; diff mot produkt bara en workflow, MAIN verifierade 13 PNG, 52 taps, SHA och manifest för faktiska artifact 14772668727 | STELLA_DIAGNOSTIC_OBSERVED / NOT_FULL_GAMEPLAY | [MAIN Pachinko intake](MAIN_PACHINKO_INTAKE_2026-11-22.md), ROM hash `ec791333da37613ec99ea70b2a983ecc1666b4e576211ece41a8e40bd14cbaed` |
+| MEL-031 | 2026-11-22 | PACHINKO:s 0 nya verifierade fel innebär **inte** release-godkännande; prioritera oberoende full 15-rums Stella-/joystickreplay, TIA-raster, ljud, originalarkivets bevis, grafik och coda | RELEASE_BLOCKED / INDEPENDENT_VERIFICATION_PENDING | [Independent Verification Issue #5](https://github.com/Odourman/mellanrum/issues/5), PR #4 fortsatt Draft/open |
+
+**Historik:** MEL-024..MEL-027 förekommer två gånger i äldre avsnitt med närliggande betydelser. Dessa rader ska renummereras i en separat arkivstädning, inte tolkas som självständiga nya auktoritetsbeslut. Ingen historisk källa eller status skrivs över i tysthet.
+
+## User-authorized title, Presence silhouette and Pachinko 2.0 – 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-032 | 2026-11-22 | Titelskärmen får ha **endast ordet `MELLANRUM`** som text, helt och läsbart; bibehåll val av kampanj/FRI SKOG utan ytterligare skrivna ord | DESIGN_APPROVED / ROM_CHANGE_AUTHORIZED / NOT_IMPLEMENTED | Användaren har uttryckligen bekräftat titeländringen. [ROM DEVELOPMENT Issue #8](https://github.com/Odourman/mellanrum/issues/8); ersätter aktuell MEL/LAN/RUM + KAM/FRI-avvikelse i MEL-028 när implementation lyckats |
+| MEL-033 | 2026-11-22 | Närvaron får en **sällsynt, oidentifierbar, ofullständig silhuett av negativt utrymme mellan barrträden** under sina redan fastställda varnings-/intrångsfönster. Måste faktiskt kunna skymtas i emulatorn, inte bara margin-HUD. Ingen separat fiende eller regeländring | DESIGN_APPROVED / ROM_CHANGE_AUTHORIZED / NOT_IMPLEMENTED | Användaren: "Det låter bra. Kör på det och låt Rom development göra det." [Scope](MAIN_TO_ROMDEV_TITLE_AND_PRESENCE_2026-11-22.md). Preciserar V5.1 visuell fallback; ersätter inte de tre materiella motiven eller Närvarons FIRE-timing |
+| MEL-034 | 2026-11-22 | PACHINKO ska utveckla verklig **GitHub Actions-driven allsystemsdiagnostik**: frame-indexerad joystick, 15 verkliga rum, faktisk TIA-grafik/scanlines, WAV-ljud, slump-/extremstress, tillståndsgrafer och reproducibla artefakter | TEST_MANDATE_APPROVED / NOT_EXECUTED | [PACHINKO 2.0 order](MAIN_TO_PACHINKO_2_0_FULL_COVERAGE_2026-11-22.md), [Issue #7](https://github.com/Odourman/mellanrum/issues/7); "ALLT" gäller kontrollerbar testmatris, inte matematiskt oändliga möjliga inputs |
+| MEL-035 | 2026-11-22 | Gammal PR #4-ROM SHA `ec791...` är fryst historisk baslinje. **Efter ROM DEVELOPMENT:s nya commit/ROM-SHA måste tester och oberoende verifiering återköras på den nya identiteten** | VERSION_BOUNDARY / NO_CARRYOVER_PASS | Ny source-/build-/emulatorkontroll efter reviderad titel/Närvaro, ingen automatisk release |
+| MEL-036 | 2026-11-22 | PACHINKO kör diagnostiska tester även i GitHub Actions men utfärdar aldrig Independent Verification- eller release-PASS. Faktisk audiolyssning, estetisk bedömning och eventuell fysisk hårdvara kan inte antas PASS bara för att CI är grön | PROCESS_BOUNDARY_RECONFIRMED | Independent Verification [Issue #5](https://github.com/Odourman/mellanrum/issues/5), ny testmatris |
+
+**Supersession exakt:** MEL-032 ersätter behovet av att godkänna developer-designens gamla segmenterade text; MEL-033 gör tidigare valfri lokala PF-silhuett till ett nytt synligt genomförandekrav, men upphäver inte förbudet mot traditionell monsterkropp, extra materiellt motiv eller ny hot-AI. Dessa är beslut **från användaren**, inte verifierad implementation. Tidigare rapporter för `8bdecde...` gäller tills vidare endast gamla ROM-bytes.
+
+## Framtida kontrollprofil för A/B Difficulty – användarbeslut 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-037 | 2026-11-22 | **Enda valmetod för spelläge är konsolens fysiska vänstra Difficulty A/B-reglage** (eller dess motsvarande hårdvaruknapp på RetroN 77). **A = standard/Kampanj** (15 rum), **B = FRI SKOG**. **Joysticken ska aldrig användas för att välja eller växla spelläge**; SELECT ska inte heller växla spelläge. FIRE startar det läge som konsolens A/B-reglage anger. Normalt rekommenderad uppstart: A = Kampanj. Inga lägesnamn eller menytext ska synas på titelskärmen, som endast visar `MELLANRUM`. | USER_DESIGN_APPROVED / **DEFERRED_IMPLEMENTATION_NOT_AUTHORIZED_YET** | Användaren instruerade att **vänta tills ROM DEVELOPMENT avslutat nuvarande titel/Närvaro-uppdrag** innan nytt implementationsuppdrag. Teknisk implementerbarhet och knappmappning ska därefter kontrolleras med riktig Atari 2600/RetroN 77/Stella. Mekanisk A/B-position kan inte ställas om av ROM:en; om reglaget fysiskt står på B vid start är B valt. |
+
+**Giltighet och vänteläge:** Detta är en beslutad framtida användarkontroll, inte instruktion att avbryta eller expandera pågående ROM DEVELOPMENT Issue #8. MAIN ger en separat implementation order **efter att användaren skickat nuvarande ROM-leverans**. Den nya A/B-funktionen måste därefter testas i riktig emulator och RetroN 77-kartläggningen. Eventuella gamla textval (KAM/FRI) och SELECT-menylogik försvinner först när den nya implementeringen är verifierad, inte genom detta dokumentbeslut.
+
+## Issue #8 handoff verified and post-Issue #9 assigned – 2026-11-22
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-038 | 2026-11-22 | ROM DEVELOPMENT levererade uppdaterad horisontell titel MELLANRUM och en rent visuell, ofullständig Närvaro; MAIN hämtade native DASM ROM från CI och fick 4 096 bytes, SHA `a9531d5bbbff033711fbe54f8688b8e0259640e0a9a284c8ab585eea415c0bd5`. Stella-bilder visar titel i produkt-ROM och silhuett i **separata instrumenterade testvarianter** | DEV_IMPLEMENTATION_RECEIVED / NATIVE_HASH_VERIFIED / REAL_STELLA_VISUAL_OBSERVED / NOT_RELEASE | [MAIN intake](MAIN_ROMDEV_ISSUE8_INTAKE_2026-11-22.md), [CI run 45073465951](https://github.com/Odourman/mellanrum/actions/runs/45073465951), Draft PR #4 HEAD `eea143...`; ej full 15-rums joystickreplay |
+| MEL-039 | 2026-11-22 | Nu när Issue #8 har levererats genomförs MEL-037 som **ett separat auktoriserat ROM DEVELOPMENT-uppdrag**: vänster fysisk Difficulty A/B för lägen, ingen joystick/SELECT-meny | IMPLEMENTATION_ORDERED / NOT_YET_IMPLEMENTED | [Order](MAIN_TO_ROMDEV_AB_HARDWARE_ONLY_2026-11-22.md), [Issue #9](https://github.com/Odourman/mellanrum/issues/9). Ny ROM-SHA ska sedan styra Pachinko 2.0 och independent Verification. Ingen merge/release |
+
+**Observera:** MEL-032/033:s nya titel- och Närvarokrav är implementerade enligt utvecklaren och delvis synliga i MAIN-kontrollerade Stella-bilder. MEL-037 A/B är fortfarande **inte** implementerat. Godkännande av bildmaterial eller bygget får inte likställas med ett independent gameplay- eller ljud-PASS.
+
+## Implementation #9 intake and full-system Pachinko test gate (2026-11-22)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-040 | 2026-11-22 | MEL-037 vänster fysiskt Difficulty A/B har implementerats av ROM DEVELOPMENT; A=Kampanj, B=FRI, endast konsolväxel, FIRE startar, ingen joystick/SELECT-lägesmeny. MAIN verifierade **4096-byte ROM från två Actions-arkiv** med SHA `e9ea87d381bcf8da39ec055d7d6951ceff97b21d3a798addd10fbbe540c5e974`. Produktsource SHA `6cb862...`; PR #4 evidens HEAD `49eb168...`; Draft/unmerged. | DEVELOPER_IMPLEMENTATION_RECEIVED / MAIN_NATIVE_HASH_PASS / STELLA_AB_BLACKBOX_OBSERVED / NO_RELEASE | [MAIN intag](MAIN_FINAL_AB_ROM_INTAKE_2026-11-22.md), Actions 45075716636 / 45075039996; tidigare MEL-037 `DEFERRED` historik nu ersatt i aktuellt projektläge. Faktiska SWCHB/RAM-transkript ännu NOT_VERIFIED |
+| MEL-041 | 2026-11-22 | MAIN fryser ovanstående A/B-ROM-bytes och utfärdar [fullständig PACHINKO 2.0 Github Actions diagnostikorder](MAIN_TO_PACHINKO_2_0_FINAL_AB_E9EA_FULL_TEST_2026-11-22.md), inklusive riktig 15-rums joystickgenomspelning, grafik/TIA, TIA-ljud/WAV, A/B, seedad adversariell stress, cykler/scanlines och evidens. | TEST_ORDER_ACTIVE / FULL_SUITE_NOT_RUN | [Pachinko Issue #7](https://github.com/Odourman/mellanrum/issues/7); Stage0 ska ej längre invänta framtida A/B-SHA, testet är bundet till `e9ea87d3...`; independent Verification #5 separat |
+
+**Supersession:** MEL-040/041 ändrar status, inte originalregler: MEL-037 är fortfarande designbeslutet, A/B är nu implementerat och bildobserverat, men inte independent verifierat. MEL-039:s `NOT_YET_IMPLEMENTED` var sant vid dåvarande tidsstämpel men är historik, ej aktuell status. Inga nya gameplayändringar eller release har auktoriserats.
+
+## PACHINKO 2.0 emulator evidence and raster followup (2026-11-22)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-042 | 2026-11-22 | MAIN checked true PACHINKO Gopher real-input **2×15/15** and Stella/libretro **3×15/15** room routes on frozen E9EA ROM, plus actual emulator WAV samples; does **not** count as independent Verification, human playtest or release approval | REAL_EMULATOR_ROUTE_EVIDENCE_RECEIVED / DIAGNOSTIC_PARTIAL | [Original-artifact review](MAIN_PACHINKO_2_0_E9EA_INTERIM_INTAKE_2026-11-22.md); Gopher Actions 45077617532; Stella 45078424709; audio 45078436099. Gopher 166/166 mode/room/beat checkpoints, Stella real original PNG/video callbacks |
+| MEL-043 | 2026-11-22 | Native Gopher2600 TV reports stable **261** scanlines for 119/119 frames twice versus NTSC 262 acceptance; old developer 262 CPU-model PASS cannot substitute. MAIN opens **separate diagnostic-only** cross-emulator RCA [Issue #12](https://github.com/Odourman/mellanrum/issues/12), **not** a code change. No PR4 modification, no merge/release. | P1_RASTER_DISCREPANCY_CONFIRMED_IN_GOPHER / ROM_CAUSE_UNCONFIRMED / IMPLEMENTATION_NOT_AUTHORIZED | [PACHINKO Issue #11](https://github.com/Odourman/mellanrum/issues/11), native artifact 14775931750, [MAIN intake](MAIN_PACHINKO_2_0_E9EA_INTERIM_INTAKE_2026-11-22.md). Stella scanline audit NOT_RUN; troubleshoot with known 262 control ROM |
+
+**No gameplay canon change** made by MEL-042/043. Product ROM remains exact `e9ea87d3...`; any confirmed future fix will require separately authorized code change, new immutable SHA and new Pachinko/Verification checks. Earlier MEL-041 full test mandate remains active and only partial cases have real evidence so far.
+
+## Ny symbolpalett och TIA-fördelning – användarens formbeslut (2026-11-23)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-044 | 2026-11-23 | **Designriktning godkänd:** de två påhittade, rituellt/runinspirerade tecknen (ersätter visuellt STEN och UTGÅNG) **och spelarens markör ska vara rödorange i samma färgfamilj**. Ugglan ska i möjligaste mån ha samma färg som barrträden och får avsiktligt vara svårare att hitta. Två tecken ska ha olika form; ingen direkt etikett/förklaring för spelaren. **Föreslagen** TIA-allokering: PF=träd, BL=abstrakt uggla, P0/P1=två olika tecken med samma rödorange färg, M0=rödorange markör (delar P0:s färg). | USER_VISUAL_DIRECTION_APPROVED / TIA_ALLOCATION_TECHNICAL_PROPOSAL_ONLY / NO_ROM_IMPLEMENTATION_AUTHORIZED | Användarens diskussion om egen mystisk symbolvärld och precisering av färgen till rödorange (ersätter tidigare 'orange'); verifiera färgkontrast över alla tre akter, träffsäkerhet/igenkänning, markörens rörelse, 4K utrymme och 6507/TIA raster. Separat GRAPHICS/ROMDEV förstudie krävs; status för faktiska sten/utgångspositioners byte är OPEN, ingen regel-/rumsändring beslutad |
+
+**Avgränsning:** Detta är designavsikt, inte en bekräftelse på att ball/missile kan rita önskade former eller att de 15 rummen ska få andra logiska positioner. Original-ROM `e9ea87d3...` och aktiv PACHINKO/VERIFICATION behåller sin oförändrade identitet; en framtida ändring kräver uttryckligt godkänt implementationsscope, ny ROM-hash och nya tester.
+
+## Förtydligande efter GRAPHICS-koncept (2026-11-23)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+
+| MEL-045 | 2026-11-23 | **Korrigering/precisering av MEL-044:** stenens och utgångens **synliga gestalter ska ersättas av två olika mystiska symboler**, i samma rödorange färgfamilj som markören. **Ugglans färg är INTE bunden till trädens färg**; tidigare förslag om kamouflage var ett tekniskt försök att lösa registerdelningen, inte ett krav. Konkreta TIA-objekt och ugglans slutliga visuella färg/form är öppna inför teknisk prövning. | USER_DESIGN_CLARIFICATION / SYMBOL_DESIGN_APPROVED / OWL_COLOR_OPEN / PRODUCT_IMPLEMENTATION_NOT_AUTHORIZED | Användarens direkta korrigering efter GRAPHICS-paketets överlämning; supersedes endast ugglans färgbundenhet och tvärsäkerhet om objektfördelning i MEL-044. Övriga uttryckliga krav, gameplay/koordinater, fryst ROM och testgrindar oförändrade |
+
+**Supersession:** MEL-045 ersätter i MEL-044 endast antagandet att ugglan ska ha samma färg som träden. PF/BL/P0/P1/M0 är en kandidat, inte gällande teknisk arkitektur. GRAPHICS har rekommenderat "Brytning / Kretsrest" (symbolpar 1) som *förslag*, men användarens slutliga symbolparval och teknisk ROM-feasibility är ännu inte godkända. Originalmaskerna behöver levereras/inspekteras separat.
+
+## Bindande designprioritering efter 30-tricksgenomgång (2026-11-23)
+
+| ID | Datum | Beslut eller fråga | Status | Källa / avgränsning |
+|---|---|---|---|---|
+| MEL-046 | 2026-11-23 | **Stenen och utgången ska visuellt bli två olika mystiska symboler. Ugglan MÅSTE fortfarande vara igenkännbar som en uggla**, inte en punkt eller ett oigenkännligt BL-streck. **Träden bör vara gröna. Alla övriga färger är öppna för bästa tekniskt och konstnärligt fungerande lösning**, inklusive symbolernas tidigare rödorange och markörens tidigare rödorange (nu preferenser/förslag, **inte** hårda färgkrav). Ingen särskild färgkoppling uggla/träd eller fast PF/BL/P0/P1/M0-fördelning är auktoriserad. | USER_DESIGN_PRIORITY_APPROVED / REPLACES_CONFLICTING_MEL-044_AND_MEL-045_COLOR_AND_OWL_ASSUMPTIONS / NO_ROM_IMPLEMENTATION_AUTHORIZED | Användarens uttryckliga korrigering efter granskning av samtliga 30 tricks. Prioritet: 1 två distinkta mystiska symboler 2 uggla visuellt som uggla 3 gröna träd 4 färger/markör/objektfördelning väljs efter verklig TIA-rasterfeasibility. ROOM coordinates/logic remain unchanged unless separately authorized |
+
+**Supersession:** MEL-046 är aktuell canon för ovan angivna visuella mål, och supersederar motsägande MEL-044 och MEL-045. Brytning/Kretsrest är GRAPHICS-förslag, inte slutvalt av användaren. Fryst E9EA ROM och aktiv test/Verification påverkas ej.
+
+## U3-godkännande och separat fullspelsauktorisation – 2026-11-23
+
+| ID | Datum | Beslut/mandat | Avgränsning och källor |
+|---|---|---|---|
+| MEL-047 | 2026-11-23 | **USER_VISUAL_APPROVED:** horisontellt spegelvänd **U3 Vingkropp** med lodrät näbb och **tre vinganimationsrutor utan ögonblinkning**. Exakt 8-byte top-down: **B0** `18 7E DB F7 F7 7E 7E 24`, **B1** `18 7E DB F7 F7 FF BD 24`, **B2** `18 7E DB F7 F7 FF FF 24`. Källformat 9-byte bottom-up inklusive nollraden: B0 `24 7E 7E F7 F7 DB 7E 18 00`; B1 `24 BD FF F7 F7 DB 7E 18 00`; B2 `24 FF FF F7 F7 DB 7E 18 00`. Exakta frames accepterade som **utseende**, föreslagna animationstider och val av färg inte separat godkända. | [GRAPHICS användarintag](https://github.com/Odourman/mellanrum/issues/13#issuecomment-7088461360), [verifierad portabel data](https://github.com/Odourman/mellanrum/blob/graphics/u3-user-accepted-handoff-20261123/design/u3-user-accepted-handoff/U3_SELECTED.json). **S3:s exakta pixlar och Närvarons B-PF2-frames är användarpreferenser/designförslag, inte egna final-art-PASS.** |
+| MEL-048 | 2026-11-23 | **Separat, ny uttrycklig användarauktorisation i [Issue #15](https://github.com/Odourman/mellanrum/issues/15)**: ROM DEVELOPMENT får färdigställa en **ny** komplett spelkandidat med U3/S3/Närvaron och improvisera inom skyddade spelregler. Detta **supersederar äldre 'NO_PRODUCTION_IMPLEMENTATION' endast för ny kandidat**, **inte** för frysta PR #4 eller fri merge/release/canon-avvikelse. Ny 4096-byte ROM SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, [Draft PR #16](https://github.com/Odourman/mellanrum/pull/16) på `56d70c316031bf55a5260e1fbbe0fe187c55f297`; development-resultat dokumenterade men **independent Verification pending**. | [Användarorder Issue #15](https://github.com/Odourman/mellanrum/issues/15), [ROMDEV sluthandoff](https://github.com/Odourman/mellanrum/issues/15#issuecomment-7088832924), [MAIN independent Verification #17](https://github.com/Odourman/mellanrum/issues/17) och [PACHINKO #18](https://github.com/Odourman/mellanrum/issues/18). Utvecklarens Gopher/Stella PASS är inte självständig release-verifiering. |
+
+**Historiska avgränsningar:** MEL-044/045/046:s äldre förstudie- och färgformuleringar får inte åberopas som förbud mot den uttryckligt senare begränsade Issue #15-implementationsauktorisationen. MEL-046:s visuella grundkrav består. **U3 godkänd art i MEL-047 ≠ S3/Närvaro-slutgiltigt konstgodkännande ≠ färdigställa/merga/releasa på eget bevåg.**
+
+## Användaråterkoppling efter faktisk PR #16-video och ny MAIN-testning – 2026-11-23
+
+| ID | Datum | Nytt beslut/krav | Status och avgränsning |
+|---|---|---|---|
+| MEL-049 | 2026-11-23 | **USER_AUDIO_DIRECTION:** Byt det i början brusdominerade ljudet mot **mycket mörka droneljud i titel/start/inledning**; spara korta skrovliga/brusande effekter främst till **Närvarons framträdanden**. Använd autentiska Atari 2600/TIA-kanaler, inte inlagd modern ljudfil. | USER_AUDIO_CHANGE_AUTHORIZED_FOR_NEW_CANDIDATE / SOUND_FINAL_LISTENING_PENDING. [Teknikuppdrag #20](https://github.com/Odourman/mellanrum/issues/20). Ingen förändring av frysta PR #16 `45d342...` eller gamla PR #4, ingen merge/release. Bekräfta i faktisk emulerad TIA-inspelning före slutlig konstnärlig acceptans. |
+| MEL-050 | 2026-11-23 | **USER_GAMEPLAY_DIFFICULTY_CONCERN CONFIRMED BY MAIN LOCAL NATIVE STELLA DIAGNOSTIC:** 14/15 ursprungliga rum i nuvarande PR #16 löser sig själva utan joystick/FIRE efter normal rumsstart. I-02 ej löst efter 36 000 idle-frames (10 min). Ingen gameplayinteraktion krävs i 14/15 rumssegment, även om man fortfarande måste trycka FIRE mellan rummen för att avancera. | P1_USER_EXPERIENCE_AND_DESIGN_RELEASE_BLOCKER / EXISTING_CANON_UNCHANGED / DESIGN_REMEDIATION_PROPOSAL_REQUIRED. [Exakt diagnostic evidence](https://github.com/Odourman/mellanrum/blob/review/pr16-passive-idle-evidence-20261123/diagnostics/passive-idle-20261123/MAIN_REAL_STELLA_RESULTS.md) och [designuppdrag #19](https://github.com/Odourman/mellanrum/issues/19). Ändra inte V5.1:s fem geometrier/15 koordinater, regler, mapper eller release utan separat beslut om reviderad canon och implementeringsscope. |
+| MEL-051 | 2026-11-23 | **USER_CURSOR_CLARIFICATION:** tre primära spelarmarkörstillstånd ska vara neutral, godkänd, nekad. Separat specialtillstånd vid kapning av Närvaron får finnas och ska inte misstolkas som ett fjärde primärt val. | UI_ART_REVIEW_OPEN; current ROM implements 4 `ackType` statuses only as M0 hardware widths 1/2/4/8 pixlar, while 4 predeclared 8×8 `CursorIdle/Ack/Denied/Intercept` graphic tables are NOT referenced by active renderer. Ingen separat slutacceptans av symbolformen eller ny rasterimplementation. |
+
+**Prioritet:** MEL-050:s verkliga 14/15 passiva auto-vinster är en allvarlig designgrind trots starka tidigare emulator-/stresstestresultat; dessa tidigare bevis var korrekta inom sitt begränsade scope men saknade nollinmatningsgrinden. Förlängning/långsammare uggla eller en trivielt krav på valfri FIRE-tryckning är inte en tillräcklig designlösning. Användarens uttalade kritik ger inte automatiskt fri behörighet att ändra alla skyddade rum/regler tyst. MEL-049 är däremot en uttrycklig ljudändringsbegäran med avgränsat implementationsmandat.
+
+## MELLANRUM cartridge ROM size upper bound – user decision 2026-11-23
+
+| ID | Datum | Beslut | Omfattning och skydd |
+|---|---|---|---|
+| MEL-052 | 2026-11-23 | **USER_APPROVED NEW MAXIMUM CART_ROM = 32 KiB** (32768 bytes) for future MELLANRUM candidates. Prior `4 KiB unbanked` is **not** a mandatory target or artistic virtue. A standard **F4 32 KiB bank-switched Atari 2600 cartridge** (eight 4 KiB banks) is historically compatible with an unmodified original Atari 2600 when implemented with appropriate cartridge logic; Atari's original *Fatal Run* is a 32 KiB example. No additional coprocessor or non-standard console modification is authorized by this decision. | Design and implementation planning may budget up to 32 KiB **where justified**. Do not fill 32 KiB gratuitously. Smaller 4K/8K/16K outcomes remain acceptable; an image with 24 KiB used may still require physical 32 KiB/F4 image/mapper layout. The Atari 2600's 128-byte RIOT RAM, TIA player/missile/PF, 6507 speed and 76 cycles/scanline limits remain. [Stella bankswitch docs](https://stella-emu.github.io/docs/) and [Fatal Run cartridge reference](https://www.atariprotos.com/2600/software/fatalrun/fatalrun.htm). **No ROM mapping, code, canonical room coordinates, gameplay rules, release, or new implementation step is changed or individually authorized here.** Future mapper choice must be explicit in separately authorized new candidate implementation, with bank layout, reset/IRQ vectors, F4 hotspots, cross-bank jumps, clean DASM, authentic Gopher/Stella, original-Atari cartridge hardware validity, and user RetroN 77 Stella 7 SD/physical cart compatibility evaluated distinctly. Preserve immutable Draft PR #16 source SHA `56d70c316031bf55a5260e1fbbe0fe187c55f297` and original 4 KiB ROM SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, plus frozen PR #4/E9EA. |
+
+**Rationale:** The new room-design gate [Issue #19](https://github.com/Odourman/mellanrum/issues/19) found 14/15 passive zero-input wins in the original PR #16 and the user wants genuinely meaningful interaction; [audio Issue #20](https://github.com/Odourman/mellanrum/issues/20) needs authentic low TIA drone and a contrasting noise vocabulary for Närvaron. ROM capacity expansion can relieve code/data/graphics/audio space pressure, but **does not itself solve the level-design flaw or increase RAM/TIA cycles**. A change to 32 KiB *maximum* is not a command to immediately produce a 32 KiB ROM.
+
+## MELLANRUM ROM limit correction — explicit later user decision 2026-11-23
+
+| ID | Datum | Bindande beslut | Omfattning och skydd |
+|---|---|---|---|
+| MEL-053 | 2026-11-23 | **USER_FINAL_NEW_MAX_ROM = 16 KiB (16384 bytes)**, superseding prior **MEL-052 32 KiB limit** for future MELLANRUM candidates. **Preferred standard mapper: F6 / four 4 KiB banks**, without an unnecessary coprocessor, extra cartridge RAM, console hardware modification or extra accessory. 16 KiB is a **hard upper limit** unless user explicitly revises it again; 4 KiB/8 KiB remain valid when sufficient. User asks that this capacity improve game quality rather than act as artificial restriction. | **MEL-052 SUPERSEDED for ROM-size maximum; its historical approval remains in the log, not active authority.** Do not silently use F4/32 KiB or larger ROM. F6 compatibility supported by [Stella docs](https://stella-emu.github.io/docs/) and [RetroN77 compatibility reports](https://forums.atariage.com/topic/280100-retron77-compatibility-list/page/10/), but end-to-end original Atari NTSC/RetroN77 Stella7 SD/cardridge remains to be actually tested. More ROM allows distinct 15-room state/geometry and solver data, real TIA drone/enhanced sound sequence, distinctive cursor acceptance UI and Presence/animation variants, but DOES NOT increase 128B RIOT RAM, available TIA objects/audio channels or per-scanline 6507 time budget. **User's size choice is architecture/budget authorization, NOT authorization to implement revised V5.1 geometry/rules, to start next separate game-implementation step, or to merge/release.** Keep frozen old 4K Draft PR#16 HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`, binary SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, and original PR#4 intact. Reworked game design and true no-input tests remain Issue #19 pending explicit design canon approval; scoped audio redesign remains Issue #20. |
+
+**Latest authority:** MEL-053 **16 KiB ceiling overrides MEL-052's 32 KiB**; the previous proposal of “16 KiB preferred with 32 KiB fallback” is no longer authorized. Any actual new ROM hash/bank scheme requires separate tracked implementation and completely fresh source/campaign/idle/graphics/audio/raster/stack/physical compatibility tests; prior 4K source-hash evidence is not portable.
+
+## Ny uttrycklig fullproduktionsauktorisation – 2026-11-23 (senare än MEL-053)
+
+| ID | Datum | Senaste bindande beslut | Avgränsning och supersession |
+|---|---|---|---|
+| MEL-054 | 2026-11-23 | **USER_AUTHORIZED_COMPLETE_AUTONOMOUS_MELLANRUM_VNEXT_DEVELOPMENT**, fullständig ny spelkandidat, högst **16 KiB (MEL-053)**, konventionell **F6 4×4 KiB** föredras, **omdesign av samtliga 15 rum och nödvändiga regel-/geometriförändringar är nu uttryckligen auktoriserad för den nya kandidaten**. ROM DEVELOPMENT får självständigt lösa tekniska och spelmässiga problem utan mikrogodkännanden, bevara originalets konstnärliga kärna enligt gällande användarbeslut och dokumentera alla kanonavvikelser. Obligatorisk genomgång av **alla 30 Atari 2600-tricken**, använd bara de som faktiskt hjälper och går att bevisa i riktig emulator. Läs tillgänglig Atari-research i Google Drive som rådgivande teknik, inte andra projekts canon. Även tidigare användarönskad **mörk autentisk TIA-drone** i början och **brus kopplat till Närvaron**, samt tydlig markör neutral/godkänd/nekad, ska ingå. | [Ny fullständig implementationsorder Issue #21](https://github.com/Odourman/mellanrum/issues/21), bygger på senare uttrycklig användarinstruktion samma dag. **Supersedes tidigare "Issue #19 endast designförslag/separat tillstånd före geometri- och regeländring" och "Issue #20 endast ljudimplementation" som begränsningar för just den nya integrerade kandidaten**. Historiska Issue #19- och #20-fynd kvarstår som krav. Original Draft [PR #16](https://github.com/Odourman/mellanrum/pull/16) HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`, ROM SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, och fryst PR #4 får inte ändras. Ny branch + ny ROM/SHA + ny Draft PR krävs. Detta är **utvecklingsauktorisation, inte förhandsgodkänd slutcanon, ändring av konstnärlig kärna, merge, release eller oberoende Verification/Pachinko**. |
+
+**Förändringsdisciplin:** Endast nödvändiga och motiverade förändringar inom den autentiska experimentella/dadaistiska skogsidentiteten (uggla/träd/sten/Närvaron, 3 akter/15 rum) är delegerade. ROM DEVELOPMENT får dokumentera avvikelser och bygga klart utan att fråga om varje rum; slutlig konstnärlig acceptans och release ägs fortsatt av användaren. 16 KiB är fast kapacitetstak, inte krav på utfyllnad.
+
+## MEL-055 – ny separat användarauktorisation: faktisk 16 KiB F6-utbyggnad (2026-11-23)
+
+| ID | Datum | Senaste explicita beslut | Avgränsning och supersession |
+|---|---|---|---|
+| MEL-055 | 2026-11-23 | Användaren vill **inte längre nöja sig med den 4 KiB-stora vNext-kandidaten**; ger ROM DEVELOPMENT **ny, separat och uttrycklig implementationstillåtelse** att självständigt **utveckla/förbättra MELLANRUM till en verklig 16 KiB (16384 bytes) F6-bankväxlad ROM**, med materiellt bättre spelmekanik, fler nyanser i 15 rum, grafik och genuin TIA-drone/Närvaro-ljud. Den extra kapaciteten ska göra spelet upplevt bättre, inte fyllas med tomma banker/utfyllnad; 30 Atari-trick och Drive-research ska utnyttjas selektivt och bevisas i nya emulatorkörningar. | [Fullskalig nästa implementationsorder Issue #26](https://github.com/Odourman/mellanrum/issues/26). Detta **skärper MEL-053:s äldre 16 KiB-tak och MEL-054:s 4 KiB-tillåtelse** till ett **faktiskt 16 KiB F6-mål för en NY spelkandidat**, inte ändring av historiskt tidigare beslut för äldre kandidater. Förra [PR #23](https://github.com/Odourman/mellanrum/pull/23) HEAD `2a6794f42b2991231a4927cc8c1f5dcdd291bc9b`, ROM `63e719a362ae2eb5689484ca7c28c628b495a2843723898ebec3fe6374c43bdc`, samt tidigare PR#16/PR#4 och deras bevis ska förbli orörda, Draft/unmerged. [Verification #24](https://github.com/Odourman/mellanrum/issues/24) och [Pachinko #25](https://github.com/Odourman/mellanrum/issues/25) gäller ENDAST gammal PR23 4 KiB SHA och kan inte verifiera ny 16 KiB SHA; ny separat oberoende granskningsorder krävs för ny kandidat. Ingen merge/release eller slutlig konstnärlig acceptans ingår i mandatet. |
+
+**Exakt förtydligande:** 16 KiB är här både användarens hårda kapacitetstak och det **positiva produktionsmålet (genuin 16 384-byte F6-binärram)** för Issue #26. Att ensam artificiellt fylla upp den befintliga 4 KiB-ROM:en till 16 KiB uppfyller inte uppdraget. Äkta TIA/6507/RIOT och originalkassettstandard utan extra RAM/hjälpprocessor är oförändrade hårdvarukrav. Om relevanta meningsfulla förbättringar inte kan byggas ska utvecklaren rapportera begränsningen snarare än fabricera nyttan. Dessa krav gäller bara den nya separat auktoriserade implementationen.
+
+## MEL-056 – separat ny implementationsauktorisation efter fullständig videogranskning (2026-11-23)
+
+| ID | Datum | Senaste uttryckliga användarbeslut | Scope / auktoritet och skydd |
+|---|---|---|---|
+| MEL-056 | 2026-11-23 | **USER_AUTHORIZED_FINAL_ARTISTIC_GAMEPLAY_REDESIGN_IMPLEMENTATION**, "Ok,gör en ny prompt åt Rom development. Låt den göra Följ dina rekommendationer till ett klart spel." ROM DEVELOPMENT får självständigt **IMPLEMENTERA** alla rekommenderade förändringar från MAIN:s genomgång av verklig 16KiB PR27-video och bygga en ny komplett **äkta 16384 byte F6 NTSC** spelkandidat. Prioritet P1: **15 genuint mer mångstegiga och varierade banor**, meningsfulla val och rättvis återkoppling; **tre markörformer som faktiskt ser olika ut** neutral/godkänd/nekad samt extraordinär Närvaron-interception, med riktiga Stella-bilder; mörk, läsbar akt III, synligare barrträd/uggla/sten/utgång, kraftigare negativrums-Närvaro, rikare och mindre 4,267-sekundsrepetitiv TIA-drone och avslut som inte bara fryser/stängs av. Alla 30 relevanta trick/Drive-research värderas på nytt och används när de ger faktisk vinst. | **Full implementation order [Issue #32](https://github.com/Odourman/mellanrum/issues/32).** Ersätter tidigare "bara designförslag, ingen ROM-ändring" i [#30](https://github.com/Odourman/mellanrum/issues/30) och [#31](https://github.com/Odourman/mellanrum/issues/31) **enbart för NY separat full spelkandidat**, inte retroaktiv ändring av testad PR27. Fryst [Draft PR #27](https://github.com/Odourman/mellanrum/pull/27) HEAD `178d915a5395e2b62857886a3c60dd254af858d2`, ROM `7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446`, samt PR23, PR16, PR4 **får inte modifieras**. Ny utvecklingsgren, nytt ROM-SHA, nya riktiga DASM/Stella/Gopher-tester behövs. Befintliga oberoende [Verification #28](https://github.com/Odourman/mellanrum/issues/28) / [Pachinko #29](https://github.com/Odourman/mellanrum/issues/29) gäller ENDAST den gamla PR27-checksumman och inte automatiskt nya ROM:en; ny oberoende verifiering krävs efter implementation. Konstnärlig slutacceptans, physical Atari/RetroN77, merge och release är fortfarande **inte auktoriserade**. |
+
+**Förtydligande:** Prompten är faktisk implementationsauktorisation för hela den nya kandidaten; den godkänner inte okända framtida scopeändringar utanför MELLANRUM:s tre grundmotiv (barrträd, autonom uggla, sten), negativa Närvaron och tre akter. En optimerad botgenomspelning på 3m52s eller 92 % bildrutor utan styrning är en signal om låg interaktionstäthet men **inte** ensam vetenskaplig evidens för mänsklig nybörjarsvårighet. Kräv både verkliga emulatortester och ärligt märkt användar-/människoplaytest, utan påhittade PASS.

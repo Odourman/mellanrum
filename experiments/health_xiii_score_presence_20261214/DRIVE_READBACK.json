@@ -1,0 +1,43 @@
+{
+  "actual_chunks": [
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part000",
+      "sha256": "586d98f38bfd2bbebd76b11e01770437061dae73e2cf901a053ce17c9d7d9d07",
+      "bytes": 20000000,
+      "actual_drive_readback": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part001.bin",
+      "sha256": "41241571297c122664c2137a95aa491a12ff9bafa9887a2f21322cf56b0c9958",
+      "bytes": 20000000,
+      "actual_drive_readback": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part002.bin",
+      "sha256": "d17894cfe1749452b8b9accd32cace63fd8f403c4a8fc8d8b7fde7d1b2af9c85",
+      "bytes": 20000000,
+      "actual_drive_readback": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part003.bin",
+      "sha256": "d0fd7c7ea17f0183919bd7e729f701202a22481451647b7d1400c37e23b5d568",
+      "bytes": 20000000,
+      "actual_drive_readback": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part004.bin",
+      "sha256": "b0035d17548e6e05ca8301cc83048488a3a59f2ecd8f552394439feb0dc4e607",
+      "bytes": 20000000,
+      "actual_drive_readback": true
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XIII_EVIDENCE.zip.part005.bin",
+      "sha256": "3f9a5854b1edb2f7fdf1d0faa7f54494ff4bcc8ad27e8b8e3005e3b4bb82bc8f",
+      "bytes": 18838069,
+      "actual_drive_readback": true
+    }
+  ],
+  "reassembled_sha256": "0d1c84a617ced0b8af71fbf83345cfc07311e3c6a483af8b7bff6b20f9b244f5",
+  "rom_sha256": "ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee",
+  "pass": true
+}

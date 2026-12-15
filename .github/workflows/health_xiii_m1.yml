@@ -1,0 +1,59 @@
+name: HEALTH XIII M1 paired native score differential
+on:
+  push:
+    branches: ['experiments/health-xiii-v6-m1-20261214']
+    paths: ['.github/workflows/health_xiii_m1.yml','experiments/health_xiii_v6_m1_20261214/candidate/**','experiments/health_xiii_v6_m1_20261214/score_native.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  room:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        room: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore approved native emulator
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -fL --retry 5 --retry-all-errors https://github.com/JetSetIlly/Gopher2600/releases/download/v0.55.0/gopher2600_linux_amd64 -o work/gopher2600
+          echo '9ed97d256504cf0c0052444f8f37e49ffd357ff90532b03d90d98c56a4547da5  work/gopher2600' | sha256sum -c
+          chmod +x work/gopher2600
+          if ldd work/gopher2600 | grep 'not found'; then
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- update
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- install -y --no-install-recommends libsdl2-2.0-0 libgl1
+          fi
+          echo 'ce479327ae6db7c10815843fb4b80c87330ceeef21393a9fde93012577a5daee  experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6/r3.bin' | sha256sum -c
+          echo 'bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3  experiments/health_xiii_v6_m1_20261214/candidate/r3.bin' | sha256sum -c
+      - name: Same native states and exact paired frame traces
+        run: |
+          set -euo pipefail
+          python3 experiments/health_xiii_v6_m1_20261214/score_native.py --rom-dir experiments/health_xiii_score_presence_20261214/candidates/Bplus_v6 --gopher work/gopher2600 --design experiments/health_xiii_score_presence_20261214/design/data --out evidence/V6 --mode Bplus --room ${{ matrix.room }} --frames 1600
+          python3 experiments/health_xiii_v6_m1_20261214/score_native.py --rom-dir experiments/health_xiii_v6_m1_20261214/candidate --gopher work/gopher2600 --design experiments/health_xiii_score_presence_20261214/design/data --out evidence/M1 --mode M1 --room ${{ matrix.room }} --frames 1600
+          python3 - <<'PY'
+          import json
+          a=json.load(open('evidence/V6/results.json')); b=json.load(open('evidence/M1/results.json'))
+          assert a['pass'] and b['pass'] and a['ram']==b['ram'] and a['actual_counts']==b['actual_counts'] and a['phase_counts']==b['phase_counts']
+          count=0
+          for x,y in zip(a['rows'],b['rows']):
+              z=x['actual'].copy()
+              if x['owner']=='melody' and z[5]==2:z[5]=1;count+=1
+              assert z==y['actual'] and x['owner']==y['owner'] and x['bg']==y['bg'] and x['phase']==y['phase'] and x['native_frame']==y['native_frame']
+          json.dump({'pass':True,'room':a['room'],'frames':1600,'changed_melody_frames':count,'noise_frames':a['actual_counts'].get('noise',0),'base_sha256':a['rom_sha256'],'m1_sha256':b['rom_sha256']},open('evidence/differential.json','w'),indent=2)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m1-room-${{ matrix.room }}
+          path: |
+            evidence/**/*.json
+            evidence/**/*.script
+            evidence/**/*.log
+          retention-days: 30

@@ -1,0 +1,7 @@
+{
+  "base": "8788708635d089b954fc10a632d657e521a7d700",
+  "base_rom_sha256": "9b28cbf5350d80948ce817fb53af6f8fa722fafe77fe1de0527e962133c556ea",
+  "candidate_rom_sha256": "74a2f4a2cfee616debcfbe57ecb72aea5944d0a249cf9c3e26c0d89885de7390",
+  "status": "BUILD_PASS / NATIVE_QUALIFICATION_IN_PROGRESS",
+  "selected": "A1C"
+}

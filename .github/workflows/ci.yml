@@ -1,0 +1,70 @@
+name: Mellanrum - static checks and exact native production build
+
+on:
+  push:
+    branches: [main, romdev/xi-final-production-integration-20261213]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mell-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  project-checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/ci_check.py
+      - run: echo 'Static checks only; no emulator or gameplay test.' >> "$GITHUB_STEP_SUMMARY"
+  rom-build:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install exact approved DASM package
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y dasm=2.20.15~20201109+really2.20.14.1-2
+          dpkg-query -W dasm
+          echo "cfb23732297a4fe1c8d4a78d44206037d97733aedb2772503bbf029a4aa91291  $(command -v dasm)" | sha256sum -c
+      - name: Build twice from canonical source
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          git rev-parse HEAD > build/source_commit.txt
+          git ls-files -s rom/src rom/reference rom/build.sh rom/SOURCE_SHA256SUMS.txt > build/source_git_blobs.txt
+          dpkg-query -W dasm > build/dasm_package.txt
+          DASM="$(command -v dasm)" bash rom/build.sh "$PWD/build/native1"
+          DASM="$(command -v dasm)" bash rom/build.sh "$PWD/build/native2"
+          cmp build/native1/MELLANRUM_NTSC_F6.bin build/native2/MELLANRUM_NTSC_F6.bin
+          test "$(git hash-object build/native1/MELLANRUM_NTSC_F6.bin)" = d6f5b554e4a181f9ddef8cb12cd65e621d1e7224
+          python3 scripts/check_rom.py build/native1/MELLANRUM_NTSC_F6.bin
+          echo 'BUILD_PASS_EXACT_POLISH; emulator NOT_RUN in this job.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mellanrum-xi-production-native-polish
+          path: build/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Publish only exact ROM on isolated XI branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/romdev/xi-final-production-integration-20261213'
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$(cat build/source_commit.txt)"
+          mkdir -p rom/bin
+          cp build/native1/MELLANRUM_NTSC_F6.bin rom/bin/MELLANRUM_NTSC_F6.bin
+          git add -f rom/bin/MELLANRUM_NTSC_F6.bin
+          if ! git diff --cached --quiet; then
+            git -c user.name='ROM DEVELOPMENT XI CI' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'RD XI: publish byte-identical frozen POLISH production ROM'
+            git push origin HEAD:refs/heads/romdev/xi-final-production-integration-20261213
+          fi

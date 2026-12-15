@@ -1,0 +1,262 @@
+{
+  "fatals": [
+    {
+      "room": "01",
+      "state": [
+        0,
+        4,
+        0
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "02",
+      "state": [
+        46,
+        44,
+        2
+      ],
+      "direction": "N"
+    },
+    {
+      "room": "02",
+      "state": [
+        17,
+        0,
+        3
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "03",
+      "state": [
+        21,
+        28,
+        2
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "03",
+      "state": [
+        3,
+        24,
+        2
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "04",
+      "state": [
+        39,
+        30,
+        2
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "04",
+      "state": [
+        4,
+        11,
+        1
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "05",
+      "state": [
+        43,
+        41,
+        2
+      ],
+      "direction": "N"
+    },
+    {
+      "room": "05",
+      "state": [
+        3,
+        6,
+        0
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "06",
+      "state": [
+        44,
+        8,
+        3
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "07B",
+      "state": [
+        15,
+        37,
+        1
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "07B",
+      "state": [
+        4,
+        2,
+        2
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "08",
+      "state": [
+        12,
+        31,
+        0
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "09",
+      "state": [
+        39,
+        46,
+        2
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "09",
+      "state": [
+        32,
+        45,
+        2
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "10B",
+      "state": [
+        42,
+        23,
+        0
+      ],
+      "direction": "N"
+    },
+    {
+      "room": "11B",
+      "state": [
+        26,
+        33,
+        1
+      ],
+      "direction": "N"
+    },
+    {
+      "room": "11B",
+      "state": [
+        8,
+        1,
+        0
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "12",
+      "state": [
+        36,
+        16,
+        3
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "12",
+      "state": [
+        0,
+        2,
+        0
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "13",
+      "state": [
+        31,
+        15,
+        1
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "13",
+      "state": [
+        10,
+        3,
+        3
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "13",
+      "state": [
+        25,
+        29,
+        0
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "14B",
+      "state": [
+        38,
+        43,
+        2
+      ],
+      "direction": "N"
+    },
+    {
+      "room": "14B",
+      "state": [
+        0,
+        45,
+        0
+      ],
+      "direction": "E"
+    },
+    {
+      "room": "15B",
+      "state": [
+        31,
+        37,
+        3
+      ],
+      "direction": "W"
+    },
+    {
+      "room": "15B",
+      "state": [
+        9,
+        16,
+        1
+      ],
+      "direction": "S"
+    },
+    {
+      "room": "15B",
+      "state": [
+        24,
+        28,
+        0
+      ],
+      "direction": "E"
+    }
+  ],
+  "negatives": [
+    "01",
+    "02",
+    "03"
+  ],
+  "source_publication": "974d1716a8082d09c2ae2a7e0af47aa07e74a082"
+}

@@ -1,0 +1,852 @@
+## CURRENT — MAIN VIII — ROM DEVELOPMENT XI order prepared (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / ROM_DEVELOPMENT_XI_ORDER_PREPARED / OWNER_FORWARD_REQUIRED / NO_MERGE_CUTOVER_RELEASE.
+
+[Bounded final production integration order](https://github.com/Odourman/mellanrum/blob/69c19b312a2e65477b5d8410f967a49146e720cd/docs/MAIN_VIII_ROM_DEVELOPMENT_XI_FINAL_PRODUCTION_INTEGRATION_ORDER_2026-12-13.md). Owner requested the prompt after accepting A. Activate only when owner submits order to specialist. Prefer exact POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe on new isolated branch/draft PR, preserve protected references and PR76/77/79/80. No redesign, FRI decision or contrast correction. Human art/audio/playability, independent Verification/Pachinko, physical testing, merge/cutover/release separately gated.
+
+---
+
+## CURRENT — MAIN VIII — owner accepted contrast compromise A, HEALTH laboratory closed (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSED_BOUNDED / OWNER_CONTRAST_COMPROMISE_A_ACCEPTED / POLISH_FROZEN / OWNER_REMAINING_ART_AUDIO_APPROVAL_OPEN / ROM_DEVELOPMENT_AUTHORIZATION_PENDING / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[Owner decision](https://github.com/Odourman/mellanrum/blob/3ae732dcfde8ac6cf9686f15fc8593fb1a275a0f/docs/DECISIONS.md). User's "ja" interpreted in immediate context as acceptance of the actual visible P1/Rupture merger on POLISH; worst 1/79 contrasting mask pixels remains documented, no universal contrast PASS or human playability proof. No contrast correction, new renderer or further HEALTH investigation commissioned. Existing bounded technical evidence accepted unchanged. Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. CONTROL/FAST PREP/CODA262 frozen. Next proposed step is separately authorized ROM DEVELOPMENT finalization without readability redesign, then remaining human art/audio/playability acceptance, independent Verification/Pachinko and physical/release gates. No new phase activation by this decision.
+
+---
+
+## CURRENT — MAIN VIII — HEALTH XI final intake, owner contrast decision pending (2026-12-13)
+
+**Phase:** HEALTH_LAB_CLOSURE_RECOMMENDED / MASK_OWNERSHIP_PASS_BOUNDED / LEGAL_STATE_WCET_RAM_REGISTER_PASS_BOUNDED / AUDIO_PRIORITY_PASS_BOUNDED / CODA_AUDIO_1200_PASS / OWNER_CONTRAST_DECISION_REQUIRED / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII final intake and contrast decision](https://github.com/Odourman/mellanrum/blob/1a82075ecc0df7c35e3bc04930926439f21f4caa/docs/MAIN_VIII_HEALTH_XI_FINAL_INTAKE_AND_CONTRAST_DECISION_2026-12-13.md). Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. MAIN actual 2883/2883 manifest,9 chunk identities and12 reproduced JSON PASS; coda1200 actual six-register rows/7200 values, title separate, last100 silence. 120 residual retests PASS, ownership1268 checks bounded; actual P1 contrast as low as1/79 both settled and moving. 8 conservative cycles after first complete INTIM read; legal-state/manual premises, not universal formal theorem. Recommend end open-ended HEALTH engineering; owner choice A explicit contrast acceptance or B (recommended) separately authorized narrow ROM DEVELOPMENT readability correction, no broad renderer campaign. No new phase or owner acceptance recorded. Independent Verification/Pachinko/physical and production/release gates remain open.
+
+---
+
+## CURRENT — MAIN VIII — POLISH final native matrix intake (2026-12-13)
+
+**Phase:** NATIVE_MATRIX_PASS / NATURAL_CAMPAIGN_PASS_BOUNDED / CODA_RASTER_PASS / CODA_AUDIO_1199_OF_1200_COMPLETE_ROWS / PARTIAL_TECHNICAL_CLOSURE / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and remaining proofs](https://github.com/Odourman/mellanrum/blob/1b3a3f680350e086d8074577d6c710fa4a6eed98/docs/MAIN_VIII_POLISH_FINAL_MATRIX_INTAKE_AND_REMAINING_PROOFS_2026-12-13.md). Frozen POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe. Live CI33/33 jobs; actual five ZIP CRC,507 internal manifest entries,33 nested CI artifact digests/CRC and seven payload chunk identities PASS. Fatal1064 unique incl367 equality, shield376, negative15, idle27000 framewise, peak232, both natural15/15 bounded. Actual Gopher JPEG threshold145/158 and147/158 not universal pixel PASS. MAIN corrected coda audio count:1199 complete coda rows match expanded score,7194/7194 values, final100 silent, first score row missing; final logged row is title. Coda raster1200 PASS. Continue only existing HEALTH XI remaining lossless moving pixel/contrast, legal-state WCET/liveness and concurrent audio priority including missing coda row. No new design or ROM change without reproduced defect. No new phase or final acceptance. CONTROL/FAST PREP/CODA262/POLISH frozen.
+
+---
+
+## CURRENT — MAIN VIII — HEALTH XI POLISH bounded intake (2026-12-13)
+
+**Phase:** POLISH_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_XI_PARTIAL / TECHNICAL_CLOSURE_PENDING / OWNER_ART_AUDIO_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and continuation](https://github.com/Odourman/mellanrum/blob/14c96f6a8e99fe6f56f45a6c69bd03960bf1ca2f/docs/MAIN_VIII_HEALTH_XI_POLISH_INTAKE_AND_CLOSURE_2026-12-13.md). Exact POLISH SHA256 82d793896fa7afd86d61ea72fbdd6e36a0af8c2706afb193b0628b28394c0fbe, 16384B. MAIN actual source144/evidence872 manifest PASS,11 evidence chunk Git identities,645120 pointer replay byte-identical JSON,67 pixel comparisons exact. Reported Stella15/15 codes14/14, opcode47144 PASS, native fatal28/1064, Gopher10/15 timeout, remaining closure open. Original audio retained; CUE/FM inconclusive separate. Continue existing HEALTH XI mandate only, no new renderer, product promotion or art acceptance. CODA262/FAST PREP/CONTROL frozen.
+
+---
+
+## CURRENT — MAIN VIII — HEALTH XI bounded artistic implementation authorized (2026-12-13)
+
+**Phase:** HEALTH_XI_ORDER_READY / ARTISTIC_POLISH_NATIVE_LAB_AUTHORIZED / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / FINAL_ART_APPROVAL_OPEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH XI order](https://github.com/Odourman/mellanrum/blob/4d1392e03c516a946b61562ab71837139a122d9e/docs/MAIN_VIII_HEALTH_XI_FINAL_ARTISTIC_POLISH_AND_TECHNICAL_CLOSURE_ORDER_2026-12-13.md). GRAPHICS/AUDIO II actual ZIP 657037B SHA256 7c34a672a5d6dcc00231d96526d13b995be2ed2a42988e9b4502f953bbfa195d, MAIN 29/29 manifest and5/5 chunk identities PASS; exact JSON reviewed, generation not rerun. Palette A,11 border byte replacements, progressive death, limited optional audio A/B; preserve rupture and coda. Full same-SHA engineering closure required. User forwards order; no automatic execution. No new ROM by MAIN.
+
+---
+
+## CURRENT — MAIN VIII — bounded artistic polish review (2026-12-13)
+
+**Phase:** ARTISTIC_REVIEW_AUTHORIZED / POLISH_PROPOSALS_ONLY / CODA262_FROZEN / RENDERER_CAMPAIGN_CLOSED / NO_ART_COMPROMISE_APPROVAL / NO_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII artistic review and prepared GRAPHICS/AUDIO order](https://github.com/Odourman/mellanrum/blob/6fc39b0bc29dda789c2fb03651d4ed7287765720/docs/MAIN_VIII_ARTISTIC_FINAL_POLISH_REVIEW_ORDER_2026-12-13.md). MAIN reviewed actual same-SHA CODA262 video sample frames, current graphics/audio sources and primary original art; no listening acceptance or new native run. Propose cohesive restrained palettes, intentional geometric anomaly, more distinct intrusions/death, harmonic refinement and coda polish within existing architecture. User forwards source-only order; no automatic specialist execution. Final art decision and exact-candidate engineering closure remain open. No new renderer campaign.
+
+---
+
+## CURRENT — MAIN VIII — HEALTH X bounded renderer campaign completed (2026-12-13)
+
+**Phase:** HEALTH_X_BOUNDED_CAMPAIGN_COMPLETED / BEAM_REJECTED / CODA262_RETAINED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / OWNER_ARTISTIC_DECISION_REQUIRED / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and stop gate](https://github.com/Odourman/mellanrum/blob/dfba50d7f8dff6d62ef812728e365e2e936bd8e4/docs/MAIN_VIII_HEALTH_X_INTAKE_AND_RENDERER_STOP_GATE_2026-12-13.md). Actual MAIN 748/748 manifest payloads and seven GitHub/Drive file identities PASS, source110/110 members match evidence, two image-analysis reruns byte-identical. BEAM rejected: 2248 outside-cell pixel differences in112/112 comparisons, insufficient organic shape and +2284B allocated envelope. Stationary672/672 raster endpoints and selected232/232 peak samples bounded PASS only; changed-SHA full campaign correctly NOT_RUN after pixel/art FAIL. CODA262 exact SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc retained, FAST PREP and CONTROL frozen. Recommend owner accept geometric anomaly as explicit visual compromise, not automatic acceptance. Full technical closure, human art/audio approval, later implementation and independent tests still open. No new renderer campaign or production activation.
+
+---
+
+## CURRENT — MAIN VIII — bounded hybrid Rupture renderer authorized (2026-12-13)
+
+**Phase:** OWNER_OPTION_B_ASSENT / HEALTH_HYBRID_RENDERER_ORDER_READY / CODA262_FROZEN_LAB_BASE / FAST_PREP_FROZEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH X focused order](https://github.com/Odourman/mellanrum/blob/79417de0333bb14eac51fb0fd18fc2863f3a8dd2/docs/MAIN_VIII_HEALTH_X_HYBRID_RUPTURE_RENDERER_ORDER_2026-12-13.md). Owner assent interpreted in context as one isolated renderer architecture qualification, not acceptance of current art. Exact CODA262 SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc. Classify reachable raster ownership; evaluate coherent hybrid across all conflicts, require actual native material art gain and simultaneous resources; return bounded evidence or quantified owner choice. User forwards order to specialist; no automatic execution. Remaining WCET/liveness and other qualification gates retained. FRI optional, no deletion.
+
+---
+
+## CURRENT — MAIN VIII — CODA262 bounded regression accepted, artistic decision pending (2026-12-13)
+
+**Phase:** CODA262_ACCEPTED_AS_LAB_CANDIDATE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_DECISION_PENDING / CONTROL_FROZEN / FAST_PREP_FROZEN / NO_NEW_PHASE_ACTIVATION / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and decision gate](https://github.com/Odourman/mellanrum/blob/c8e78a615d05a568197bb90ccbd4c9a8023b57c4/docs/MAIN_VIII_CODA262_INTAKE_AND_ARTISTIC_DECISION_GATE_2026-12-13.md). Exact CODA262 SHA256 68d638b3b248cf8672ef90f8f131a23f5389feb6f0a50941309bceb7d569bbfc, 16384B. MAIN actual 1403+840 manifest entries PASS, both archives/ROM/report/video SHA verified,1064 unique native fatal test records exactly match embedded 10B34 oracle keys/contact frames,52718 raster samples262. Same-SHA natural both15/15, Stella14 entered codes, idle27000 endpoints, native fatalities and selected timing/audio tests bounded PASS. Full WCET/liveness and moving pixel/art/audio acceptance remain open. COPYMUX fixed-position diagnostic only, PFCUT2 rejected. Recommend stop broad experiment campaign; separate owner decision on current geometric hazard vs one bounded renderer architecture qualification (recommended). No new phase started. FRI optional, no deletion.
+
+---
+
+## CURRENT — MAIN VIII — FAST PREP both natural routes accepted bounded (2026-12-13)
+
+**Phase:** F_NATURAL_BOTH_PASS / F_IDLE15_PASS_ENDPOINTS / HEALTH_NATIVE_FEASIBILITY_PARTIAL / ARTISTIC_QUALITY_OPEN / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII closure intake and remaining gates](https://github.com/Odourman/mellanrum/blob/a843c1466693e510f54d13e53642653177ac835c/docs/MAIN_VIII_FAST_PREP_CLOSURE_INTAKE_AND_REMAINING_GATES_2026-12-13.md). Exact F SHA256 2be71fb8cf318c4c51f51bd43ce80f54293f005b81331ede6ffeb14538c4b134 remains frozen lab base. Actual MAIN archive4051/4051 manifest, ROM/report/video hash checks PASS; logs confirm Gopher15/15 natural,135 sampled mask checkpoints,14 visible codes; prior same-SHA Stella15/15 and14 entered codes retained. Earlier room05 input timing failure boundedly closed; 37800 new idle frames endpoint-only; selected contact/FIRE/RESET priority PASS; remaining367 boundary coverage, critical negative routes, all-phase timing, joint moving overlap, full audio/visual fidelity open. ALTWIDTH diagnostic only. Continue original isolated HEALTH scope, no new phase or production promotion; FRI optional, no deletion.
+
+---
+
+## CURRENT — MAIN VIII — HEALTH IX FAST PREP bounded lab acceptance (2026-12-13)
+
+**Phase:** FAST_PREP_ACCEPTED_AS_LAB_BASE / HEALTH_NATIVE_FEASIBILITY_PARTIAL / MATHEMATICAL_DESIGN_CLOSED / CONTROL_FROZEN / NO_PRODUCT_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake and remaining gates](https://github.com/Odourman/mellanrum/blob/4fdf9d92aba49aa1be36181b569e759fd7b701b5/docs/MAIN_VIII_HEALTH_IX_INTAKE_AND_CONTINUATION_2026-12-13.md). Original HEALTH order active within isolated lab scope per owner-resumed HEALTH reports. F SHA256 2be71fb8cf318c4c51f51bd43ce80f54293f005b81331ede6ffeb14538c4b134, 16384B; actual MAIN source/evidence manifests246/1094, seven Git chunk identities, both ROMs and report Git blob identity, pointer replay3072/3072 byte-identical JSON, F/T banks0/1/3 exact. Reported dynamic376/376 and14106 raster samples262, Stella15/15 codes14/14; natural Gopher FAIL, idle timeout, moving overlap/art/audio/full WCET open; fatal-tail-clear not exercised. DUALWRITE separate diagnostic only. F not production base. Continue original isolated order, no new scope or specialist activation. FRI optional, no deletion.
+
+---
+
+## CURRENT — MAIN VIII — 10B34 oracle accepted, HEALTH lab order prepared (2026-12-13)
+
+**Phase:** LOGIC_ORACLE_ACCEPTED / MATHEMATICAL_DESIGN_CLOSED / ART_AUDIO_SOURCE_ONLY_ACCEPTED / HEALTH_ORDER_PREPARED / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN reproduction and prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/935d18273a21ca5ff1d6d3608c41cf3509e208a2/docs/MAIN_VIII_10B34_INTAKE_AND_HEALTH_NATIVE_QUALIFICATION_ORDER_2026-12-13.md). Actual 884725B ZIP CRC/46 manifest,4 Git chunk identities,410 input manifests,7 analysis scripts,9 byte-identical JSON PASS; original29 retained, effective34 oracle accepted. 11786 states/47144 directions/1064 fatal/153 overlap/367 late-index cases,0 dead,L133. MAIN confirms proposed tail scheduling as laboratory test convention only, not owner art/audio acceptance. Primary art16x32 B target, fallback A diagnostic; visibility, native cycle/ROM/RAM, genuine TIA and integrated feasibility open. HEALTH isolated lab order requires explicit separate owner activation. No production modification; FRI optional, no deletion.
+
+---
+
+## CURRENT — MAIN VIII — graphics/audio source-only intake (2026-12-12)
+
+**Phase:** ART_AUDIO_SOURCE_ONLY_ACCEPTED / NATIVE_FEASIBILITY_OPEN / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_HEALTH_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared 10B34 gate](https://github.com/Odourman/mellanrum/blob/a5ecb15acbf605ec43e692f0ff549ae21e39000b/docs/MAIN_VIII_GRAPHICS_AUDIO_INTAKE_AND_10B34_GATE_2026-12-12.md). Owner-forwarded 198-member art/audio ZIP reproduced (197 manifest,176 generated,31 static,15 Git chunks PASS); separate earlier232-member alternative preserved, no mixing. 16x32 B recommended as unqualified art target, four-bit A diagnostic only; owner final art/real audio acceptance pending. Combined P0/P1 readability, bank3 timing, RAM and coda native feasibility open. 10B34 revised full oracle next, no broad map search or ROM modification; HEALTH requires separate activation after reviewed delta. FRI reserve optional.
+
+---
+
+## CURRENT — MAIN VIII — graphics/audio order prepared (2026-12-12)
+
+**Phase:** 10B34_DESIGN_DELTA / ART_AUDIO_ORDER_PREPARED / REVISED_LOGIC_ORACLE_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_NATIVE_INTEGRATION / NO_CUTOVER / NO_RELEASE.
+
+[GRAPHICS/AUDIO order](https://github.com/Odourman/mellanrum/blob/432693b6347c1abf7071ecd7d5672f6b7c2056d9/docs/MAIN_VIII_GRAPHICS_AUDIO_RUPTURE_LIBERATION_ORDER_2026-12-12.md). Owner assent interpreted in context as 10B34, other14 retained for playtest. Original cell29 design/audit untouched; revised logic oracle required before native integration. New art/audio source-only scope; user forwards prompt to specialist. No mandatory FRI reserve. No product modifications or HEALTH activation.
+
+---
+
+## CURRENT — MAIN VIII — independent Rupture model audit accepted bounded (2026-12-12)
+
+**Phase:** MAIN_MODEL_REPRODUCTION_PASS / ACCEPT_BOUNDED / OWNER_DESIGN_DECISION_PENDING / CAMPAIGN_FIRST / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VIII intake](https://github.com/Odourman/mellanrum/blob/f84a16aa21d17ba61b2f2ecee2d2412842f8495e/docs/MAIN_VIII_RUPTURE_INDEPENDENT_AUDIT_INTAKE_2026-12-12.md). Fresh audit ZIP 60854B, SHA256 4c129bc96e41dabe24932707b290ddcb3ff6f26313cec657b0447f6a886540af; CRC/26 manifest PASS, all five analysis scripts replayed, six JSON byte-identical; identity script 31+140+16 manifest and actual CONTROL ROM/map/code PASS. MAIN recommends 10B cell34 instead of29; other14 retain as provisional; owner decision pending, no adopted design delta. Require symmetric contact boundary, visibility under P1 overlap and perceptible nonblocking intrusion tails. Prepared GRAPHICS/AUDIO scope not activated; HEALTH separate. FRI reserve no longer mandatory; FRI deferred/optional, unchanged frozen references.
+
+---
+
+## CURRENT — MAIN VIII — campaign first, FRI SKOG optional (2026-12-12)
+
+**Phase:** OWNER_CAMPAIGN_FIRST / FRI_SCOPE_DEFERRED_OPTIONAL / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Owner priority decision](https://github.com/Odourman/mellanrum/blob/dd2496adf545ee609e7087ab3dd3d309a11e529a/docs/DECISIONS.md). The previous nominal 1248 B FRI planning reserve (including 96 B bank3) is no longer mandatory for campaign feasibility; prioritize full campaign quality within unchanged 16 KiB F6/128 B RAM NTSC. No definitive deletion of FRI SKOG or change to frozen ROM; decide future mode scope separately after campaign resource qualification. Existing PUSSEL LOGIK audit gate remains; no later specialist activation.
+
+---
+
+## CURRENT — MAIN VII — Rupture campaign design reviewed (2026-12-12)
+
+**Phase:** MAIN_DESIGN_MODEL_INTAKE_PASS_BOUNDED / EXACT_DESIGN_PROVISIONAL / INDEPENDENT_LOGIC_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared PUSSEL LOGIK order](https://github.com/Odourman/mellanrum/blob/50498e01d98bed74d5b242017a41ad067d333800/docs/MAIN_VII_RUPTURE_DESIGN_INTAKE_AND_INDEPENDENT_GATE_2026-12-12.md). Locked design5784c8cba333ee608cbc628ad7a663652ab06b7e. Actual ZIP553764B SHA256 0c145fb6b5fdee43888a54173dbd1c18bca463259cb12b63c3334f57e98393db,31 manifest PASS. Own BFS all556 candidate and11733/46932 selected graph comparisons match;8 trigger proofs reproduced;1079 fatal,162 overlap,0 forced reset; L133→135. Three delivered model scripts replayed exact. Exact hazard visual contact, human difficulty, new music/art, combined native resources pending. CONTROL remains frozen, no independent specialist or native test yet. FRI separate.
+
+---
+
+## CURRENT — MAIN VII — musical direction / abstract hazard clarification (2026-12-12)
+
+**Phase:** OWNER_MUSICAL_DIRECTION_CLARIFIED / LITERAL_FIRE_REJECTED / DESIGN_ORDER_ADDENDUM / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_RELEASE.
+
+[Design addendum](https://github.com/Odourman/mellanrum/blob/ce7b44507e665dbd818fb076d3d7df287f2b9b8a/docs/MAIN_VII_MUSICAL_DIRECTION_AND_ABSTRACT_HAZARD_CLARIFICATION_2026-12-12.md) supersedes conflicting art/music wording in previous combined order. Target F major/relative D minor, nominal72 BPM 4/4, original Twin Peaks-inspired harmonic language incl optional borrowed Fm (Ab not in existing measured note table). Existing Music B preserved as reference, no silent musical byte change. Contact-lethal stationary anomaly, no flame/fire depiction; exact name/shape pending. Both Presences/coda unchanged design direction, fixed15/14, FRI separate. No build/emulator or specialist activation.
+
+---
+
+## CURRENT — MAIN VII — Ember / dual Presence / liberation coda design gate (2026-12-12)
+
+**Phase:** OWNER_NEW_ARTISTIC_DIRECTION_ACCEPTED / EXACT_NEW_RULES_AND_ASSETS_PENDING / COORDINATED_DESIGN_ORDER_PREPARED / CONTROL_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated design order](https://github.com/Odourman/mellanrum/blob/aef6295be2695fa879571cca19d787ec20592059/docs/MAIN_VII_EMBER_UNSEEN_PRESENCE_AND_CODA_DESIGN_GATE_2026-12-12.md). Preserve fixed15/14, U3, Music B/CH1 and visible black Presence. New direction: lethal stationary cell including crossings, localized dissolution/reset, old invisible Presence alongside current one with escalating intrusions, spectacular forest-opening/flight finale and two-channel music. Exact model/art/implementation pending. CONTROL SHA256 8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908. First PUSSELDESIGN, independent logic review and targeted art/audio then separately authorized HEALTH. FRI SKOG separate. No new ROM/build or specialist activation.
+
+---
+
+## CURRENT — MAIN VII — final native forest comparison reviewed (2026-12-12)
+
+**Phase:** MAIN_FOREST_COMPARISON_INTAKE_PASS_BOUNDED / KEEP_EXACT_CONTROL / P_ART_REJECTED / C2_DIAGNOSTIC_ONLY / OWNER_ART_DECISION_PENDING / FRI_DESIGN_DECISION_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a58309ff52d38f5b13096418becdf3d53cc23a31/docs/MAIN_VII_FINAL_NATIVE_FOREST_INTAKE_2026-12-12.md). Locked publication fdc981bf8e48de7ae89557c3a31b7b9eb191df11, source515f38246c3f19159790dad38ad80186f4d6acc9. Actual source/evidence manifests150+2257 PASS; all4 ROM SHA and12 archived builds match, actual WAVs identical4069963 samples each, reproduced pixel JSON byte-identical from60 images after restoring base/work from source ZIP. A/B/C/C2 unwanted joins0/26/261/0. Keep exact CONTROL SHA8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908; no new art accepted. Stop cosmetic mask loop, owner art direction and FRI design decisions pending. DAMAGE frozen REVISE. No fresh native build/emulator/human/independent test or later activation; PR76/77/79/80 unchanged at intake.
+
+---
+
+## CURRENT — MAIN VII — forest architecture reviewed / native comparison prepared (2026-12-12)
+
+**Phase:** GRAPHICS_SOURCE_ONLY_ACCEPTED_BOUNDED / P_TREE_ART_NOT_APPROVED / P_NATIVE_DIAGNOSTIC_PREPARED / CONTROL_REFERENCE / DAMAGE_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared HEALTH A/B/C order](https://github.com/Odourman/mellanrum/blob/2425cd2127eaf778b94eead2ab5e54bbe94867c9/docs/MAIN_VII_FOREST_ARCHITECTURE_INTAKE_AND_NATIVE_GATE_2026-12-12.md). Actual ZIP754678B SHA256 c4fa17b48a7926196e0dcd8b59d806f906ebbcce368d8d147590bf7b092e4109 CRC/126 manifest PASS, model replay exact. Own mask audit CONTROL0/0 vs P186 tree-tree/81 tree-side joined row occurrences; model side indexing/room12 trim discrepancies, Q not fully PF aligned. P full art not approved. Recommend bounded CONTROL vs perimeter-only vs full P native comparison after explicit activation; no new broad art loop. CONTROL and DAMAGE raw SHA unchanged, damage audit REVISE. FRI separate. PR76/77/79/80 unchanged at intake. No new native build/test or later activation.
+
+---
+
+## CURRENT — MAIN VII — independent damage audit accepted / revise before adoption (2026-12-12)
+
+**Phase:** MAIN_INDEPENDENT_DAMAGE_MODEL_ACCEPTED / REVISE_BEFORE_ADOPTION / CONTROL_REMAINS_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / GRAPHICS_DELIVERY_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/83c14221fae46656e95ce179de7a028dc0eeb4ec/docs/MAIN_VII_INDEPENDENT_DAMAGE_AUDIT_INTAKE_2026-12-12.md). Audit ZIP101729B SHA256 9ae26a5a5d1fc61eaf5ea8fe6023723a44d788e20909bfefb6df3440828f7849,13/13 manifest PASS. MAIN reran all3 analysis programs exit0,3 JSON outputs byte-identical.126/905 original shortest paths reset,333 states longer recovery, all15 require contact,6 mandatory warning, no gain in minimum causal deflections,0 forced-reset-only states. Reject immediate harm; two-contact DAMAGE not approved canon. CONTROL remains frozen working reference. Await existing graphics architecture delivery; practical comparison and any feedback change separately authorized. No new ROM/build/native/human test or later activation. FRI separate.
+
+---
+
+## CURRENT — MAIN VII — independent damage and forest architecture orders prepared (2026-12-11)
+
+**Phase:** TWO_SPECIALIST_ORDERS_PREPARED / CONTROL_AND_DAMAGE_FROZEN / HARM_CANON_PENDING / GRAPHICS_ARCHITECTURE_RESEARCH_ONLY / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Prepared orders](https://github.com/Odourman/mellanrum/blob/c2248a0f1c74982226d85803f931418ade1f9314/docs/MAIN_VII_INDEPENDENT_DAMAGE_AND_FOREST_ARCHITECTURE_GATE_2026-12-11.md). User accepts continuation of prior recommended independent threat review and targeted art research. Actual bank3 source reviewed: four independent PF bits per cell, critical76/76 cycles, bank3 contiguous310B. PUSSEL LOGIK independent damage model audit; GRAPHICS/AUDIO focused architecture/design comparison, not another broad mask polish. Separate activation required. CONTROL SHA8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908, DAMAGE SHA6a0dbf5c00f449ae1d818539461f1f436fda8c9cc76c5b1ab18c6e135096ae6f remain frozen. No harm canon or final art approval, HEALTH integration later separately authorized, FRI separate. PR76/77/79/80 unchanged at intake. No fresh native build/test.
+
+---
+
+## CURRENT — MAIN VII — CONTROL and DAMAGE reviewed (2026-12-11)
+
+**Phase:** MAIN_POLISH_TECHNICAL_INTAKE_PASS_BOUNDED / CONTROL_FROZEN_REFERENCE / DAMAGE_FROZEN_EXPERIMENT / ART_AUDIO_OWNER_REVIEW_PENDING / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/a6861a19c27b69382add998657e06f280a3950c6/docs/MAIN_VII_POLISH_CONTROL_DAMAGE_INTAKE_2026-12-11.md). Locked publication50147965f6fa5a07d1f0f893cad9440922278f21, source9181e4e1387e90d9a8c53fcc2f7d9c7c599b81ce, CONTROL SHA256 8ebcb2aa371376005ae277d29b56146fcbd76650edffb6f2a6917bde1621f908, DAMAGE SHA256 6a0dbf5c00f449ae1d818539461f1f436fda8c9cc76c5b1ab18c6e135096ae6f. Actual CRC/140+1972 manifest PASS, 720 CH0/90 U3 bytes exact, maps/passwords exact, own BFS14388 states/57552 edges/402 reset edges/0 needs reset/L135. Both frozen, no harm canon approval. Art partial, human audio/play and independent threat review open; FRI separate. No fresh MAIN build/emulator or subsequent stage activation.
+
+---
+
+## CURRENT — MAIN VII — final artistic/harmonic polish lab prepared (2026-12-11)
+
+**Phase:** POLISH_LAB_ORDER_PREPARED / DAMAGE_MECHANIC_EXPERIMENT_ONLY / INTEGRATED_BASE_FROZEN / NO_CUTOVER / NO_RELEASE.
+
+[Prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/357435c10b61cbd0f05a9e12c5450ef278516ba7/docs/MAIN_VII_FINAL_ARTISTIC_HARMONIC_POLISH_LAB_2026-12-11.md). Owner requested review and possible threat, accepted continuing the proposed lab preparation. Preserve Integrated source64d2f3620fea402e387fb2d6920f045cc476035d, ROM SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696; fixed15/14 codes, U3 and CH0 Music B exact. Target graphical polish and chord-aware CH1 cues in D natural minor/F major; harm only separate model/native experiment if qualified, no final rule adoption. Baseline no-damage control required. No new build/test or specialist activation by MAIN. FRI separate. PR76/77/79/80 live unchanged draft/unmerged.
+
+---
+
+## CURRENT — MAIN VII — integrated campaign laboratory candidate (2026-12-11)
+
+**Phase:** MAIN_INTEGRATED_LAB_INTAKE_PASS_BOUNDED / OWNER_ART_AND_PLAY_REVIEW_PENDING / FRI_SEPARATE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review](https://github.com/Odourman/mellanrum/blob/e6df77eaccad3ae72e1e7f26a4fd8c0dbb9ed95b/docs/MAIN_VII_INTEGRATED_CAMPAIGN_INTAKE_2026-12-11.md). Locked publication7398fa9289da1eb4b19c4d89c51319f91b071a9f, source64d2f3620fea402e387fb2d6920f045cc476035d, ROM16384B SHA256 94788af5eded164d0844c70fbe6cad025d355633b6e2dbe5a9853dfd7b3aa696. Actual Drive/Git identity and82+984 manifest PASS,15 exact selected geometry/14 codes,878 music+90 owl bytes preserved. Archived developer native15/15 both,14 code entries,7781 audio comparison frames. No fresh MAIN emulator/build. HEALTH reports explicit owner lab activation; no new later authorization. New candidate frozen, art/readability and FRI separate. PR76/77/79/80 unchanged at intake. No release.
+
+---
+
+## CURRENT — MAIN VII — fixed campaign reviewed / coordinated HEALTH order prepared (2026-12-11)
+
+**Phase:** MAIN_FIXED_CAMPAIGN_MODEL_ACCEPTED / OWNER_EXACT_SELECTION_PENDING / HEALTH_ORDER_PREPARED_NOT_ACTIVATED / G1_FROZEN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared coordinated order](https://github.com/Odourman/mellanrum/blob/99dbd824a4eed15943180663962295b604ebc3e1/docs/MAIN_VII_FIXED_CAMPAIGN_INTAKE_AND_COORDINATED_HEALTH_ORDER_2026-12-11.md). Actual ZIP84247B SHA256 3f373c0a688efbaa03007f4ad0d7fddddaf704d2bdb5f7f08ab7cd9fb9fbb4d4,16/16 manifest,23 exact source objects, own BFS15/15 13978 states/55912 edges/0 dead/L133;14 valid decimal and packed lookup codes. PUSSEL LOGIK independent model review supports selection. User pasted proposed approval expressly not issued; exact map/code/UI owner approval and separate HEALTH activation pending. G1 frozen, no new native/HTML work, FRI separate. PR76/77/79/80 unchanged at intake.
+
+---
+
+## CURRENT — MAIN VII — black Presence / forest frame model intake (2026-12-10)
+
+**Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / BLACK_NEGATIVE_FORM_MODEL_PASS / F2_ART_TARGET_RECOMMENDED_NOT_APPROVED / FRAME_NATIVE_FEASIBILITY_OPEN / FIXED_CAMPAIGN_SELECTION_PENDING / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/a0ea373c92dba8b120bc9137c6c00c93a516d947/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_INTAKE_2026-12-10.md). Actual ZIP1562583B SHA256 5559b17f6f553e18f47d96ce7ef5334cd273f96429c2d5c488489a35816ee7a0, CRC/307 manifest validator PASS,23 exact map geometry fields,240 P1 bytes/min Hamming27, U3 exact. Independently counted F2 active cell decoration10702 over23, occupied whole footprints1111; F1 active cell0; raw partial PF4-clock groups433/612. No native proof, F2 desired direction too thin vs historic frame. Await PUSSELDESIGN exact fixed15/password contract; then separately authorized coordinated native feasibility, actual layout/cost evidence and owner art choice. G1 frozen, PR76/77/79/80 unchanged at intake. No new ROM/HTML or later stage.
+
+---
+
+## CURRENT — MAIN VII — fixed campaign / numeric passwords (2026-12-10)
+
+**Phase:** OWNER_FIXED_CAMPAIGN_NO_SCORE_DIRECTION_ACCEPTED / OWNER_NUMERIC_PASSWORD_FORMAT_ACCEPTED / PUSSELDESIGN_ORDER_PREPARED / EXISTING_R3_G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Prepared fixed campaign selection and password design](https://github.com/Odourman/mellanrum/blob/c3a3c35dbd17fc62b610a97f67f61699b8333866/docs/MAIN_VII_FIXED_CAMPAIGN_PASSWORD_DESIGN_ORDER_2026-12-10.md). Future direction15 fixed rooms, no scores/records/random campaign, four numeric digits for continuation, exact map selection/password table/UI pending. Choose existing maps only; archive unused8. Black Presence/forest frame/gray stone/U3/Music B protected. Prior graphic order remains separate. G1 frozen SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf; old complete R3 HTML frozen. No new build/test or specialist activation.
+
+---
+
+## CURRENT — MAIN VII — black Presence / forest frame / progression proposal (2026-12-10)
+
+**Phase:** OWNER_VISUAL_DIRECTION_ACCEPTED / FIXED_ROOMS_PASSWORDS_NO_SCORE_PROPOSED / GRAPHICS_HEALTH_ORDERS_PREPARED / G1_FROZEN / NO_IMPLEMENTATION_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated visual orders and progression proposal](https://github.com/Odourman/mellanrum/blob/a72d1cdedea8086e8e0a8008a8857b39d959633b/docs/MAIN_VII_BLACK_PRESENCE_FOREST_FRAME_AND_PROGRESSION_GATE_2026-12-10.md). Owner accepts black negative Presence and forest perimeter; retain gray stone, U3, Music B and R3 geometry. Prior video sampled, older perimeter visible, exact provenance unestablished. MAIN recommends fixed15 rooms and per-room continuation passwords, no scores/randomization; exact progression decision pending owner, not silently replacing accepted R3. G1 source c6bd78c308fd0755fd02e030c8fcaad0ec02cb82/publication5d02a951681fa7eba3e3667e2a5fe8afef6befe2, SHA da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf frozen. No new ROM/build or technical tests. Separate graphic selection and native feasibility activation, FRI separate.
+
+---
+
+## CURRENT — MAIN VII — G1 native color accepted bounded (2026-12-10)
+
+**Phase:** MAIN_G1_NATIVE_COLOR_ACCEPTED_BOUNDED / G1_FROZEN_LAB_CANDIDATE / OWNER_ART_REVIEW_PENDING / DYNAMIC_AND_FINAL_QUALIFICATION_OPEN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/blob/7bbdb4eebe315a89c837a55924c622162a91acb7/docs/MAIN_VII_G1_NATIVE_COLOR_INTAKE_2026-12-10.md). Source c6bd78c308fd0755fd02e030c8fcaad0ec02cb82, publication5d02a951681fa7eba3e3667e2a5fe8afef6befe2, ROM16384B SHA256 da784d0b1ced1f69493398c03a39433e881ce55bff0e0f26c6dbd36ee4ce81cf. Six actual raw SHA checks,48/48 source and988/988 evidence manifests PASS, archived dual builds exact, bank0–2 identical to G/three U3 masks exact. MAIN reran archived46 Stella pixel comparison1413120 no diff, independently parsed46 Gopher COLUPF traces9936 writes/123128 terrain clocks zero mismatch,13205 encoded frame analysis exact archived CSV. No fresh native build/emulator or independent verification by MAIN. Actual static gray stone and green tree mechanism accepted, A30 factorized1088B, bank3+294B, RAM+7B, col6 static75/76 near limit. Two tree trims in12/12B, static hollow Presence, coda and weak glade art acceptance open. Natural Gopher code00015/15 with4 retries, full fresh Stella/B route and moving overlap, long idle/full music trace/WCET/stack/reset/bank open. Owner video/art review first; no subsequent implementation/specialist activation. G/TrackB/PR76/77/79/80 protected. FRI separate.
+
+---
+
+## CURRENT — MAIN VII — Track B accepted / G1 color lab ready (2026-12-10)
+
+**Phase:** MAIN_SYMBOLIC_RECONSTRUCTION_ACCEPTED / MAIN_EXACT_DUAL_NATIVE_BUILD_PASS / MAIN_SMOKE_PASS / SYMBOLIC_RECOVERY_GATE_CLOSED / G1_COLOR_LAB_READY_FOR_SEPARATE_ACTIVATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN reproduction and next gate](https://github.com/Odourman/mellanrum/blob/1fafb6d375f203d88cb7e36c32500e55b6bac79f/docs/MAIN_VII_TRACK_B_ACCEPTANCE_AND_G1_COLOR_GATE_2026-12-10.md). Exact locked source be54c503b259da5d7a7f42f185ee339379b4b055, publication6c46feee0427023582128da8877538b531771365, two actual MAIN native DASM builds16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, original G exact. Raw source/evidence archives40/40 and173/173 manifest PASS, actual shared kit SMOKE_PASS, generated3 includes exact, logic generator PASS,23 maps/1104 cell masks/33120 raster cell masks/552 pointers/256 schedules data audit PASS. No fresh full game emulator or opcode campaign by MAIN. Reconstructed symbols not original recovered author files. G head2344e1700023db7b9112ec1e9c90a0d9892bc57c and PR76/77/79/80 protected. Next separately authorize existing G1 native color lab, use factorized G terrain templates first as possible compression baseline, actual color/raster proof, short readable native video. No new ROM bytes or final art/verification/release. FRI separate.
+
+---
+
+## CURRENT — MAIN VII — Track B prerequisite / color lab blocked (2026-12-10)
+
+**Phase:** HEALTH_COLOR_INTAKE_RECEIVED / SYMBOLIC_RECOVERY_APPROVAL_GATE_OPEN / NATIVE_COLOR_LAB_BLOCKED / TRACK_B_PRIORITY / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH intake](https://github.com/Odourman/mellanrum/issues/78#issuecomment-7577528685) accepted as read-only blocker report, not new technical evidence. MAIN checked live Issue78, source recovery report, branch searches and protected PR76/77/79/80 heads (unchanged, draft/unmerged); G branch remains2344e1700023db7b9112ec1e9c90a0d9892bc57c. Drive metadata confirms G ROM16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, byte recovery ZIP351330B SHA bf5d97c5c291f7837dab2035b81aaf41cf3c21b4fd07ef483f28fed6582fc093, symbolic AV parent ZIP327566B SHA eb67cbc8028e8abfdb331ae01eb14246782f7657e822146bcbde4426b8f7b746. No approved maintainable G source found. Prioritize existing [Track B order](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md) only, separately activated by owner; require readable labeled native source and reproducible graphics data, two exact DASM builds, actual SMOKE_PASS, incremental publication and MAIN review. If exact maintainable reconstruction cannot be achieved, report concrete gaps and costed alternative maintainable baseline for separate owner decision. Do not waive gate or automatically start G1 color lab. Original G/parent/HTML and R3 design protected; non-green stone requirement remains. No fresh native build/test by MAIN, no implementation authorization inferred from handoff.
+
+---
+
+## CURRENT — MAIN VII — neutral stone intake / color feasibility gate (2026-12-10)
+
+**Phase:** NON_GREEN_STONE_MODEL_PASS / G1_WORKING_REFERENCE_RECOMMENDED / NATIVE_COLOR_FEASIBILITY_OPEN / SYMBOLIC_RECOVERY_GATE_OPEN / OWNER_FINAL_ART_PENDING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared HEALTH order](https://github.com/Odourman/mellanrum/blob/a8e5ee26e87f848f693b33400cf2b38603f1ac70/docs/MAIN_VII_NEUTRAL_STONE_INTAKE_AND_COLOR_FEASIBILITY_GATE_2026-12-10.md). Actual ZIP908678B SHA256 018376200d751ea87d1768e0f7365630855a01a2d735c6fe7204d84bb959b4ed, CRC and193 manifest validator PASS, embedded R3 originals exact, U3/P1 data equal embedded A30 source. Independent packed PF decode18/23 conflict maps234/299 lines4328 tree pixels,220 vectors. G1 gray candidates08/08/06, wins0A/0A/08; G2 glow model only. G remains frozen29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, branch2344e1700023db7b9112ec1e9c90a0d9892bc57c; symbolic recovery still open. Next complete recovery, then separately authorize bounded native color feasibility; preserve original HTML, R3 and music. No new native/art selection or later activation.
+
+---
+
+## CURRENT — MAIN VII — A30 intake / non-green stone required (2026-12-10)
+
+**Phase:** OWNER_NON_GREEN_STONE_REQUIRED / A30_MODEL_ACCEPTED_BOUNDED / STONE_COLOR_REJECTED / NATIVE_FEASIBILITY_OPEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_ROM_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN review and prepared correction](https://github.com/Odourman/mellanrum/blob/d7d410d65029fcfcfa4a31430db6e609ddc43d94/docs/MAIN_VII_A30_INTAKE_NON_GREEN_STONE_GATE_2026-12-10.md). Actual A30 ZIP2414192B SHA256 a14f97f43710a7c9bdc5215f563f1615803917b31bab92ec9631a63f4eb5fe0c, CRC and delivered validator295 manifest PASS; three embedded original hashes exact, corrected live old W export240 valid, A30/B/C palette inequality fixed. A30 stone shares green PF $C6/$C6/$C4 and fails owner color requirement. Raw16560B PF exceeds full ROM; compressed budgets theoretical. Prepare targeted graphic non-green stone/clearing correction and later separately authorized hardware color feasibility after HEALTH source gate. U3/Music B/R3 and Visual G protected. No new native work or later activation.
+
+---
+
+## CURRENT — MAIN VII — targeted art intake / correction required (2026-12-09)
+
+**Phase:** GRAPHICS_PACKAGE_INTEGRITY_PASS / MODEL_OCCUPANCY_REPRODUCED / A_WORKING_REFERENCE_ONLY / PRESENCE_PALETTE_FAIL_B_C / GITHUB_WEST_MASK_EXPORT_FAIL / ART_SELECTION_PENDING / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_HTML_OR_NATIVE_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared correction order](https://github.com/Odourman/mellanrum/blob/d2ccfaa541b6078b9adfbf462ecef470d71a8d28/docs/MAIN_VII_TARGETED_ART_INTAKE_AND_CORRECTION_GATE_2026-12-09.md). Actual art ZIP1366120B SHA256 baf10bbcd0bdbe5138de337b9d2ccaeb48594d8fd63cef150fc5e122f1a8cf34,328/328 manifest,23 exact source geometries,69 model occupancies,43 row vectors per option, U3 masks exact. A contrast illustrative1.776/2.672/1.607, B P1=BG in14/23 maps, C in5/23. GitHub A W mask export51/60 out-of-range values; ZIP valid. Room14 model art remains crosslike/ambiguous stone. A provisional recommendation, targeted graphics correction pending separate activation; no final art selection. Original R3 HTML frozen; G branch2344e1700023db7b9112ec1e9c90a0d9892bc57c unchanged, original symbolic source unresolved. No new ROM/build/emulator/human test or subsequent specialist activation.
+
+---
+
+## CURRENT — MAIN VII — targeted visual design / symbolic recovery coordination (2026-12-09)
+
+**Phase:** OWNER_STONE_IN_CLEARING_DIRECTION_ACCEPTED / GRAPHICS_AUDIO_ORDER_PREPARED / HEALTH_SYMBOLIC_RECOVERY_ORDER_PREPARED / EXISTING_R3_HTML_FROZEN / ORIGINAL_SYMBOLIC_SOURCE_MISSING / NO_NATIVE_ART_IMPLEMENTATION / NO_CUTOVER / NO_RELEASE.
+
+[Coordinated orders](https://github.com/Odourman/mellanrum/blob/c713cc85d5d3ffd5537b08e51bcbca4205797123/docs/MAIN_VII_TARGETED_VISUAL_DESIGN_REFINEMENT_2026-12-09.md). User accepts stone in clearing visual direction, not new goal mechanics or final sprite. Existing playable HTML30643B SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089 actually retrieved/rehashed; retain engine and original. Frozen G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, publication2344e1700023db7b9112ec1e9c90a0d9892bc57c, source provenance open. Two separate prepared assignments: GRAPHICS/AUDIO model design2–3 alternatives, HEALTH maintainable exact symbolic reconstruction only. No competing native art work. Later separately authorized existing HTML visual integration, regression and human tests; native after selected graphics and source recovery gate. Protect U3/Music B/R3 maps and score. PR76/77/79/80 live unchanged draft/unmerged. No new builds/tests, specialist activation, cutover/merge/release.
+
+---
+
+## CURRENT — MAIN VII — Visual G recovered (2026-12-09)
+
+**Phase:** ORIGINAL_G_BYTES_ACCEPTED / DELIVERY_RECOVERY_PASS / ORIGINAL_SYMBOLIC_SOURCE_MISSING / BOUNDED_GOPHER_MEDIA_PASS / ART_ACCEPTANCE_PENDING / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
+
+[MAIN recovery intake](https://github.com/Odourman/mellanrum/blob/9768049a18ec325beb69d2fe161075ec0f59a330/docs/MAIN_VII_VISUAL_G_RECOVERY_INTAKE_2026-12-09.md). Exact original G ROM16384B SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d now retrievable, publication2344e1700023db7b9112ec1e9c90a0d9892bc57c. Actual six raw SHA checks,385/385 evidence and11/11 recovery source manifest,197 delta runs exact, dc.b bytes exact, banks0/1 unchanged. Original symbolic source/generator and old raw logs not recovered. Actual8255 frame RGB checks,285 PCM windows20 bins, full decode. Gopher code000 natural15 wins and bounded archived tests; no new MAIN native build/test, no fresh full Stella/B route. New visual appearance needs owner review, trees still crosslike; no final art acceptance. Preserve G and parent; proposed separate HEALTH maintainable symbolic recovery gate, then targeted visual direction and final same-SHA qualification. No later stage or release.
+
+---
+
+## CURRENT — MAIN VII — Visual G reported, delivery blocked (2026-12-09)
+
+**Phase:** VISUAL_G_REPORTED_NOT_RETRIEVED / DELIVERY_RECOVERY_REQUIRED / OWNER_VISUAL_REJECTION_REMAINS / NO_CUTOVER / NO_RELEASE.
+
+HEALTH reports new Visual G SHA256 29f7e97d9c5ad1a510530d07a1abed835b529126c5c2c6bdf3212716e882a25d, native build/SMOKE_PASS, 30 raster rows per cell, preserved audio/game logic/U3, 112 raster samples and a bounded pixel-fade A/B experiment. These are reported claims, not MAIN reproduced results. Live [visual branch](https://github.com/Odourman/mellanrum/tree/health/replay-r3-visual-reconstruction-20261209) still resolves to previous AV publication commit 1d0952b3e7b75ffaa681a274fa05e022f49c6d8d; complete nontruncated tree contains no Visual G delivery, no push workflow runs at that commit, no newer handoff in Issue #78 at intake. Targeted Drive searches and local file check did not locate Visual G. PR76/77/79/80 heads checked unchanged, draft/unmerged. Latest retrievable reviewed technical ROM remains be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Do not treat it as G. Next: recover exact G ROM/source/logs/screens/video from HEALTH session, publish small essential artifacts to GitHub first if Drive transport fails, verify SHA and readback, then finish same-SHA no-fade video and actual transient checks. A/B fade result reported for title digits only, not universal rendering proof. No new experiments requested before preservation; if original lost, report loss and separately recover/reproduce within existing lab scope, do not mislabel replacement. Existing [visual quality order](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md) unchanged. No new build/test by MAIN, no artistic acceptance or subsequent stage activation.
+
+---
+
+## CURRENT — MAIN VII — owner visual rejection / targeted quality gate
+
+**Phase:** OWNER_VISUAL_REJECTED / OWL_POSITIVE_FEEDBACK / AUDIO_IMPROVED_NOT_FINAL_ACCEPTED / HEALTH_VISUAL_QUALITY_ORDER_PREPARED / FULL_TECHNICAL_CLOSURE_PARTIAL / NO_CUTOVER / NO_RELEASE.
+
+[Owner feedback and prepared gate](https://github.com/Odourman/mellanrum/blob/8f85a3ab459e2339461f26092658fa72440a335c/docs/MAIN_VII_REPLAY_R3_VISUAL_QUALITY_GATE_2026-12-09.md). Frozen current ROM SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Preserve current owl, Music B and exact R3. Next isolated HEALTH visual quality work after user activation, native frame capture ghosting isolation, actual art alternatives and regression evidence before final-SHA stress. No new tests/build or product work by MAIN.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 integrated AV restoration
+
+**Phase:** MAIN_AV_RESTORATION_ACCEPTED_BOUNDED / MUSIC_B_TONAL_BACKBONE_RESTORED / INPUT_EDGE_FIX_REPRODUCED / ART_ACCEPTANCE_PENDING / TRANSITION_GHOSTING_UNRESOLVED / FULL_TECHNICAL_CLOSURE_PARTIAL / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and next gate](https://github.com/Odourman/mellanrum/blob/6b08d7cec89d8b0dd83af2da9068ca67d8e94d88/docs/MAIN_VII_REPLAY_R3_AV_RESTORATION_INTAKE_2026-12-09.md). Source00ba2c1aa315c547134955df9828d9da0cc025fd, publication1d0952b3e7b75ffaa681a274fa05e022f49c6d8d, new primary frozen technical candidate ROM16384B SHA256 be56edc62745ad590fbd7998dc497bc5975c1e768b55cdaeeb7f05c8b31ddbc3. Actual Drive raw file identity and Git blob checks,1242 evidence/49 source manifest PASS. Actual ROM23 maps/138 rows, all6400 phase-clock arithmetic/64 bass/64 volume/15 control-divisor pairs exact PR69. MAIN actual rerun38400 music phase cases+432000 opcode frames,5888 input masks,23 reset-held,6900 cancels,86104 edges; full 256 code/5888 score rerun interrupted after code64, delivered complete log retained. Four archived natural routes60 wins/602 state checkpoints; MAIN72/72 screenshot digit checks, not fresh native joystick. Video174.783s10487 frames full analysis, three act palettes, 356 raw PCM windows20 dominant bins (not prior490Hz). CH1/dynamics adapted, no full S PCM/human acceptance. Trees crosslike, title includes extra words contrary MEL-032, dense text layout, video ghosting frames61/1569/4578 cause unresolved. Bank envelopes1066/1247/2737/2910B; RAM80 active/124 text incl four-byte stack reserve; full WCET/liveness/bank/reset and actual6400-frame audio trace pending, only600/216000 native idle per map. Next owner AV review and prepared narrow HEALTH continuation upon activation, preserve R3 and Music B, improve art and isolate ghosting before final-SHA long stress. FRI separate design. Older R3 checkpoint and PR76/77/79/80 protected. No fresh native build/emulator/SMOKE in MAIN review, no new specialist activation, cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 native checkpoint / restoration required
+
+**Phase:** MAIN_NATIVE_GAMEPLAY_FEASIBILITY_ACCEPTED_BOUNDED / AV_REJECTED_FOR_PRODUCT / INPUT_EDGE_MISMATCH_REPRODUCED / FULL_NATIVE_INTEGRATION_PARTIAL / HEALTH_CLOSURE_REQUIRED / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and continuation order](https://github.com/Odourman/mellanrum/blob/efdfdcb2a97d8b7823d2c1d2fa9f9214cd7f2e3a/docs/MAIN_VII_REPLAY_R3_NATIVE_INTAKE_AND_RESTORATION_CONTINUATION_2026-12-09.md). New frozen technical R3 checkpoint c13f42a96a09b1ad4f70d1e4aacfb4546a0d19fe, ROM16384B SHA256 427c8f90d42713ec0798718d5575a8dae192ba8464dc6c8ad97f2592f7af7ab8, actual Drive/Git identity and436/436 manifest PASS. Actual ROM23 exact maps/138 game PF rows;48/51 vectors incl provisional title,1368 logical render B/253 map B+23 L. MAIN reran86104 edges/256 codes/3840 wins/5888 score cases/6900 cancels using packaged opcode harness, decoded297 archived actual GUI state images15+15 wins;72 archived capacity samples262. Actual input mismatch $50→$70 accepts move without fresh press. No new native build/SMOKE/joystick run or universal timing proof. RAM56 allocated envelope/70 guard/2 sampled stack, bank1 envelope1072B/bank3 low2183B, bank0/2 reserved; complete fit unproven. Video126.05s,7563 encoded frames,6812 green gameplay,260 raw half-sec dominant490Hz; Music B absent, AV rejection remains. Next same HEALTH lab continuation (separate user activation of prepared prompt): exact Music B/HF-Q01 first, actual R2 art/palettes/smooth motion/title/coda/score/code, input parity, full timer/stack/bank/reset/idle qualification. Exact R3 design unchanged; FRI separate decision. PR80 previous frozen reference, PR79 reserve,F/S protected. No cutover/merge/release/later specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — PR80 audiovisual rejection / restoration gate
+
+**Phase:** AV_REJECTED_FOR_PRODUCT / MUSIC_B_NOT_INTEGRATED / DIAGNOSTIC_CORE_EVIDENCE_RETAINED / RESTORATION_REQUIRED / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / HUMAN_NOT_RUN / NO_CUTOVER / NO_RELEASE.
+
+[Actual AV review and corrected HEALTH gate](https://github.com/Odourman/mellanrum/blob/e03b87bf89baeaaca29b859ea4c7bea3baa7d00d/docs/MAIN_VII_PR80_AUDIOVISUAL_REGRESSION_REVIEW_2026-12-09.md). User objected to PR80 sound/graphics; actual frame-by-frame metrics and source confirm diagnostic constant tone and missing Music B, not codec defect. PR80 SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, video SHA2a7ca6ce994a4fed9999148a5a116f005a7abcd1c951ec9f11668de8effe18f7; 8511/8511 decoded frame metrics,8411 green gameplay frames/100 gray title; actual raw PCM291/291 half-sec windows490Hz, all6 TIA register write sites inspected. PR77 old-mechanic full video SHA a0b51e8a8a69ab8b1bec2efc88f0e5085f7b0215e6335630f9ae7d4d87fb024a,798 half-sec windows24 dominant bins; PR69 exact Music B composition and phase source preserved. PR80 is technical-only frozen reference, not AV baseline; restore music, title/act palettes/geometry, U3 and smooth movement in separately authorized native lab; preserve exact R3 maps/rules and score. Do not use prior bounded technical PASS as artistic acceptance. Native fit and human test open, FRI SKOG separate design. No new ROM/build or toolchain SMOKE in read-only review. All protected PRs unchanged. No cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — R3 native feasibility gate prepared
+
+**Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / HUMAN_NOT_RUN / HEALTH_R3_NATIVE_FEASIBILITY_ORDER_PREPARED_PENDING_ACTIVATION / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[Prepared HEALTH order and verified latest native video](https://github.com/Odourman/mellanrum/blob/7de898fcd5aa17c6deff0ee030246236af9d5028/docs/MAIN_VII_REPLAY_R3_NATIVE_FEASIBILITY_GATE_2026-12-09.md). User requested continuation and latest ROM video; MAIN prepared next technical assignment, no human acceptance inferred or specialist activated. Exact owner-accepted Replay R3 remains frozen,23 maps/15 rooms/256 codes, HTML SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089. PR80 still latest native candidate at93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM16384B SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b; video SHA2a7ca6ce994a4fed9999148a5a116f005a7abcd1c951ec9f11668de8effe18f7,141.85s actual Gopher diagnostic TIA, full decode PASS, not R3. Separate HEALTH activation needed for isolated full-R3 native fit, score/variants, art/audio, timing and RAM/stack/bank qualification. No new ROM/build or SMOKE this MAIN documentation/video intake; human testing remains open, FRI design and final art pending. PR76/77/79/80 protected. No cutover/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — complete playable Replay R3 intake
+
+**Phase:** MAIN_PLAYABLE_PROTOTYPE_ACCEPTED_BOUNDED / MODEL_REGRESSION_REPRODUCED / ARCHIVED_BROWSER_LOG_REPLAY_PASS / MAIN_NATURAL_RAF_TOUCH_SMOKE_PASS / VIDEO_DECODE_PASS / HUMAN_NOT_RUN / PHYSICAL_DEVICE_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and human playtest gate](https://github.com/Odourman/mellanrum/blob/96260b0bab275dff3c8bfad52e56410d07bcaed1/docs/MAIN_VII_REPLAY_R3_PLAYABLE_INTAKE_AND_HUMAN_PLAYTEST_GATE_2026-12-09.md). Exact HTML30643B SHA256 7d39257bc8c2e0e96e75bff48d4cf8fa05b6390bf0b793adb2d6055e25e2a089 at designcommit f7dd99f0dc94d481d4f3af3b7026382286717340; ZIP SHA ecf418b8104f7d09a1c3f30ad362e8e2edbd4236c75cc948e3100ce6b0ae2b29,94/94 manifest. Four actual Drive files match Git blobs. Rebuilt exact, regenerated packaged oracle,86104 direction edges,5888 scoring cases,256 engine campaigns/3840 wins,34176 moves; archived1948 browser events replayed: codes000/255 perfect15000, recovery25512675/513 accepted. New offline Chromium144 natural RAF touch smoke room01→02/reset PASS; full browser campaigns not rerun by MAIN. file:// blocked by admin, physical phone NOT_RUN. MP4 full decode PASS3154 frames105.133s silent. Accepted owner R3 design unchanged:23 maps/15 rooms/3 acts/256 codes, max15000. Next actual owner/uncoached playtests before any further design change or native authorization. R2 art provisional, FRI SKOG absent, final music/art/UI/native fit open. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, prior ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or human test, no product changes/merge/release or next specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 design closure
+
+**Phase:** OWNER_DESIGN_ACCEPTED / INDEPENDENT_PUZZLE_MODEL_PASS / THEORETICAL_PUZZLE_DESIGN_CLOSED / HTML_PROTOTYPE_READY_FOR_SEPARATE_AUTHORIZATION / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN closure and prepared prototype order](https://github.com/Odourman/mellanrum/blob/0c352aa406437cbc69c8f615a829a587a846deb5/docs/MAIN_VII_REPLAY_R3_DESIGN_CLOSURE_AND_PROTOTYPE_GATE_2026-12-09.md). Owner acceptance recorded in #78 comment7546878767 after independent R3 audit7545325289. Independent audit ZIP21668B SHA256 d109bbc8ff2af2529883c7db342d074241051f10653776ceae830934c2bf24c1, MAIN7/7 CRC/SHA PASS. Exact accepted R3 ZIP SHA014d55e8204509876b9d166516675674280094bc030aae336c4d367fb09c4e74, JSON SHA46d8f43c39cebdce68a88285ce1ece0b4e8749ca6a7cd0e017e22b966644ccb7. 23/23 maps,21526 states,86104 direction edges,0 locks,256 codes,5888 arithmetic cases,3840 model completions/34176 accepted moves. R3 per-map L16 for15B,17 for15A, max15000 all codes. 48/51 row vectors incl provisional title,1368 logical render B/253 map B; native fit not proven. Stop broad theoretical search. Next separate activation of PUSSELDESIGN for complete scored randomized HTML and practical playtest package; no activation yet. Human room02/06/09/15 and art/audio/native open. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, prior ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or new browser/human test, no product changes/merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — Replay R3 intake
+
+**Phase:** MAIN_REPLAY_R3_MODEL_ACCEPTED_BOUNDED / FINAL_VARIANTS_RECOMMENDED / INDEPENDENT_FINAL_REVIEW_PENDING / SCORED_RANDOMIZED_PROTOTYPE_NOT_AUTHORIZED_HERE / HUMAN_NOT_RUN / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN R3 intake and prepared final PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/d0b0c028f29d3525d754b2792fdd9527909a1d1a/docs/MAIN_VII_REPLAY_R3_INTAKE_AND_FINAL_LOGIC_GATE_2026-12-09.md). Exact R3 ZIP SHA 014d55e8204509876b9d166516675674280094bc030aae336c4d367fb09c4e74,36/36 manifest, standalone JSON/report byte-identical. 23 active configurations,21 unchanged, only14B/15B proposed replacement; 21526 states/86104 edges,0 dead,256 codes,L133/134,score max15000. New14B optimal pair returns0, new15B global minimum0 and >=3 active prewin deflections across all wins; lower-cap/witness checks K/S2/4,6/8 for changed pairs, six older proof results retained. 43 actual game row vectors,48/51 incl provisional title,1368 logical render B/253 map B; no new vectors vs Replay R2, full native fit unproven. Owner scoring/replay direction attested in Issue #78 and R3 original, future design only, no retroactive R1 changes. New15B non-oracle diagnostic worsens, human quality not established. R3 recommended frozen design candidate pending independent R3 audit and separate owner acceptance, then separately authorized scored/randomized HTML and practical playtests. No broad mathematical search recommended. PR80 preferred frozen native base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b,16384B F6; PR79 reserve,F/S protected. No native build/SMOKE or new browser/human test; no implementation, merge/release or specialist activation.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-09 — campaign R1 intake
+
+**Phase:** MAIN_CAMPAIGN_MODEL_ACCEPTED_BOUNDED / HTML_CONTROLLED_BROWSER_REPRODUCED / ROW_COUNT_PASS / HUMAN_NOT_RUN / PUSSEL_LOGIK_GATE_PREPARED / NATIVE_INTEGRATION_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and prepared PUSSEL LOGIK gate](https://github.com/Odourman/mellanrum/blob/633532e3f648fbce27c8d412f8032273b8164e92/docs/MAIN_VII_CAMPAIGN_R1_INTAKE_AND_PUSSEL_LOGIK_GATE_2026-12-09.md). R1 design frozen as candidate at94503ab6075a3d90bdd7768c50da1d38d73f796d; ZIP SHA a7215704372d703f8727d6eb5577b7942da4c0dc62d3db3eb3a6c8928eee5d54, 72/72 manifest. 15 rooms/3 acts, 5 V2 exact +10 new, independently reconstructed MAIN graph 13960 states incl113 terminal,55840 actions,1404 shortest paths,134 minimal campaign moves,0 mandatory reset,90 priority mutants. Actual Chromium controlled reruns15/15 shortest and15/15 recovery,219 recovery moves,9000 controlled idle,15/15 canvas checks,0 page errors. 43/51 real game vectors,48/51 provisional title,1312 logical bytes, max239; full native fit unproven. Early learning risk room02/06, human pilot needed; art readability/FRI/coda/music pending. PR80 preferred frozen base93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b 16384B F6; PR79 reserve,F/S protected. Next independent PUSSEL LOGIK review only after separate owner activation. No new native tests/builds or implementation, merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VII 2026-12-08 — R2 art intake
+
+**Phase:** MAIN_R2_MODEL_ACCEPTED_BOUNDED / A_WORKING_REFERENCE_PROPOSED / ART_FINAL_OPEN / PUZZLE_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN VII review and prepared next order](https://github.com/Odourman/mellanrum/blob/a35b5f407672c95fe89561ac3845a0ab7f26add6/docs/MAIN_VII_R2_ART_INTAKE_AND_PUZZLE_DESIGN_GATE_2026-12-08.md). Actual R2 ZIP CRC/SHA and 39/39 manifest, four source archives exact, PR80 evidence 326/326, 36/36 regenerated files byte exact. Separate dictionary decoding, 4560 non-title phase-cell positions per A/B no occupancy errors/joins; U3 3/3 exact, 724/724 music table bytes and 6400/6400 act I model register rows checked. PR80 live unchanged draft head93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, 16384B F6. PR79 reserve; PR76/F and PR77/S protected. A recommended as provisional design reference, B reserve; art not finally accepted (tree silhouettes, Presence contrast/direction, title), native animation and music open. 51 row-vector limit; actual 15-room campaign absent. Next separate owner activation of PUSSELDESIGN complete campaign design, then separate logic and native qualification gates. No new ROM/build or emulator tests by MAIN, no new specialist activated, no merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI 2026-12-08 — PR80 targeted closure
+
+**Phase:** MAIN_RENDERER_FEASIBILITY_ACCEPTED_BOUNDED / ART_DESIGN_GATE_PREPARED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and proposed art design gate](https://github.com/Odourman/mellanrum/blob/4f3b28ffe9daf4a6122371080b2d8a96cbbf8279/docs/MAIN_VI_PR80_HEALTH_CLOSURE_INTAKE_AND_ART_DESIGN_GATE_2026-12-08.md). PR80 frozen preferred technical reference head 93cc894a14627c6efd0e5260ac5db9dbc394c0ae, ROM SHA256 f6388c983cef281b626659738a88d2e4bb447529022b15f6d68391fb88b04e0b, 16384B F6. MAIN actual 326/326 payload hashes CRC, Git blob identities, Drive ROM=archived builds, video exact, native logic/input reruns27360/27067/112 PASS, bank0–2 unchanged PR79,1200 original renderer bytes decoded exact, archived Stella/Gopher40 wins and9964 raster totals. 20-slot capacity with38/51 distinct row vectors uses repeated and synthetic maps; arbitrary final map fit not proven. 75/76 static visible path not slack, audio B runtime/PCM, long idle and all-path machine proof open. No new MAIN native build or emulator run. PR79 working fallback, PR76/77 protected. Recommend separately activated GRAPHICS/AUDIO design-only next, real campaign maps and row-count gate after, targeted machine qualification of actual integrated content; no automatic subsequent stage, cutover, merge or release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI 2026-12-08 — PR79 native feasibility
+
+**Phase:** MAIN_NATIVE_FEASIBILITY_CORE_ACCEPTED_BOUNDED / FULL_CAMPAIGN_FIT_INCONCLUSIVE / NO_CUTOVER / NO_RELEASE.
+
+[MAIN intake and targeted closure](https://github.com/Odourman/mellanrum/blob/b23a794581364ea25a39075420bcac5c0d311678/docs/MAIN_VI_PR79_HEALTH_I_INTAKE_AND_TARGETED_CLOSURE_2026-12-08.md). PR79 frozen prototype source955cad2f286bf8fad64cd98e2ff4711594b321e9 HEAD6e0c253b8b8e4556e2f5cea99b3237d0a3b757a5 SHA256 94543bb68e6399109d86db9813acca8f159106a513fa7f80fb78c24e4a600adb 16384B standard F6. MAIN actual 327/327 manifest CRC/SHA, Git blobs ROM/source/evidence/report match, actual ROM/video Drive exact. Reran models/native instruction harness: 6840 incl54 terminal,27360 transitions,27067 restart, no required reset in model, actual archived Stella20/Gopher20 wins, 9964/9964 diagnostic raster totals262, idle8400 from POKE starts. No new MAIN native build/full emulator/human/physical. PR76/77 unchanged and protected. Core accepted bounded; final scalable renderer + music B budget (current 8 boards/group incl title), full timing/bank/stack/input and longer idle remain. Recommend targeted continuation of existing HEALTH scope before separate GRAPHICS/AUDIO mandate; no new authored maps or production integration. Prior F/S reserves preserved. No automatic chat activation, merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI 2026-12-08 — Mellan skuggorna
+
+**Phase:** OWNER_APPROVED_NEW_DIRECTION / NATIVE_FEASIBILITY_AUTHORIZED / NO_CUTOVER / NO_RELEASE.
+
+[HEALTH-order](https://github.com/Odourman/mellanrum/blob/21e1b98dc51bffb9dcc43db064329391687763fb/docs/MAIN_VI_TO_HEALTH_MELLAN_SKUGGORNA_NATIVE_FEASIBILITY_2026-12-08.md). Användarens "Ja, fortsätt" auktoriserar separat teknisk prototyp, inte hela 15-rumskampanjen. SPELPROV HTML SHA256 b84d13e41b39161ddb8dc216ab77622f4aa21bfb19ffd6b937c2ab747e1e1b40, 9481B, V2 ZIP SHA256 1f1643cf3db89fd8bb7d23e91694aacc7aa64f498d128df67329074dc2a1ee5a,14764B, MAIN actual SHA/CRC/8 manifest + byteidentisk SPELA.html PASS. Issue78 design/model/browser bounded; HUMAN_NOT_RUN, ATARI_FIT_INCONCLUSIVE. PR77 S live draft head f40169ce036bf31d9f983941e613c3320cc46de8, reported product005611f97d281e878cf3c53a9e96689ffb9c5545 SHA808f1f9d8983e311c8d8bb6162bf77999f1c1dc7ca1943d9c2dc370edeb3a326, separate full MAIN intake not established; PR76 F HEAD765ced0c9a3d4a65965ef55f05b906ed5a9dc467 remains earlier accepted frozen reserve. Both and earlier references protected. Next actual HEALTH native prototype then MAIN review; GRAPHICS/AUDIO, campaign design/logik, product integration and independent acceptance require separate mandates. No new ROM by MAIN, no automatic chat activation, no merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-07 — balanced research intake
+
+**Phase:** MAIN_RESEARCH_ACCEPTED_ACTIONABLE_WITH_LIMITATIONS / FINAL_INTEGRATION_PREPARED / NO_RELEASE.
+
+[MAIN research intake and X addendum](https://github.com/Odourman/mellanrum/blob/363a83032d46ff6acf4b27a9565bf4deb6293f29/docs/MAIN_VI_GLOBAL_BALANCED_RESEARCH_INTAKE_AND_X_ADDENDUM_2026-12-07.md). PR76 F remains frozen primary: product a048fe6252dc3d48c56b699ee710b5113c23d18e, HEAD 765ced0c9a3d4a65965ef55f05b906ed5a9dc467, SHA256 0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac, 16384B NTSC F6. Research commit 3dfe1bbee3cf5bdb653337d8b5f82a305c5d8bbe. MAIN verified new archive 692/692 and recovered old math archive 510/510 actual payload hashes and both CRC/SHA, all45 problem IDs,30 technique records, F exact, reran puzzle model with all4 JSON objects exact,35 reset-diagnostic ROM hashes and 1960/1960 actual raw sampled raster totals. D natural host-timed Stella15/15 with audio off, Gopher directstart only; D not final. D/T2 comparison, safe legacy region reuse, stale targets SelectSplitBand→FF52/FF5B, seam c47/c48, cue implementation and joint budget remain open. Next: owner activation of existing X order plus addendum, no new broad research, retain red/blue compass, PURE/U3/S3/music B and all reserves. Final independent/human/physical gates separate. No new ROM by MAIN or merge/release.
+
+---
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-07 — Wordless F
+
+**Phase:** MAIN_PR76_WORDLESS_RULE_LEARNING_ACCEPTED_BOUNDED / HUMAN_LEARNING_AND_ART_TIMING_CLOSURE_OPEN / NO_RELEASE.
+
+[MAIN-intag](https://github.com/Odourman/mellanrum/blob/6a8cd3370b2e881df6230976c7d60f3e68175929/docs/MAIN_VI_PR76_WORDLESS_F_INTAKE_2026-12-07.md). PR76 product a048fe6252dc3d48c56b699ee710b5113c23d18e, actual head 765ced0c9a3d4a65965ef55f05b906ed5a9dc467, SHA256 0c3aa3c570d8fbb8cce13a980479057ffc14a28183a8a87da5fe66838fc92bac, 16384B NTSC F6. Primär fryst kandidat, PR75/C4/C2/G reserver. MAIN 8/8 parts, 1626/1626 hashes, full SHA CRC, live Git blobs/native/CI/Drive ROM exact, 2589 legal plans and all shortest recovery witnesses independently model checked,105 wins,max8 edits,0 SELECT needed. Actual PCM/timer parity and all eight FRI traces exact PR75; developer new HUD 8 states, 15/15 full routes, idle3240000; human learning not proven.
+**Next:** user/novice playtest, remaining tree/marker/stone/mutable-pair affordance and art closure, conditional WCET 9 cycles and cross-core FRI seed difference remain. No automatic new implementation. Final independent Verification/Pachinko, physical/human acceptance, separate release.
+
+---
+
+# HISTORICAL STATUS — preserved
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-06 — PR75 full campaign recovery
+
+**Phase:** `MAIN_PR75_FULL_CAMPAIGN_CHECKPOINT_ACCEPTED_BOUNDED / ART_AND_TIMING_CLOSURE_OPEN / NO_RELEASE`.
+
+[MAIN:s faktiska intag](https://github.com/Odourman/mellanrum/blob/4b82ccbf78eb6370fcd09c19717012ca6222e9b4/docs/MAIN_VI_PR75_FULL_CAMPAIGN_RECOVERY_INTAKE_2026-12-06.md). [ROM DEVELOPMENT IX](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7464339451) har genomfört uttryckligt auktoriserad full kampanj. PR75 product 7faa7441e6a08b5eaf012eb5e51e41a8ebaa1698; head 3a9b0d60ebfd0b16aa12619fe2fb0db66df83ae9; ROM SHA256 475df717e844b7ba4c7b10ea3cb36ecd8ba50c1fdf32b8afa2ed270a263cd447, 16384B standard NTSC F6. Primärt fryst fullkampanjobjekt, C4/C2/G skyddade reserver. PR72–75 oförändrade Draft/unmerged. Källprefix experiments/full_campaign_artistic_restoration_ix/rom/. MAIN 12/12 arkivdelar, 1520/1520 manifest, CRC/full ZIP SHA, 7/7 Git blobs, Drive/GitHub/CI/native ROM byteidentiska, 22148 kompletta råtraceperioder19912, summerade idle 3240000 frames/0 vinster, fyra FRI tracepairs exakta. Developer 15/15 full Stella/Gopher, 183/183 verkliga planfall, all2589 endast model; inga nya MAIN-byggen/emulatorprov. C4 GO är historiskt arkitekturbevis, inte final PR75-PASS.
+
+**Nästa steg:** riktad slutpolering av koniferläsbarhet (inte ännu en bred arkitekturetapp), markör/symbol/Presence/coda inom godkänd art, stäng timing-/FRI-bevisluckor. PR75 fryst; separata ändringar kräver användarens instruktion och child branch. F2 INCONCLUSIVE; conditional blue upper2680 vs earliest zero2689=9 cykler, inte garanterad slack. Tre FRI post-coda checkpoints avviker, source seed (soundStep&3)+10, fasorsak ej isolerad. Om ägaren accepterar nuvarande art, undvik onödig produktändring; kvarvarande tekniska/oberoende grindar består. Ingen ny implementation startad av MAIN, ingen merge/tagg/release.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-06 — C4 oberoende kvalificering intagen
+
+**Phase:** `MAIN_C4_INDEPENDENT_QUALIFICATION_ACCEPTED_BOUNDED / GO_FOR_SEPARATE_ROM_DEVELOPMENT_IX_AUTHORIZATION / NO_RELEASE`.
+
+[MAIN:s faktiska intag](https://github.com/Odourman/mellanrum/blob/a54b0200a8c70099d47c025d122b935cc7f90fae/docs/MAIN_VI_C4_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). C4 PR74 source ed90a061acf97c95b8c73308774e673b2ddd6949, head 2f7197444cf018325a4add19ac2a36bef63ed41e, ROM SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1, 16KiB NTSC F6. C4 primär utvecklingsbas efter avgränsad independent GO, C2/G frysta reserver. PR72–74 oförändrade draft/unmerged.
+[Oberoende rapport](https://github.com/Odourman/mellanrum/blob/d8e5c3b6231d361dc063e485a26d78a8e83f9950/verification/c4-final-architecture/REPORT_TO_MAIN_VI.md). MAIN återhämtade 5/5 delar, full ZIP SHA 35b77ba5d23ca6a8d433dbc645d9792cb0cd3f750565056c579fa689c1b9eb15, CRC 968/968 manifest, exact C4 native/CI bytes. 92517 full raw trace periods19912, 4 paired traces exact, raw route/echo/FRI PCM exact. V0 PASS V1–V5 PASS_BOUNDED. Conditional current scope upper2627 vs earliest observed zero2689, 62 not guaranteed slack; worst actual2551/140 to zero. 336B conditional future potential not free. Full15 data fit, only four active rooms; new rooms and art must qualify independently on next candidate.
+**Nästa steg:** separat uttryckligt användarmandat för ROM DEVELOPMENT IX – FULL CAMPAIGN & ARTISTIC RESTORATION. Ingen ytterligare generell arkitekturetapp rekommenderas utan konkret blockerare. Ingen produktändring, release eller framtida full-fit godkänns i detta intag. Final-SHA independent Verification/Pachinko, full15, human/physical acceptance and release gates kvarstår.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-06 — C4 arkitekturintag
+
+**Phase:** `MAIN_C4_ARCHITECTURE_ACCEPTED_BOUNDED / AWAITING_TARGETED_INDEPENDENT_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[MAIN:s faktiska granskning](https://github.com/Odourman/mellanrum/blob/3f43378e435d132283155e34c3fcca0e4cc9a7f2/docs/MAIN_VI_C4_ARCHITECTURE_INTAKE_2026-12-06.md). C4 PR74 Draft/unmerged, source ed90a061acf97c95b8c73308774e673b2ddd6949, head 2f7197444cf018325a4add19ac2a36bef63ed41e, ROM SHA 8cce229e91cf27ea2a3b8c43ceaaaa54c8cb01d09dd8c0f85d49ee12b2f341b1, 16384B standard NTSC F6. C4 primärt fryst kvalificeringsobjekt; C2 PR73 och G PR72 fortsatt skyddade referenser.
+
+MAIN verifierade 10/10 Drive-delar, full ZIP SHA 735645a5c0bf2c8d94cc644184533c0fba3dc7833c2b0e13ed4a54f059b0c809, CRC, 3228/3228 manifest, C4/rom 7/7 Git blobs, Drive/CI/arkiv ROM, original PURE-filer. Faktisk binärdiff: endast bank3 692 ändrade positioner, -18 icke-FF, oförändrade övriga banker. 900/900 case records och 16959/16959 events byteidentiska C2/C4; 5512 route callbacks identiska i alla loggkolumner. Recomputed VBLANK first-read 2604→2376 på route, riktat max2528/161 observerade cykler till noll, inte garanterad slack. 45B maskdata+71B expander, 15-rumsmetadata/55 faktiska par, endast fyra rum aktiva. C4 diagnostic 2589 plans och 40424 ticks/105 wins model-only separata från produkt. Full art/progression fit och global WCET/liveness/bankreachability öppna; ingen ny independent/physical PASS. Inherited CI failures gäller äldre checks, inte bevisat C4-spelfel; native identity lyckad.
+
+Nästa rekommendation: en riktad oberoende C4-kvalificering av ändrad arkitektur och materiella kvarstående risker, utan produktändring eller bred upprepning av oförändrade tidigare tester. Kräv exakt SHA, SMOKE_PASS, originalfält, mask-/mirror-/echo-/domänkontrakt, verklig timing/stack/reset/bankåtkomst, riktad Stella/Gopher/FRI/PCM och verklig resursbudget. Tydligt go/no-go för separat Full Campaign & Artistic Restoration. Ingen ny etapp auktoriserad här. MAIN gjorde ingen ny emulatorkörning eller native build.
+
+---
+
+# HISTORISK STATUS — bevarad
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-06 — C2 oberoende verifiering intagen
+
+**Phase:** `MAIN_C2_INDEPENDENT_DECODER_ACCEPTED_BOUNDED / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[Läs MAIN:s aktuella intag och nästa grind](https://github.com/Odourman/mellanrum/blob/e4f649a7cb19274b33cc48fc56fd42b2d297d30c/docs/MAIN_VI_C2_INDEPENDENT_QUALIFICATION_INTAKE_2026-12-06.md). Tidigare status nedan är historik. C2 PR73 (HEAD fb2106d2e733fec30c37b2405309ff8ac8f7d091, source 14ed7b58eeae0a8acf08bd0e8b2215987b3eb370, ROM SHA b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751) och G PR72 (HEAD 06c60bf17497efb67dc13763044584862d1b1831) är LIVE-kontrollerat oförändrade, Draft/unmerged. C2 primär teknisk referens, G fallback.
+
+- [Oberoende VERIFICATION](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/REPORT_TO_MAIN_VI.md) och [bankanalys](https://github.com/Odourman/mellanrum/blob/38ec3ab15d220d4576f7957ca78e5f0b8725fe57/verification/c2-targeted/BANK1_SOURCE_AUDIT.md): C2_TARGETED_VERIFICATION_PASS_WITH_LIMITATIONS / GLOBAL_TECHNICAL_CLOSURE_INCONCLUSIVE. 67935 nya kompletta frames, 452 gate calls, 9944 tillåtna decoder stores, 493970 bank events, 334906 faktiska inputläsningar, inga rapporterade auditfel. Ny 5512-callback G/C2-rutt med exakt RAM/FB/PCM/input/cykler. Gopher ny gemensam prefix 1707 frames, full route NOT_RUN (timeout). Modellprover separat.
+- Decoderlokal anropsdomän, RAM, gateway och timing accepteras avgränsat. Max load-to-first INTIM 2604 cykler, worst first-read→zero 91 observerade cykler, inte garanterad slack. Global legacy reachability, all-path WCET och RAM-liveness fortsatt INCONCLUSIVE. Ingen ny produktdefekt påvisad.
+- 930 FF-byte totalt är inte certifierat fritt utrymme. Naiv expansion av fem rumstabeller, padded pair lists och foot masks +539B före ny logik/art; full fit obevisad.
+- **Nästa rekommendation:** separat auktoriserat ROM DEVELOPMENT VIII – architecture/resource readiness, C2-baserad separat gren; konkret 15-rumsbudget, säker kompakt metadata-/maskpipeline och stängning av relevanta aktuella bank-/timer-/livenessrisker. Ingen ny bred oförändrad stresstestkampanj. Ingen blind patch. Aktivering av övriga 11 rum kräver nytt MAIN-intag och separat ägarbeslut. Slut-SHA oberoende Verification/Pachinko, full 15-rumstest, human/physical och release senare.
+- MAIN läste faktisk rapport/källanalys, live register och PR, Drive-mapp och tre nedladdningskvitton. Lokalt verktygsfel hindrade egen ny arkivrekonstruktion/hash/CRC och råloggsrevision; 475 manifest PASS är specialistens rapporterade resultat, inte egna nya MAIN-kontroller. Inga nya MAIN-byggen eller emulatortester.
+
+---
+
+# HISTORISK STATUS — bevarat original
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-06 — C2 intaget
+
+**Phase:** `MAIN_REVIEWED_C2_BOUNDED / DECODER_INTEGRATION_INCONCLUSIVE / C2_FROZEN_FOR_TARGETED_QUALIFICATION / NO_FULL_CAMPAIGN_AUTHORIZATION / NO_RELEASE`.
+
+[Läs samlad MAIN-granskning och nästa grind](https://github.com/Odourman/mellanrum/blob/beac227090bf183a43d87188368182d34ab0ea0f/docs/MAIN_VI_C2_INTAKE_AND_NEXT_GATE_2026-12-06.md) ([Drive](https://docs.google.com/document/d/1qq-kt8R_H1IFxQd75MgvHtQzWqCaXHAdKLYRk6fIeGM/edit)). Detta är statusnavigering, inte ny canon eller implementationstillstånd. Statusen nedanför från 5 december och tidigare är historik. Senare uttryckliga användarbeslut inom rätt scope styr.
+
+- **C2:** [Draft PR73](https://github.com/Odourman/mellanrum/pull/73); produktcommit `14ed7b58eeae0a8acf08bd0e8b2215987b3eb370`; workflow `5380ff9346e21d2096043869fc83991a858e4198`; publicerad HEAD `fb2106d2e733fec30c37b2405309ff8ac8f7d091`; SHA256 `b0ef79f5ed5ce420c5b35243ecb9f1aba1069677f7486eccd5676172b2f19751`; Git blob `6e56882a2b71ffc45a6a49d83602e6b6aa20a28a`. 16384B standard NTSC F6. Rätt prefix `experiments/bank1_decoder_integration_vii/rom/`. [ROM](https://drive.google.com/file/d/11jD7wTaReOMyNn5eMQzMSHUxgyxhl09M/view). C2 är nästa kvalificeringsobjekt; G (PR72) fortsatt fryst fallback.
+- [HEALTH VIII](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7449556617) levererat och avgränsat tekniskt accepterat; tidigare S0-blockering undanröjd genom användarens auktorisation för ROM DEVELOPMENT VII. C2 använder direktprojektion i pre-render LFLoad/LFRecall, inte den fulla diagnostiska staginglösningen. Den dedikerade gatewayn eliminerar A4-dispatch; ingen ny permanent RAM.
+- [ROM DEVELOPMENT VII](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7456828074): DECODER_INTEGRATION_INCONCLUSIVE. Funktionell fyra-rumsintegration med omfattande avgränsade utvecklartest; 900 planer, 31 vinster/869 recalls, 864000 idle, 400 kalla stressfrön, 800000 FRI callbacks, 432000 ljudframes. Separata misslyckade restoreprofiler bevarade. Samtliga 15 kartor packade; endast rum 03/08/11/15 i progression, legacy par/Presence/echo/render-tabeller fortfarande levande.
+- MAIN:s egna kontroller: samtliga nio arkivdelar hämtade och hashkontrollerade; ZIP 171096650B SHA256 `84ed0ebe656f12b2d706ee065130e638a1045729aca5cd9c57eb5d6278bdb435`, CRC och 4624/4624 manifest PASS. GitHub/Drive/arkiv-ROM och båda faktiskt hämtade CI native ROMs byteidentiska; CI [47643964127](https://github.com/Odourman/mellanrum/actions/runs/47643964127), artifact15985680601. Faktisk binärdiff G/C2: 402 ändrade positioner, +297 non-FF bytes, bank0/2 lika. G/C2 levererade 5512 routecallbacks har lika RAM/FB/PCM/input/cykler. Egna nya emulator-/native builds NOT_RUN.
+- Kritiska öppna grindar: VBLANK first INTIM min2 vs G4; MAIN omräknade max load-to-first-read2604 vs2452 cykler, observerad worst frame3324. Två ticks nominellt128 cykler, inte garanterad slack. Bank1 span FCCB–FE05 (315B), full indirekt access/reachability, giltig room/mode i LFLoad/LFRecall (reject carry hanteras ej av caller), global current-scope WCET och stack/liveness. Ingen all-path TIA-sömgaranti. Full campaign-nettobudget öppen.
+- **Nästa rekommendation:** separat avgränsad oberoende C2-kvalificering, helst VERIFICATION, med bankmedveten reachability och faktisk current-scope WCET/timer/stack/TIA/adversarial tests. Använd redan verifierad evidens och 750ms settled normal input; verkliga SWCHA/INPT4 och korrekta restore-preconditions. Gemensam godkänd toolchain, obligatorisk X11-helper vid problem och faktisk SMOKE_PASS. HEALTH endast vid specifik lösningsfråga; produktkorrigering separat inom uttryckligt mandat. Inga nya breda repetitiva labkampanjer. Full 15-rumskampanj/artistic restoration kräver separat användarbeslut efter tillräcklig kvalificering. Final-SHA oberoende Verification/Pachinko, full aligned Gopher PCM, kvarvarande ljud-/konstnärliga/fysiska grindar, release separat.
+- MAIN har granskat faktisk kod, publicerade artefakter och utvalda råloggar, inte genomfört ny emulering, mänsklig acceptans eller full semantisk revision av varje logg. Ingen produktändring.
+
+---
+
+# HISTORIK — tidigare status bevarad
+
+# Mellanrum: aktuellt projektläge
+
+## CURRENT — MAIN VI, 2026-12-05
+
+**Phase:** `PR72_G_FROZEN / PACHINKO_PASS_WITH_LIMITATIONS / AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS / HEALTH_VIII_HANDOFF_PENDING / DECODER_INTEGRATION_NOT_AUTHORIZED / NO_RELEASE`.
+
+**Läs först:** [samlad MAIN VI-granskning och nästa gate](MAIN_VI_CURRENT_STATE_AND_NEXT_GATE_2026-12-05.md) ([Drive-kopia](https://docs.google.com/document/d/149_IHrH1Om4TJ-lzoohj0PO2W8LLIjqmQcCQPcLCqYc/edit)). Detta är aktuell statusnavigering, inte ny canon eller implementationstillstånd. All historisk status nedanför är bevarad för spårbarhet, inte aktiv arbetsorder. Nyare uttryckliga användarbeslut inom rätt scope styr.
+
+### Låst kandidat
+- [Draft PR72](https://github.com/Odourman/mellanrum/pull/72) G: produktcommit `4721d749a7c703b0b3ef860f1651c8e8fafc196e`; CI-only head `06c60bf17497efb67dc13763044584862d1b1831`; 16384B standard NTSC F6 ROM SHA256 `660cb4b574ccc6ec4627457cf0033625514ff4f92a46e943ae5e95753ed29dd1`, blob `14add788232e4c6508c1168cabca20333e5d6184`.
+- Exakt källprefix `experiments/logical_forest_feasibility_lab_i/rom/`, inte äldre repo-root ROM. [Drive ROM](https://drive.google.com/file/d/1NR_xIl3wfqUiNlr7axIvm2yE91HeKad5/view). MAIN har jämfört faktiska GitHub/Drive-bytes (lika), läst CI [47530357192](https://github.com/Odourman/mellanrum/actions/runs/47530357192) native build SUCCESS (inte emulatortest), och bekräftat frozen PR67/68/69/70/72 open/draft/unmerged. Inga nya MAIN-byggen eller emulatortest.
+- Endast fyra PURE-rum 03/08/11/15 i G. Full 15-rumskampanj ännu ej implementerad. PR69 musikalisk referens, PR70 fyrarumsreserv.
+
+### Aktuella specialistevidens och öppna grindar
+- [ROM DEVELOPMENT VI](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7439836736): KERNEL_RESOURCE_INCONCLUSIVE. 900 planer, 31 vinster/869 recalls; crown exit 76→72 cykler, Foot PF1L 1→10 CC; inga säkert återvunna generella ROM/RAM-byte.
+- [RESEARCH](https://github.com/Odourman/mellanrum/issues/60#issuecomment-7441567653): RESEARCH_ACTIONABLE_WITH_LIMITATIONS. C48 reflected PF2-seam enda korrekta testade tidpunkt i diagnostisk sweep på pinned Stella; ingen blind marginalökning. A408-byte diagnostik, bank1 raw539-byte gap ej certifierad; C147 vs A175 payload, ej net. Bank0 teoretiska 462 byte har indirekta läsare.
+- [PACHINKO III](https://github.com/Odourman/mellanrum/pull/72#issuecomment-7444810002): ROOT_CAUSE_CONFIRMED_BOUNDED / PACHINKO_PASS_WITH_LIMITATIONS. Hosttimer 500ms event-clear, fall718 fel precondition f69 före recall f703, 800000 nya FRI frames med 750ms startup settle; 400000 same-ROM par och 200000 PR70/G bild/PCM-par lika. Direct cross-instance restore FAIL, matched prefix PASS_BOUNDED. Ingen input/recall-patch motiverad.
+- [Oberoende ljud-VERIFICATION](https://github.com/Odourman/mellanrum/pull/72#issuecomment-7445550956): AUDIO_VERIFICATION_PASS_WITH_LIMITATIONS. 648000 musikframes utan fas-/registerfel, 6400 faslägen, 24 negativa kontroller, 25292 Gopher/Stella ordnade ljudskrivningar och relativa intervall lika. Skydda musik B, CA/F0 modulo6400 och testade CH1/PCM-egenskaper. Full aligned Gopher PCM/legacy CH1/exhaustive event coverage/human/physical återstår.
+- HEALTH VIII: senaste arbetsorder FINAL BANK-AWARE LIVENESS, DECODER READINESS & LEGACY RESOURCE RECOVERY. Ingen slutleverans för MELLANRUM påträffad i aktuella Drive/GitHub-källor. Liknamnig THE SKRAUN-rapport är INTE MELLANRUM-evidens.
+- All-path RAM-liveness, säker bank1-gateway/stack/WCET, faktiska disponibla resurser, tidiga/sena TIA-fönster och full kampanj-fit öppna. Hårdvaru- och konstnärliga grindar öppna.
+
+### Nästa åtgärd
+Slutför HEALTH VIII inom befintligt isolerat lab-scope. MAIN granskar faktisk handoff, bank1 A (539 raw/408 tidigare harness), RAM och stack, budget, 462 teoretiska legacy bytes, eventuella alternativa lösningar. Om A ryms säkert behöver 462-byte-vinst inte vara absolut blocker. Därefter separat uttrycklig auktorisation för ROM DEVELOPMENT VII – BANK1 DECODER INTEGRATION på ny avgränsad gren, först fyra rum. Full campaign/art restoration och slut-SHA Verification/Pachinko/physical/user acceptance senare separat. Ingen merge/tagg/release.
+
+**Testkontrakt:** [gemensam verktygskedja](https://drive.google.com/drive/folders/1Kk5e-WePyS9Abz8On0nRBGpcWVuBvh4F), kontrollera version, manifest, bootstrap/smokes; separat kvalificera projektinstrumentering. Kallstart med 750ms hostsettle före första emulerade frame, verifiera miljön; actual SWCHA/INPT4 och recall-precondition. Direct cross-instance restore ej kvalificerad för exakt replay. Normal och frame-latched input separeras. Bevara CA/F0, D8/D9, F6/F7 guard, F8–FF stack. 262×76; bevisa både tidig/sen PF-window. Ingen äldre SHA:s PASS överförs automatiskt.
+
+**MAIN review boundary:** huvudrapporter, live PR-heads, CI, status/källregister, Drive-mapp och riktad sökning kontrollerade. Historiska arkiv identifierade, men inte alla gamla arkiv/råloggar omverifierade. Lokalt containeråtkomstfel hindrade full arkivrekonstruktion, inga nya emulator- eller DASM-körningar. Specialisttesttal är rapporterad specialistbevisning, inte nya MAIN-test. Se fullrapport för källor och begränsningar.
+
+---
+
+# HISTORISK STATUS — originaltext 2026-11-23 och tidigare
+
+Nedanstående arkiveras oförändrat i denna fil för historisk spårbarhet. Påståenden om "current/latest/authorized" nedanför avser dåvarande snapshot. Den uttryckliga stoppinstruktionen den 23 november och senare scoped användarbeslut hindrar återanvändning av äldre mandat som generell implementationstillåtelse.
+
+# Mellanrum: aktuellt projektläge
+
+**Updated:** 2026-11-23 (MEL-056: user expressly authorizes NEW self-directed full 16KiB F6 game implementation after genuine video review; new Issue32 published; PR27 immutable; release blocked).
+**Phase:** **NEW_ISSUE32_FULL_POLISH_16K_F6_IMPLEMENTATION_AUTHORIZED_NOT_STARTED / PR27_EXISTING_DEVELOPER_STELLA_PASS_FROZEN / CURSOR_AND_DEPTH_ACCEPTANCE_UNSATISFIED / INDEPENDENT28_AND_PACHINKO29_OLD_SHA_ONLY / NO_RELEASE**.
+**Implementation:** Current new developer candidate [Draft PR #27](https://github.com/Odourman/mellanrum/pull/27), source HEAD **`178d915a5395e2b62857886a3c60dd254af858d2`**, actual **F6 standard 16,384-byte NTSC** ROM `rom/bin/MELLANRUM_16K_NTSC_F6.bin`, SHA256 **`7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446`**, Git blob **`958d7505e5e1af7fbf43cb2e1d8571aa9e12c6b5`**. Product validated by native DASM + real Stella developer CI. Earlier Draft PR23 4K `63e719...`, PR16 4K `45d342...` and PR4 E9EA remain separately frozen.
+**Release:** **NOT APPROVED**. New PR27 developer 16KiB F6 Stella 15/15 PASS but separate independent Verification #28 and Pachinko #29 have not run, worst-case per-line cycles+stack and physical Atari/RetroN77 untested, user aesthetic/playability review pending; old Issue21 no-job CI failure remains recorded. No merge/release.
+
+## MEL-056 — new complete 16KiB refinement authority after actual video review (2026-11-23)
+
+**LATEST USER ORDER: IMPLEMENT_NEW_POLISHED_GAME_16K_F6_AUTHORIZED / ISSUE32_PUBLISHED_NOT_YET_STARTED_BY_SPECIALIST / PR27_FROZEN / NO_RELEASE.** After MAIN analyzed real user-supplied full PR27 playthrough, the user expressly requested "Ok,gör en ny prompt åt Rom development. Låt den göra Följ dina rekommendationer till ett klart spel." This now authorizes the **actual implementation** of changes formerly design-only in [Issue #30 gameplay depth](https://github.com/Odourman/mellanrum/issues/30) and [Issue #31 three shape-distinct cursor UI](https://github.com/Odourman/mellanrum/issues/31) on a **new separate 16,384-byte F6 Atari NTSC candidate**. Full detailed [Issue #32](https://github.com/Odourman/mellanrum/issues/32), binding [MEL-056 in decisions](DECISIONS.md). Implementation covers reauthoring 15 meaningful multi-step puzzles, actual three ordinary marker shapes + special interception, darkening Act III while preserving legibility, greener identifiable trees/stone/exit/approved U3, stronger negative-space Presence, lengthened/nonrepetitive authentic TIA drones vs original 256frame=4.267s phrases, deliberate visual coda and mobile-friendly real-game video with original sound; self-directed technical creativity within the three-material-motif surreal game identity.
+
+**Important evidence boundary:** Review of real 232.33s PR27 movie (6970 decoded 30fps frames) and 13940 native Stella events shows automated in-room FIRE per act I 2/1/2/1/2; II 4/2/2/3/2; III 6/5/3/4/5, ~92% frames without control. Those are characteristics of **expert pre-solved automated trace**, not a rigorous human first-play difficulty measure. New human cold playtest should be made if available, otherwise NOT_RUN. New true distinctive cursor source/render evidence essential; current PR27 M0 width/pulse only is objectively short of user requirement.
+
+**Frozen predecessor and independent checks:** [PR #27](https://github.com/Odourman/mellanrum/pull/27) HEAD `178d915a5395e2b62857886a3c60dd254af858d2` / actual 16KiB F6 ROM `7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446` is NOT TOUCHED. Older PR23, PR16, PR4 similarly unaffected. Current [Independent Verification #28](https://github.com/Odourman/mellanrum/issues/28) and [Pachinko #29](https://github.com/Odourman/mellanrum/issues/29) remain SHA-pinned to **PR27 OLD ROM**, not this future changed binary. New PR/ROM SHA and fresh separate independent gating required for new candidate. **Publishing Issue32 does not execute code or trigger another chat; user must deliver task to ROM DEVELOPMENT.** No physical Atari, RetroN77, PAL or subjective art acceptance automatically PASS; no merge/tag/release.
+
+## MAIN user visual/gameplay feedback – marker and perceived ease (2026-11-23)
+
+**USER FINAL ART/GAMEPLAY GATE NOT YET ACCEPTED; two newly identified concerns on EXACT Draft PR27 SHA `7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446`, HEAD `178d915a5395e2b62857886a3c60dd254af858d2`:**
+
+- [Issue #31 marker forms insufficient](https://github.com/Odourman/mellanrum/issues/31): MAIN inspected actual `rom/src/main.asm` and `rom/src/data.inc` of PR27. Production draws **M0 missile widths** neutral 1px, accepted 2/4px pulsation, denied 4px, intercepted 8/1px; 18-frame feedback. There are 4 `CursorIdle/Ack/Denied/Intercept` 8x8 data bitmaps but **they are unused by active renderer**, and three unique actual shapes are NOT present. New user feedback confirms this is below their intended clearly different neutral/accepted/denied symbols. A better hardware-feasible distinct form proposal and same-scene real Stella screenshots are requested. Not new ROM implementation authorization.
+- [Issue #30 game may still be too easy](https://github.com/Odourman/mellanrum/issues/30): User watched new 16K real Stella video and felt gameplay too easy. Scripted 13,940-frame replay (3m52s) has **1–2 in-room FIRE intervals for each first five rooms**, and 12,842/13,940 (92.1%) frames contain no controller input. This measures **known expert automated trace**, NOT first-time human play difficulty. Earlier developer 0/15 idle and omitted-fire wins (exact new SHA) stand as separate bounded results but do not establish strategic depth. Issue26 adds sound banks/optional echo recall without further room geometry changes from PR23. Design proposals and cold human playtest measurements requested. Current frozen PR27 NOT modified.
+
+**Media:** User reported original linked full campaign MP4 displays *four videos at once*. MAIN inspected the actual container MP4: **one H264 video stream**, and still image frames show a single game view. Root cause of the user's app-side multiple playback appearance unconfirmed. MAIN created a separate corrected mobile-friendly **320×228, H264 Baseline 30fps, yuv420p with original AAC TIA audio** full-campaign MP4 from the real same-SHA Stella replay. File was generated in MAIN's local conversation and has a verified sandbox path; not hosted as a GitHub product artifact. No video/ROM gameplay modification.
+
+**Gate/scope:** Both user feedback issues are design/graphics analysis only until the user/MAIN explicitly authorizes a later separate code change; don't silently revise locked PR27 or reuse its exact SHA for a changed binary. New independent Verification #28 and Pachinko #29 remain scoped to existing 16K PR27 SHA and should report its observed UI/gameplay honestly; tests remain necessary but are not a substitute for user artistic acceptance. No merge/release.
+
+## MAIN intake — full 16KiB F6 PR27 developer handoff (2026-11-23)
+
+**Product intake and exact evidence boundary:** MAIN directly read LIVE Draft [PR #27](https://github.com/Odourman/mellanrum/pull/27), HEAD commit `178d915a5395e2b62857886a3c60dd254af858d2`, binary `rom/bin/MELLANRUM_16K_NTSC_F6.bin` Git blob `958d7505e5e1af7fbf43cb2e1d8571aa9e12c6b5`, 16384 bytes, SHA-256 **`7ce777dc273e1c30d8621843052e941ced41fcf2961bcdf835576a11c9592446`**, exact native DASM 4×4096 conventional **F6** (no SC RAM, no auxiliary coprocessor). The old Draft PR #23 HEAD `2a6794f42b2991231a4927cc8c1f5dcdd291bc9b`, 4K binary SHA `63e719...`, historic PR #16 `45d342...` and PR #4 `e9ea...` remain separate, unmodified, Draft/unmerged. [Issue26 developer final handoff](https://github.com/Odourman/mellanrum/issues/26#issuecomment-7099859406) and versioned [report](https://github.com/Odourman/mellanrum/blob/178d915a5395e2b62857886a3c60dd254af858d2/docs/ISSUE26_IMPLEMENTATION_REPORT.md), [bank map](https://github.com/Odourman/mellanrum/blob/178d915a5395e2b62857886a3c60dd254af858d2/docs/ROM_16K_F6_BANK_MAP.md), [game delta](https://github.com/Odourman/mellanrum/blob/178d915a5395e2b62857886a3c60dd254af858d2/docs/GAMEPLAY_16K_DESIGN_DELTA.md), [sound](https://github.com/Odourman/mellanrum/blob/178d915a5395e2b62857886a3c60dd254af858d2/docs/SOUND_DESIGN.md), [compatibility](https://github.com/Odourman/mellanrum/blob/178d915a5395e2b62857886a3c60dd254af858d2/docs/COMPATIBILITY_16K_F6.md).
+
+**Verified through live native GHA logs as DEVELOPER tests only:** [commit-specific F6 native DASM build, strict source checks, real Stella game and original TIA PCM run 45166860455](https://github.com/Odourman/mellanrum/actions/runs/45166860455) SUCCESS, artifact [14814981382](https://github.com/Odourman/mellanrum/actions/runs/45166860455/artifacts/14814981382); native log displays full ROM SHA `7ce777dc...`, actual Stella `Bankswitch Type: F6* (16K)`, full controller-only `FULL_CAMPAIGN_RESULT status=PASS` 15/15 rooms, 13,940 real emulator frames, coda/title and authentic PCM. [ROM pin run 45166860358](https://github.com/Odourman/mellanrum/actions/runs/45166860358) SUCCESS with `sha256sum -c` exact byte equality and 16384-byte size, artifact [14815165930](https://github.com/Odourman/mellanrum/actions/runs/45166860358/artifacts/14815165930). Current [CI 45166870669](https://github.com/Odourman/mellanrum/actions/runs/45166870669) SUCCESS. Old 4KiB legacy `game.yml`, `stella-smoke.yml` intentionally SKIPPED for PR27; **older `issue21-native-vnext.yml` run [45166858064](https://github.com/Odourman/mellanrum/actions/runs/45166858064) still reported FAILURE and ZERO JOBS**. Investigate or correctly scope legacy workflow; do not declare entire PR clean when one reported failure remains. No F6 core defect proved from that zero-job failure.
+
+**Developer-reported but NOT yet independently verified:** Original user-delegated new feature: 15 real authored per-room TIA scores, **15×256×3=11520 bytes** in three 4K score banks read by per-frame interpreter, room-specific dark intro/act II pulses/act III Presence distortions and color breathing; **new optional Act II/III double-FIRE echo recall** cancels pending reversion and toggles stone polarity (reported actual Stella II-01 one-time test). All 15 PR23 room geometries are unchanged in this 16K version; user-requested deeper gameplay **is modest compared to sound expansion**, requires human assessment. Developer reports independent-from-old binary Gopher full 15/15, 14,068 frames, 202/202 sampled 262 NTSC, 0/15 zero-input wins 36k frames/room (540k), 0/15 omitted-critical-FIRE wins 36k frames/room (540k), 50k FRI stress; these require **fresh independent reexecution** on exact new SHA. Video/PCM/screenshot ZIP in ROM DEVELOPMENT specialist conversation is NOT automatically present in MAIN sandbox; GitHub native Actions artifacts are verifiable download links, no invented local sandbox paths.
+
+**New independently pinned open orders:** [Issue #28 – INDEPENDENT VERIFICATION 16KiB F6 exact `7ce777dc...`](https://github.com/Odourman/mellanrum/issues/28) and [Issue #29 – PACHINKO adversarial F6 on same exact hash](https://github.com/Odourman/mellanrum/issues/29). Older Issues #24/#25 are **strictly PR23 old 4K 63e719...**, not interchangeable, and #17/#18 are PR16 45d342... . GitHub issue creation does not automatically activate any other specialist chat; user must hand off to them. Developers cannot independently approve own ROM. Both roles instructed on F6 bank switching/trampoline, controlled reset, actual TIA 15-score behavior, 15 causal/passive tests, 76 cycles/scanline, stack/RAM, U3/S3/P2, long FRI, 262-line real screen and CI no-job defect. All new evidence is byte-bound to the final 16K SHA.
+
+**Remaining release blockers:** independent Verification/Pachinko still NOT_RUN, worst-case 76 cycles/scanline and max-stack highwater not exhaustively proven, original physical NTSC Atari/RetroN77 Stella7/cart reader NOT_RUN, PAL NOT_IMPLEMENTED, final human visual/audio/gameplay acceptance NOT_RUN. PR #27 remains Draft/open, not merged, no release authorization.
+
+## MEL-055 – substantive real 16 KiB F6 next candidate (2026-11-23)
+
+**LATEST USER AUTHORIZATION: NEW_16K_F6_FULL_EXPANSION_IMPLEMENTATION_AUTHORIZED / ISSUE26_NOT_YET_EXECUTED / PRIOR_PR23_4K_FROZEN / RELEASE_BLOCKED.** User explicitly challenged why previous vNext stayed at 4 KiB and directed ROM DEVELOPMENT to **improvise, develop and substantively improve the game to an actual 16 KiB**. [MEL-055 in DECISIONS.md](DECISIONS.md), full new autonomous [Issue #26](https://github.com/Odourman/mellanrum/issues/26). This is an **additional separate implementation step actually authorized now**, superseding older "16KiB max, still 4K acceptable" as the target **for the new product only**, not retroactively changing historical 4K gates.
+
+**Goal:** Real 16384-byte standard Atari 2600 NTSC **F6 four 4K ROM banks** using genuinely beneficial banked material (not padding), original 6507/TIA/128B RIOT, no extra RAM/coprocessor/special cart. Expand game in artistic identity (3 motifs = pine trees/owl/stone, Presence, 3 acts and 15 rooms) with materially deeper, distinct genuinely interactive puzzles; preserve prior causal-FIRE and zero-input design checks, add more varied stone/tree/echo/phase/Presence artistic dynamics, better visible three state cursor + special intercept, preserve approved U3 mirrored owl frames and distinctive S3, deep authentic two-channel TIA intro drones and sparse Presence noise, richer graphics if cycle-proven. Revisit full 30 Atari trick and cross-project Drive research as advisory, use only good viable measurable techniques. User delegated normal design/technical decisions autonomously within these rules.
+
+**Existing completed development baseline is now protected/frozen, not the current new 16K artifact:** [Draft PR #23](https://github.com/Odourman/mellanrum/pull/23), HEAD `2a6794f42b2991231a4927cc8c1f5dcdd291bc9b`, ROM SHA256 `63e719a362ae2eb5689484ca7c28c628b495a2843723898ebec3fe6374c43bdc`, 4096B unbanked. Previous Draft PR #16 old 4096B `45d342...` and PR #4 E9EA unchanged. **No 16K ROM exists as result of MAIN issue creation**; actual ROM DEVELOPMENT specialist must act on Issue #26. New branch, code, exact binary/hash and full real-emulator revalidation required.
+
+**Old independent orders remain pinned ONLY to PR23:** [Verification #24](https://github.com/Odourman/mellanrum/issues/24) and [Pachinko #25](https://github.com/Odourman/mellanrum/issues/25) reference exact 4K `63e719...` and cannot be reused or repurposed as proof for future 16KiB SHA. Once new 16K candidate is built, MAIN must open NEW separately pinned Verification and Pachinko gates. Address inherited legacy CI red `game.yml` Issue15 overlay on vNext and no-job native workflow; must fix true cause, don't waive. No merge/release or final user audiovisual/gameplay acceptance until independent test and user review.
+
+## MAIN intake — vNext PR #23 after Issue #21 (2026-11-23)
+
+**Primary intake:** MAIN reopened live [PR #23](https://github.com/Odourman/mellanrum/pull/23), [Issue #21 final developer handoff](https://github.com/Odourman/mellanrum/issues/21#issuecomment-7098455779), [implementation report](https://github.com/Odourman/mellanrum/blob/2a6794f42b2991231a4927cc8c1f5dcdd291bc9b/docs/ISSUE21_IMPLEMENTATION_REPORT.md), [GAMEPLAY_CANON_DELTA](https://github.com/Odourman/mellanrum/blob/2a6794f42b2991231a4927cc8c1f5dcdd291bc9b/docs/GAMEPLAY_CANON_DELTA.md), [TECHNIQUE_30_AUDIT](https://github.com/Odourman/mellanrum/blob/2a6794f42b2991231a4927cc8c1f5dcdd291bc9b/docs/TECHNIQUE_30_AUDIT.md), native ROM blob (Git SHA `bf5f62990b59ac35e1ff83224248bf0bc1745b02`) and real GitHub Actions logs. Verified PR23 is DRAFT/unmerged and earlier PR16/PR4 remain unmodified. A prior intermediate vNext SHA `18163c...` and user-mentioned `a178ecc...` **must not be treated as current**. Exact new ROM SHA is `63e719a362ae2eb5689484ca7c28c628b495a2843723898ebec3fe6374c43bdc`.
+
+**Developer product/gate claims, all strictly exact new SHA:** 15 re-authored unique geometries and revised passability (cursor hover no longer silently clears trees, deliberate accepted FIRE changes map), U3 3-frame mirrored vertical-beak owl, two S3 symbols, negative-space Presence, M0 marker neutral/accepted/denied/Presence-intercept with 18-frame acknowledgment, low dark true TIA introduction, noise primarily linked to Presence. Real [Stella Actions #45158705709](https://github.com/Odourman/mellanrum/actions/runs/45158705709) is SUCCESS and includes actual logged SHA `63e719...`, **13940 real callback frames / 15 game room wins / coda / title**, 44 FIRE input events, genuine PCM WAV, [artifact 14809911736](https://github.com/Odourman/mellanrum/actions/runs/45158705709/artifacts/14809911736). Real native DASM compilation+checked-in binary SHA equality explicitly seen in SUCCESS [pin Actions #45158705721](https://github.com/Odourman/mellanrum/actions/runs/45158705721), artifact 14809518260; current [static checks #45158712952](https://github.com/Odourman/mellanrum/actions/runs/45158712952) SUCCESS.
+
+**Other developer-reported tests awaiting independent reproduction:** Gopher actual 15/15 with 14068 frames and 202/202 sampled 262 NTSC lines; **0/15 idle wins at 36000 real Stella frames/room = 540,000**; omitted critical FIRE per room 0/15 wins after idle; FRI SKOG 57500 actual emulated frames. They are **ROM DEVELOPMENT tests, not Verification/Pachinko results**. The complete 111-file ZIP, audio variant and 232-second real video are reported in the developer's own conversation, not yet verified as downloadable files in MAIN's environment. No inventing sandbox attachments.
+
+**CRITICAL CI discrepancies discovered by MAIN:** [legacy full-game ROM check 45158712898](https://github.com/Odourman/mellanrum/actions/runs/45158712898) is **FAIL** at legacy step "Check reproducible Issue15 overlay against pinned source art and reference"; raw diff shows old Issue15 build reconstructs original 5 geometry maps and different audio/marker code over Issue21's intended 15 maps, thus unsuited to new candidate. **Do not simply ignore or delete old test requirements**; refactor/scope old overlay invariant to old PR16 and new native vNext to its own reproducibility. [New dedicated issue21-native workflow run 45158703541](https://github.com/Odourman/mellanrum/actions/runs/45158703541) reports FAIL with **0 jobs**; the reason is unconfirmed, should be diagnosed/fixed. Other green actions do not make overall PR23 CI green. Repair workflow without changing tested binary; any code/ROM change creates new SHA and invalidates old evidence until rerun.
+
+**New independent task targets created** on frozen exact pair: [Issue #24 INDEPENDENT VERIFICATION](https://github.com/Odourman/mellanrum/issues/24) and [Issue #25 PACHINKO ADVERSE STRESS](https://github.com/Odourman/mellanrum/issues/25). Old #17 and #18 stay tied to old PR16 SHA and their old reports do not automatically transfer. User must deliver these assignments to the corresponding specialist chats; creating GitHub issues alone does not cause those chats to execute them. Verify hash first. Product must remain Draft, no merge/release until genuinely independent tests and user final audiovisual/gameplay acceptance.
+
+**Remaining gate:** test actual F6 is **NOT NEEDED** because current 4K unbanked ROM complies with max 16KiB; no false F6 hardware claims. Independent worst-case 76-cycle per-scanline, max RIOT stack highwater, original Atari/RetroN77, PAL (not built) and human listening/playtest remain open. Old 14/15 passive Issue19 P1 is *developer-reported fixed in new candidate* but not independently closed or released.
+
+## MEL-054 – full independent ROM DEVELOPMENT vNext authority (2026-11-23)
+
+**LATEST USER IMPLEMENTATION AUTHORITY: COMPLETE_INTEGRATED_VNEXT_16K_F6_AUTHORIZED / START_NOT_AUTOMATIC / NEXT_CANDIDATE_PENDING / ORIGINAL_RELEASE_BLOCKED.** A new explicit user order in [Issue #21](https://github.com/Odourman/mellanrum/issues/21) mandates ROM DEVELOPMENT to **finish the entire game** and independently improve/remake all 15 room layouts, coordinates and necessary gameplay logic **within the approved avant-garde owl/green-trees/stone/Presence/3-act artistic identity**, with a strict **16 KiB** Atari-compatible ROM ceiling (MEL-053) and conventional F6 recommended. Developer autonomy **supersedes** earlier "Issue #19 design proposals only" and "Issue #20 audio only" restrictions **solely for this NEW integrated candidate**. Previous idle-auto-win finding and noise/drone feedback remain mandatory remediation goals. The user also explicitly directs consulting Google Drive research and a complete practical **30 Atari-trick review**, applying useful proven techniques, not necessarily implementing every trick.
+
+MAIN inspected authentic accessible Drive sources: [Original 30 tricks](https://docs.google.com/document/d/1ASGA7wDZNsYNILVOswdQJfdvpOBtDKM2/edit), [object-wise reassessment](https://docs.google.com/document/d/1lC3rz6VF8orv4W1rHSHqAFWZnOlAR5UWcmVfnphGcys/edit), [Skraun 30 technique combinations](https://docs.google.com/document/d/1dFgqNPsUrEuSajvVC8gGB8odt3WPm54KQXlzUAMCbFI/edit), [HBLANK assessment](https://docs.google.com/document/d/1XXDmQtS6AcrkP5_ojxen94GjITlEAT2bmzzGwV1ei3s/edit), [technical feasibility](https://docs.google.com/document/d/13hW5xRwlcClMCNKn2j-iQ3BBBHOf48Y4drfzFz4-uhM/edit) and [general Atari technical library](https://docs.google.com/document/d/1pvIl7dpS3NXS9sa-1C9ZxdrH2rtYL1e1/edit). These cross-project documents are **advisory**; historically negative Let Me Out! kernel tests do not prove other uses impossible, and special-cart/coprocessor tricks 27–30 are outside plain F6/16K without additional hardware. Project [Mellanrum Drive folder](https://drive.google.com/drive/folders/1rO3ZTTBgyZZhqOx1WCxevM6sE3CrvUcl) still had zero files at inspection.
+
+**Development acceptance requirements:** exact new source commit/ROM SHA, native DASM reproducible F6 build, newly designed 15 playable rooms where genuine 0-input real emulator tests show **0/15 auto-win** (600sec per room test window), real controller-only 15/15 solution traces, user-meaningful counterfactual actions, audible actual TIA drone/Presence sounds, correct U3 owl and two S3 symbols, marker 3 normal + special intercepted, healthy 262 NTSC/76-cycle/stack budget, all 30 trick audit including reason for non-use, downloadable actual Stella/Gopher room screenshots plus preferably real game video/audio and SHA manifest. All tests re-run on **new** exact SHA. Independent Verification/Pachinko and user artistic decision remain separate; no merge/release authorized.
+
+**Original artifacts remain immutable:** previous Draft PR #16 HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`, old 4KiB ROM SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`; historical Draft PR #4 unchanged. Issue publication by MAIN **does not automatically trigger ROM DEVELOPMENT**; user must deliver the prompt to its own chat or explicitly run Work/Codex. State now: **FULL_VNEXT_IMPLEMENTATION_AUTHORIZED, NOT_EXECUTED_BY_MAIN; RELEASE_BLOCKED.**
+
+## MAIN current 16 KiB ROM maximum — user decision (MEL-053, 2026-11-23)
+
+**ACTIVE ROM CEILING: 16 KiB (16384 bytes).** This **supersedes previous MEL-052 32 KiB maximum** in binding priority. For future separately authorized candidates prefer standard original-Atari-compatible **F6 mapper, 4×4 KiB banks**, with no cartridge coprocessor or accessory. A smaller 4K or 8K result is permitted if adequate. **32 KiB is now outside user-approved scope**, unless the user later issues a new decision. Historical "MAIN 32 KiB maximum ROM decision" section below is preserved for audit only and is superseded by this later decision.
+
+The capacity increase can enable **15 meaningfully distinct room designs**, more detailed level/rule tables, richer TIA dark drone/noise patterns, better marker acceptance/denial feedback, more distinct Presence/animation data. It **does not independently fix** the current **14/15 passive no-input auto-wins** (Issue #19); it **does not expand** 128-byte console RAM, TIA sprite resources/two audio channels or 76 cycles/scanline. Verify only after new authorized game design, native DASM build and fresh real-emulator regressions; assess F6 16 KiB compatibility in real Stella/Gopher and separately physical Atari original and the user's RetroN77 Stella 7 SD/cart reader.
+
+**Authorization boundaries:** MEL-053 authorizes a changed *capacity limit*, **not** a new implementation step, a rewrite of V5.1 canon rooms/physics, merge or release. Old Draft PR #16 stays 4K exact SHA `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`; frozen PR #4 untouched. Design alternatives require explicit user/MAIN approval before gameplay implementation; the previously authorized #20 audio-only scope remains separate.
+
+## MAIN 32 KiB maximum ROM decision — 2026-11-23
+
+**[MEL-052](DECISIONS.md) USER_APPROVED_FUTURE_ROM_MAX_32768_BYTES.** User explicitly replaces old 4 KiB-first *capacity policy* with **up to 32 KiB ROM** for future MELLANRUM, provided the result remains a genuine original Atari 2600 game. Conventional Atari-compatible **F4** bankswitch supports eight 4 KiB ROM banks in a 32768-byte cartridge, as demonstrated by original game Fatal Run; standard Stella documents F4 support. Smaller well-fitting ROM remains preferable to padding with filler; 4KiB no longer an artificial must-have.
+
+**This is a maximum-size design/architecture policy, not authority to rewrite protected original V5.1 geometry/game rules, silently switch mapper now, or start a later implementation family.** Preserve Draft PR #16 HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297` and SHA256 `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`; frozen PR #4 unchanged. Next approved scope still requires separate V5.2 game design/geometry approval after [Issue #19](https://github.com/Odourman/mellanrum/issues/19); audio-only implementation [Issue #20](https://github.com/Odourman/mellanrum/issues/20) retains its own explicit permission. Independent Verification and Pachinko evidence are byte-bound to original 4K SHA, not automatically transferable.
+
+**Hardware constraints unchanged:** 128-byte RIOT RAM, TIA sprite/playfield and 76 cycles/scanline; additional bankswitch control overhead. Explicitly test genuine F4 game on native Stella/Gopher and if available real original Atari 2600 compatible cartridge (no coprocessor-only shortcuts); separately test user RetroN77 Stella 7 from SD and its cartridge reader, which may differ in mapper compatibility.
+
+## MAIN IMPORTANT NEW FINDING — passive wins & user-directed TIA audio (2026-11-23)
+
+**RELEASE GATE: P1_GAMEPLAY_DESIGN_FAIL / 14_OF_15_ROOMS_AUTO_WIN_ZERO_INPUT / USER_AUDIO_CHANGE_AUTHORIZED_ON_NEW_BRANCH / INDEPENDENT_VERIFICATION_INCOMPLETE / RELEASE_BLOCKED.** This is the latest MAIN user-feedback finding and supersedes any earlier interpretation that successful scripted real-emulator campaigns alone establish acceptable game difficulty or completion quality. ROM #16 remains technically successful in previously tested developer/Pachinko/Verification acceptance scopes, but **not game-design-release-ready**.
+
+**Independently executed local MAIN real-Stella no-controller test:** [precise 15-room trace and method on separate proof branch](https://github.com/Odourman/mellanrum/blob/review/pr16-passive-idle-evidence-20261123/diagnostics/passive-idle-20261123/MAIN_REAL_STELLA_RESULTS.md). Core Stella/libretro 8.0_pre `8dd5600` binary SHA256 `2130ed1153cef66ef3f34bf9063f675f1f3342bc18320eb9ae5101743e3042df`, exact ROM SHA256 `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`, source PR16 `56d70c316031bf55a5260e1fbbe0fe187c55f297`. MAIN replayed actual earlier original frame-indexed Stella controller campaign to each true room start, saved genuine libretro serialized room state when `mode=1, introFrames=107, beat=0` then resumed each with **literally no buttons** while reading real RIOT RAM. **14/15 auto-victory** within 827–3995 emulator frames (13.8–66.6s); **I-02 no auto-victory through 36,000 frames (600s)**. Room-complete `mode=2` still requires FIRE for advancing to next room, but not to win the 14 rooms. **Independent Verification role has NOT yet reproduced MAIN's new zero-input test**, so label this **MAIN_NATIVE_STELLA_REPRODUCIBLE_DIAGNOSTIC**, not their Verification PASS. The recorded ~3:10 film was scripted expert input, not a human time-to-solve measure.
+
+**New tasks:** [GAME DESIGN P1/idle-escape analysis and V5.2 design proposals #19](https://github.com/Odourman/mellanrum/issues/19) (no authorized silent canon/geometry modification) and [user-requested authentic dark TIA drone title/Act I, reserve noise for Presence – AUDIO implementation #20](https://github.com/Odourman/mellanrum/issues/20) (new branch/candidate only, sound scope explicitly authorized). User wants three primary marker feedback states **neutral / approved / denied**, with existing special **Presence intercepted** status allowed as distinct. Actual product M0 widths = 1/2/4/8 pixels. Earlier `CursorIdle/Ack/Denied/Intercept` 8x8 masks exist in `rom/src/data.inc` but are **unused in the current display kernel**; do not claim these graphic masks are actually shown.
+
+**Do not fix mechanically by adding wait duration or arbitrary 'press any FIRE' gate; design should require meaningful player agency**, preserve experimental surrealist identity, still solve all 15 rooms through genuine actions. Any new puzzles/geometry/act rules beyond original V5.1 require separate explicit user/MAIN design-canon decision and new implementation authorization. Audio user authorization is scoped independently from gameplay remap.
+
+**Protect both artifacts:** PR #16 4K original new candidate SHA `45d342...` remains **Draft and unmodified**; historical PR #4 E9EA remains frozen. Previous Pachinko/Verification evidence remains valid only for its own SHA and tested scope, not for any future audio/gameplay ROM hashes. No merge/release authorized.
+
+## MAIN intake — PACHINKO #18 and independent Verification #17 (2026-11-23)
+
+**NEW CANDIDATE STATUS: PACHINKO_DIAGNOSTIC_PARTIAL_WITH_STRONG_REAL_EMULATOR_EVIDENCE / INDEPENDENT_VERIFICATION_PARTIAL_INCOMPLETE / RELEASE_BLOCKED.** MAIN read [Pachinko full report #18](https://github.com/Odourman/mellanrum/issues/18#issuecomment-7094326703), [independent Verification #17 preliminary report](https://github.com/Odourman/mellanrum/issues/17#issuecomment-7094257703), checked three new GitHub Actions run job conclusions/logs, and compared Pachinko branch with pinned product HEAD. Target remains **Draft PR #16** source HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`, unbanked native DASM 4096B NTSC ROM SHA-256 **`45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`**. Separate PACHINKO diag commit `58e8c11eb65c606c97c13b92771286a7cdaa2a77`; compare showed **only three new `pachinko_pr16/*` scripts + three new workflow files, no changed production paths**. Frozen PR #4 HEAD `49eb168b17d0254d06cf50d87c60e8fb6016db6e` untouched.
+
+**PACHINKO independent adversarial results — strictly bounded test labels, not release Verification:**
+- [Full campaign run 45128813291](https://github.com/Odourman/mellanrum/actions/runs/45128813291) one job SUCCESS: **3/3** real Stella/libretro controller-only full title→15 rooms→coda→title, **11,420 actual frames each**, no POKE in game progression, matched win-frame timelines. Bot/source-derived route, not human play.
+- [Stress run 45128785745](https://github.com/Odourman/mellanrum/actions/runs/45128785745) **16/16 jobs SUCCESS**: 15 room jobs ×100 seeded savestate-derived sessions×900 emulated frames = **1,500 bounded sessions / 1,350,000 emulated frames**, plus **150,000** long-run and **19,500** counterfactual frames, and FRI **50,000** frames. Room savestates were reached with real controller input, but these are **not 1,500 campaign playthroughs**; checks verify specified runtime/RAM invariants, not all V5.1 semantics.
+- [Gopher TIA run 45128785673](https://github.com/Odourman/mellanrum/actions/runs/45128785673) job SUCCESS: **95/95 post-cold-start idle/title samples have 262 NTSC scanlines** (first startup frame 20). **Worst-case all-room per-register/76-cycle beam NOT_RUN.**
+- Actual Stella screenshots/mask assertions according to Pachinko: approved U3 **B0/B1/B2** bits; S3-A/B both pixel-exact in **15 original rooms** (3 same-Y and 12 different-Y); Presence B three negative-space states visible in III-03/04/05. Objective bit/screenshot PASS ≠ human final art approval. PCM quantitatively present, **human listening NOT_RUN**.
+
+**New reproducible visual finding to adjudicate by GRAPHICS / user:** **P0 U3 owl partially obscures S3-A stone symbol**, decreasing observed warm-color mask pixels from **18 to 9** in unmodified Stella gameplay screenshot at **I-01 frame 268, II-01 frame 3501, III-01 frame 7022**. Classify **P2_VISUAL_LEGIBILITY_RISK / PHYSICAL_OCCLUSION_CONFIRMED, ART_ACCEPTABILITY_OPEN / GAMEPLAY_BUG_NOT_ESTABLISHED**. Do **not** automatically alter game coordinate/logic/rendering or silently approve this behavior. Ask user to inspect authentic cropped Stella screenshots. If user/GRAPHICS objects, ask ROM DEVELOPMENT for minimum scoped fix and re-run on new SHA, preserving reference PR4.
+
+**Independent Verification #17 is already PARTIALLY EXECUTED, not "NOT STARTED":** recorded exact ROM hash and executed fresh Gopher frame-indexed full 15-room replay of known developer input (11,548 frames, 166/166 native 262-line samples), 10k Gopher FRI stress (40/40 sampled 262), visible 15-room screenshots. But native DASM *independent compile*, own stock Stella/libretro campaign, full static provenance/original ZIP hashes (Drive empty), max-stack, all-register beam, real human art/audio and physical Atari/RetroN77 tests remain **NOT_RUN/INCONCLUSIVE**. Conclusion [#17](https://github.com/Odourman/mellanrum/issues/17#issuecomment-7094257703): **INCOMPLETE / NO RELEASE**.
+
+**Next action (not new game implementation):** request visual review of real S3-A overlap / S3 and Presence presentation, follow up independent #17 missing required acceptance checks, and define how to deal with hardware/PAL based on explicit target policy. Re-check new SHA if any candidate change occurs. Fix the previously recorded outdated `rom/README.md` in controlled doc-only follow-up. **PR #16 remains Draft, no merge/release.**
+
+## ROM DEVELOPMENT II receipt — exact existing PR16 artifact (2026-11-23)
+
+**MAIN INTAKE: ARTIFACT_RECEIPT_CONFIRMED / NO_NEW_ROM_VERSION / NEW_SHA_INDEPENDENT_VERIFICATION_PENDING / RELEASE_BLOCKED.** Read [ROMDEV II handoff](https://github.com/Odourman/mellanrum/issues/15#issuecomment-7093665648). The receiver downloaded the previously built **native DASM 4096-byte `mellanrum_ntsc.bin`**, checked ZIP CRC and recomputed SHA256 **`45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`**. MAIN independently checked the **existing** [native Actions #45090981800 job log](https://github.com/Odourman/mellanrum/actions/runs/45090981800): both `build/candidate.bin` and checked-in `rom/bin/mellanrum_ntsc.bin` display exactly this SHA, native DASM size 4096, artifact ID **14781417357**. **This is not a newly independently built or emulator-tested ROM by MAIN.**
+
+Same frozen PR #16 HEAD `56d70c316031bf55a5260e1fbbe0fe187c55f297`, Draft/unmerged. ROMDEV II's archived readback reports two prior Gopher 15-room controller campaigns (native 262 video sample from Gopher only), two prior Stella/libretro campaigns, Stella PCM and long FRI stress; **the readback was NOT a new emulator run**. Its preserved Stella core explicitly marks native TIA 262-scanline measurement `NOT_RUN`, and human listening is `NOT_RUN`. This does not contradict earlier developer Gopher native 262 findings, but must never be relabeled as cross-emulator native scanline measurement or independent Verification.
+
+**Documentation defect at exact PR HEAD:** `rom/README.md` still incorrectly states "Ingen gameplay-ROM finns ännu", though the native candidate exists in this Draft PR. It must be corrected *as documentation* in a later separately controlled development/merge-preparation action, with corresponding recorded commit/HEAD update. Do not silently mutate the SHA-pinned evidence or the old PR #4 baseline.
+
+**Open new-candidate gates unchanged:** [independent Verification #17](https://github.com/Odourman/mellanrum/issues/17), [new-SHA PACHINKO #18](https://github.com/Odourman/mellanrum/issues/18) (both OPEN / without reported results at intake), user final visual/audio acceptance beyond U3, worst-case stack/beam, PAL and physical Atari/RetroN77. PR #16 must remain Draft, unmerged, unreleased until separately authorized after independent reports. No additional game version requested by this intake.
+
+## CURRENT MAIN INTAKE — U3-approved art and new complete-game candidate (2026-11-23)
+
+**CURRENT GATE: USER_U3_VISUAL_APPROVED / NEW_PR16_4K_NTSC_DEVELOPER_CANDIDATE / GOPHER+STELLA_DEVELOPER_TESTED / NEW_SHA_PACHINKO_PENDING / INDEPENDENT_VERIFICATION_PENDING / RELEASE_BLOCKED.** Supersedes historical top-level status assertions for *the newest candidate*; older E9EA 261 scanline discrepancy remains part of old frozen product evidence, not the new ROM's measured result.
+
+**Binding art [MEL-047](DECISIONS.md):** exact 3-frame horizontally mirrored vertical-beak U3 with **no eye blinking**; B0 `18 7E DB F7 F7 7E 7E 24`, B1 `18 7E DB F7 F7 FF BD 24`, B2 `18 7E DB F7 F7 FF FF 24` top-down. GRAPHICS [user acceptance](https://github.com/Odourman/mellanrum/issues/13#issuecomment-7088461360) supported by actual [source masks](https://github.com/Odourman/mellanrum/blob/graphics/u3-user-accepted-handoff-20261123/design/u3-user-accepted-handoff/U3_SELECTED.json). Exact symmetric zigzag S3 A/B masks, Presence B variants, animation speed and exact remaining colors are **not separate user-final art-approved**; they are user-preferred/proposed and permitted as implementation defaults under newer explicit fullgame order.
+
+**User-authorized implementation [MEL-048](DECISIONS.md):** [Issue #15](https://github.com/Odourman/mellanrum/issues/15) explicitly supersedes older no-production-edit for a **new separate development candidate**. ROM DEVELOPMENT has delivered [Draft PR #16](https://github.com/Odourman/mellanrum/pull/16), HEAD **`56d70c316031bf55a5260e1fbbe0fe187c55f297`**, exact native DASM **unbanked 4096-byte NTSC ROM SHA-256 `45d3422371d41bf896c0ac0076c57d93e600dcf7f4a1e51d4d352312fce8d7a7`**, developer changed game code commit `0e860fe867f9184d6492c320b761151ff22b2cce`. Includes U3 B0/B1/B2 frames, S3 A/B dual P1 and Presence B 3-state PF, M0 marker, 15 canonical rooms and original game rules, and +1 WSYNC correction under new candidate. **Old baseline** [Draft PR #4](https://github.com/Odourman/mellanrum/pull/4) HEAD `49eb168b17d0254d06cf50d87c60e8fb6016db6e` / frozen ROM E9EA `e9ea87d381bcf8da39ec055d7d6951ceff97b21d3a798addd10fbbe540c5e974` remains untouched.
+
+**Developer evidence, not independent validation:** [Issue #15 final report](https://github.com/Odourman/mellanrum/issues/15#issuecomment-7088832924) reports native DASM 4 KiB and source-vs-model PASS; 2×15 real Gopher frame-indexed controller campaigns at 262, 2×15 real Stella/libretro campaigns, stock Stella GUI displays both S3 glyphs, actual Stella PCM WAV, 57,500-frame FRI stress. [Actions 45091226339](https://github.com/Odourman/mellanrum/actions/runs/45091226339) native DASM/Gopher/Stella diagnostic jobs SUCCESS; [Stella full campaigns 45091957175](https://github.com/Odourman/mellanrum/actions/runs/45091957175) job SUCCESS; previous 45090981800 contained a failing initial Stella display job which was superseded by later passing run. Actual Gopher screenshot 2880/2880 mask-bit check in diagnostic POKE rooms separate from no-POKE full campaigns. **Verification role has not reproduced new candidate**, PAL/physical hardware, max-stack highwater, per-register beam trace and subjective human usability not confirmed.
+
+**NEXT WORK ORDERS — NEW SHA ONLY:** [independent Verification Issue #17](https://github.com/Odourman/mellanrum/issues/17) and [PACHINKO Issue #18](https://github.com/Odourman/mellanrum/issues/18) are written and scoped to exact new SHA, while historical Verification #5 and Pachinko #6/#7 remain linked to old PR #4. Posting new issues **does not start any autonomous process**. MAIN must obtain independent results before merge/release. Separate human art sign-off on S3/Presence/animation speed/visual quality, and review of 4 color-clock exit shift + M0 feedback are open.
+
+**NO MERGE OR RELEASE AUTHORIZED.** New PR #16 remains draft and unmerged. Old PR #4 untouched.
+
+## MAIN intake — ROM DEVELOPMENT Issue #14 full native diagnostic CI (2026-11-23)
+
+**TECHNICAL DIAGNOSTIC PASS / GAME IMPLEMENTATION NOT AUTHORIZED / RELEASE BLOCKED.** MAIN checked [final issue #14 report](https://github.com/Odourman/mellanrum/issues/14#issuecomment-7087999153), the [GitHub Actions run #45085965739](https://github.com/Odourman/mellanrum/actions/runs/45085965739), all four job conclusions and the actual Gopher/Stella/native-DASM job logs. Immutable diagnostic source branch `romdev/issue14-p1-integrated-diagnostic`, test commit `f948cde632bb5c8cca778a0791e0094f90a8dbbd`, distinct **diagnostic ROM SHA-256** `5c07d1c42d6877e5e6922b6569c04d1c24c9a681e7acc19a8f5e789c1583f4db` (4096 bytes). Comparison to frozen PR #4 HEAD shows only **new diagnostic/workflow files** on the separate branch, no modifications of product paths.
+
+**Validated under diagnostic conditions:** all 4 Actions jobs SUCCESS; native DASM source build and listing; original V5.1 green PF and source P0 owl, two **different noncanonical synthetic** P1 masks with `NUSIZ1=$04` and midline `GRP1` rewrites, M0 cursor, Gopher 15/15 rooms with injection (3 same-Y and 12 different-Y), **2640/2640 screenshot bitmap bits**, **28/28 room diagnostic frames at 262 NTSC lines**, stock Stella two-glyph campaign-A screenshot (44/52 colored signal px), real joystick cursor movement, four M0 width states by injection, and a distinct sequential **299/299 stabilized 262-line** report with FIRE/SELECT/RESET; the 300-frame run had an initial partial startup frame. Timing estimates: normal stem P0 c12, first P1 c20, second P1 c60, next WSYNC at or before c68 of 76. Estimate ~1112 bytes unallocated before vectors; diagnostic ZP $80..$F1, 14B nominal stack room, not max-stack-tested. Initial bad diagnostic had 269 lines; repaired in separate test only.
+
+**Unproven/OPEN:** GRAPHICS final exact symbol and newly readable owl masks; user visual feedback says original owl resembles moose and one synthetic glyph resembles helipad; owl-symbol occlusion and 4 colorclock left shift of visible exit symbol; full original gameplay FIRE ack/deny/intercept feedback (the four M0 widths were injected, not event-driven); real all-15-room gameplay, dynamic stack high water, actual HMOVE register trace; stock Stella beam scanline measurement and independent full verification; existing frozen E9EA product ROM Gopher 261-lines #12 ROOT CAUSE OPEN (diagnostic overscan included extra WSYNC and does not fix product). **Diagnostic technical PASS is not a production integration or release PASS.**
+
+**Next gate:** receive at least one user-selected readable owl and two original mystic glyphs as exact 8x8/9-byte art masks; do visual acceptance in true native scale and same-Y/overlap test; only then propose a **separately authorized** candidate integration build. Any production implementation must change immutable ROM SHA and be re-tested by Pachinko and independent Verification. Keep Issue #14 as recorded research evidence, #13 as visual selection work. PR #4 frozen E9EA unchanged and Draft; no merge/release.
+
+## Gällande visuella mål MEL-046 – supersederar tidigare färg- och uggleantaganden (2026-11-23)
+
+**DESIGN PRIORITIES:** Stenen och utgången blir **två olika mystiska symboler**. **Ugglan ska se igenkännbar ut som en uggla**; tidigare förslag att ersätta med BL-punkt/streck är inte en godkänd kompromiss. **Träden bör vara gröna**. Alla andra färger är **fria** inklusive tidigare rödorange färg på symbolerna och markören. Tidigare meningar i detta dokument om att ugglan "ska" dela PF-färg eller att markören "ska" vara rödorange är historiska, **supersederade av MEL-046**. Fast TIA-kanalallokering ej beslutad.
+
+**New feasibility priority in [Issue #14](https://github.com/Odourman/mellanrum/issues/14):** preserve recognizably-shaped full `P0` owl; test whether a **single `P1` in `NUSIZ1` far-copy mode ($04)** with two scanline `GRP1` writes can render **two different 8x8 glyphs** at fixed original source columns stoneX=4 and exitX=8 (4 *16 = 64 colorclocks). Need prove copy timing, +7/+11 original horizontal rendering offsets, same Y, dynamic owl/cursor X/Y, PF/Presence, 76-cycle lines, 4K ROM and regression. A candidate cursor on `M0` would share P0/owl color; this is no longer forbidden because palette is free. `NUSIZ1` also affects `M1` copies, so a cursor placed on M1 may ghost. This is an untested **hypothesis**, not feasibility PASS.
+
+The original product E9EA SHA, PR #4 Draft and independent Pachinko/raster/Verification status remain unchanged. This edit records DESIGN & TECHNICAL RESEARCH only, NOT new implementation authorization.
+
+## Senaste användarprecisering MEL-045 (2026-11-23)
+
+**De två mystiska tecknen ska ersätta både STEN och UTGÅNG visuellt.** Deras och markörens färg är **rödorange**. **Ugglans färg är öppen**, inte nödvändigtvis samma som trädens; det tidigare BL/PF-kamouflaget var bara en teknisk idé. Teknisk arkitektur jämförs nu utan påtvingad ugglefärg: P0/P1 fulla tecken + BL-uggla; P0/P1 fulla tecken + M1-uggla; alternativ som behåller stor P0-uggla och kombinerar PF/GRP/färgtrick måste prövas mot verkliga samtidigheter. Samtliga 30 trick i användarens uppladdade Let Me Out!-avhandling och original 30-tricksbilaga har granskats rådgivande, inte emulatortestats för Mellanrum. Se [beslut MEL-045](DECISIONS.md) och [tekniskt Issue #14](https://github.com/Odourman/mellanrum/issues/14).
+
+**Ingen förändring av PR #4 eller fryst E9EA-produktions-ROM.**
+
+## Nästa grafiska steg: separata förstudier utfärdade 2026-11-23
+
+- [GRAPHICS: rödorange sigill och 3 alternativa par, palett, pixelmasker, BL-uggla/M0-markör](https://github.com/Odourman/mellanrum/issues/13): **DESIGN STUDY ONLY / PENDING DELIVERABLE**.
+- [ROM DEVELOPMENT: självständig TIA-objekt-/färg-/rastergenomförbarhet av PF/BL/P0/P1/M0](https://github.com/Odourman/mellanrum/issues/14): **TECHNICAL FEASIBILITY ONLY / PENDING DELIVERABLE**. Disposable distinct-SHA diagnostic PoC allowed in own branch; production ROM source NOT authorized for modification.
+- MAIN ska granska konkreta 8×8-symbolpar, TIA-palett, kontrast, markör och den avsiktligt kamouflerade BL-ugglan i alla tre akter, samt teknisk cykel/4K-risk, **innan** användaren väljer konstverk och eventuell ny implementation auktoriseras.
+- Alternativa verkliga positionsbyten mellan stone/exit är ännu OPEN och skulle kräva nya rumslösningar. Befintlig PACHINKO SHA `e9ea87d3...`, utredning #12 och independent Verification fortsätter utan ändrad produktkod.
+
+## Kommande symbolestetik: godkänd designriktning, ej implementerad (2026-11-23)
+
+Användaren har valt **rödorange som gemensam färg för de två egna, mystiska tecknen och spelarens markör**; ugglan får vara avsiktligt svår att upptäcka och ska om möjligt dela skogens/trädens färg. Stenen/utgången föreslås bli två olika tecken utan utlagd betydelse. Nuvarande tekniska kandidat PF=träd, BL=uggla, P0/P1=tecken, M0=markör är **inte tekniskt verifierad eller godkänd för ROM-implementation**. Markören M0 skulle dela P0:s rödorange färg. Rödorange är användarens precisering och ersätter tidigare formulering enbart 'orange'; exakt NTSC-färgkod är ännu inte vald. Utvärdera sprite-silhuetter, återstående TIA-färgkopplingar, objektkollisioner, fulla 15-rums-kampanjens läsbarhet och rasterbudget innan tekniskt beslut.
+
+[MEL-044 i beslutsregistret](DECISIONS.md). Ingen position-/funktionsväxling av tecknen är beslutad. Fryst PR #4/E9EA oförändrad; Pachinko 2.0, rasterdiagnos #12 och independent Verification går på befintlig binär tills ett separat implementationbeslut fattas.
+
+## MAIN accepted uploaded Pachinko diagnostic report, reconciled with later evidence (2026-11-22)
+
+Read [MAIN latest report reconciliation](MAIN_PACHINKO_UPLOAD_RECONCILIATION_2026-11-22.md) before reusing older snapshot numbers:
+- User-supplied PACHINKO 2.0 report is a historical partial snapshot (3x real Stella full campaigns, 500 seeded, and in that particular branch Gopher raster NOT_RUN). **Other inspected GitHub native Gopher runs already provide two more real complete campaigns** and genuine raster measurements.
+- Five total 15/15 real-emulator automated controller-driven complete campaigns are evidenced across actual Gopher and Stella, same frozen E9EA SHA; still NOT human gameplay or all-rule verification.
+- Seeded matrix CI now shows **8/15 room shards SUCCESS, 7 unfinished**, each purportedly 100 sessions; MAIN downloaded a representative `room_12` original artifact 14777065231 and checked actual result JSON and ZIP CRC, 100 seeded 900-frame genuine Stella savestate sessions + 10k long run; do not claim MAIN independently opened every other completed shard. The 50k FRI original artifact 14776206366 was opened, CRC good and frame/video counts validated.
+- **New additional real raster evidence**: official Gopher2600 v0.57.2 Actions 45078641799 collected 95 stable frames reporting `total:261` (1 partial boot =20), confirming older pinned Gopher raster 261 observations. Independent actual Stella beam/scanline count still NOT_RUN. ROM cause and known 262 reference control unresolved, [diagnostic-only ROMDEV Issue #12](https://github.com/Odourman/mellanrum/issues/12) open; **no production-code fixes authorized**.
+- Submitted room screenshots continue to show stone and exit as thin vertical marks, a separate **art/readability concern** requiring GRAPHICS options + user's subsequent art acceptance, not automatically an implementation directive.
+- Overall release `BLOCKED`; full 15 x 100 matrix, actual game-rule oracle, audio listening, independent Verification #5 and hardware NOT YET complete; PR #4 remains DRAFT, no merge/release.
+
+## PACHINKO 2.0 genuine emulator intake – 2026-11-22
+
+[MAIN's complete raw-artifact review](MAIN_PACHINKO_2_0_E9EA_INTERIM_INTAKE_2026-11-22.md), exact frozen original ROM SHA `e9ea87d381bcf8da39ec055d7d6951ceff97b21d3a798addd10fbbe540c5e974` at unchanged Draft PR #4 HEAD `49eb168b17d0254d06cf50d87c60e8fb6016db6e`.
+
+- **Verified Gopher2600 real-controller 15/15 campaign twice**: [Actions 45077617532](https://github.com/Odourman/mellanrum/actions/runs/45077617532), artifacts 14776331457 and 14776331656, both ZIP CRC good; each 11,548 emulated frames, 166/166 actual read-only RAM mode/room/beat checkpoints, all 15 win states and coda→title, 15 original room PNGs. Gopher raw snapshots include pre-validation `result.json=INCONCLUSIVE` and post-validation `campaign_real_result.json=PASS`; label both stages, not false conflict in final manifest.
+- **Verified separate Stella/libretro real-controller 15/15 campaign three times**: [Actions 45078424709](https://github.com/Odourman/mellanrum/actions/runs/45078424709), artifact 14776451289 ZIP CRC good and 189/189 SHA manifest matches; each 11,420 emulated frames, deterministic all 15 room wins+coda, sampled Presence state III-03/04/05, 86 original first-run PNGs and emulator WAV. This is automated source-informed bot gameplay, not a human playtest. Replayed controller FIRE count metadata `0` is a diagnostic-counter anomaly for PACHINKO to explain; actual replay used controller event trace.
+- **Real raster FAIL:** Gopher `TV FRAME total: 261` across 119/119 stable frames ×2 and at 166 Gopher campaign checkpoints. 262-line target not met in native Gopher observations. Stella **has not reported native TIA scanline totals** and therefore cannot confirm/refute Gopher's reading; model 262 cannot supersede actual native 261. Provisional P1; [Issue #11](https://github.com/Odourman/mellanrum/issues/11) evidence; [ROM DEVELOPMENT separate diagnostic-only Issue #12](https://github.com/Odourman/mellanrum/issues/12) must isolate cross-emulator and known-good 262 reference before ROM patch proposal. **No product code edits authorized.**
+- **Real TIA WAV capture now partially evidenced:** [Gopher Actions 45078436099](https://github.com/Odourman/mellanrum/actions/runs/45078436099) artifact 14776068795 has 2 actual nonzero audio WAV tracks and quantitative results, ZIP CRC good; Stella campaign archive also contains emulator audio. Human listening, per-event AV accuracy, and original-hardware tests remain NOT_RUN.
+- **Full stress matrix remains outstanding:** all 1500 real seeded sessions and long 10k/room+50k FRI queued/in progress at latest checked GitHub run, not yet all validated by MAIN. Gopher replayed game state invariants beyond mode/room/beat incomplete; independent Verification Issue #5 NOT_RUN. No PACHINKO result is a release PASS. Maintain PACHINKO diagnostic PR #10 separated and original product PR #4 Draft/unmerged.
+
+## FINAL A/B candidate: verified intake, exact Pachinko target — 2026-11-22
+
+**Authoritative current developer candidate (not released)**: [MAIN received & independently hashed full final native DASM ROM](MAIN_FINAL_AB_ROM_INTAKE_2026-11-22.md), exactly `e9ea87d381bcf8da39ec055d7d6951ceff97b21d3a798addd10fbbe540c5e974`, 4096 bytes, PR #4 head `49eb168b17d0254d06cf50d87c60e8fb6016db6e`. GitHub Actions [native build 45075716636](https://github.com/Odourman/mellanrum/actions/runs/45075716636) SUCCESS, artifact 14775257125 and [Stella A/B 45075039996](https://github.com/Odourman/mellanrum/actions/runs/45075039996) SUCCESS artifact 14774798060; both extracted ROMs independently SHA-matched, ZIP CRC valid.
+
+- **MEL-037 A/B NOW IMPLEMENTED AND OBSERVED IN STELLA:** Only LEFT physical Difficulty A→Campaign, B→FRI; FIRE starts chosen mode, SELECT/joystick cannot change mode on title, RESET then FIRE re-reads hardware, midgame switching does not change mode, RIGHT difficulty irrelevant. Full single-word title `MELLANRUM` and no menu icons remain. Developer's 20/20 reference, 15/15 model witness, 225 seeded CPU runs and 262-line *developer model* pass.
+- **Evidence boundaries:** Stella A/B observations rely on timestamped keyboard events and 12 real production-ROM PNGs, *not* frame-indexed input replay or direct SWCHB/RAM debugger transcript. Two debugger attempts produced no readable register transcript. Original Presence glimpses from previous Issue #8 **instrumented variant ROMs** do not themselves prove the visual effect is reachable in a real 15-room full campaign.
+- **CURRENT NEXT ACTION:** [MAIN full execution order for PACHINKO 2.0](MAIN_TO_PACHINKO_2_0_FINAL_AB_E9EA_FULL_TEST_2026-11-22.md), [Issue #7](https://github.com/Odourman/mellanrum/issues/7). A/B implementation dependency is SATISFIED; earlier Stage0 documents that tell Pachinko to **wait** are now historical. Build and run real GitHub Actions emulator test harness on **this exact ROM identity**. Independent Verification [Issue #5](https://github.com/Odourman/mellanrum/issues/5) must separately test and decide. Old SHA evidence not carried forward.
+- **OUTSTANDING:** true frame-indexed all 15 rooms, actual raster/cycle counters, actual audio recording+human listening, original hardware and RetroN77 SKILL P1 test, independent verification. PAL NOT_IMPLEMENTED. NO MERGE/RELEASE.
+
+## Historik: tidigare uppskjutet A/B-beslut — nu implementerat enligt FINAL A/B ovan
+
+- **USER-APPROVED control design, NOT YET IMPLEMENTED:** vänstra fysiska Difficulty-reglaget används **exklusivt** för val av spelläge; **A = Kampanj (standard)** och **B = FRI SKOG**. Joystick och SELECT får inte byta spelläge; FIRE startar den hårdvaruvalda varianten, titelskärmen visar enbart `MELLANRUM`.
+- **Mekanisk begränsning:** ROM kan läsa Difficulty A/B, men kan inte flytta det fysiska reglaget till A. "Standard Kampanj" betyder normalt läge när A är inställt; om användaren har reglaget på B aktiveras B vid nästa start. Under pågående spel ska A/B inte tvinga ett oavsiktligt lägesbyte.
+- **WAIT:** användaren vill att ROM DEVELOPMENT först slutför befintlig Issue #8 (titel och Närvaro). MAIN ska ge ett separat nytt ändringsuppdrag efter leveransen och därefter uppdatera PACHINKO 2.0 till den resulterande SHA. Detta dokument ger ingen auktorisation att utöka pågående kodscope.
+
+## Developer title + Presence delivery (Issue #8), MAIN intake
+
+[MAIN technical/artistic intake](MAIN_ROMDEV_ISSUE8_INTAKE_2026-11-22.md) · [Developer original matrix at exact commit](https://github.com/Odourman/mellanrum/blob/eea14339010306de635a8c6238e242b76b28cc64/docs/ISSUE8_TEST_MATRIX_2026-11-22.md) · [Stella Actions](https://github.com/Odourman/mellanrum/actions/runs/45073465951).
+
+- PR #4 is Draft/open/unmerged at `eea14339010306de635a8c6238e242b76b28cc64`. Main downloaded native DASM developer artifact `14773519887`; archive CRC verified, ROM 4096 bytes, SHA256 `a9531d5bbbff033711fbe54f8688b8e0259640e0a9a284c8ab585eea415c0bd5`. Intermediate `d1005a...` and old `ec791...` are superseded product candidates, never retarget old Pachinko runs.
+- Main downloaded actual Stella evidence artifact `14774191179`; title now reads exactly **MELLANRUM** on one line, with nonverbal mode icons. Geometric partial Presence is visibly rendered in III-03/04/05 through **instrumented Reset-only test-variant ROMs** (not native 15-room production ROM route). No physics changed reported by ROMDEV; MAIN has not independently audited all source/oracle.
+- Actual emulator playthrough 15/15, full beam cycles, audible review, PAL, hardware and independent Verification remain NOT_RUN/PENDING. Issue #8 implementation developer reception **is not** independent release approval.
+- **New post-#8 order** [hardware A/B issue #9](https://github.com/Odourman/mellanrum/issues/9): LEFT Difficulty A=Campaign (recommended normal), B=FRI SKOG; only console physical A/B selects; joystick and SELECT must not change mode, FIRE starts switch selection. The previous text-free **selectable icons must no longer form a navigable menu**. Read the hardware SWCHB bit 6, preserve running mode while A/B toggles; mechanical default A cannot be software-forced. [Full directive](MAIN_TO_ROMDEV_AB_HARDWARE_ONLY_2026-11-22.md).
+- **PACHINKO 2.0** diagnostic infrastructure may start now under [STAGE0 test order](MAIN_TO_PACHINKO_2_0_POST_ISSUE8_STAGE0_FINAL_GATE_2026-11-22.md); full-game final system stress must freeze **the next immutable A/B ROM SHA after #9**, and independent Verification must use the same next SHA. No release/PR merge authorization given.
+
+## Nya användarbeslut: titel, Närvaron och fullständig Pachinko 2.0-testning (2026-11-22)
+
+- ROM DEVELOPMENT har **uttrycklig ny implementationsauktorisation** för att titeln ska visa exakt ett läsbart ord **MELLANRUM**, utan andra textord (men med valbar kampanj/FRI SKOG), och för att Närvaron ska skymtas tillfälligt som en **ofullständig oidentifierbar silhuett av negativt rum mellan träden**. Ingen traditionell monstersprite, egen AI, collision eller ändrad V5.1-tidsregel. [ROM order](MAIN_TO_ROMDEV_TITLE_AND_PRESENCE_2026-11-22.md) · [Issue #8](https://github.com/Odourman/mellanrum/issues/8).
+- PACHINKO 2.0 ska **bygga och köra GitHub Actions-driven komplett diagnostisk matris** för nästa verkliga ROM-SHA: verifierbart **frame-indexerad joystickreplay** (inte bara `xdotool sleep`), alla 15 rum i riktig emulator, grafik/TIA, riktiga WAV-filer och ljudanalyser, långkörning, slump-/edge-case-populationer, rapporter och reproducerbara SHA-bundna artefakter. [Full testorder](MAIN_TO_PACHINKO_2_0_FULL_COVERAGE_2026-11-22.md) · [Issue #7](https://github.com/Odourman/mellanrum/issues/7).
+- **Föregående Pachinko** hade 2 400 rapporterade modellkörningar och en verklig [Stella Actions-run](https://github.com/Odourman/mellanrum/actions/runs/45069826844), som installerade DASM/Stella/Xvfb/xdotool, körde 52 grovtidsstyrda knappar, fångade 13 PNG, men använde `SDL_AUDIODRIVER=dummy` och gjorde inte fullspel eller exakt frame-replay. Därför var det `PARTIAL_WITH_EVIDENCE`, inte en misslyckad åtgärd eller release-PASS.
+- **Viktigt tidsberoende:** PR #4 står ännu på gammal produkt-SHA `8bdecde79a6bc1ecb804484d5d257f4f1a99b052` och har inte mergats. Inga av nya användarändringar eller ny fullsystemsuite är utförda. Efter kodändring får utvecklaren ett **nytt** ROM-hash och Pachinko/Verification måste testa den nya kandidaten. Alla tidigare gröna tester gäller endast äldre ROM-bytes.
+- **Grenser:** PACHINKO får skriva testinfrastruktur och GitHub Actions-workflows i isolerad diagnostikgren, men inte produktionskoden eller oberoende slutbedömning. GitHub Actions kan kontrollera vågformsdata och automatiska pixel/cykelmått; mänsklig upplevelse och ljudlyssning kräver faktisk granskare och får inte bedömas automatiskt från CI.
+
+## What was actually checked by MAIN
+
+- [PR #4](https://github.com/Odourman/mellanrum/pull/4): 31 changed files, entire V5.1 game logic candidate, original game maps/data, 6507 assembler, tests, CI workflows, reports.
+- [Current-head native DASM CI](https://github.com/Odourman/mellanrum/actions/runs/45064977045): `SUCCESS` at exact head. Job logs show 4096-byte ROM, native DASM byte equality to independent developer subset assembler, V5.1 Python tests 20/20 and ROM-model comparisons 15/15 plus 225 random runs / 4352 ticks and developer raster checks.
+- **MAIN independently downloaded and hashed the native Actions ROM bytes**: SHA-256 `ec791333da37613ec99ea70b2a983ecc1666b4e576211ece41a8e40bd14cbaed`; size 4,096; reset vector `$F000`; Stella reported NTSC / 4K.
+- [Current-head Stella boot smoke](https://github.com/Odourman/mellanrum/actions/runs/45064977006): `SUCCESS`; extracted and examined four nonblank 320×228 original Stella PNG captures of title and gameplay. This supports a genuine Stella boot/title/snapshot smoke only; **not gameplay verification of all rooms or pixel/raster/sound fidelity**.
+- Development source integrity (GRAPHICS 116/116 manifest, 25 8×8 mask records, 15 original rooms, 20/20 Python, 15/15 original room solutions) is documented in [developer source provenance](https://github.com/Odourman/mellanrum/blob/romdev/fullgame-20261122/docs/PROVENANCE.md). That original ZIP validation was **performed by ROM DEVELOPMENT and reported to MAIN**, not independently repeated by MAIN.
+
+## PACHINKO stress test received – 2026-11-22
+
+[Full Pachinko report](PACHINKO_STRESS_TEST_REPORT_2026-11-22.md) · [MAIN's measured intake and caveats](MAIN_PACHINKO_INTAKE_2026-11-22.md) · [diagnostic issue #6](https://github.com/Odourman/mellanrum/issues/6).
+
+**Reported by PACHINKO:** 2,400 source-guided model runs / 69,747 completed owl ticks / 36,067 observed states / 44,438 transitions; zero modeled ROM/reference mismatches; 152 adversarial modeled cases; 17,600 short modeled frames plus 19,080 long FRI SKOG frames; no newly confirmed product defect. The full 150-entry result ZIP with 149 payload hashes is **not present in MAIN** and those totals are *not* a new MAIN independent reproduction.
+
+**MAIN checked directly:** [Stella diagnostic workflow 45069826844](https://github.com/Odourman/mellanrum/actions/runs/45069826844) is `SUCCESS`, diagnostic commit `e6e8f3047d2006418fee0e93a01fb918b7d6e186`; compare with frozen product `8bdecde...` changed **only one workflow file**. Downloaded artifact `14772668727`, SHA `bc3e21cb2d981b257d9f9a9d28f0f99592ea56993102dc42d15da5d32c41437f`: exactly 4 KiB ROM with expected hash `ec791333da37613ec99ea70b2a983ecc1666b4e576211ece41a8e40bd14cbaed`, 13 original PNG / 12 distinct, 52 logged taps, 15/15 artifact SHA manifest entries, ZIP CRC valid. This is genuine but **coarsely timed** Stella observation, not 15 real joystick wins, TIA timing certification or subjective audio.
+
+**Disposition:** `DIAGNOSTIC_PARTIAL_WITH_EVIDENCE`; `NO_NEW_CONFIRMED_BUG_WITHIN_EXECUTED_SCOPE`; `INDEPENDENT_VERIFICATION_PENDING`. Keep PR #4 Draft/open; no merge/release. Verification Issue #5 has been updated with these findings. Artistically intended single-tree coda and full graphical fidelity still require their own review.
+
+## MAIN verdict / next action
+
+**Accepted for independent Verification only.** Request is recorded in [Issue #5](https://github.com/Odourman/mellanrum/issues/5), with [exact scope and acceptance matrix](MAIN_TO_VERIFICATION_PR4_2026-11-22.md). The [development issue #2](https://github.com/Odourman/mellanrum/issues/2) and [PR #4](https://github.com/Odourman/mellanrum/pull/4) remain open as applicable.
+
+Verification should use immutable commit and ROM SHA, rebuild DASM cleanly, replay all 15 rooms using actual frame-level joystick input in a real Atari emulator, check input/echo/phase/Presence, TIA registers and long-run 262-line budget, watch title/intermediate/coda assets and both audio channels. PAL and real hardware are `NOT_IMPLEMENTED/NOT_RUN` unless independently tested.
+
+## Deliberate developer design divergences that require review
+
+- 4 KiB standard cartridge versus original 16 KiB F6 *provisional technical hypothesis*.
+- Simplified mirrored abbreviated title, coda still uses ordinary forest rather than planned single-tree reduction, omitted optional Presence local PF seam and M1 chisel, reduced animation and transitions, FRI SKOG uses four source Act III geometries.
+- These do not automatically invalidate model behavior but **must not silently be called full GRAPHICS visual conformance**. Evaluate with GRAPHICS/user if important.
+
+## Authority and historical decisions
+
+Project identity: [GitHub](https://github.com/Odourman/mellanrum) and [Drive folder](https://drive.google.com/drive/folders/1rO3ZTTBgyZZhqOx1WCxevM6sE3CrvUcl). User's full-game authorization was passed to ROM DEVELOPMENT in [full-game order](ROM_DEVELOPMENT_FULL_GAME_ORDER_2026-11-22.md). GAMEPLAN baseline V5.1 and `GITTERSKOG / BILDMELLANRUM` visual direction are implementation targets. Historic G0 source access limitations are documented in [V5.1 review](MAIN_V5_1_REVIEW_2026-11-22.md) and [Graphics intake](MAIN_GRAPHICS_V5_1_INTAKE_2026-11-22.md); the later developer's own source-validation does not make MAIN's earlier claims of inability false.
+
+**Evidence status:** `DASM_BUILD_PASS`, `MAIN_ROM_HASH_MATCH`, `DEVELOPER_MODEL_PASS`, `PACHINKO_REPORTED_MODEL_PARITY_PASS`, `PACHINKO_STELLA_DIAGNOSTIC_ARTIFACT_CHECKED`, `PACHINKO_PARTIAL_WITH_EVIDENCE`, `FULL_REAL_EMULATOR_GAMEPLAY_NOT_RUN`, `AUDIO_LISTEN_NOT_RUN`, `HARDWARE_NOT_RUN`, `PAL_NOT_IMPLEMENTED`, `INDEPENDENT_VERIFICATION_NOT_RUN`. Main has not merged or released any ROM.

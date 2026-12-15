@@ -1,0 +1,58 @@
+{
+  "archive": "MELLANRUM_V6_M1_EVIDENCE.zip",
+  "bytes": 37316891,
+  "sha256": "4dba5c177f0155b9114f76945540dbff0be124d44d308cfe780838e5cb5d2955",
+  "payload_files": 1184,
+  "manifest_sha256": "6710436b2d3f1e961a463b616dc36921e9c7a019786885d885132859b9e1b6bc",
+  "all_crc_and_sha_verified": true,
+  "parts": [
+    {
+      "name": "MELLANRUM_V6_M1_EVIDENCE.zip.part000",
+      "readback_name": "MELLANRUM_V6_M1_EVIDENCE.zip.part000",
+      "drive_id": "1fz92CihGEPGmp2cdW26qtjZcjhjQOOh9",
+      "url": "https://drive.google.com/file/d/1fz92CihGEPGmp2cdW26qtjZcjhjQOOh9/view",
+      "bytes": 19000000,
+      "sha256": "89c47a6e341959e70a08582160c96b6eeb38241606ba06aa51723dd8845c9743",
+      "actual_readback_verified": true
+    },
+    {
+      "name": "MELLANRUM_V6_M1_EVIDENCE.zip.part001",
+      "readback_name": "MELLANRUM_V6_M1_EVIDENCE.zip.part001.bin",
+      "drive_id": "1d9SJPU5PXK87ULkZbar6InIQOsjWzdh2",
+      "url": "https://drive.google.com/file/d/1d9SJPU5PXK87ULkZbar6InIQOsjWzdh2/view",
+      "bytes": 18316891,
+      "sha256": "159b0255e0ad51b223b4e96b6adb892589e6f529214dfd98a8c6d43a788dd8aa",
+      "actual_readback_verified": true
+    }
+  ],
+  "actual_reassembled_sha256": "4dba5c177f0155b9114f76945540dbff0be124d44d308cfe780838e5cb5d2955",
+  "restore_command": "cat MELLANRUM_V6_M1_EVIDENCE.zip.part000 MELLANRUM_V6_M1_EVIDENCE.zip.part001 > MELLANRUM_V6_M1_EVIDENCE.zip (rename downloaded .bin suffix if present)",
+  "media": {
+    "MELLANRUM_BPLUS_V6_M1.bin": {
+      "drive_id": "1-vDajlDfJgLMIEbt-OGruDk1aiyR9qOd",
+      "url": "https://drive.google.com/file/d/1-vDajlDfJgLMIEbt-OGruDk1aiyR9qOd/view",
+      "sha256": "bac2ea7cf901d0ca9f671b2398af5a3915f1f1be2c33bb18527b3131cac65ca3",
+      "bytes": 16384,
+      "actual_readback_verified": true
+    },
+    "MELLANRUM_V6_M1_AUDIO_AB.zip": {
+      "drive_id": "1FFmzOS2IXqETeY7uJcj-5C4uxPYMWw7x",
+      "url": "https://drive.google.com/file/d/1FFmzOS2IXqETeY7uJcj-5C4uxPYMWw7x/view",
+      "sha256": "57c88619721377e4ea91875af15fd0ccb80d5f25baf1f86bc6f7214969dbb900",
+      "bytes": 890371,
+      "actual_readback_verified": true
+    },
+    "MELLANRUM_BPLUS_V6_M1_LONGPLAY.mp4": {
+      "drive_id": "1uXCELIjHyOkTPxyizicJeEAIHDmN1edz",
+      "url": "https://drive.google.com/file/d/1uXCELIjHyOkTPxyizicJeEAIHDmN1edz/view",
+      "sha256": "b995e01b4b6b5155c057d37371da9de511ef28a9ca81f575d586c880f85bf621",
+      "bytes": 7254080,
+      "actual_readback_verified": true
+    }
+  },
+  "source_commit": "ba8c951c09ea37e6f51e234e6dc16a12c013f3df",
+  "test_commit": "c890df4e07ca1694f3eb8de883705fb7dd7f9d3b",
+  "base_source": "2d90c880ecbcbaa2d13c74b139ccafc25b8080f5",
+  "ci_run": 49254389884,
+  "status": "MELODY_VOLUME_ONLY_PASS / TARGETED_NATIVE_PASS_BOUNDED / MAIN_LISTENING_REVIEW_REQUIRED"
+}

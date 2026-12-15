@@ -1,0 +1,1806 @@
+[
+  {
+    "label": "06_peak_0",
+    "kind": "peak",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f0000000120000001e7200000f07010000000000000000000000000000000000000012010000010000000000000000280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 18,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "10B_peak_0",
+    "kind": "peak",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000001e00000036720000071d03000000000000000000000000000000000000001e010000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "15B_peak_0",
+    "kind": "peak",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000001e00000054a200002a2503000000000000000000000000000000000000001e030000000000000000000000280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "06_tail_01",
+    "kind": "tail",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 1,
+    "ram": "0f07010605050000000000f0000002010000001e7200000f07010000000000000000000000000000000000000001050000010000000000000000280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 1,
+    "mode": "tail",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "06_contact",
+    "kind": "guard",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f0000000120000001e7200000f07010000000000000000000000000000000000000312010000010000000000000000280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 18,
+    "mode": "contact",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "10B_tail_01",
+    "kind": "tail",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 1,
+    "ram": "071d030b09090000000000f00000020100000036720000071d030000000000000000000000000000000000000001050000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 1,
+    "mode": "tail",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "10B_contact",
+    "kind": "guard",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000001e00000036720000071d03000000000000000000000000000000000000031e010000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "contact",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "15B_contact",
+    "kind": "guard",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000001e00000054a200002a2503000000000000000000000000000000000000031e030000000000000000000000280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "contact",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "01_ordinary_0",
+    "kind": "ordinary",
+    "room": "01",
+    "pose": [
+      0,
+      4,
+      0
+    ],
+    "phase": 0,
+    "ram": "0004000300000000000000f00000000000000000b200000004000000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      88,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "02_ordinary_0",
+    "kind": "ordinary",
+    "room": "02",
+    "pose": [
+      0,
+      14,
+      2
+    ],
+    "phase": 0,
+    "ram": "000e020c01010000000000f00000000000000006b20000000e020000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      120,
+      32
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "03_ordinary_0",
+    "kind": "ordinary",
+    "room": "03",
+    "pose": [
+      14,
+      28,
+      3
+    ],
+    "phase": 0,
+    "ram": "0e1c031e02020000000000f0000000000000000cb200000e1c030000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      120,
+      32
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "04_ordinary_0",
+    "kind": "ordinary",
+    "room": "04",
+    "pose": [
+      0,
+      4,
+      0
+    ],
+    "phase": 0,
+    "ram": "0004000b03030000000000f00000000000000012b200000004000000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      88,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "05_ordinary_0",
+    "kind": "ordinary",
+    "room": "05",
+    "pose": [
+      7,
+      3,
+      3
+    ],
+    "phase": 0,
+    "ram": "0703031a04040000000000f00000000000000018b200000703030000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      72,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "06_ordinary_0",
+    "kind": "ordinary",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f0000000000000001e7200000f07010000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "07B_ordinary_0",
+    "kind": "ordinary",
+    "room": "07B",
+    "pose": [
+      28,
+      5,
+      2
+    ],
+    "phase": 0,
+    "ram": "1c05022e06060000000000f000000000000000247200001c05020000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      88,
+      96
+    ],
+    "p1": [
+      104,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "08_ordinary_0",
+    "kind": "ordinary",
+    "room": "08",
+    "pose": [
+      38,
+      28,
+      0
+    ],
+    "phase": 0,
+    "ram": "261c001207070000000000f0000000000000002a720000261c000000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      120,
+      128
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "09_ordinary_0",
+    "kind": "ordinary",
+    "room": "09",
+    "pose": [
+      7,
+      47,
+      1
+    ],
+    "phase": 0,
+    "ram": "072f011308080000000000f00000000000000030720000072f010000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      136,
+      160
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "10B_ordinary_0",
+    "kind": "ordinary",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000000000000036720000071d030000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "11B_ordinary_0",
+    "kind": "ordinary",
+    "room": "11B",
+    "pose": [
+      17,
+      16,
+      2
+    ],
+    "phase": 0,
+    "ram": "1110021b0a0a0000000000f0000000000000003ca200001110020000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      40,
+      64
+    ],
+    "p1": [
+      24,
+      64
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "12_ordinary_0",
+    "kind": "ordinary",
+    "room": "12",
+    "pose": [
+      26,
+      0,
+      1
+    ],
+    "phase": 0,
+    "ram": "1a00011e0b0b0000000000f00000000000000042a200001a00010000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      56,
+      96
+    ],
+    "p1": [
+      24,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "13_ordinary_0",
+    "kind": "ordinary",
+    "room": "13",
+    "pose": [
+      12,
+      23,
+      3
+    ],
+    "phase": 0,
+    "ram": "0c17031c0c0c0000000000f00000000000000048a200000c17030000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      88,
+      32
+    ],
+    "p1": [
+      136,
+      64
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "14B_ordinary_0",
+    "kind": "ordinary",
+    "room": "14B",
+    "pose": [
+      8,
+      44,
+      2
+    ],
+    "phase": 0,
+    "ram": "082c02140d0d0000000000f0000000000000004ea20000082c020000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      24,
+      32
+    ],
+    "p1": [
+      88,
+      160
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "15B_ordinary_0",
+    "kind": "ordinary",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000000000000054a200002a25030000000000000000000000000000000000000000010000010000000000000000280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_contact_01_0",
+    "kind": "contact",
+    "room": "01",
+    "ram": "100400030000c600010800d00100020004000000b204000004000500f700f80600001858d0050001000800000c000100000108000000000000002c0008",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "source_state": [
+      0,
+      4,
+      0
+    ],
+    "direction": "S",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_death_01_0",
+    "kind": "death",
+    "room": "01",
+    "ram": "100400030000c600010400f00100020004000000b204000804000500f700f8062c001858f00a0001000800220000010000000800000000000000200a08",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "death_timer": 34,
+    "source_state": [
+      0,
+      4,
+      0
+    ],
+    "direction": "S",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_contact_05_0",
+    "kind": "contact",
+    "room": "05",
+    "ram": "1320021a0404c600010800e00300020020000018b220022b20020520f77cf81ea0804818e0050008000800001400010000011000000000000600030008",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "source_state": [
+      43,
+      32,
+      2
+    ],
+    "direction": "N",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_death_05_0",
+    "kind": "death",
+    "room": "05",
+    "ram": "1320021a0404c600010400f00300020020000018b220021b2002053ef700fa1e54804818f00a0008000800220000010000001000000000000700210a08",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "death_timer": 34,
+    "source_state": [
+      43,
+      32,
+      2
+    ],
+    "direction": "N",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_contact_10B_0",
+    "kind": "contact",
+    "room": "10B",
+    "ram": "2224030b0909c600010800e003000200240000367224032a24030520f700f93ca0803858e0050004000800000400010000010000000000000600170008",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "source_state": [
+      42,
+      36,
+      3
+    ],
+    "direction": "N",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_death_10B_0",
+    "kind": "death",
+    "room": "10B",
+    "ram": "2224030b0909c600010400f003000200240000367224032a24030590f700f93c94803858f00a0004000800220000010000000000000000000600130a08",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "death_timer": 34,
+    "source_state": [
+      42,
+      36,
+      3
+    ],
+    "direction": "N",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_contact_15B_0",
+    "kind": "contact",
+    "room": "15B",
+    "ram": "190b001b0e0ec400010400b0020002000b000054a20b001f0b000500f700f85a60208848b00500020006000016000100000114000000000000002c0004",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "source_state": [
+      31,
+      11,
+      0
+    ],
+    "direction": "W",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_death_15B_0",
+    "kind": "death",
+    "room": "15B",
+    "ram": "190b001b0e0ec400010200f0020002000b000054a20b001a0b00057cf700f85a60203448f00a0002000600220000010000001400000000000000160a04",
+    "p0": [],
+    "p1": [],
+    "phase": 0,
+    "death_timer": 34,
+    "source_state": [
+      31,
+      11,
+      0
+    ],
+    "direction": "W",
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "prior_coda_trace_0",
+    "kind": "coda",
+    "room": "15B",
+    "ram": "1b19021b0e0ec401000000f0020225001b000454a21a021b19020500f700fa5a60604828f00e0202000600000100010001001900b004000000000d0504",
+    "p0": [],
+    "p1": [],
+    "countdown": 1200,
+    "timer": 0,
+    "mode": "prior",
+    "source": "pixel_cases.json"
+  },
+  {
+    "label": "03_ordinary_0_sustain_1",
+    "kind": "ordinary",
+    "room": "03",
+    "pose": [
+      14,
+      28,
+      3
+    ],
+    "phase": 0,
+    "ram": "0e1c031e02020000000000f0000000000040000ca200000e1c030000000000000000000000000000000000000000010000010000000000000002280000",
+    "p0": [
+      120,
+      32
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "03_ordinary_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "03_ordinary_0_sustain_2",
+    "kind": "ordinary",
+    "room": "03",
+    "pose": [
+      14,
+      28,
+      3
+    ],
+    "phase": 0,
+    "ram": "0e1c031e02020000000000f0000000000080000c9400000e1c03000000000000000000000000000000000000000001000001000000000000000a280000",
+    "p0": [
+      120,
+      32
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "03_ordinary_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 10
+  },
+  {
+    "label": "03_ordinary_0_sustain_3",
+    "kind": "ordinary",
+    "room": "03",
+    "pose": [
+      14,
+      28,
+      3
+    ],
+    "phase": 0,
+    "ram": "0e1c031e02020000000000f00000000100e8000c8400000e1c03000000000000000000000000000000000000000001000001000000000000000f280000",
+    "p0": [
+      120,
+      32
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "03_ordinary_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 15
+  },
+  {
+    "label": "04_ordinary_0_sustain_1",
+    "kind": "ordinary",
+    "room": "04",
+    "pose": [
+      0,
+      4,
+      0
+    ],
+    "phase": 0,
+    "ram": "0004000b03030000000000f00000000000580012a200000004000000000000000000000000000000000000000000010000010000000000000002280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      88,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "04_ordinary_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "04_ordinary_0_sustain_2",
+    "kind": "ordinary",
+    "room": "04",
+    "pose": [
+      0,
+      4,
+      0
+    ],
+    "phase": 0,
+    "ram": "0004000b03030000000000f000000000008000129400000004000000000000000000000000000000000000000000010000010000000000000007280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      88,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "04_ordinary_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 7
+  },
+  {
+    "label": "04_ordinary_0_sustain_3",
+    "kind": "ordinary",
+    "room": "04",
+    "pose": [
+      0,
+      4,
+      0
+    ],
+    "phase": 0,
+    "ram": "0004000b03030000000000f00000000100e80012840000000400000000000000000000000000000000000000000001000001000000000000000c280000",
+    "p0": [
+      24,
+      0
+    ],
+    "p1": [
+      88,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "04_ordinary_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 12
+  },
+  {
+    "label": "05_ordinary_0_sustain_1",
+    "kind": "ordinary",
+    "room": "05",
+    "pose": [
+      7,
+      3,
+      3
+    ],
+    "phase": 0,
+    "ram": "0703031a04040000000000f00000000000780018a200000703030000000000000000000000000000000000000000010000010000000000000002280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      72,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "05_ordinary_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "05_ordinary_0_sustain_2",
+    "kind": "ordinary",
+    "room": "05",
+    "pose": [
+      7,
+      3,
+      3
+    ],
+    "phase": 0,
+    "ram": "0703031a04040000000000f000000000009800189400000703030000000000000000000000000000000000000000010000010000000000000006280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      72,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "05_ordinary_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "05_ordinary_0_sustain_3",
+    "kind": "ordinary",
+    "room": "05",
+    "pose": [
+      7,
+      3,
+      3
+    ],
+    "phase": 0,
+    "ram": "0703031a04040000000000f00000000100e800188400000703030000000000000000000000000000000000000000010000010000000000000008280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      72,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "05_ordinary_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 8
+  },
+  {
+    "label": "06_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f0000000120041001e8200000f07010000000000000000000000000000000000000012010000010000000000000002280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 18,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "06_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "06_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f00000001200a9001e9200000f07010000000000000000000000000000000000000012010000010000000000000007280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 18,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "06_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 7
+  },
+  {
+    "label": "06_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "06",
+    "pose": [
+      15,
+      7,
+      1
+    ],
+    "phase": 0,
+    "ram": "0f07010605050000000000f00000001200d9001e6400000f0701000000000000000000000000000000000000001201000001000000000000000d280000",
+    "p0": [
+      136,
+      32
+    ],
+    "p1": [
+      136,
+      0
+    ],
+    "wing": 0,
+    "timer": 18,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "06_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 13
+  },
+  {
+    "label": "07B_ordinary_0_sustain_1",
+    "kind": "ordinary",
+    "room": "07B",
+    "pose": [
+      28,
+      5,
+      2
+    ],
+    "phase": 0,
+    "ram": "1c05022e06060000000000f000000000006100248200001c05020000000000000000000000000000000000000000010000010000000000000002280000",
+    "p0": [
+      88,
+      96
+    ],
+    "p1": [
+      104,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "07B_ordinary_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "07B_ordinary_0_sustain_2",
+    "kind": "ordinary",
+    "room": "07B",
+    "pose": [
+      28,
+      5,
+      2
+    ],
+    "phase": 0,
+    "ram": "1c05022e06060000000000f000000000008100249200001c05020000000000000000000000000000000000000000010000010000000000000006280000",
+    "p0": [
+      88,
+      96
+    ],
+    "p1": [
+      104,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "07B_ordinary_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "07B_ordinary_0_sustain_3",
+    "kind": "ordinary",
+    "room": "07B",
+    "pose": [
+      28,
+      5,
+      2
+    ],
+    "phase": 0,
+    "ram": "1c05022e06060000000000f00000000100d900246400001c05020000000000000000000000000000000000000000010000010000000000000009280000",
+    "p0": [
+      88,
+      96
+    ],
+    "p1": [
+      104,
+      0
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "07B_ordinary_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 9
+  },
+  {
+    "label": "08_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "08",
+    "pose": [
+      38,
+      28,
+      0
+    ],
+    "phase": 0,
+    "ram": "261c001207070000000000f0000000180041002a820000261c000000000000000000000000000000000000000018010000010000000000000002280000",
+    "p0": [
+      120,
+      128
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "08_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "08_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "08",
+    "pose": [
+      38,
+      28,
+      0
+    ],
+    "phase": 0,
+    "ram": "261c001207070000000000f00000001800e1002a640000261c000000000000000000000000000000000000000018010000010000000000000006280000",
+    "p0": [
+      120,
+      128
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "08_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 6
+  },
+  {
+    "label": "08_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "08",
+    "pose": [
+      38,
+      28,
+      0
+    ],
+    "phase": 0,
+    "ram": "261c001207070000000000f0000000180089002a920000261c00000000000000000000000000000000000000001801000001000000000000000b280000",
+    "p0": [
+      120,
+      128
+    ],
+    "p1": [
+      88,
+      96
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "08_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 11
+  },
+  {
+    "label": "09_ordinary_0_sustain_1",
+    "kind": "ordinary",
+    "room": "09",
+    "pose": [
+      7,
+      47,
+      1
+    ],
+    "phase": 0,
+    "ram": "072f011308080000000000f00000000000610030820000072f010000000000000000000000000000000000000000010000010000000000000002280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      136,
+      160
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "09_ordinary_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "09_ordinary_0_sustain_3",
+    "kind": "ordinary",
+    "room": "09",
+    "pose": [
+      7,
+      47,
+      1
+    ],
+    "phase": 0,
+    "ram": "072f011308080000000000f00000000100c10030640000072f010000000000000000000000000000000000000000010000010000000000000006280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      136,
+      160
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "09_ordinary_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 6
+  },
+  {
+    "label": "09_ordinary_0_sustain_2",
+    "kind": "ordinary",
+    "room": "09",
+    "pose": [
+      7,
+      47,
+      1
+    ],
+    "phase": 0,
+    "ram": "072f011308080000000000f00000000000890030920000072f010000000000000000000000000000000000000000010000010000000000000007280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      136,
+      160
+    ],
+    "wing": 0,
+    "timer": 0,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "09_ordinary_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 7
+  },
+  {
+    "label": "10B_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000001e00410036820000071d03000000000000000000000000000000000000001e010000010000000000000002280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "10B_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "10B_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000001e00a10036920000071d03000000000000000000000000000000000000001e010000010000000000000006280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "10B_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "10B_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "10B",
+    "pose": [
+      7,
+      29,
+      3
+    ],
+    "phase": 0,
+    "ram": "071d030b09090000000000f00000001e00d90036640000071d03000000000000000000000000000000000000001e01000001000000000000001d280000",
+    "p0": [
+      136,
+      0
+    ],
+    "p1": [
+      104,
+      96
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "10B_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 29
+  },
+  {
+    "label": "11B_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "11B",
+    "pose": [
+      17,
+      16,
+      2
+    ],
+    "phase": 0,
+    "ram": "1110021b0a0a0000000000f0000000240042003c9200001110020000000000000000000000000000000000000024030000000000000000000002280000",
+    "p0": [
+      40,
+      64
+    ],
+    "p1": [
+      24,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "11B_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "11B_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "11B",
+    "pose": [
+      17,
+      16,
+      2
+    ],
+    "phase": 0,
+    "ram": "1110021b0a0a0000000000f00000002400a2003c9400001110020000000000000000000000000000000000000024030000000000000000000006280000",
+    "p0": [
+      40,
+      64
+    ],
+    "p1": [
+      24,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "11B_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "11B_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "11B",
+    "pose": [
+      17,
+      16,
+      2
+    ],
+    "phase": 0,
+    "ram": "1110021b0a0a0000000000f00000002400ca003c840000111002000000000000000000000000000000000000002403000000000000000000000b280000",
+    "p0": [
+      40,
+      64
+    ],
+    "p1": [
+      24,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "11B_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 11
+  },
+  {
+    "label": "12_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "12",
+    "pose": [
+      26,
+      0,
+      1
+    ],
+    "phase": 0,
+    "ram": "1a00011e0b0b0000000000f000000018007200429200001a00010000000000000000000000000000000000000018030000000000000000000002280000",
+    "p0": [
+      56,
+      96
+    ],
+    "p1": [
+      24,
+      0
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "12_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "12_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "12",
+    "pose": [
+      26,
+      0,
+      1
+    ],
+    "phase": 0,
+    "ram": "1a00011e0b0b0000000000f00000001800d200428400001a00010000000000000000000000000000000000000018030000000000000000000006280000",
+    "p0": [
+      56,
+      96
+    ],
+    "p1": [
+      24,
+      0
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "12_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 6
+  },
+  {
+    "label": "12_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "12",
+    "pose": [
+      26,
+      0,
+      1
+    ],
+    "phase": 0,
+    "ram": "1a00011e0b0b0000000000f000000018008a00429400001a0001000000000000000000000000000000000000001803000000000000000000000d280000",
+    "p0": [
+      56,
+      96
+    ],
+    "p1": [
+      24,
+      0
+    ],
+    "wing": 0,
+    "timer": 24,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "12_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 13
+  },
+  {
+    "label": "13_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "13",
+    "pose": [
+      12,
+      23,
+      3
+    ],
+    "phase": 0,
+    "ram": "0c17031c0c0c0000000000f000000024004a00489200000c17030000000000000000000000000000000000000024030000000000000000000002280000",
+    "p0": [
+      88,
+      32
+    ],
+    "p1": [
+      136,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "13_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "13_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "13",
+    "pose": [
+      12,
+      23,
+      3
+    ],
+    "phase": 0,
+    "ram": "0c17031c0c0c0000000000f00000002400ea00488400000c17030000000000000000000000000000000000000024030000000000000000000006280000",
+    "p0": [
+      88,
+      32
+    ],
+    "p1": [
+      136,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "13_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 6
+  },
+  {
+    "label": "13_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "13",
+    "pose": [
+      12,
+      23,
+      3
+    ],
+    "phase": 0,
+    "ram": "0c17031c0c0c0000000000f000000024008a00489400000c1703000000000000000000000000000000000000002403000000000000000000000a280000",
+    "p0": [
+      88,
+      32
+    ],
+    "p1": [
+      136,
+      64
+    ],
+    "wing": 0,
+    "timer": 36,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "13_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 10
+  },
+  {
+    "label": "14B_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "14B",
+    "pose": [
+      8,
+      44,
+      2
+    ],
+    "phase": 0,
+    "ram": "082c02140d0d0000000000f0000000280042004e920000082c020000000000000000000000000000000000000028030000000000000000000002280000",
+    "p0": [
+      24,
+      32
+    ],
+    "p1": [
+      88,
+      160
+    ],
+    "wing": 0,
+    "timer": 40,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "14B_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "14B_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "14B",
+    "pose": [
+      8,
+      44,
+      2
+    ],
+    "phase": 0,
+    "ram": "082c02140d0d0000000000f00000002800a2004e940000082c020000000000000000000000000000000000000028030000000000000000000006280000",
+    "p0": [
+      24,
+      32
+    ],
+    "p1": [
+      88,
+      160
+    ],
+    "wing": 0,
+    "timer": 40,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "14B_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "14B_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "14B",
+    "pose": [
+      8,
+      44,
+      2
+    ],
+    "phase": 0,
+    "ram": "082c02140d0d0000000000f00000002800ca004e840000082c02000000000000000000000000000000000000002803000000000000000000001b280000",
+    "p0": [
+      24,
+      32
+    ],
+    "p1": [
+      88,
+      160
+    ],
+    "wing": 0,
+    "timer": 40,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "14B_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 27
+  },
+  {
+    "label": "15B_peak_0_sustain_1",
+    "kind": "peak",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000001e007a00549200002a2503000000000000000000000000000000000000001e030000000000000000000002280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "15B_peak_0",
+    "cosmetic_phase": 1,
+    "effective_phase": 1,
+    "room_age": 2
+  },
+  {
+    "label": "15B_peak_0_sustain_2",
+    "kind": "peak",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000001e009a00549400002a2503000000000000000000000000000000000000001e030000000000000000000006280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "15B_peak_0",
+    "cosmetic_phase": 2,
+    "effective_phase": 2,
+    "room_age": 6
+  },
+  {
+    "label": "15B_peak_0_sustain_3",
+    "kind": "peak",
+    "room": "15B",
+    "pose": [
+      42,
+      37,
+      3
+    ],
+    "phase": 0,
+    "ram": "2a25031b0e0e0000000000f00000001e00ca00548400002a2503000000000000000000000000000000000000001e030000000000000000000014280000",
+    "p0": [
+      56,
+      160
+    ],
+    "p1": [
+      104,
+      128
+    ],
+    "wing": 0,
+    "timer": 30,
+    "mode": "event",
+    "source": "pixel_cases.json",
+    "base_label": "15B_peak_0",
+    "cosmetic_phase": 3,
+    "effective_phase": 3,
+    "room_age": 20
+  }
+]
