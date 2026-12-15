@@ -1,3 +1,9 @@
+## MAIN XI – Ingen synlig timer; Andra Närvaron enda tidsvarningen (2026-12-15)
+
+Ägaren: "Man ska inte se hur mycket tid man har kvar . Det är den andra närvaron som indikerar tidsbristen". [Bindande designkrav](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748567299). Ingen synlig nedräkning, mätare, symbol eller separat tidsindikator; P2:s audiovisuella intrång signalerar tidsbrist. Generös individuell rumstid och bakåtflyttning som föredragen tidsutgång enligt #7748546411. Exakta tider och regler återstår; ingen ny implementation eller fas.
+
+---
+
 ## MAIN XI – Generös rumstid och föregående rum som föredragen tidsutgång (2026-12-15)
 
 Ägaren: "Bra! Men tiden ska ändå vara generös" efter förslag att undersöka återgång till föregående rum vid tidsutgång. [Ägarpreferens och MAIN-avgränsning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411). Generösa individuella tidsbudgetar, korta sällsynta sena P2-intrång och bakåtflyttning som förstahandsalternativ för designutvärdering. Exakta tider, rum01, lösenord/RESET, tidsutgångens ordning och konsekvenser ej slutligt valda. Ingen ny fas eller timerimplementation auktoriserad. VST-01 korrigering oförändrad.
