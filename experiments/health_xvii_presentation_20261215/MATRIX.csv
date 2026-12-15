@@ -1,0 +1,34 @@
+gate,status,evidence_boundary
+authority,PASS,"locked order, archives, PRs"
+official smoke,PASS,smoke5.log
+reproducible ROM,BUILD_PASS,6 variants x2 + exact DF x2
+B original full target,PARTIAL,48.96 vs57.92% mask model; no full 4-group AND
+packing,PASS_BOUNDED,"10080 sprite windows, 302400 bytes; legal alignment"
+EARTH,PASS_STATIC,11520 normal PF bytes
+landing,PASS_BOUNDED,"82 native frames room01, 31 table entries; others not frame-measured"
+wing,PASS_BOUNDED,"0,1,2,1 every4; room01"
+native campaign,PASS_BOUNDED,Stella 15/15 213/213 no injection
+FIRE modal,PASS_BOUNDED,14 current codes glyphs and freeze; entry/release controller route
+all password entry,PARTIAL,8029 actual Gopher; no 14-entry full rerun
+FIRE combinations,PARTIAL,mixed/glide/death/lock/reset full matrix not run
+puzzle logic,PASS_BOUNDED,526 table bytes; natural route; no all-state equivalence
+P1 shield/contact/fatal,PARTIAL,B2ELF directed predecessor; final B3ELF not complete
+FRY state recovery,PASS_BOUNDED,"seeded phase and controller release, no full reachable-state proof"
+idle,PARTIAL,phase samples not continuous long idle
+raster,PASS_BOUNDED,108 pair +2856 continuous timer samples; 31 conditional paths
+RIOT,PASS_BOUNDED,68 cases204 polls minimum422/137/484
+WCET,INCONCLUSIVE,global legal path and liveness incomplete
+TIA,PASS_BOUNDED,"176988 selected writes/ROM, visible slots exact; audio/prep timing changed"
+F6 dummy/RMW,NOT_RUN,new SHA full bus not qualified
+stack RAM,PASS_BOUNDED,"guard endpoint, no permanent bytes; highwater unknown"
+audio,PASS_BOUNDED,648 selected writes; exact ch0 sampled; ch1 changed; timestamps differ
+full pixel oracle,PARTIAL,source window static + native traces; no all-state pixels
+historical69/1184,CARRY_FORWARD_DF_ONLY,"bounded legacy mismatch resolved on exact DF, no new full replay"
+title/coda,PASS_BOUNDED,natural route; coda pixel/audio not exhaustive
+media,PARTIAL,native H264/WAV; 415 recorded324 muxed; not frame-exact/full campaign
+resource,PASS_BOUNDED,"100/145 estimated bank1/2 use, no permanent allocation"
+B2ELF old timing,FAIL,rejected; B3 corrected sampled clocks
+FRACTURE fallback,NOT_RUN,optimized B meaningful fit; not exact target
+FRI,DEFERRED_BY_OWNER,no new mode
+independent/human/physical,NOT_RUN,separate scope
+product integration/RD XIII/release,NOT_AUTHORIZED,PR82/88 frozen
