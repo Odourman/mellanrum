@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Explore75 provisional baseline / independent PUSSEL LOGIK authorized (2026-12-15)
+
+**Phase:** EXPLORE75_PROVISIONAL_DESIGN_SELECTED / INDEPENDENT_PUSSEL_LOGIK_SOURCE_ONLY_AUTHORIZED / AUDIT_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding independent audit](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751778038); [MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718). Exact glide commit76754a4a078463606a80189d905cbb3805a043d8; Explore75 exact6704 total, max2848; Explore90/byte comparators. Audit raw archive, independent graph/transition oracles, simulation summaries/caps, budget boundaries and cue scheduling/omission, no visible counter, free idle. Player prototype default Explore90; selected Explore75 explicitly tested in analyst. Human/art/native acceptance pending; no allocation or product changes. Existing untimed runtime canon stays frozen; VST-01 order #7748362892 unchanged. Owner forwards to independent specialist. No HEALTH XVIII/RD XIII or later phase without separate mandate.
+
+---
+
 ## CURRENT — MAIN XI — Hidden glide budget reviewed; owner exact choice pending (2026-12-15)
 
 **Phase:** GLIDE_DESIGN_REVIEWED_WITH_LIMITATIONS / RECOMMEND_GLIDE_OVER_ELAPSED_TIMER / RECOMMEND_EXPLORE75_COMPARATIVE_PLAYTEST / OWNER_EXACT_BUDGET_AND_RULES_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
