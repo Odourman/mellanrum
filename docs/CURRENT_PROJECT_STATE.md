@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Unlimited thinking / generous hidden glide budget reconsidered (2026-12-15)
+
+**Phase:** DESIGN_PROPOSAL_REVIEWED_WITH_LIMITATIONS / OWNER_UNLIMITED_THINKING_ACCEPTED / GENEROUS_HIDDEN_GLIDE_BUDGET_PREFERRED_FOR_EVALUATION / EXACT_RULES_AND_FOLLOWUP_MANDATE_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Owner feedback](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301); prior IV delivery #7749221942, MAIN intake #7749681276. Reuse campaign models, compare generous glide-budget backward preserve against IV timer and untimed control. Earlier same-room reset glide model not equivalent. No budget or technical fit established. No new design continuation or native authorization; current untimed product canon and VST-01 order #7748362892 unchanged.
+
+---
+
 ## CURRENT — MAIN XI — PUSSELDESIGN IV reviewed; owner decision pending (2026-12-15)
 
 **Phase:** DESIGN_PROPOSAL_REVIEWED_WITH_LIMITATIONS / RECOMMEND_BACKWARD_PRESERVE_75PCT_TRIAL / OWNER_EXACT_RULES_AND_BUDGET_DECISION_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
