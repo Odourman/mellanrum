@@ -1,3 +1,9 @@
+## MAIN XI – Ägaren auktoriserar HEALTH XVII, B först (2026-12-15)
+
+Ägarens "Ok fortsätt" efter MAIN XI:s rekommendation auktoriserar avgränsad native feasibility enligt [bindande arbetsorder](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524). Föregående "Jättebra. Hoppas B fungerar." och "Om det inte går, så är frakture bra." styr prioritet: FRACTURE + FRY B, optimerad B med bevarat uttryck, R3 FRACTURE som konstnärligt accepterad reserv. A är teknisk referens/experimentreserv, inte automatiskt produktval. Exakt art, UX och kompromisser återkommer till ägaren. EARTH/top-down, faktisk vingcykel, FIRE kodmål, Revision III/P1/P2/Bristning, no-FIRE-omstart, musik, titel/coda skyddas; ingen ny styrspärr/timer/faktisk korruption. FRI uppskjuten. Endast isolerade labbbyggen och test; ingen produktintegration, RD XIII, Verification/Pachinko, merge/release eller permanent allokering.
+
+---
+
 ## MAIN X – Ägaren väljer SAFE_RENDER_FRY som P2-inriktning (2026-12-15)
 
 Ägaren godkänner FRY-inspirerad, kontrollerad och reversibel visuell/ljudmässig kollaps enligt [beslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741629309) och [research](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741564654). Inom befintligt R3 SOURCE_ONLY-mandat: simulera korruption med giltiga renderingsmasker/pekare, inte faktisk frying. Återgå till normal rendering av aktuellt levande speltillstånd, aldrig återladdning eller tillbakaspolning. Pusselregler, P1, Bristning, styrning, logiska positioner och timingkrav skyddas. Exakta maskval, exponering, risk med dold fara under accepterad input och native-fit återstår; ingen ny styrspärr, timer, allokering eller implementationsfas. EARTH/R2-landning oförändrade.
