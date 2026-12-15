@@ -1,3 +1,9 @@
+## MAIN XI — PUSSELDESIGN IV INVISIBLE DEADLINE authorization (2026-12-15)
+
+[Binding order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748650664) · [Invisible timer requirement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748567299) · [Generous/backward preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411) · [Exact III design](https://github.com/Odourman/mellanrum/tree/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii) · [III ZIP](https://drive.google.com/file/d/1BrWMvJib91RFLRO6QzzQMgO1VmgO8fvo/view)6426416B SHA25648f56ec184c3ed65426c41553d9804dd3f23ba0e98a37601d91b1cd58c01cd2b · [VST compact evidence](https://drive.google.com/file/d/1pEa3ik6J1TDRJbsMxwMn-DVkRTs7sxrv/view)94472733B SHA256ccc6cf0e2c61acddac7d7badf9c0e4c26bdad5445f844003d6cddf7a5ac5ef68. MAIN checked current Drive metadata and read prior exact III report; no new model replay or native test. SOURCE_ONLY design authorized, no subsequent phase. VST-01 remediation separate #7748362892.
+
+---
+
 ## MAIN XI — Invisible timer / P2 sole warning requirement (2026-12-15)
 
 [Owner requirement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748567299) · [Generous deadline/backward expiry preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411). No visible time indicator. Exact timing and expiry rules pending; no new phase or runtime change.
