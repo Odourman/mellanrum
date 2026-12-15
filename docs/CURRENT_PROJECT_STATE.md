@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — P2 exposure correction reviewed bounded; independent recheck pending (2026-12-16)
+
+**Phase:** P2_01_CORRECTED_MODEL_BOUNDED_MAIN_REVIEWED / RECOMMEND_VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES / RETAIN_EXACT_EXPLORE75 / OWNER_INDEPENDENT_RECHECK_AUTHORIZATION_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753098245); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752939492). Correction commit920f2cf97c1a3f6390310ffda77a40c311b10709, five design-only additions. Actual ZIP bytes GitHub/Drive equal; SHA/CRC/32 manifest PASS. Actual four HTML MAPS/base class identical; own Node witness reproduces2/2/2/2→32/16/12/4, stop control2→32, same gameplay duration. Supplier1076 model/29 browser tests bounded, not full MAIN replay. P2-02/03 documented, human/native open. Targeted independent PUSSEL LOGIK recheck recommended, not authorized. No HEALTH XVIII/RD XIII or later phase; VST-01 #7748362892 unchanged.
+
+---
+
 ## CURRENT — MAIN XI — targeted P2 visible exposure correction authorized (2026-12-15)
 
 **Phase:** RETAIN_EXPLORE75_PROVISIONAL / INDEPENDENT_GRAPH_AND_MODEL_TRANSITIONS_ACCEPTED / P2_01_SOURCE_ONLY_CORRECTION_AUTHORIZED / CORRECTION_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
