@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Owner selects hole goal and stronger P2; GRAPHICS/AUDIO IV source-only authorized (2026-12-15)
+
+**Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_PORTAL_GOAL_APPROVED / OWNER_STRONGER_AV_P2_APPROVED / GRAPHICS_AUDIO_IV_SOURCE_ONLY_AUTHORIZED / OWNER_FORWARD_REQUIRED / PRESENTATION_DESIGN_RESULT_PENDING / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[Owner decision and binding assignment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7723083028). Goal becomes hole leading into next forest, foreground visually occludes owl on legitimate landing/win; exact logical stone cell, P1/P2/Bristning, rules and progression preserved. P2 stronger coherent perceptual distortion only, no real object movement or new locks/timer. Existing two-mask flight animation at rest; no corner HUD, current code via button feasibility, hold/release UX proposed not selected implementation. GRAPHICS/AUDIO IV to deliver source-only masks, real-speed model comparisons, bounded technical plan with bank/RAM/cycle estimates; no new native/build/product changes, no automatic allocation. PR88 draft head89772b524f2920eff055fe9b687c61e409ff5da5 runtime6732ce51169404105368a0c6a81c7a73544c22a1 exact DF SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, 16384B F6. Prior exact DF evidence preserved; PR82 frozen, reserves331/339/828/4. No HEALTH native, RD XIII, Verification/Pachinko, merge or release until separately authorized. Qualitative playtest not full acceptance. Owner forwards assignment.
+
+---
+
 ## CURRENT — MAIN X — Refined owner playtest feedback; on-demand code feasibility proposed (2026-12-15)
 
 **Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_PLAYTEST_FEEDBACK_REFINED / CORNER_HUD_REJECTED / ON_DEMAND_CODE_FEASIBILITY_PROPOSED / EXISTING_FLIGHT_ANIMATION_AT_REST_REQUESTED / P1_MANIPULATION_PROTECTED / PRESENTATION_SCOPE_AUTHORIZATION_PENDING / INDEPENDENT_VERIFICATION_NOT_YET_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
