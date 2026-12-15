@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — PUSSELDESIGN IV reviewed; owner decision pending (2026-12-15)
+
+**Phase:** DESIGN_PROPOSAL_REVIEWED_WITH_LIMITATIONS / RECOMMEND_BACKWARD_PRESERVE_75PCT_TRIAL / OWNER_EXACT_RULES_AND_BUDGET_DECISION_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749681276); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749221942). Exact design commit08c30ad3e9b65255e63dacd5bd160795ef430268; actual compare III→IV one commit/eight design additions, actual report text match Drive/GitHub, ZIP size/hash metadata match, HTML source read. No MAIN raw ZIP/parts rehash or independent model/browser reproduction. Reported 128/128 slow/learner complete, 25%/33.6% expulsion with 75% budget; 100% alternative retained. P2 warnings 24f×5/48f expiry proposed, native perceptual/technical qualification pending. No new phase or ROM; current untimed Revision III remains product canon pending explicit new decision. VST-01 order #7748362892 unchanged.
+
+---
+
 ## CURRENT — MAIN XI — PUSSELDESIGN IV INVISIBLE DEADLINE authorized (2026-12-15)
 
 **Phase:** PUSSELDESIGN_IV_SOURCE_ONLY_AUTHORIZED / OWNER_INVISIBLE_TIMER_P2_ONLY_WARNING / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / DESIGN_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
