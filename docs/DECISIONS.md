@@ -1,3 +1,9 @@
+## MAIN X – Ägarens mandat för ROM DEVELOPMENT XII, exakt DF (2026-12-15)
+
+Ägaren: "ok, fortsätt" efter MAIN:s uttryckliga rekommendation att avsluta HEALTH XVI med avgränsad teknisk acceptans och auktorisera strikt DF-integration. [Bindande arbetsorder](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7720134104). HEALTH XVI:s begränsade bevisnivå accepteras som grund för integration, inte ovillkorlig HEALTH_PASS eller releaseacceptans. RD XII får integrera exakt DF-källkod på ny avgränsad gren från aktuell main och bygga/testa byteidentisk kandidat SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, 16384B F6. Exakt 41 byte mot A1C, inga nya runtimeändringar eller resursallokering. Skyddad canon, no-FIRE, Revision III, P1/P2/Bristningen, musik/grafik, coda och FRI-uppskjutning kvarstår. Ingen PR82-ändring, merge, release, senare fas eller automatisk oberoende Verification/Pachinko-aktivering. Avvikande binäridentitet eller konkret produktfel återförs till MAIN; ingen reparationsauktorisation. Kvarstående bevisgränser följer kandidaten.
+
+---
+
 ## MAIN X – Ägarbeslut: FRI SKOG skjuts upp (2026-12-15)
 
 Ägaren: "ja, vi skjuter upp tills kampanj är klar". [Bindande beslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7717795571) efter MAIN:s mottagningsgranskning #7717668099. Separat FRI SKOG är DEFERRED_BY_OWNER / OUT_OF_CURRENT_CAMPAIGN_SCOPE, inte godkänt eller permanent avskaffat. Bevara samtliga historiska FRI-original, MEL-037/040, A/B-referenser och testbevis; coda är inte FRI. Ingen FRI-implementation eller ny resursallokering. Endast separat FRI-kvalificering i tidigare HEALTH-order skjuts upp; alla övriga kampanjkrav kvarstår. Samma redan auktoriserade HEALTH XVI fortsätter på fryst DF. Ingen RD XII, merge, release eller produktändring genom detta beslut.
