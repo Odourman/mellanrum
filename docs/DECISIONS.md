@@ -1,3 +1,9 @@
+## MAIN XI – PUSSELDESIGN IV mottagen; exakt designval kvarstår (2026-12-15)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749681276) rekommenderar bakåtflyttning vid tidsutgång, bevarad budget vid Bristningens död och prov av huvudförslaget 75 % med 100 % som generösare jämförelse. Fem 24f P2-varningar och 48f slutkollaps är förslag; perceptuell tillräcklighet återstår. Ingen synlig timer är fortsatt bindande. Ägaren har ännu inte valt exakta tider och regler efter leverans. Ingen ny PUSSEL LOGIK, HEALTH XVIII, native/build, produktintegration eller senare fas. VST-01 korrigering separat.
+
+---
+
 ## MAIN XI – PUSSELDESIGN IV auktoriserad: INVISIBLE DEADLINE (2026-12-15)
 
 Ägarens "Ok, fortsätt" efter MAIN:s rekommendation auktoriserar [avgränsad SOURCE_ONLY-design](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748650664) parallellt med befintlig HEALTH XVII VST-01-korrigering. Bindande osynlig timer och P2 som enda tidsvarning, generösa individuella tider, korta sällsynta sena FRACTURE + FRY-intrång. Föregående rum vid tidsutgång är förstahandsalternativ för utvärdering, inte slutlig runtime-regel. Exakt Revision III-geometri, P1/Bristning, kontroll, lösenord och skyddade original bevaras. Exakta tider, tidsutgångsordning, rum01 och omstarts-/lösenordsstrategier ska modelleras; ägaren väljer efter leverans. Ingen native/build, PUSSEL LOGIK, HEALTH XVIII, RD XIII, merge/release eller produktändring genom detta beslut.
