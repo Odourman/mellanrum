@@ -1,12 +1,8 @@
-# ROM-källa
-
-**Ingen gameplay-ROM finns ännu.** Detta är ett reserverat kodområde.
-
-När en uttryckligt auktoriserad utvecklingsetapp börjar läggs DASM-entrypoint på `rom/src/main.asm` eller ändras efter separat dokumenterat buildbeslut. CI kommer då att försöka assemblera `rom/src/main.asm`, kontrollera binärfilen och publicera den som **build-only artifact**, inte spela eller verifiera den i Stella/Gopher.
-
-Skilj mellan:
-- `rom/src/` – källkod för byggbar kandidat,
-- `rom/diagnostics/` – separata avgränsade teknikprov,
-- `rom/evidence/` – manifest/replay/loggar för faktiskt körda tester.
-
-Inga diagnostik-ROM:ar märks om till spelbara ROM:ar utan nya tester.
+# MELLANRUM ROM DEVELOPMENT XII — exact DF
+Authorized only by owner order https://github.com/Odourman/mellanrum/issues/87#issuecomment-7720134104.
+Source: verified DF diagnostic ZIP SHA256 100d882c659256e8f6888832de9a4bb663317a5a11ec8847838b64d69e36cab0, immutable experiment 4462477e85ce001a082968c705e066b3984dcf5c (lab/variants/DF). Only the 12 assembled source files are promoted, with exact Git blob identity to the local checked archive. No JSON metadata is active in assembly.
+Target: 16384-byte NTSC F6 ROM SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284.
+Official toolchain V1 Drive ZIP SHA256 b33c322b4671e0b8343373d859f60b34105e1941a2d64c29c8a41dd44e36794b. DASM 2.20.14.1 executable SHA256 cfb23732297a4fe1c8d4a78d44206037d97733aedb2772503bbf029a4aa91291. Run approved bootstrap (and shared X11 helper as applicable) before building. From repository root: `bash rom/build_exact_df.sh /absolute/path/to/kit/bin/dasm /absolute/path/to/new-output`.
+CI package DASM is a separate build-only cross-check; byte identity with the official result is mandatory, not a fresh official SMOKE_PASS.
+A1C to DF exactly 41 changed bytes, 38 audited terrain operands + 3 no-gameplay-FIRE operand bytes. Bank1 26, bank3 15. All symbols identical. No changes to music, artwork templates, P1/P2/Bristning, title/coda or allocated resources. FRI deferred. A1C, PR82, all earlier originals remain frozen. No merge/release/independent activation.
+Prior cumulative 33-gate matrix and evidence index: https://github.com/Odourman/mellanrum/tree/b3ea5e1739abc3cdc19b8e6bc9b27f007944ba87/experiments/health_xvi_revision_iii_no_fire_20261214/targeted_closure ; retained raw evidence https://drive.google.com/drive/folders/1KFJNIejs-tlXowgYUDA7Ni7FwEszxKfj . Evidence carry-forward is same-ROM prior evidence, not new independent verification. RD XII integration/test status remains incomplete until separately reported.
