@@ -1,3 +1,9 @@
+## MAIN XI – PUSSEL LOGIK mottagen; P2-01 varningsfunktion kräver avgränsat beslut (2026-12-15)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752420755) accepterar oberoende graf- och modelltransitionsresultat inom SOURCE_ONLY och behåller exakt Explore75 som preliminär designbas. P2-01 konkret nåbart motexempel bekräftat av MAIN: rum01, fyra 32f varningar med endast 2 aktiva modellframes vardera under upprepade fatala glidningar. Rekommenderar avgränsad utvärdering av kvarvarande synlig exponering efter dödssekvens utan ny rörelsespärr eller fördröjd utkastning. Ägarbeslut om varningsarbitrering och separat fortsättningsmandat kvarstår; ingen ny designkod eller native-fas. VST-01 separat oförändrad.
+
+---
+
 ## MAIN XI – Explore75 vald som preliminär designbas; oberoende PUSSEL LOGIK auktoriserad (2026-12-15)
 
 Ägarens "ok, fortsätt utefter dina egna rekommendationer" efter MAIN:s rekommendation auktoriserar [oberoende SOURCE_ONLY-granskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751778038) av exakt Explore75 (64,768,128,168,224,96,96,72,304,1176,144,128,280,208,2848; totalt6704). Explore90 och enbytesvarianten bevaras som jämförelser. Fri betänketid, osynlig glidbudget, bakåtflyttning, bevarad budget vid Bristning, sista glidning får vinna; P2-trösklar32/16/8/2,32f varning/48f kollaps som kandidat för granskning. Preliminärt designval, inte slutlig produktcanon eller native-acceptans. Ingen HEALTH XVIII, RD XIII, produktändring, ROM/build/emulator eller senare fas. VST-01 separat.
