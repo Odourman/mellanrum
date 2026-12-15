@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Conditional P2 priority over FIRE password UI (2026-12-15)
+
+**Phase:** HEALTH_XVII_ISOLATED_NATIVE_AUTHORIZED / OWNER_B_FIRST_FRACTURE_FALLBACK / OWNER_CONDITIONAL_P2_OVER_FIRE_CODE / NATIVE_RESULT_PENDING / FREEZE_DF_PR82_PR88 / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
+
+[Owner clarification and addendum](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7744636152) supplements [binding HEALTH XVII order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524). Temporarily deny optional current-code opening during active P2 collapse only if coexistence conflicts; no new gameplay lock or timer, preserve ordinary movement, password availability after recovery, RESET and no-FIRE-restart. Qualify actual collapse predicate including cosmetic-only P2 and held FIRE/rearm; no queued activation proposed. No product edits or new result.
+
+---
+
 ## CURRENT — MAIN XI — HEALTH XVII B-first native feasibility authorized (2026-12-15)
 
 **Phase:** FREEZE_DF_PR82_PR88 / SAFE_RENDER_FRY_SOURCE_ONLY_REVIEWED_WITH_LIMITATIONS / OWNER_B_FIRST_FRACTURE_FALLBACK / HEALTH_XVII_ISOLATED_NATIVE_AUTHORIZED / OWNER_FORWARD_REQUIRED / NATIVE_RESULT_PENDING / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
