@@ -1,3 +1,9 @@
+## MAIN XI – Explore75 vald som preliminär designbas; oberoende PUSSEL LOGIK auktoriserad (2026-12-15)
+
+Ägarens "ok, fortsätt utefter dina egna rekommendationer" efter MAIN:s rekommendation auktoriserar [oberoende SOURCE_ONLY-granskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751778038) av exakt Explore75 (64,768,128,168,224,96,96,72,304,1176,144,128,280,208,2848; totalt6704). Explore90 och enbytesvarianten bevaras som jämförelser. Fri betänketid, osynlig glidbudget, bakåtflyttning, bevarad budget vid Bristning, sista glidning får vinna; P2-trösklar32/16/8/2,32f varning/48f kollaps som kandidat för granskning. Preliminärt designval, inte slutlig produktcanon eller native-acceptans. Ingen HEALTH XVIII, RD XIII, produktändring, ROM/build/emulator eller senare fas. VST-01 separat.
+
+---
+
 ## MAIN XI – Osynlig glidbudget mottagen; exakt budgetval kvarstår (2026-12-15)
 
 [MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718) rekommenderar glidbudget framför realtidstimer, Explore75 (6704 glidningar totalt) som preliminär jämförande speltestbas, Explore90 (9600) som mycket generös jämförelse och enbytesvarianten (2603) som resursalternativ. Ingen exakt tabell slutligt vald; mycket höga budgetar kan göra P2 nästan osynlig. Fyra föreslagna varningströsklar 32/16/8/2, 32f per intrång, 48f slutkollaps, bibehållen budget vid Bristning, sista glidning får vinna, bakåtflyttning vid förbrukad budget. Ägarbeslut och separat oberoende granskning kvarstår. Ingen senare fas, native/build eller produktändring. VST-01 separat.
