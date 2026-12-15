@@ -1,3 +1,9 @@
+## MAIN XI — Conditional P2/FIRE arbitration (2026-12-15)
+
+[Owner clarification and addendum](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7744636152) · [Original HEALTH XVII order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524). If conflict, active FRACTURE + FRY may temporarily block opening the optional current-password UI. No new movement lock, timer or change to frozen source/ROM; exact gate and rearm pending lab evidence. B-first priority unchanged.
+
+---
+
 ## MAIN XI — SAFE_RENDER_FRY intake / HEALTH XVII authorization (2026-12-15)
 
 [Binding order and owner decision](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524) · [Supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743280614) · [Immutable FRY](https://github.com/Odourman/mellanrum/tree/12652cccc699ba1a5c3124f319179469690bc2d7/design/graphics_audio_iv_20261215/SAFE_RENDER_FRY) · [Drive ZIP](https://drive.google.com/file/d/1AQh6r8i2vVXhRRt37HyjncGuJ0H8tgl2/view)4681608B SHA256 8715432b2571ee8dda822ecbf470a6f5402bfd8f03eb6c1f7651348d028b40a6 · [Drive folder](https://drive.google.com/drive/folders/1Seo3bSrS423ZLM_o-Wkn0RsW2W4i4Mf5) · [B video](https://drive.google.com/file/d/1IApDacVVjNNx026rWD3eWHOA1UFkiq79/view) · [A video](https://drive.google.com/file/d/1XKVvgO_9wIodPJnq1DjfJiPxL9mTFphN/view) · [Comparison](https://drive.google.com/file/d/1kshlYI52WU1qjlguRq3M624ufo9PWpbi/view) · [DF build](https://drive.google.com/file/d/1CM26hBPrwYcm7Ysm_Ar0lclNjwTgh3FK/view) SHA256233ad3b28a7dfb6335fca58667aaab74a9b9e72472f42bf7f1b8bc0cc7b4a657. MAIN verified metadata and exact report/sketch texts and design-only compare; 3 raw CSV/JSONL only in archive per supplier, actual ZIP/decode/oracle not independently rerun. R3 incorrect pointer-page oracle superseded by FRY correction. B-first isolated native HEALTH XVII authorized, not product integration or later phase; result pending.
