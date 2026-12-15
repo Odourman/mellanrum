@@ -1,3 +1,9 @@
+## MAIN XI — Invisible timer / P2 sole warning requirement (2026-12-15)
+
+[Owner requirement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748567299) · [Generous deadline/backward expiry preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411). No visible time indicator. Exact timing and expiry rules pending; no new phase or runtime change.
+
+---
+
 ## MAIN XI — Generous deadline / backward-room expiry preference (2026-12-15)
 
 [Owner preference and evaluation boundaries](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411) · [P2 exposure feedback](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253) · [Earlier deadline trial](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7714797626). No exact timing or implementation change; VST-01 order unchanged.
