@@ -1,0 +1,70 @@
+{
+  "classification": "MODEL_NOT_NATIVE",
+  "archive_frames": 16024,
+  "clips": [
+    [
+      2,
+      417,
+      300
+    ],
+    [
+      7,
+      3913,
+      360
+    ],
+    [
+      12,
+      9881,
+      360
+    ],
+    [
+      13,
+      11569,
+      360
+    ]
+  ],
+  "fps": "7850/131",
+  "summary": {
+    "A": {
+      "frames": 1380,
+      "max_removed": 2325,
+      "max_interior_foreground_loss": 0.8813236972232789,
+      "partial_PF_frames": 344,
+      "partial_sprite_frames": 0,
+      "P0_fully_hidden_when_detected": 335,
+      "P1_fully_hidden_when_detected": 360,
+      "hazard_exact_frames": 1380,
+      "inactive_exact_frames": 448,
+      "p0_match_frames": 1280,
+      "p1_match_frames": 1356,
+      "earth_overlay_frames": 1363,
+      "normal_terrain_pixel_agreement": 0.9985815704067413,
+      "audio_disturbance_frames": 28
+    },
+    "B": {
+      "frames": 1380,
+      "max_removed": 6650,
+      "max_interior_foreground_loss": 0.8185621909471282,
+      "partial_PF_frames": 870,
+      "partial_sprite_frames": 961,
+      "P0_fully_hidden_when_detected": 174,
+      "P1_fully_hidden_when_detected": 356,
+      "hazard_exact_frames": 1380,
+      "inactive_exact_frames": 384,
+      "p0_match_frames": 1280,
+      "p1_match_frames": 1356,
+      "earth_overlay_frames": 1363,
+      "normal_terrain_pixel_agreement": 0.9985815704067413,
+      "audio_disturbance_frames": 372
+    }
+  },
+  "same_current_source_frame": true,
+  "audio": "two-channel oscillator approximation, hypothetical no cue/event/death trace; original A gate approximated using estimated score clock and frame modulo8",
+  "limitations": [
+    "archive may already contain DF P2 alternate PF; current-frame base recovery is not a new uncorrupted native trace",
+    "source normal PF subset mapped at 4 color clocks and 30 raster rows, special kernel/overlap not proven; entire hazard box protected",
+    "A only 3 late maps have preselected partial PF windows; both sprites blank at severe phase, no partial sprite data",
+    "B independent group, bitwise PF and sprite partial windows and frame edge wipe are artistic stretch, not qualified fit",
+    "actual gameplay state not simulated or changed; age and audio clock estimated; no new native evidence"
+  ]
+}
