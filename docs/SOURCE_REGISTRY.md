@@ -1,3 +1,9 @@
+## MAIN XI — independent hidden glide budget audit intake (2026-12-15)
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752420755) · [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752276287) · [audit commit](https://github.com/Odourman/mellanrum/commit/fcb5590a344c28b4474e2b9df9a094a50f7af62e) · [Drive evidence](https://drive.google.com/drive/folders/1Hzhbhrc7MBbG2bsSLqnf5TQJmbPkMHld) · [ZIP](https://drive.google.com/file/d/1PxS1ehhZTxwY1DqyyDcvWU-A2JaUikKx/view)301982B SHA2564044682a208a40921cab1e163613eae1c7e56e8c8911de92fdb80b529100cbd1 · [report](https://drive.google.com/file/d/1flx1JlsZwqo01-U-e29vyudZlud0S_Bm/view). MAIN exact ZIP payload comparison, local SHA/CRC/42 manifest PASS, actual report/manifest equality, own CSV reductions and natural01 P2-01 reproduction plus idle control from frozen player HTML. Not a complete independent graph/campaign replay by MAIN. Explore75 retained provisional, P2 arbitration open, no new phase or native acceptance.
+
+---
+
 ## MAIN XI — Independent hidden glide budget audit authorization (2026-12-15)
 
 [Binding independent order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751778038) · [MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718) · [immutable glide delivery](https://github.com/Odourman/mellanrum/tree/76754a4a078463606a80189d905cbb3805a043d8/design/pusseldesign_iv/glide) · [canonical ZIP](https://drive.google.com/file/d/1qmfe5ofsoyqvWLirI1iX4CqpEnMEG-d5/view)7508183B SHA256ef02dd704c9bac41dccdaddbd54bfd476462d4a060bfa66f338b74fea24de716 (metadata rechecked) · [analyst](https://drive.google.com/file/d/1egz2GUh7GlJHM48hvZ3K1HxHnrTnkutK/view). Explore75 selected provisional for independent SOURCE_ONLY audit; raw reproduction and qualification pending. No new ROM or subsequent phase. VST-01 independent scope unchanged.
