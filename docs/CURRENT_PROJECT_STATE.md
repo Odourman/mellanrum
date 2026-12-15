@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — P2 exposure reduction and room deadline question reopened (2026-12-15)
+
+**Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_P2_RARER_SHORTER_LATE_WARNING_DIRECTION / ROOM_DEADLINE_REOPENED_DESIGN_ONLY / EXPIRY_RULE_NOT_SELECTED / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Owner feedback](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253); earlier timer trial #7714797626 and untimed decision #7715407697. Exact P2 exposure/timer/expiry pending design decision; no new implementation authorized. Do not mix with VST-01 closure #7748362892. Other gates unchanged.
+
+---
+
 ## CURRENT — MAIN XI — VST-01 blocking failure, targeted HEALTH XVII closure (2026-12-15)
 
 **Phase:** B_OPTIMIZED_FIT_BOUNDED / VST_DIAGNOSTIC_ACCEPTED_BOUNDED / VST_01_BLOCKING_FAIL / RETAIN_B3ELF_EXPERIMENT_BASE / CONTINUE_EXISTING_HEALTH_XVII_SCOPE / OWNER_ART_DECISION_PENDING / FREEZE_DF_PR82_PR88 / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
