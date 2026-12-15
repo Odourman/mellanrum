@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Owner playtest feedback; presentation review pending (2026-12-15)
+
+**Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_PLAYTEST_FEEDBACK_RECEIVED / PRESENTATION_CHANGE_SCOPE_PENDING / INDEPENDENT_VERIFICATION_NOT_YET_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[Owner feedback and MAIN source review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722706130). Owner played fairly far, forgot password, barely perceived P2, requests persistent current-room code in a corner and continuous owl wing flapping even at rest. Qualitative feedback, not final human acceptance. MAIN source review: first two rooms have baseline P2 schedule only; finite/looped later schedules and subtle background/border/audio (AUDV1 1/2), existing event priority; owl selects mask1 only during busy==1 and one frame phase, mask2 available but not used in ordinary motion. Proposed readable four-digit current-room code in safe border area, stronger perceptible coordinated P2, existing U3 masks continuous cosmetic loop; exact placement/intensity/schedule/resource strategy pending. Room01 currently has no password; preserve existing 14. Protect exact DF source/ROM, gameplay, P1/P2/Bristningen distinction, death/coda/title, resource ledger and all prior technical evidence. Recommend defer independent verification activation until owner chooses bounded presentation feasibility scope; no new lab/build/implementation mandate or product edits through this review. PR88 head89772b524f2920eff055fe9b687c61e409ff5da5 runtime6732ce51169404105368a0c6a81c7a73544c22a1, DF SHA256 a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284. PR82 frozen. Previous residual technical limits unchanged.
+
+---
+
 ## CURRENT — MAIN X — ROM DEVELOPMENT XII accepted exact DF; independent verification authorization pending (2026-12-15)
 
 **Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / BUILD_PASS_EXACT_DF / DEVELOPER_EMULATOR_PASS_BOUNDED / FREEZE_PR88 / OWNER_VERIFICATION_AUTHORIZATION_PENDING / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
