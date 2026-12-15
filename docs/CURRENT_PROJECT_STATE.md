@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — independent P2 model recheck accepted; native gate pending (2026-12-16)
+
+**Phase:** P2_01_CORRECTION_INDEPENDENT_MODEL_PASS_BOUNDED_ACCEPTED / RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_RETAINED / MODEL_DESIGN_GATE_CLOSED_BOUNDED / LEGACY_NATIVE_PRESENTATION_ARBITRATION_OPEN / HEALTH_XVIII_SEPARATE_OWNER_MANDATE_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753810952); [independent supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753619435). Audit9c1d77ba8ef44d4724ecb153baa4873e42fd1864, one commit/five audit-only additions. MAIN verified actual GitHub part/Drive ZIP equality, SHA/CRC/21 manifest, raw record counts and 187 overlap flags in both models. Independent1427/1427,6710796 oracle ticks/6710693 paired,30 browser checks,1076 supplier model rerun exact. No full MAIN suite replay. Exact Explore75 and correction retained. Model design closed bounded; native legacy P2/audio arbitration, VST-01, resource/timing, human and release gates open. HEALTH XVIII recommended, not authorized; establish VST-01 closure status before choosing native base. No product edits or later phase.
+
+---
+
 ## CURRENT — MAIN XI — independent targeted P2 correction recheck authorized (2026-12-16)
 
 **Phase:** RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_SELECTED_FOR_AUDIT / P2_CORRECTION_INDEPENDENT_SOURCE_ONLY_RECHECK_AUTHORIZED / RECHECK_RESULT_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
