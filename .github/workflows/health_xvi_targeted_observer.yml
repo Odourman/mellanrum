@@ -1,0 +1,53 @@
+name: HEALTH XVI targeted observer v2 fixture
+on:
+  push:
+    branches: [experiments/health-xvi-revision-iii-no-fire-20261214]
+    paths: ['.github/workflows/health_xvi_targeted_observer.yml']
+permissions:
+  contents: read
+jobs:
+  calibrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build pinned observer (separate tool, no candidate build)
+        run: |
+          set -euxo pipefail
+          P=experiments/health_xvi_revision_iii_no_fire_20261214
+          mkdir -p evidence v1 v2
+          echo "3b8ab90ec674fbb3021246cf8dad6f106785e7d522b4dacedabf5cf16a75a37e  $P/final_closure/OBSERVER_CI.zip" | sha256sum -c
+          echo "62f404f2bb1062d391cc3d1ea6c16d05c6c314c5ae108d1eb6caf9ff427a3d27  $P/targeted_closure/OBSERVER_V2.zip" | sha256sum -c
+          unzip -q "$P/final_closure/OBSERVER_CI.zip" -d v1
+          unzip -q "$P/targeted_closure/OBSERVER_V2.zip" -d v2
+          echo "d797818353e13a624b7e2f294f8609fc73bd9fc7cb51a145aee3ea5ae8567c3f  v2/fixture_v2.bin" | sha256sum -c
+          timeout 90 sudo apt-get -o Acquire::http::Timeout=10 -o Acquire::Retries=1 update -qq || true
+          timeout 240 sudo apt-get -o Acquire::http::Timeout=10 -o Acquire::Retries=1 install -y -qq g++ make pkg-config libsdl2-dev libsqlite3-dev zlib1g-dev libpng-dev xvfb xauth xdotool
+          git clone --depth 1 --branch 6.7.1 https://github.com/stella-emu/stella.git "$RUNNER_TEMP/stella"
+          test "$(git -C "$RUNNER_TEMP/stella" rev-parse HEAD)" = bbef85b3da5ea0f0b6a8d06df5eea7b603bbec94
+          python v1/patch_observer.py "$RUNNER_TEMP/stella"
+          python v2/patch_v2.py "$RUNNER_TEMP/stella"
+          git -C "$RUNNER_TEMP/stella" diff > evidence/observer.patch
+          cp "$RUNNER_TEMP/stella/src/emucore/MelObserver.hxx" evidence/
+          (cd "$RUNNER_TEMP/stella" && ./configure && make -j 4) > evidence/stella-build.log 2>&1
+          sha256sum "$RUNNER_TEMP/stella/stella" > evidence/observer-bin.sha256
+          sed -i "s/'-basedir',str(base)/'-plr.bankrandom','0','-plr.ramrandom','0','-plr.tiarandom','0','-dev.bankrandom','0','-dev.ramrandom','0','-dev.cpurandom','0','-dev.tiarandom','0','-basedir',str(base)/" v2/run_v2.py
+          cp v2/run_v2.py evidence/run_v2_actual.py
+      - name: Tiny native fixture, explicit IR vs same-address dummy, page crossing, JMP, RMW and mirror
+        run: |
+          set -euxo pipefail
+          xvfb-run -a -s '-screen 0 1280x900x24' python v2/run_v2.py "$RUNNER_TEMP/stella/stella" v2/fixture_v2.bin fixture evidence/on
+          xvfb-run -a -s '-screen 0 1280x900x24' python v2/run_v2.py "$RUNNER_TEMP/stella/stella" v2/fixture_v2.bin fixture_control evidence/off
+          python v2/audit_v2.py evidence/on evidence/off v2/fixture_v2.bin
+      - name: Manifest only actual test artifacts
+        if: always()
+        run: |
+          (cd evidence && find . -type f ! -path '*/base/*' ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 -r sha256sum > MANIFEST.sha256)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-v2-fixture
+          path: |
+            evidence
+            !evidence/**/base/**
+          compression-level: 6
