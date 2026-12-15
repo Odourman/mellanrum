@@ -1,3 +1,9 @@
+## MAIN XI — PUSSELDESIGN IV hidden glide-budget continuation authorization (2026-12-15)
+
+[Binding continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750506275) · [owner preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301) · [immutable IV](https://github.com/Odourman/mellanrum/tree/08c30ad3e9b65255e63dacd5bd160795ef430268/design/pusseldesign_iv) · [IV ZIP](https://drive.google.com/file/d/1W-TUDBys5IcEvUsLvQXts-IxwKY2yPNq/view)1453591B SHA256b45c8bbc8c07fc964b8d2b9fc6dc91dc886a0a5eb06ae558f2b5cec4722f44be (metadata rechecked). Same design role, SOURCE_ONLY, no later implementation. VST-01 order #7748362892 unchanged.
+
+---
+
 ## MAIN XI — Generous hidden glide budget reconsideration (2026-12-15)
 
 [Owner feedback and MAIN assessment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301) · [III historical glide-budget comparator](https://github.com/Odourman/mellanrum/blob/f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0/design/pusseldesign_iii/REPORT_TO_MAIN_X_PUSSELDESIGN_III.md) · [IV campaign model delivery](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7749221942). Prior same-room reset result does not qualify backward glide budget. No new simulation, allocation, runtime change or specialist mandate.
