@@ -1,3 +1,9 @@
+## MAIN XI – Osynlig glidbudget mottagen; exakt budgetval kvarstår (2026-12-15)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718) rekommenderar glidbudget framför realtidstimer, Explore75 (6704 glidningar totalt) som preliminär jämförande speltestbas, Explore90 (9600) som mycket generös jämförelse och enbytesvarianten (2603) som resursalternativ. Ingen exakt tabell slutligt vald; mycket höga budgetar kan göra P2 nästan osynlig. Fyra föreslagna varningströsklar 32/16/8/2, 32f per intrång, 48f slutkollaps, bibehållen budget vid Bristning, sista glidning får vinna, bakåtflyttning vid förbrukad budget. Ägarbeslut och separat oberoende granskning kvarstår. Ingen senare fas, native/build eller produktändring. VST-01 separat.
+
+---
+
 ## MAIN XI – PUSSELDESIGN IV riktad fortsättning: generös osynlig glidbudget (2026-12-15)
 
 Ägarens "bra, fortsätt" auktoriserar [riktad SOURCE_ONLY-fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750506275) i befintlig PUSSELDESIGN IV. Fri betänketid, generös osynlig glidbudget som huvudalternativ för utvärdering, P2 som enda varning och bakåtflyttning som föredragen konsekvens. Jämför tidigare IV-tidsmodell och otidsbegränsad III; undersök enbytesbudget inom 255 glidningar utan att offra generositet. Exakta antal, varningar och regler ej slutligt valda. Ingen ny native/build, PUSSEL LOGIK, HEALTH XVIII, RD XIII eller produktintegration. VST-01 separat.
