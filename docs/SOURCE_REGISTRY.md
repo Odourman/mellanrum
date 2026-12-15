@@ -1,3 +1,9 @@
+## MAIN XI — Hidden glide budget delivery intake (2026-12-15)
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718) · [final supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751404659) · [canonical immutable design](https://github.com/Odourman/mellanrum/tree/76754a4a078463606a80189d905cbb3805a043d8/design/pusseldesign_iv/glide) · [Drive folder](https://drive.google.com/drive/folders/1wDti9qZJw3VtDsi89t_UY_v-VS3Y-ZF9) · [ZIP](https://drive.google.com/file/d/1qmfe5ofsoyqvWLirI1iX4CqpEnMEG-d5/view)7508183B SHA256ef02dd704c9bac41dccdaddbd54bfd476462d4a060bfa66f338b74fea24de716 · [player](https://drive.google.com/file/d/10YeSpkyQCIncKYmfSZ5ITY8plxpHP91W/view) · [analyst](https://drive.google.com/file/d/1egz2GUh7GlJHM48hvZ3K1HxHnrTnkutK/view) · [report](https://drive.google.com/file/d/12Xm-6oLzqC5gjWi5lvTa51KGS6DsEOAZ/view). Both Drive ZIP metadata match; unused commit b50fc47f397c696a33aedd936f9fd09765d84cbd not canonical, no cleanup. MAIN verified compare, actual report equality and HTML maps/base source, not raw archive or independent model tests. Exact owner choice pending; VST-01 separate.
+
+---
+
 ## MAIN XI — PUSSELDESIGN IV hidden glide-budget continuation authorization (2026-12-15)
 
 [Binding continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750506275) · [owner preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301) · [immutable IV](https://github.com/Odourman/mellanrum/tree/08c30ad3e9b65255e63dacd5bd160795ef430268/design/pusseldesign_iv) · [IV ZIP](https://drive.google.com/file/d/1W-TUDBys5IcEvUsLvQXts-IxwKY2yPNq/view)1453591B SHA256b45c8bbc8c07fc964b8d2b9fc6dc91dc886a0a5eb06ae558f2b5cec4722f44be (metadata rechecked). Same design role, SOURCE_ONLY, no later implementation. VST-01 order #7748362892 unchanged.
