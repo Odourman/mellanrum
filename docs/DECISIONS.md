@@ -1,3 +1,9 @@
+## MAIN XI – P2 mer sällan och kortare; tidsgräns återöppnad (2026-12-15)
+
+Ägarens återkoppling efter native-video: stark FRACTURE + FRY ska uppträda mer sällan och kortare, kopplat till att rumstiden börjar ta slut. [Ägarfeedback och MAIN-bedömning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253). Tidigare dödlig deadline valdes bort efter negativt modellutfall; exakta tider, tidsutgångens konsekvens och ny omstartsregel är ännu inte beslutade. Befintlig Revision III-regel gäller tills uttryckligen ersatt. Ingen ny design-/native-fas eller ändring av avgränsad VST-01-arbetsorder.
+
+---
+
 ## MAIN XI – VST-01 blockerar B3ELF; befintlig HEALTH XVII-grind fortsätter (2026-12-15)
 
 [MAIN mottagning och avgränsad fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748362892) tillämpar tidigare ägarbeslut #7744636152. VST-01 visar att FIRE avbryter och fryser kosmetisk P2. Behåll B3ELF som fryst experimentbas, korrigera endast konflikten på isolerad derivat inom redan auktoriserat HEALTH XVII. Ingen ny konstnärlig acceptans, produktintegration eller senare fas. Tidigare skydd och B-first gäller; exakta input-/fasgrindar och release/repress måste kvalificeras. Inget slutgodkännande.
