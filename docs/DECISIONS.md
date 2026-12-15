@@ -1,3 +1,9 @@
+## MAIN XI – P2-01 oberoende modellgranskning avslutad (2026-12-16)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753810952) accepterar P2-01-korrigeringen på avgränsad oberoende modellnivå. Behåll exakt Explore75 och VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES enligt tidigare ägarval och fryst designcommit920f2cf97c1a3f6390310ffda77a40c311b10709. Ingen ny pusselrevision rekommenderas utan konkret fel. Native-arbitrering mellan budgetvarningar och skyddade äldre P2-effekter/musik är öppen; modellens 187 överlappande flaggor identiska före/efter. HEALTH XVIII föreslås efter separat ägarmandat och kontroll av VST-01-status. Ingen ny ROM, allokering, implementation eller senare fas auktoriserad. VST-01 separat.
+
+---
+
 ## MAIN XI – P2-kandidat vald för riktad oberoende återkontroll (2026-12-16)
 
 Ägarens "ok fortsätt" auktoriserar [oberoende SOURCE_ONLY-återkontroll](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753186507) hos befintlig PUSSEL LOGIK. VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES vald som designkandidat för granskning på exakt Explore75. Återstående exponering bevaras under fatal/death-maskering; senaste tröskel ersätter oavslutad varning. Vinst/RESET/utkastning har företräde. Tillfällig FIRE-spärr under återupptagen varning ingår; ingen köad aktivering. Ingen garanti om universellt 32 synliga frames, ingen slutlig native-/konstnärlig acceptans. Ingen HEALTH XVIII, RD XIII eller senare fas. VST-01 separat.
