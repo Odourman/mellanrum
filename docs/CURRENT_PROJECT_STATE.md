@@ -1,3 +1,12 @@
+## CURRENT — MAIN XI — VST-01 blocking failure, targeted HEALTH XVII closure (2026-12-15)
+
+**Phase:** B_OPTIMIZED_FIT_BOUNDED / VST_DIAGNOSTIC_ACCEPTED_BOUNDED / VST_01_BLOCKING_FAIL / RETAIN_B3ELF_EXPERIMENT_BASE / CONTINUE_EXISTING_HEALTH_XVII_SCOPE / OWNER_ART_DECISION_PENDING / FREEZE_DF_PR82_PR88 / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
+
+[MAIN intake and targeted closure](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748362892); [VST handoff](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748018094); [publication closure](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748313801). B3ELF SHA256 8eb22ad887a73e3bb844cc5e916793b270a59e4588e4a03743fd5b74a302c1dd, HEALTH evidence commit3dc18ccaf312db5c6c972c3fc3c3f4a4f0b0e756. Supplier reports 31279 complete frames, 15/15 wins, 14/14 actual password entries, 38 same-defect FIRE/P2 occurrences. MAIN checked report, PR heads, 39 listed files, 24/24 raw part sizes, 182 index rows and aggregate records; raw full-byte/hash and independent replay NOT_RUN. Same-scope isolated correction only; preserve red witness, no new phase, no new ROM yet. Owner forwards continuation. All other open gates retained.
+
+---
+
+
 ## CURRENT — MAIN XI — Conditional P2 priority over FIRE password UI (2026-12-15)
 
 **Phase:** HEALTH_XVII_ISOLATED_NATIVE_AUTHORIZED / OWNER_B_FIRST_FRACTURE_FALLBACK / OWNER_CONDITIONAL_P2_OVER_FIRE_CODE / NATIVE_RESULT_PENDING / FREEZE_DF_PR82_PR88 / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
