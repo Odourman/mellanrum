@@ -1,3 +1,10 @@
+## MAIN XI – VST-01 blockerar B3ELF; befintlig HEALTH XVII-grind fortsätter (2026-12-15)
+
+[MAIN mottagning och avgränsad fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748362892) tillämpar tidigare ägarbeslut #7744636152. VST-01 visar att FIRE avbryter och fryser kosmetisk P2. Behåll B3ELF som fryst experimentbas, korrigera endast konflikten på isolerad derivat inom redan auktoriserat HEALTH XVII. Ingen ny konstnärlig acceptans, produktintegration eller senare fas. Tidigare skydd och B-first gäller; exakta input-/fasgrindar och release/repress måste kvalificeras. Inget slutgodkännande.
+
+---
+
+
 ## MAIN XI – Villkorad FIRE-kodspärr under P2-kollaps (2026-12-15)
 
 Ägaren tillåter att FRACTURE + FRY tillfälligt hindrar lösenordsvisningen om funktionerna krockar, enligt [kompletterande beslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7744636152). P2 prioriteras då framför öppning av kodvyn; normal kodfunktion återkommer efter effekten och ordinarie behörighetsvillkor. Ingen ny rörelsespärr, timer, avkortning av P2, omstart eller borttagning av koder. MAIN föreslår ignorerad knappbegäran utan köad öppning och ny knapptryckning efter återhämtning; exakt gate/rearm kvalificeras. Villkorad möjlighet, inte krav om funktionerna kan samexistera. Samma HEALTH XVII-mandat, inga senare faser.
