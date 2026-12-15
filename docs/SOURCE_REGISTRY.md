@@ -1,3 +1,9 @@
+## MAIN XI — Generous deadline / backward-room expiry preference (2026-12-15)
+
+[Owner preference and evaluation boundaries](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411) · [P2 exposure feedback](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253) · [Earlier deadline trial](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7714797626). No exact timing or implementation change; VST-01 order unchanged.
+
+---
+
 ## MAIN XI — P2 exposure and room timer reconsideration (2026-12-15)
 
 [Owner feedback and MAIN assessment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253) · [Earlier comparative timer experiment](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7714797626) · [Untimed Revision III selection](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7715407697) · [DF P2 age schedule](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722706130). No new exact values, expiry behavior, phase or product change. VST-01 order unchanged.
