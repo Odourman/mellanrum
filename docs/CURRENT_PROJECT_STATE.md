@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — Owner approves R2 landing; P2 visual collapse R3 requested (2026-12-15)
+
+**Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / R2_P2_VISUAL_INSUFFICIENT_BY_OWNER / GRAPHICS_AUDIO_IV_R3_SOURCE_ONLY_CONTINUATION / OWNER_P2_MODEL_REVIEW_PENDING / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[Owner feedback and R3 order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7740494349). EARTH and R2 top-down 30f model approved artistically, prior static proof retained; same actual flight cycle0,1,2,1 at rest and FIRE current code requirements unchanged, modal timing open. Owner wants whole-field visual collapse and disappearance of objects while underlying game remains unchanged; A/B R2 insufficient. R3 compare broad interior/row/sprite erasure and reconstruction, not just stronger palette/borders/noise, source-only actual DF frame models, mobile previews, render-only methods and resource estimates. Explicitly assess concealment of hazard during accepted input; existing locks only, no new lock/timer/geometry/collision/state change or actual corruption; no automatic hidden-lethal policy. Protect R2 bank3 repack/coda, recompute bank0 P2/FIRE dependency and combined budgets. R2 immutable c3a6fcde4d804f3f23eaa36f044e59f6c0a0a8ef, archive SHA2563a1cee8d0e7dc4bcf3f3985e9e57bbc0a07d25ee0994f0b5d06ea8c4553bb0d1; DF runtime6732ce51169404105368a0c6a81c7a73544c22a1 ROM a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284; PR88 draft head89772b524f2920eff055fe9b687c61e409ff5da5 unchanged. No new native evidence, product change, allocation or independent verification. Prior R2 bounded evidence remains valid in scope, not full artistic/native acceptance. Owner forwards continuation.
+
+---
+
 ## CURRENT — MAIN X — GRAPHICS/AUDIO IV R2 reviewed; HEALTH XVII authorization pending (2026-12-15)
 
 **Phase:** RD_XII_INTEGRATION_ACCEPTED / MAIN_REVIEWED_EXACT_DF / FREEZE_PR88 / OWNER_EARTH_LOCKED / OWNER_TOP_DOWN_SELECTED / GRAPHICS_AUDIO_IV_R2_REVIEWED_WITH_LIMITATIONS / STATIC_LAYOUT_PROPOSAL_ACCEPTED_FOR_FEASIBILITY_REVIEW / OWNER_HEALTH_XVII_AUTHORIZATION_PENDING / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
