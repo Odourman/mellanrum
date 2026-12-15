@@ -1,3 +1,9 @@
+## MAIN XI – PUSSELDESIGN IV riktad fortsättning: generös osynlig glidbudget (2026-12-15)
+
+Ägarens "bra, fortsätt" auktoriserar [riktad SOURCE_ONLY-fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750506275) i befintlig PUSSELDESIGN IV. Fri betänketid, generös osynlig glidbudget som huvudalternativ för utvärdering, P2 som enda varning och bakåtflyttning som föredragen konsekvens. Jämför tidigare IV-tidsmodell och otidsbegränsad III; undersök enbytesbudget inom 255 glidningar utan att offra generositet. Exakta antal, varningar och regler ej slutligt valda. Ingen ny native/build, PUSSEL LOGIK, HEALTH XVIII, RD XIII eller produktintegration. VST-01 separat.
+
+---
+
 ## MAIN XI – Fri betänketid och generös osynlig glidbudget (2026-12-15)
 
 Ägaren: "Det är ok att spelaren står stilla och tänker tycker jag... Det kan vara ett väldigt generöst antal drag man har på sig." [Ägarpreferens och MAIN-bedömning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301). Generös osynlig glidbudget är nu föredragen för jämförande designutvärdering; exakt antal och slutlig regel ej valda. P2 enda varning, föregående rum som föredragen konsekvens, bevarad budget vid Bristningens död föreslås. Tidigare IV-tidsmodell bevaras som jämförelse. Ingen ny fas eller implementation auktoriserad; VST-01 separat.
