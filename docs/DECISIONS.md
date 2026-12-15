@@ -1,3 +1,9 @@
+## MAIN XI – Villkorad FIRE-kodspärr under P2-kollaps (2026-12-15)
+
+Ägaren tillåter att FRACTURE + FRY tillfälligt hindrar lösenordsvisningen om funktionerna krockar, enligt [kompletterande beslut](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7744636152). P2 prioriteras då framför öppning av kodvyn; normal kodfunktion återkommer efter effekten och ordinarie behörighetsvillkor. Ingen ny rörelsespärr, timer, avkortning av P2, omstart eller borttagning av koder. MAIN föreslår ignorerad knappbegäran utan köad öppning och ny knapptryckning efter återhämtning; exakt gate/rearm kvalificeras. Villkorad möjlighet, inte krav om funktionerna kan samexistera. Samma HEALTH XVII-mandat, inga senare faser.
+
+---
+
 ## MAIN XI – Ägaren auktoriserar HEALTH XVII, B först (2026-12-15)
 
 Ägarens "Ok fortsätt" efter MAIN XI:s rekommendation auktoriserar avgränsad native feasibility enligt [bindande arbetsorder](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524). Föregående "Jättebra. Hoppas B fungerar." och "Om det inte går, så är frakture bra." styr prioritet: FRACTURE + FRY B, optimerad B med bevarat uttryck, R3 FRACTURE som konstnärligt accepterad reserv. A är teknisk referens/experimentreserv, inte automatiskt produktval. Exakt art, UX och kompromisser återkommer till ägaren. EARTH/top-down, faktisk vingcykel, FIRE kodmål, Revision III/P1/P2/Bristning, no-FIRE-omstart, musik, titel/coda skyddas; ingen ny styrspärr/timer/faktisk korruption. FRI uppskjuten. Endast isolerade labbbyggen och test; ingen produktintegration, RD XIII, Verification/Pachinko, merge/release eller permanent allokering.
