@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — PUSSELDESIGN IV targeted hidden glide-budget continuation authorized (2026-12-15)
+
+**Phase:** PUSSELDESIGN_IV_GLIDE_BUDGET_SOURCE_ONLY_AUTHORIZED / OWNER_UNLIMITED_THINKING_ACCEPTED / GENEROUS_HIDDEN_GLIDE_BUDGET_LEADING_COMPARATOR / EXACT_RULES_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750506275); [owner preference](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7750435301). Reuse immutable IV08c30ad3e9b65255e63dacd5bd160795ef430268 and exact III maps. Compare campaign-level backward preserve glide budget vs IV timer/untimed, generous counts, one-shot P2 warning thresholds, no idle cost, offline prototype and resource sketch. One-byte <=255 is optimization target only. Owner selects exact rules after review. VST-01 order #7748362892 unchanged. No native/build/product or later phase; owner forwards to existing specialist.
+
+---
+
 ## CURRENT — MAIN XI — Unlimited thinking / generous hidden glide budget reconsidered (2026-12-15)
 
 **Phase:** DESIGN_PROPOSAL_REVIEWED_WITH_LIMITATIONS / OWNER_UNLIMITED_THINKING_ACCEPTED / GENEROUS_HIDDEN_GLIDE_BUDGET_PREFERRED_FOR_EVALUATION / EXACT_RULES_AND_FOLLOWUP_MANDATE_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
