@@ -1,3 +1,9 @@
+## MAIN X — Refined owner playtest feedback (2026-12-15)
+
+[Refined feedback and source review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722851042) supersedes earlier corner HUD and proposed three-mask cycle in #7722706130. Actual frozen [runtime source](https://github.com/Odourman/mellanrum/tree/6732ce51169404105368a0c6a81c7a73544c22a1/rom/src): main.asm FreshFire/GamePriority/OwlDone/Patrol; text_g.inc existing CodeHiUI/CodeLoUI and TextScreen/PackCode; prep.inc current flight-mask phase; music_original.inc P2 audio. On-demand code and same-flight animation at rest desired; P1 manipulation positive qualitative owner feedback, P2 tonal changes visible but not understood. Exact UI and AV proposals pending scope/feasibility authorization; no new native evidence, ROM or allocation.
+
+---
+
 ## MAIN X — Human playtest presentation feedback (2026-12-15)
 
 [Owner feedback and source review](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7722706130) on frozen DF PR88. Actual runtime source [6732ce5](https://github.com/Odourman/mellanrum/tree/6732ce51169404105368a0c6a81c7a73544c22a1/rom/src), prior [sustained presence addendum](https://github.com/Odourman/mellanrum/blob/1508b64e79167661440b6a7398a1fdb88a813f2a/docs/MAIN_VIII_GRAPHICS_AUDIO_III_SUSTAINED_PRESENCE_ADDENDUM_2026-12-14.md) and [bank resource ledger](https://github.com/Odourman/mellanrum/blob/0dc138c6466cdc7e9dd95ef2d1abb2d1b49d0bc9/reports/health_xv_b_bank2_20261214/RESOURCE_LEDGER.json). Presentation goals only, no new implementation or test evidence, no existing proof invalidated for exact DF. Next bounded scope awaits owner authorization.
