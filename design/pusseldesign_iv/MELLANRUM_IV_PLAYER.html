@@ -1,0 +1,146 @@
+<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MELLANRUM – PUSSELDESIGN IV</title><style>
+:root{color-scheme:dark;--bg:#111815;--panel:#1a2420;--line:#36443d;--ink:#dce1d7;--muted:#a6b1a7;--accent:#b4cfb0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;line-height:1.55}main{max-width:980px;margin:0 auto;padding:24px 20px 36px}header{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}h1{font-size:clamp(24px,4vw,36px);font-weight:550;letter-spacing:.085em;margin:0}h2{font-size:15px;letter-spacing:.09em;font-weight:600;margin:0 0 12px}.sub{color:var(--muted);font-size:13px;letter-spacing:.035em}.label{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}.shell{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#101713}.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px}.stage{position:relative;background:#0d1410;padding:12px;display:grid;place-items:center;min-height:240px}canvas{width:100%;height:auto;max-width:760px;image-rendering:pixelated;background:#13241e;display:block;touch-action:none}.controls{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center;padding:16px;border-top:1px solid var(--line)}button,select{font:inherit;background:#25342a;color:var(--ink);border:1px solid #46574a;border-radius:6px;padding:8px 14px;cursor:pointer}button:active,button.held{background:#a6c5a5;color:#142118}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #cce4c5;outline-offset:3px}.dpad{display:grid;grid-template-columns:repeat(3,56px);grid-template-rows:repeat(2,44px);gap:4px;touch-action:none}.dpad button{padding:0;font-size:20px}.up{grid-column:2}.left{grid-column:1;grid-row:2}.down{grid-column:2;grid-row:2}.right{grid-column:3;grid-row:2}.fire{min-height:48px;min-width:94px;margin-left:12px}.legend{display:flex;flex-wrap:wrap;gap:16px;padding:14px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.dot{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:baseline;border:1px solid #869586}.info{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.info>section{border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:16px;font-size:14px;color:var(--muted)}.info p{margin:0 0 9px}.info p:last-child{margin:0}#debugPanel{margin-top:12px;border:1px solid var(--line);background:var(--panel);padding:14px;border-radius:7px;font:13px ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}#notice{font-size:12px;color:var(--muted)}.selectrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.check{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:8px}footer{margin-top:16px;font-size:11px;color:#99a59b;overflow-wrap:anywhere}.mobile{display:none}@media(max-width:620px){main{padding:14px 10px}.stage{padding:4px}.info{grid-template-columns:1fr}.bar{padding:10px}.legend{gap:9px}.mobile{display:inline}.controls{gap:8px}.fire{margin-left:2px}}
+</style></head><body><main><header><div><div class="label">SOURCE_ONLY · PUSSELDESIGN IV</div><h1>MELLANRUM</h1><div class="sub">SKOGEN SOM LYSSNAR</div></div></header><div class="shell"><div class="bar"><span id="roomLabel">Titel</span><span id="status"></span></div><div class="stage"><canvas id="screen" width="640" height="384" aria-label="Spelplan"></canvas></div><div class="controls"><div class="dpad" aria-label="Riktningar"><button class="up" data-mask="8">↑</button><button class="left" data-mask="4">←</button><button class="down" data-mask="2">↓</button><button class="right" data-mask="1">→</button></div><button data-mask="16" class="fire">FIRE</button><button id="reset">RESET</button></div></div><div class="info"><section><h2>Styrning</h2><p>Pilar eller WASD. FIRE: mellanslag/Enter eller knappen. Släpp före nästa drag. Håll FIRE när ugglan står still för att se aktuell kod, om tillgänglig. RESET eller ESC återgår till titel.</p><p>KOD från titelmenyn: upp/ned väljer siffra, vänster/höger position, FIRE bekräftar.</p></section><section><h2>Modell</h2><p>Exakt Revision III-geometri. Experimentella tids- och återgångsregler. Schematisk grafik, ingen TIA-musik eller native-rendering. Ingen ny ROM.</p><p>Den Andra Närvaron manifesteras som avbrott i skogen.</p></section></div><footer>Fryst Revision III: f1b4f6d3fdac6d6219f49cdb77f9eb70084d0dc0. Visuell FRACTURE + FRY-approximation, inte native TIA. FRI uppskjuten.</footer></main><script>/* MELLANRUM source-only browser logic. Independent JS transcription of A1C rules.
+ * No Atari code, ROM or native emulator. Masks E=1,S=2,W=4,N=8,FIRE=16.
+ */
+(function(root){
+'use strict';
+const DIR='ESWN', DX=[1,0,-1,0], DY=[0,1,0,-1];
+const same=(a,b)=>a[0]===b[0]&&a[1]===b[1]&&a[2]===b[2];
+function initial(m){return [m.owl,m.hunter,m.heading]}
+function step(m,p,d,b=-1){let x=p%8+DX[d],y=Math.floor(p/8)+DY[d],q=y*8+x;return x>=0&&x<8&&y>=0&&y<6&&q!==b&&!m.trees.includes(q)?q:p;}
+function patrol(m,p,d,b=-1){for(let j=0;j<4;j++){let a=(d+j)&3,q=step(m,p,a,b);if(q!==p)return [q,a];}return [p,d];}
+function edge(m,s,d){let [o,h,a]=s,p=o,ray=[];
+ if(o===m.stone)return {to:s.slice(),kind:'terminal',ray,deflection:false,P1_stop:false,contact:null};
+ for(;;){let q=step(m,p,d,h);if(q===p)break;ray.push(q);p=q;}
+ if(!ray.length)return {to:s.slice(),kind:'blocked',ray,deflection:false,P1_stop:false,contact:null};
+ let hit=ray.indexOf(m.hazard),span=d%2?8:4;
+ if(hit!==-1)return {to:null,kind:ray.at(-1)===m.hazard?'landing':'passage',ray,deflection:false,P1_stop:false,contact:span*hit+span/2};
+ let n=patrol(m,h,a,p),u=patrol(m,h,a);return {to:[p,n[0],n[1]],kind:'safe',ray,deflection:n[0]!==u[0]||n[1]!==u[1],P1_stop:step(m,p,d)===h,contact:null};
+}
+function solve(m,st){const key=s=>s.join(','),q=[[st,'']],seen=new Set([key(st)]);for(let i=0;i<q.length;i++){let [s,path]=q[i];if(s[0]===m.stone)return path;for(let d=0;d<4;d++){let e=edge(m,s,d);if(e.kind==='safe'&&!seen.has(key(e.to))){seen.add(key(e.to));q.push([e.to,path+DIR[d]]);}}}return null;}
+class Game{
+ constructor(maps,variant='proposal',presence=null){this.maps=maps;this.variant=variant;this.presence=presence;this.frame=0;this.wins=0;this.deaths=0;this.events=0;this.accepted=0;this.blocked=0;this.reset();}
+ get map(){return this.maps[this.room];}
+ reset(){this.load(0,true);this.mode='title';this.menu=0;this.digits=[0,0,0,0];this.cursor=0;this.error=false;this.prev=16;this.armed=false;this.frame=0;}
+ load(i,fresh){this.room=i;this.mode='play';this.sub='idle';this.pose=initial(this.map);this.timer=0;this.total=0;this.flight=null;this.effect=0;this.tail=false;this.count=0;this.parity=0;this.prev=16;this.armed=false;this.last='';if(fresh)this.fired=false;}
+ disarm(){this.armed=false;this.prev=16;}
+ tick(mask=0,reset=false){this.frame=(this.frame+1)>>>0;if(reset){this.reset();return;}
+  if(this.mode==='play'&&this.presence&&!(this.frame&7)){let end=this.presence.ends[this.room];if(this.parity<end)this.parity++;else if(this.room>=12)this.parity=32;}
+  let old=this.prev;this.prev=mask;let fire=(mask&16)&&!(old&16)&&this.armed;let direct=this.armed&&!(old&16)&&(old&15)===0&&[1,2,4,8].includes(mask);
+  if(this.mode==='coda'||this.mode==='reveal'){if(--this.timer<=0){this.mode=this.mode==='coda'?'title':'code';this.disarm();}return;}
+  if(this.mode==='play'){
+   if(this.sub==='death'){if(--this.timer<=0)this.load(this.room,false);return;}
+   if(this.sub==='fatal'&&--this.timer===0){this.sub='death';this.timer=this.total=36;this.effect=0;this.tail=false;this.armed=false;this.deaths++;this.last='Bristningen';return;}
+   if(this.sub==='lock'){
+    if(fire){this.load(this.room,false);return;}
+    this.effect=Math.max(0,this.effect-1);this.timer=this.effect;
+    if(!this.effect){this.sub='idle';this.armed=false;}else if(mask===0)this.armed=true;
+    return;
+   }
+   if(this.effect>0&&--this.effect===0)this.tail=false;
+  }
+  if(!this.armed){if(mask===0)this.armed=true;if(this.mode==='play')this.advanceFlight();return;}
+  if(fire){
+   if(this.mode==='title'){this.mode='menu';this.menu=0;this.disarm();}
+   else if(this.mode==='menu'){if(this.menu){this.mode='entry';this.digits=[0,0,0,0];this.cursor=0;this.error=false;this.disarm();}else this.load(0,true);}
+   else if(this.mode==='entry'){let code=this.digits.join(''),idx=this.maps.findIndex(m=>m.password===code);if(idx>=1)this.load(idx,true);else this.error=true;}
+   else if(this.mode==='code')this.load(this.room+1,true);
+   else if(this.mode==='play'){this.load(this.room,false);}
+   return;
+  }
+  if(direct){let d=Math.log2(mask);
+   if(this.mode==='menu'){if(d===2){this.mode='title';this.disarm();}else if(d&1)this.menu^=1;return;}
+   if(this.mode==='entry'){this.error=false;if(d===2){if(this.cursor===0){this.mode='menu';this.menu=1;this.disarm();}else this.cursor--;}else if(d===0)this.cursor=Math.min(3,this.cursor+1);else this.digits[this.cursor]=(this.digits[this.cursor]+(d===3?1:9))%10;return;}
+   if(this.mode==='play'&&this.sub==='idle'){this.command(d);return;}
+  }
+  if(this.mode==='play')this.advanceFlight();
+ }
+ command(d){let e=edge(this.map,this.pose,d);if(e.kind==='blocked'){this.blocked++;this.last='Blockerad';return;}
+  if(e.kind==='terminal')return;this.accepted++;let span=d%2?8:4;this.flight={from:this.pose.slice(),dir:d,edge:e,span};
+  if(this.effect>0&&!this.tail){this.effect=this.map.tail;this.tail=true;}
+  if(e.to===null){this.sub='fatal';this.timer=this.total=e.contact;this.last='';}
+  else{this.sub='flight';this.timer=this.total=e.ray.length*span+15;this.last='';}
+ }
+ advanceFlight(){if(this.sub!=='flight')return;if(--this.timer>0)return;
+  let e=this.flight.edge;this.pose=e.to.slice();this.flight=null;this.sub='idle';this.last=e.deflection?'Avledning':'';
+  if(this.pose[0]===this.map.stone){this.wins++;this.effect=0;this.tail=false;this.mode=this.room===14?'coda':'reveal';this.timer=this.total=this.room===14?1200:30;this.disarm();return;}
+  if(this.map.kind===2)this.count=Math.min(this.map.threshold,this.count+1);
+  if(!this.fired&&((this.map.kind===1&&e.deflection)||(this.map.kind===2&&this.count>=this.map.threshold))){this.fired=true;this.events++;this.effect=this.map.frames;this.tail=false;if(this.map.flags&2){this.sub='lock';this.timer=this.total=this.effect;this.armed=false;}}
+ }
+ pulse(mask){this.tick(0);this.tick(mask);}
+ wait(n,mask=0){for(let i=0;i<n;i++)this.tick(mask);}
+ settle(){let limit=500;while(this.mode==='play'&&this.sub!=='idle'&&--limit)this.tick(0);if(!limit)throw Error('settle timeout');}
+ route(seq){for(const ch of seq){this.pulse(1<<DIR.indexOf(ch));this.settle();}}
+ phase(){if(!this.presence||this.mode!=='play'||this.sub==='fatal'||this.sub==='death')return 0;return this.presence.rows[this.room][this.parity]||0;}
+}
+const api={Game,edge,solve,step,patrol,initial,DIR,DX,DY,same};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.Mellanrum=api;
+})(typeof window==='undefined'?globalThis:window);
+
+/* SOURCE_ONLY, wrapper over exact III model. No Atari code. */
+(function(root){
+const api=typeof module==='object'&&module.exports?require('./model.js'):root.Mellanrum;
+class IVGame extends api.Game {
+ constructor(maps,frames,config={}){super(maps,'III',null);this.frames=frames;this.cfg={policy:'backward',scale:.75,refreshDeath:false,...config};this.expulsions=0;this.modal=false;this.history=[];}
+ load(i,fresh){let old=this.roomTicks||0;super.load(i,fresh);this.roomTicks=fresh||this.cfg?.refreshDeath?0:old;this.modal=false;this.expulsionLeft=0;}
+ get limit(){return Math.max(1,Math.floor((this.frames?.[this.room]||10800)*(this.cfg?.scale??.75)));}
+ get timed(){return this.cfg?.policy!=='untimed';}
+ get warningStarts(){let b=this.limit,l=Math.min(5400,Math.floor(b*.35));return [1,.55,.27,.11,.033].map(q=>b-Math.floor(l*q));}
+ get warningAge(){if(!this.timed||this.mode!=='play'||['death','expel'].includes(this.sub))return -1;let age=this.warningStarts.map(t=>this.roomTicks-t).find(x=>x>=0&&x<24);return age===undefined?-1:age;}
+ expire(){this.history?.push({room:this.room,cause:'expiry',frames:this.roomTicks});this.expulsions++;this.modal=false;this.flight=null;this.effect=0;this.tail=false;this.sub='expel';this.expulsionLeft=this.timer=this.total=48;this.disarm();}
+ tick(mask=0,reset=false){
+  if(reset){this.modal=false;super.tick(0,true);return;}
+  if(this.mode!=='play'){super.tick(mask,false);return;}
+  if(this.sub==='expel'){this.frame++;if(--this.expulsionLeft<=0){let same=this.cfg.policy==='same';this.load(same?this.room:Math.max(0,this.room-1),!same);this.roomTicks=0;}else this.timer=this.expulsionLeft;return;}
+  if(this.sub==='death'){super.tick(0,false);if(this.sub!=='death'&&this.timed&&this.roomTicks>=this.limit)this.expire();return;}
+  this.roomTicks++;
+  if(this.modal){this.frame++;if(mask!==16||this.warningAge>=0||this.roomTicks>=this.limit){this.modal=false;this.disarm();}if(this.timed&&this.roomTicks>=this.limit)this.expire();return;}
+  if(mask&16){
+   // FIRE current code only: no reset, no mixed-input direction, no queue, no modal during cue/flight/lock.
+   if(mask===16&&this.armed&&this.prev===0&&this.sub==='idle'&&this.effect===0&&this.warningAge<0&&this.map.password&&(!this.timed||this.roomTicks<this.limit)){this.modal=true;this.frame++;this.prev=16;return;}
+   // Noncardinal sentinel prevents inherited voluntary restart, without stopping movement progression.
+   mask=3;
+  }
+  let oldWins=this.wins,oldDeaths=this.deaths;
+  super.tick(mask,false);
+  // Final landing and actual lethal contact already resolved by the original state machine.
+  if(this.wins!==oldWins||this.deaths!==oldDeaths)return;
+  if(this.mode==='play'&&this.timed&&this.roomTicks>=this.limit)this.expire();
+ }
+}
+const out={IVGame};if(typeof module==='object'&&module.exports)module.exports=out;else root.DeadlineIV=out;
+})(typeof window==='undefined'?globalThis:window);
+
+const MAPS=[{"id":"01","act":1,"owl":0,"hunter":4,"heading":0,"stone":3,"trees":[18],"hazard":16,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":null},{"id":"02","act":1,"owl":0,"hunter":14,"heading":2,"stone":12,"trees":[16,25,34,35],"hazard":22,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"1908"},{"id":"03","act":1,"owl":14,"hunter":28,"heading":3,"stone":30,"trees":[12,17,22,35,36,37,39,40],"hazard":19,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"1392"},{"id":"04","act":1,"owl":40,"hunter":47,"heading":0,"stone":11,"trees":[2,10,18,20],"hazard":36,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"2719"},{"id":"05","act":1,"owl":12,"hunter":3,"heading":3,"stone":26,"trees":[10,18,23,24,46,47],"hazard":19,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"9038"},{"id":"06","act":2,"owl":11,"hunter":7,"heading":1,"stone":6,"trees":[4,14,21,26,31,32,33,35,38,41,43],"hazard":46,"kind":1,"threshold":1,"frames":18,"flags":1,"tail":12,"password":"9180"},{"id":"07B","act":2,"owl":28,"hunter":5,"heading":2,"stone":46,"trees":[6,9,10,20,22,24,26,38,39,44],"hazard":12,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"9702"},{"id":"08","act":2,"owl":47,"hunter":28,"heading":0,"stone":18,"trees":[3,4,9,10,13,15,16,19,21,22,23,32,33,36],"hazard":11,"kind":2,"threshold":3,"frames":24,"flags":1,"tail":14,"password":"2091"},{"id":"09","act":2,"owl":31,"hunter":39,"heading":0,"stone":19,"trees":[0,13,21,25,40,41],"hazard":33,"kind":0,"threshold":0,"frames":0,"flags":1,"tail":0,"password":"3809"},{"id":"10B","act":2,"owl":5,"hunter":20,"heading":3,"stone":11,"trees":[0,13,18,23,26,33,35,43,45],"hazard":34,"kind":1,"threshold":1,"frames":30,"flags":1,"tail":16,"password":"1820"},{"id":"11B","act":3,"owl":17,"hunter":16,"heading":2,"stone":27,"trees":[2,7,11,13,20,21,29,34,36,37,44,46],"hazard":10,"kind":1,"threshold":1,"frames":36,"flags":3,"tail":0,"password":"3082"},{"id":"12","act":3,"owl":26,"hunter":0,"heading":1,"stone":30,"trees":[9,10,11,14,17,22,29,37,41],"hazard":32,"kind":2,"threshold":4,"frames":24,"flags":3,"tail":0,"password":"8290"},{"id":"13","act":3,"owl":12,"hunter":23,"heading":3,"stone":28,"trees":[2,4,5,8,13,21,22,33,34,41,42],"hazard":26,"kind":1,"threshold":1,"frames":42,"flags":3,"tail":0,"password":"8029"},{"id":"14B","act":3,"owl":10,"hunter":40,"heading":0,"stone":20,"trees":[7,11,13,16,24,26,35,36,46,47],"hazard":6,"kind":1,"threshold":1,"frames":48,"flags":3,"tail":0,"password":"2930"},{"id":"15B","act":3,"owl":26,"hunter":45,"heading":3,"stone":27,"trees":[0,1,12,22,23,32,33,46,47],"hazard":25,"kind":1,"threshold":1,"frames":36,"flags":3,"tail":0,"password":"9271"}]; const BUDGETS=[10800, 108000, 48600, 43200, 61200, 25200, 37800, 25200, 86400, 90000, 50400, 50400, 99000, 68400, 126000];const {Game,solve,DX,DY,DIR}=Mellanrum;const {IVGame}=DeadlineIV;const canvas=document.getElementById('screen'),ctx=canvas.getContext('2d');const W=640,H=384,CW=80,CH=64;let g=new IVGame(MAPS,BUDGETS),held=0,touch=0,queued=0,renderFrame=0;const keymask={ArrowRight:1,d:1,D:1,ArrowDown:2,s:2,S:2,ArrowLeft:4,a:4,A:4,ArrowUp:8,w:8,W:8,' ':16,Enter:16};
+window.addEventListener('keydown',e=>{if(e.target instanceof HTMLSelectElement||e.target instanceof HTMLInputElement)return;if(e.key==='Escape'){e.preventDefault();g.tick(0,true);held=touch=queued=0;return;}let m=keymask[e.key];if(m){e.preventDefault();if(!e.repeat){held|=m;queued|=m;}}});
+window.addEventListener('keyup',e=>{let m=keymask[e.key];if(m){e.preventDefault();held&=~m;}});window.addEventListener('blur',()=>{held=touch=queued=0;});
+for(const btn of document.querySelectorAll('[data-mask]')){let m=+btn.dataset.mask;btn.addEventListener('pointerdown',e=>{e.preventDefault();btn.setPointerCapture(e.pointerId);touch|=m;queued|=m;btn.classList.add('held');});let off=e=>{touch&=~m;btn.classList.remove('held');};btn.addEventListener('pointerup',off);btn.addEventListener('pointercancel',off);btn.addEventListener('lostpointercapture',off);btn.addEventListener('click',e=>{if(e.detail===0)queued|=m;});}
+document.getElementById('reset').addEventListener('click',()=>{g.tick(0,true);held=touch=queued=0;});
+function fill(c,x,y,w,h){ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h));}
+const palettes=[null,['#263d35','#63805b','#1d2c28'],['#453c31','#8b8256','#302c27'],['#273233','#67756a','#1c2528']];
+function xy(p){return [p%8*CW+CW/2,Math.floor(p/8)*CH+CH/2];}
+function tree(p,col){let [x,y]=xy(p);fill(col,x-4,y+11,8,15);fill(col,x-10,y-20,20,7);fill(col,x-17,y-13,34,8);fill(col,x-25,y-5,50,9);fill(col,x-19,y+4,38,10);}
+function stone(p){let[x,y]=xy(p);fill('#a6a7a0',x-11,y-11,22,22);fill('#c2c3b9',x-7,y-14,14,4);fill('#747871',x-11,y+7,22,4);}
+function rupture(p){let[x,y]=xy(p),shift=[0,3,-3,1][Math.floor(renderFrame/3)%4];fill('#d1bdde',x-8+shift,y-25,5,50);fill('#11151a',x-2+shift,y-23,9,47);fill('#baa5cc',x+6-shift,y-14,4,28);fill('#c0b5c8',x-15,y-2,30,3);}
+function owl(x,y,flap=false,scale=3){let rows=flap?[0x18,0x7e,0xdb,0xf7,0xf7,0xff,0xbd,0x24]:[0x18,0x7e,0xdb,0xf7,0xf7,0x7e,0x7e,0x24];for(let j=0;j<8;j++)for(let i=0;i<8;i++)if(rows[j]&(128>>i))fill('#f0eee3',x+(i-4)*scale,y+(j-4)*scale,scale,scale);}
+function shade(x,y,dir){let dx=DX[dir],dy=DY[dir];fill('#121719',x-12,y-13,24,26);fill('#121719',x-17,y-7,34,14);fill('#111518',x+dx*18-4,y+dy*18-4,8,8);fill('#111518',x+dx*23-2,y+dy*23-2,4,4);}
+function centerText(text,y,size=23,color='#e0e5dc'){ctx.font=`${size}px monospace`;ctx.textAlign='center';ctx.fillStyle=color;ctx.fillText(text,W/2,y);}
+function renderField(){let m=g.map,cols=palettes[m.act],bg=cols[0],phase=g.phase();fill(bg,0,0,W,H);if(phase>=0x40&&g.sub!=='death'&&g.sub!=='fatal'){let k=(phase>>3)&7;fill(cols[2],0,0,(k+1)*20,4);fill(cols[2],W-(k+1)*20,H-4,(k+1)*20,4);if(phase>=0xc0){fill('#131a19',0,CH*2,8,CH*2);fill('#131a19',W-8,CH*3,8,CH);}}
+ for(let t of m.trees)tree(t,cols[1]);stone(m.stone);rupture(m.hazard);
+ let [ox,oy]=xy(g.pose[0]),[hx,hy]=xy(g.pose[1]),hd=g.pose[2];if(g.flight){let f=g.flight,e=f.edge,from=f.from;[ox,oy]=xy(from[0]);[hx,hy]=xy(from[1]);hd=from[2];if(g.sub==='flight'||g.sub==='fatal'){let elapsed=g.total-g.timer,travel=e.ray.length*f.span,u=Math.min(elapsed/f.span,e.ray.length);ox+=DX[f.dir]*u*CW;oy+=DY[f.dir]*u*CH;if(g.sub==='flight'&&elapsed>=travel+4&&e.to){let [tx,ty]=xy(e.to[1]);let dur=e.to[2]%2?8:4;let k=Math.max(0,Math.min(1,(elapsed-travel-4)/dur));hx+=(tx-hx)*k;hy+=(ty-hy)*k;hd=e.to[2];}}else if(g.sub==='death'){let u=e.contact/f.span;ox+=DX[f.dir]*u*CW;oy+=DY[f.dir]*u*CH;}}
+ shade(hx,hy,hd);if(g.sub!=='death'||g.timer>16){if(g.sub==='death'){ox+=(g.timer%2?3:-3);if(g.timer<=28)fill('#e0dbd2',ox-7,oy-4,14,5);else owl(ox,oy);}else owl(ox,oy,!!(g.flight&&Math.floor(renderFrame/5)%2));}
+ if(false&&g.effect>0&&g.sub!=='death'){let k=Math.floor(g.effect/5)%5;fill('#121a19',0,0,50+k*28,6);fill('#121a19',W-90-k*18,H-6,90+k*18,6);if(g.sub==='lock'){fill('#131b18',0,0,6,H);fill('#131b18',W-6,0,6,H);}}
+}
+function p2Overlay(){if(g.mode!=='play')return;let ex=g.sub==='expel',a=g.warningAge;if(!ex&&a<0)return;let bg=palettes[g.map.act][0];let level=ex?Math.min(4,Math.floor((48-g.expulsionLeft)/12)+1):[2,4,3,1][Math.min(3,Math.floor(a/6))];let blocks=[[0,0,320,64],[400,64,240,64],[80,128,240,64],[0,256,320,128],[400,192,240,128],[240,64,80,192],[0,192,80,64],[320,320,320,64],[160,0,160,192],[480,0,160,256],[80,192,320,64],[240,256,160,128]];for(let i=0;i<level*3;i++){let b=blocks[(i+g.room*3)%blocks.length];fill(bg,...b);}if(!ex)rupture(g.map.hazard);else if(g.expulsionLeft<12)fill(bg,0,0,W,H);}
+function render(){renderFrame++;if(g.mode==='play'&&g.modal){fill('#192220',0,0,W,H);centerText('KOD',121,23);centerText(g.map.password,200,58);return;}else if(g.mode==='play'||g.mode==='reveal'){renderField();p2Overlay();if(g.mode==='reveal')fill('#c3c4ba',0,H-4,W,4);}else if(g.mode==='coda'){
+  let t=1200-g.timer;if(t<400){renderField();if(t>=200){let k=(t-200)/200;fill('#17201d',0,0,W,Math.floor(H*k/2));fill('#17201d',0,H-Math.floor(H*k/2),W,Math.floor(H*k/2));}}
+  else{fill('#192220',0,0,W,H);let t2=Math.min(1,(t-400)/800),yy=H*.55;fill('#919d90',0,yy,W,3);if(t2<.94)owl(W*.5+(t2*12),yy-20-t2*140,false,Math.max(1,Math.floor(4*(1-t2))));if(t>1100)fill('#192220',0,0,W,H);}
+ }else{fill('#17261e',0,0,W,H);for(let p of [0,7,8,15,16,23,24,31,32,39,40,47])tree(p,'#3e5a43');
+  if(g.mode==='title'){centerText('MELLANRUM',150,42);centerText('SKOGEN SOM LYSSNAR',187,18);centerText('FIRE',275,17,'#aabca7');}
+  else if(g.mode==='menu'){centerText('MELLANRUM',108,32);centerText((g.menu===0?'› ':'  ')+'START',190,30);centerText((g.menu===1?'› ':'  ')+'KOD',247,30);}
+  else if(g.mode==='entry'){centerText('KOD',100,30);for(let i=0;i<4;i++){ctx.font='52px monospace';ctx.textAlign='center';ctx.fillStyle='#e6e9df';let x=235+i*56;ctx.fillText(g.digits[i],x,200);if(g.cursor===i)fill('#a9c5a4',x-17,211,34,4);}if(g.error)centerText('OGILTIG KOD',267,20,'#d4b8be');}
+  else if(g.mode==='code'){centerText('KOD',121,23);centerText(g.maps[g.room+1].password,200,58);centerText('FIRE',273,17,'#aabca7');}
+ }
+ let titles={title:'Titel',menu:'Meny',entry:'Lösenord',code:'Kod till nästa rum',coda:'Coda',reveal:'Stenen'};document.getElementById('roomLabel').textContent=g.mode==='play'||g.mode==='reveal'?`Akt ${['','I','II','III'][g.map.act]} · rum ${g.room+1} / 15`:titles[g.mode];document.getElementById('status').textContent=g.mode==='play'?(g.sub==='death'?'Bristningen':''):(g.mode==='entry'?'Välj siffror · FIRE':g.mode==='coda'||g.mode==='reveal'?'':'FIRE');}
+let last=performance.now(),acc=0;function loop(now){if(document.hidden){last=now;acc=0;requestAnimationFrame(loop);return;}acc+=Math.max(0,now-last);last=now;while(acc>=1000/60){let mask=(held|touch|queued)&31;queued=0;g.tick(mask);acc-=1000/60;}render();requestAnimationFrame(loop);}document.addEventListener("visibilitychange",()=>{last=performance.now();acc=0;held=touch=queued=0;});requestAnimationFrame(loop);render();
+</script></body></html>
