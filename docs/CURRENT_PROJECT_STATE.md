@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Hidden glide budget reviewed; owner exact choice pending (2026-12-15)
+
+**Phase:** GLIDE_DESIGN_REVIEWED_WITH_LIMITATIONS / RECOMMEND_GLIDE_OVER_ELAPSED_TIMER / RECOMMEND_EXPLORE75_COMPARATIVE_PLAYTEST / OWNER_EXACT_BUDGET_AND_RULES_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751595718); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7751404659). Immutable76754a4a078463606a80189d905cbb3805a043d8, one commit/13 design additions. MAIN verified actual report match, identical 15 MAPS and Game base class vs IV, table sums2603/6704/9600, both ZIP metadata identical. No raw archive rehash or independent simulation/browser rerun. All three budgets reported four random/exploit profiles0/128 under both caps; human/art/native viability unproven. Explore75 comparative baseline recommendation only, no final canon. P2 warnings32/16/8/2,32f bursts/48f collapse proposed; 47/3535 pending drops in fast model test. Current untimed product canon and VST-01 order #7748362892 unchanged; no later phase.
+
+---
+
 ## CURRENT — MAIN XI — PUSSELDESIGN IV targeted hidden glide-budget continuation authorized (2026-12-15)
 
 **Phase:** PUSSELDESIGN_IV_GLIDE_BUDGET_SOURCE_ONLY_AUTHORIZED / OWNER_UNLIMITED_THINKING_ACCEPTED / GENEROUS_HIDDEN_GLIDE_BUDGET_LEADING_COMPARATOR / EXACT_RULES_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
