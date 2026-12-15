@@ -1,0 +1,252 @@
+name: HEALTH XVI targeted raw evidence recovery
+on:
+  push:
+    branches: [experiments/health-xvi-revision-iii-no-fire-20261214]
+    paths: ['.github/workflows/health_xvi_targeted_readback.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch exact existing artifact ZIP, no emulator execution
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euxo pipefail
+          mkdir -p compact backup original
+          curl --fail --location --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/Odourman/mellanrum/actions/artifacts/16827561240/zip -o original.zip
+          echo "38aab8f856a8c4d9181351166f241fac21270ec8787e919362eb7a4a678f9c6e  original.zip" | sha256sum -c
+          test "$(wc -c < original.zip)" = 1781553840
+          split -b 64M -d -a 3 original.zip backup/observer.zip.part
+          (cd backup && sha256sum observer.zip.part* > ../compact/backup-parts.sha256)
+          sha256sum original.zip > compact/original-archive.sha256
+          unzip -q original.zip -d original
+          cd original
+          cp SHA256SUMS.txt ../compact/original_full_manifest.sha256
+          grep '/base/\.cache/' SHA256SUMS.txt > ../compact/excluded_host_cache.sha256
+          grep -v '/base/\.cache/' SHA256SUMS.txt > ../compact/verified_payload_manifest.sha256
+          test "$(wc -l < ../compact/excluded_host_cache.sha256)" = 96
+          test "$(wc -l < ../compact/verified_payload_manifest.sha256)" = 54
+          sha256sum -c ../compact/verified_payload_manifest.sha256 | tee ../compact/payload_manifest_readback.log
+      - name: Check host tools and actual archive AV, not emulator rerun
+        run: |
+          set -euxo pipefail
+          command -v ffprobe && command -v ffmpeg || sudo apt-get install -y ffmpeg
+          command -v ffprobe
+          ffprobe -version > compact/ffprobe-version.txt
+          ffprobe -v error -count_frames -show_streams -show_format -of json original/campaign/campaign_frame_exact.mkv > compact/av_probe.json
+          ffmpeg -v error -i original/campaign/campaign_frame_exact.mkv -map 0:a -f s16le compact/decoded.s16
+          cmp compact/decoded.s16 original/campaign/audio_exact.s16
+          sha256sum compact/decoded.s16 > compact/decoded.sha256
+          rm compact/decoded.s16
+          ffmpeg -v error -i original/campaign/campaign_frame_exact.mkv -f null -
+      - name: Reconstruct exact indirect fetch prefixes from retained records
+        run: |
+          set -euxo pipefail
+          P=experiments/health_xvi_revision_iii_no_fire_20261214
+          unzip -q "$P/final_closure/READBACK_TOOL.zip" -d readback_tool
+          python -c "import numpy" || python -m pip install numpy
+          python "$P/targeted_closure/reconstruct_fetch.py" original readback_tool/pointer_domains.json compact/fetch_review.json
+      - name: Compact manifest
+        if: always()
+        run: |
+          (cd compact && find . -type f ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 -r sha256sum > MANIFEST.sha256)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-compact-recovery
+          path: compact
+          compression-level: 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-000
+          path: backup/observer.zip.part000
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-001
+          path: backup/observer.zip.part001
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-002
+          path: backup/observer.zip.part002
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-003
+          path: backup/observer.zip.part003
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-004
+          path: backup/observer.zip.part004
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-005
+          path: backup/observer.zip.part005
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-006
+          path: backup/observer.zip.part006
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-007
+          path: backup/observer.zip.part007
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-008
+          path: backup/observer.zip.part008
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-009
+          path: backup/observer.zip.part009
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-010
+          path: backup/observer.zip.part010
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-011
+          path: backup/observer.zip.part011
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-012
+          path: backup/observer.zip.part012
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-013
+          path: backup/observer.zip.part013
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-014
+          path: backup/observer.zip.part014
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-015
+          path: backup/observer.zip.part015
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-016
+          path: backup/observer.zip.part016
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-017
+          path: backup/observer.zip.part017
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-018
+          path: backup/observer.zip.part018
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-019
+          path: backup/observer.zip.part019
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-020
+          path: backup/observer.zip.part020
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-021
+          path: backup/observer.zip.part021
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-022
+          path: backup/observer.zip.part022
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-023
+          path: backup/observer.zip.part023
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-024
+          path: backup/observer.zip.part024
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-025
+          path: backup/observer.zip.part025
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-observer-backup-026
+          path: backup/observer.zip.part026
+          compression-level: 0
+          if-no-files-found: warn
