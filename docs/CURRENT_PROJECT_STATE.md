@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — independent glide audit accepted bounded; P2-01 warning design open (2026-12-15)
+
+**Phase:** INDEPENDENT_GRAPH_AND_MODEL_TRANSITIONS_ACCEPTED / RAW_RESULTS_REPRODUCED_BOUNDED / RETAIN_EXPLORE75_PROVISIONAL / P2_01_WARNING_EXPOSURE_BLOCKS_FINAL_WARNING_DESIGN / OWNER_ARBITRATION_DECISION_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752420755); [independent supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752276287). Audit commit fcb5590a344c28b4474e2b9df9a094a50f7af62e, ZIP bytes GitHub/Drive equal; SHA/CRC/42 manifest PASS independently by MAIN. MAIN independently reproduced exact natural01 witness in downloaded frozen HTML model and idle control, not native. 12384 states/49536 outcomes, exact Explore75 unchanged, source-only bounded evidence. P2-01 correction/comparison recommended, not authorized; minimum meaningful exposure and terminal/merge arbitration pending owner decision. P2-02 bounded onset31/32; P2-03 late warnings artistic risk. Human/native perception and feasibility open. No HEALTH XVIII/RD XIII or later phase; VST-01 #7748362892 unchanged.
+
+---
+
 ## CURRENT — MAIN XI — Explore75 provisional baseline / independent PUSSEL LOGIK authorized (2026-12-15)
 
 **Phase:** EXPLORE75_PROVISIONAL_DESIGN_SELECTED / INDEPENDENT_PUSSEL_LOGIK_SOURCE_ONLY_AUTHORIZED / AUDIT_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
