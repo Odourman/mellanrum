@@ -1,3 +1,9 @@
+## MAIN XI – Generös rumstid och föregående rum som föredragen tidsutgång (2026-12-15)
+
+Ägaren: "Bra! Men tiden ska ändå vara generös" efter förslag att undersöka återgång till föregående rum vid tidsutgång. [Ägarpreferens och MAIN-avgränsning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748546411). Generösa individuella tidsbudgetar, korta sällsynta sena P2-intrång och bakåtflyttning som förstahandsalternativ för designutvärdering. Exakta tider, rum01, lösenord/RESET, tidsutgångens ordning och konsekvenser ej slutligt valda. Ingen ny fas eller timerimplementation auktoriserad. VST-01 korrigering oförändrad.
+
+---
+
 ## MAIN XI – P2 mer sällan och kortare; tidsgräns återöppnad (2026-12-15)
 
 Ägarens återkoppling efter native-video: stark FRACTURE + FRY ska uppträda mer sällan och kortare, kopplat till att rumstiden börjar ta slut. [Ägarfeedback och MAIN-bedömning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748480253). Tidigare dödlig deadline valdes bort efter negativt modellutfall; exakta tider, tidsutgångens konsekvens och ny omstartsregel är ännu inte beslutade. Befintlig Revision III-regel gäller tills uttryckligen ersatt. Ingen ny design-/native-fas eller ändring av avgränsad VST-01-arbetsorder.
