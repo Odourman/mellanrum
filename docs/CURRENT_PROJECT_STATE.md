@@ -1,3 +1,11 @@
+## CURRENT — MAIN X — R3 models reviewed; SAFE_RENDER_FRY targeted continuation (2026-12-15)
+
+**Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / OWNER_SAFE_RENDER_FRY_DIRECTION_SELECTED / R3_SOURCE_ONLY_MODELS_REVIEWED_WITH_LIMITATIONS / CONTINUE_SAME_R3_SAFE_RENDER_FRY_SCOPE / NO_EXACT_P2_VARIANT_SELECTED / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
+
+[MAIN intake and targeted continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741993457); [supplier R3](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7741842002), immutable 9e20ca9ae981e04382f7c1617efdb868be9bc6f6. Actual ZIP CRC17/17, SHA16/16, eight Git blobs match, A/B/COMPARE1020 frames each, C120, MP4 decode PASS. Actual static enumeration1440 row choices/172800 bytes, A27000/B27630 blank bytes, page-local, hazard row retained. Recount2160 model records supports reported max loss68.56/71.3939%, not native. A top prep+39..49c exceeds34c bound, sprite+17c plus R2 wing+15c vs16c VBLANK; B 24 scratch bytes and group/border timing unresolved, FIRE +14c OS vs+8c and former freed27B not available without replacement proof. C hidden hazard12f hypothetical lock only, no owner hidden lethal acceptance. FRACTURE artistic benchmark; same R3 mandate refine actual graphics-bit corruption/deletion and recovery, economy source sketch incl one-row-mask/carry hypothesis, exact state/protected kernel gates and combined ledger, no repeated broad research. No actual native fit, ROM change/allocation or new phase. DF runtime6732ce51169404105368a0c6a81c7a73544c22a1 ROM a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, PR88 draft head89772b524f2920eff055fe9b687c61e409ff5da5, PR82 unchanged. Owner forwards continuation.
+
+---
+
 ## CURRENT — MAIN X — SAFE_RENDER_FRY artistic direction selected; R3 SOURCE_ONLY continues (2026-12-15)
 
 **Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / OWNER_SAFE_RENDER_FRY_DIRECTION_SELECTED / GRAPHICS_AUDIO_IV_R3_SOURCE_ONLY_CONTINUATION / OWNER_P2_MODEL_REVIEW_PENDING / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
