@@ -1,0 +1,20 @@
+# Source-only evidence archive
+[Full verified Drive ZIP](https://drive.google.com/file/d/1nQwpstTATu7eNTriD0j4KpPjZBYeVer3/view) — 2123628 bytes, SHA256 18e4b90995bc33f4f3b3d39f12ef87ecacbf30a5b9bdfa2dadc4f8436db976f7. Drive metadata matches local archive. 13 payloads + manifest, local CRC and SHA check PASS. All binary/model payloads are in this archive; manifest below indexes archive files, not solely repository files.
+
+SOURCE_ONLY / DESIGN_REVIEW_READY_WITH_BLOCKERS / PARTIAL. No product modifications, no native build. Coda preservation, bank3 capacity, VBLANK and FIRE liveness unresolved. See REPORT_TO_MAIN_X.md.
+
+```
+c5e4d636d85043b23dc201122449dde66f026bf16b2218fd1a5e5e6289dff486  REPORT_TO_MAIN_X.md
+7c918f40d66ebe4661a5a34bcef55548a0c95e4a0d8d2af2a59de45ab65927a9  build_models.py
+032e871cff2518a6214d916ad650826319c3a8bc271702d3576205a5cde5b08e  build_ui_model.py
+368a67b92a6db9b322455a8ad02289581aca793b08b1f2fc363cfbcbfc313e0b  interactive_model.html
+ffa3ac0597f6dbf6a38a93dc78678127d5e7f7a9a8f0ae9d5a86215924baef35  landing_30f_MODEL_NOT_NATIVE.mp4
+e1eb1dcea76f7280c7f940e33bb4c532d939b91094e583739286276b5b9c791c  model_summary.json
+e015bab489abe61f9e761f4c71ee466d20ec4f4b3e36d711a4df45183ec707f8  p2_comparison_MODEL_NOT_NATIVE.mp4
+a4e521b3a1538d3e8a59c3b278a8598cc49d7f498f42c8347bfeee4570bd8811  portal_atlas_act1.png
+6f86078545e82abee0d2dd5311862745f26fa4da8760f5623d8844c478aead04  portal_atlas_act2.png
+52f6a7dc0bec61a74888894a5ef65de4afe88f4d64e047833ca716b6bea210a1  portal_atlas_act3.png
+31439882a9086a235073f4351a468bf157d8ce03decf9847dc164d0d50e24e1e  portal_masks.json
+42cc2811730252e1d5e7601b79786765ee6aae43e724e486feeb0ee327b51138  rooms.csv
+6bc20e9a53ad8d74c21854019128b893c3bfa4e2d0706d8a4fbcab0575d1a93a  static_model_checks.json
+```
