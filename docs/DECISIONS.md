@@ -1,3 +1,9 @@
+## MAIN XI – P2-korrigering mottagen; oberoende återkontroll föreslås (2026-12-16)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753098245) accepterar korrigeringen inom SOURCE_ONLY och rekommenderar VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES på exakt Explore75. Samma varning bevaras under fatal/death-maskering; ny tröskel ersätter oavslutad varning. Vinst/RESET/utkastning går först. MAIN reproducerade 8→64 aktiva modellframes vid 64 fatala drag och 2→32 efter 33 drag följt av idle. Ägarval av exakt arbitrering och separat oberoende återkontroll kvarstår. Ingen senare fas eller produktändring. VST-01 separat.
+
+---
+
 ## MAIN XI – P2-01 riktad exponeringskorrigering auktoriserad (2026-12-15)
 
 Ägarens "ok, fortsätt" efter MAIN:s rekommendation auktoriserar [avgränsad SOURCE_ONLY-fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752525427) hos befintlig PUSSELDESIGN IV. Behåll exakt Explore75, alla15 kartor och spelregler. Utvärdera bevarad återstående exponering av samma P2-varning under fatal/death-maskering, med 32 synliga modellframes som mål när tillräckliga presentationsframes finns. Trösklar32/16/8/2,48f terminal kollaps; ingen ny rörelsespärr, fördröjd vinst/utkastning, budgetpåfyllning eller nya trösklar. Bunden merge/supersession och terminalprioritet ska dokumenteras. Ingen garanti om sammanhängande32f under alla inputförlopp. Ny oberoende granskning och senare tekniska faser kräver separat mandat. VST-01 separat oförändrad.
