@@ -1,3 +1,9 @@
+## MAIN XI – P2-kandidat vald för riktad oberoende återkontroll (2026-12-16)
+
+Ägarens "ok fortsätt" auktoriserar [oberoende SOURCE_ONLY-återkontroll](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753186507) hos befintlig PUSSEL LOGIK. VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES vald som designkandidat för granskning på exakt Explore75. Återstående exponering bevaras under fatal/death-maskering; senaste tröskel ersätter oavslutad varning. Vinst/RESET/utkastning har företräde. Tillfällig FIRE-spärr under återupptagen varning ingår; ingen köad aktivering. Ingen garanti om universellt 32 synliga frames, ingen slutlig native-/konstnärlig acceptans. Ingen HEALTH XVIII, RD XIII eller senare fas. VST-01 separat.
+
+---
+
 ## MAIN XI – P2-korrigering mottagen; oberoende återkontroll föreslås (2026-12-16)
 
 [MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753098245) accepterar korrigeringen inom SOURCE_ONLY och rekommenderar VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES på exakt Explore75. Samma varning bevaras under fatal/death-maskering; ny tröskel ersätter oavslutad varning. Vinst/RESET/utkastning går först. MAIN reproducerade 8→64 aktiva modellframes vid 64 fatala drag och 2→32 efter 33 drag följt av idle. Ägarval av exakt arbitrering och separat oberoende återkontroll kvarstår. Ingen senare fas eller produktändring. VST-01 separat.
