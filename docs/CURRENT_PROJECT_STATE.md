@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — HEALTH XVIII isolated native feasibility authorized (2026-12-16)
+
+**Phase:** MODEL_DESIGN_GATE_CLOSED_BOUNDED / RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_RETAINED / HEALTH_XVIII_ISOLATED_COMPONENT_FEASIBILITY_AUTHORIZED / COMBINED_BASE_GATE_PENDING_VST_01_REVIEW / LEGACY_NATIVE_PRESENTATION_ARBITRATION_OPEN / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_PRODUCT_INTEGRATION_OR_LATER_PHASE.
+
+[Binding HEALTH XVIII order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753885555); [MAIN model closure](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753810952). Begin isolated DF component tests, actual approved toolchain SMOKE_PASS, RAM/bank/cycle liveness, budget/scheduler/transition feasibility. No VST-01 correction report at authorization check. Combined native prototype only after MAIN explicitly pins reviewed corrected base. Preserve exact model and protected original art/music/logic; no silent design compromise. No permanent allocation or product edits. Owner forwards to new HEALTH XVIII specialist. RD XIII and all later phases require separate explicit mandate.
+
+---
+
 ## CURRENT — MAIN XI — independent P2 model recheck accepted; native gate pending (2026-12-16)
 
 **Phase:** P2_01_CORRECTION_INDEPENDENT_MODEL_PASS_BOUNDED_ACCEPTED / RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_RETAINED / MODEL_DESIGN_GATE_CLOSED_BOUNDED / LEGACY_NATIVE_PRESENTATION_ARBITRATION_OPEN / HEALTH_XVIII_SEPARATE_OWNER_MANDATE_PENDING / NATIVE_INCONCLUSIVE / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
