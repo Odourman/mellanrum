@@ -1,3 +1,9 @@
+## MAIN XI – P2-01 riktad exponeringskorrigering auktoriserad (2026-12-15)
+
+Ägarens "ok, fortsätt" efter MAIN:s rekommendation auktoriserar [avgränsad SOURCE_ONLY-fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752525427) hos befintlig PUSSELDESIGN IV. Behåll exakt Explore75, alla15 kartor och spelregler. Utvärdera bevarad återstående exponering av samma P2-varning under fatal/death-maskering, med 32 synliga modellframes som mål när tillräckliga presentationsframes finns. Trösklar32/16/8/2,48f terminal kollaps; ingen ny rörelsespärr, fördröjd vinst/utkastning, budgetpåfyllning eller nya trösklar. Bunden merge/supersession och terminalprioritet ska dokumenteras. Ingen garanti om sammanhängande32f under alla inputförlopp. Ny oberoende granskning och senare tekniska faser kräver separat mandat. VST-01 separat oförändrad.
+
+---
+
 ## MAIN XI – PUSSEL LOGIK mottagen; P2-01 varningsfunktion kräver avgränsat beslut (2026-12-15)
 
 [MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752420755) accepterar oberoende graf- och modelltransitionsresultat inom SOURCE_ONLY och behåller exakt Explore75 som preliminär designbas. P2-01 konkret nåbart motexempel bekräftat av MAIN: rum01, fyra 32f varningar med endast 2 aktiva modellframes vardera under upprepade fatala glidningar. Rekommenderar avgränsad utvärdering av kvarvarande synlig exponering efter dödssekvens utan ny rörelsespärr eller fördröjd utkastning. Ägarbeslut om varningsarbitrering och separat fortsättningsmandat kvarstår; ingen ny designkod eller native-fas. VST-01 separat oförändrad.
