@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — HEALTH XVII B-first native feasibility authorized (2026-12-15)
+
+**Phase:** FREEZE_DF_PR82_PR88 / SAFE_RENDER_FRY_SOURCE_ONLY_REVIEWED_WITH_LIMITATIONS / OWNER_B_FIRST_FRACTURE_FALLBACK / HEALTH_XVII_ISOLATED_NATIVE_AUTHORIZED / OWNER_FORWARD_REQUIRED / NATIVE_RESULT_PENDING / FRI_DEFERRED_BY_OWNER / RD_XIII_NOT_AUTHORIZED / NO_MERGE_OR_RELEASE.
+
+[Binding order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743436524); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7743280614). DF runtime6732ce51169404105368a0c6a81c7a73544c22a1 ROM a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284, 16384B F6. PR88 head89772b524f2920eff055fe9b687c61e409ff5da5 and PR82 head2a4807612b193496eb534669199ce20634f63d70 unchanged draft/open/unmerged. FRY model commit12652cccc699ba1a5c3124f319179469690bc2d7. MAIN verified 29 design-only additions, two identical report/sketch texts, 15/15 separately published payload SHA metadata, DF pointer order correction F3/F4/F3/F4; not actual ZIP CRC/full manifest, MP4 decode or full oracle replay. A top +55 vs34c bounded, wing/sprite +10/11 vs16, coda +16 no cushion; B naïve3030B not lower bound. Lab B first, optimized B, FRACTURE fallback; A technical reference only. Qualify combined portal/wing/FIRE/P2, preserve logic and hazard visibility, current-state restoration, 30 tricks and official SMOKE_PASS. No result or actual ongoing specialist execution inferred. No product edits or later phase.
+
+---
+
 ## CURRENT — MAIN X — R3 models reviewed; SAFE_RENDER_FRY targeted continuation (2026-12-15)
 
 **Phase:** FREEZE_PR88 / RD_XII_INTEGRATION_ACCEPTED / OWNER_EARTH_LOCKED / OWNER_R2_TOP_DOWN_LANDING_APPROVED / OWNER_SAFE_RENDER_FRY_DIRECTION_SELECTED / R3_SOURCE_ONLY_MODELS_REVIEWED_WITH_LIMITATIONS / CONTINUE_SAME_R3_SAFE_RENDER_FRY_SCOPE / NO_EXACT_P2_VARIANT_SELECTED / HEALTH_XVII_NOT_AUTHORIZED / FRI_DEFERRED_BY_OWNER / NO_MERGE_OR_RELEASE.
