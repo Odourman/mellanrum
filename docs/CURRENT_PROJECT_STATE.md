@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — Invisible room timer / P2 sole time-pressure signal (2026-12-15)
+
+**Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_INVISIBLE_TIMER_P2_ONLY_WARNING / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / EXACT_RULES_PENDING / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding owner requirement](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7748567299); prior #7748546411. No separate visible time indicator. P2 warnings only; exact timing/expiry design pending. No new PUSSELDESIGN IV or native authorization; VST-01 order #7748362892 unchanged.
+
+---
+
 ## CURRENT — MAIN XI — Generous room budgets / backward-room expiry preferred for design evaluation (2026-12-15)
 
 **Phase:** VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / OWNER_P2_RARER_SHORTER_LATE_WARNING_DIRECTION / GENEROUS_ROOM_BUDGETS / BACKWARD_EXPIRY_PREFERRED_FOR_EVALUATION / EXACT_RULES_PENDING / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
