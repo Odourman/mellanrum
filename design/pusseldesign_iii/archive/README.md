@@ -1,2 +1,0 @@
-# Lossless evidence archive transport
-SOURCE_ONLY. Concatenate parts 01 through 07 in byte order (e.g. `cat MELLANRUM_PUSSELDESIGN_III_2026-12-14.zip.part0[1-7] > MELLANRUM_PUSSELDESIGN_III_2026-12-14.zip`). Exact 6426416 bytes. SHA256 `48f56ec184c3ed65426c41553d9804dd3f23ba0e98a37601d91b1cd58c01cd2b`. 38 entries, 37 payload manifest SHA256 checks. Complete unsplit ZIP: https://drive.google.com/file/d/1BrWMvJib91RFLRO6QzzQMgO1VmgO8fvo/view . No ROM modifications. A1C frozen parent.

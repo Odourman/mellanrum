@@ -1,0 +1,61 @@
+name: HEALTH XVI existing evidence readback
+on:
+  push:
+    branches:
+      - experiments/health-xvi-revision-iii-no-fire-20261214
+    paths:
+      - .github/workflows/health_xvi_final_readback.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: health-xvi-final-observer-evidence
+          path: original
+          run-id: 49423968188
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify entire original artifact manifest
+        run: |
+          cd original
+          sha256sum -c SHA256SUMS.txt
+      - name: Prepare readback tool
+        run: |
+          P=experiments/health_xvi_revision_iii_no_fire_20261214/final_closure
+          echo "ebca070c62803f72ca73b412a9999d7a3e0b82276e82110a9e9664526dc847cc  $P/READBACK_TOOL.zip" | sha256sum -c
+          unzip -q "$P/READBACK_TOOL.zip" -d readback_tool
+          python -c "import numpy" || python -m pip install numpy
+      - name: Compact raw audit and AV readback (no emulator rerun)
+        run: |
+          python readback_tool/readback_ci.py original readback_tool compact
+      - name: Prepare media chunks and manifest
+        if: always()
+        run: |
+          mkdir -p compact media
+          if test -f original/campaign/campaign_frame_exact.mkv; then
+            sha256sum original/campaign/campaign_frame_exact.mkv > compact/video_original.sha256
+            split -b 16M -d -a 3 original/campaign/campaign_frame_exact.mkv media/campaign.mkv.part
+          fi
+          if test -f original/campaign/audio_exact.s16; then
+            sha256sum original/campaign/audio_exact.s16 > compact/audio_original.sha256
+            cp original/campaign/audio_exact.s16 media/audio_exact.s16
+          fi
+          (cd media && sha256sum * > ../compact/media.sha256)
+          (cd compact && find . -type f ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 -r sha256sum > MANIFEST.sha256)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-compact-readback
+          path: compact
+          compression-level: 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: health-xvi-final-lossless-media
+          path: media
+          compression-level: 0

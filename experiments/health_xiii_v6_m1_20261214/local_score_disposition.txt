@@ -1,1 +1,0 @@
-Redundant local score loop stopped after all 15 paired CI jobs finished and all 15 ZIPs were read back, CRC/SHA and raw trace audited. Partial local traces retained but not counted as complete.
