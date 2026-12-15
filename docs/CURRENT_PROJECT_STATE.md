@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — targeted P2 visible exposure correction authorized (2026-12-15)
+
+**Phase:** RETAIN_EXPLORE75_PROVISIONAL / INDEPENDENT_GRAPH_AND_MODEL_TRANSITIONS_ACCEPTED / P2_01_SOURCE_ONLY_CORRECTION_AUTHORIZED / CORRECTION_RESULT_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[Binding continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752525427); [independent audit](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752276287); [MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7752420755). Existing PUSSELDESIGN IV corrects warning exposure only on isolated derivative of exact76754a4a078463606a80189d905cbb3805a043d8. Preserve selected Explore75/III geometry and all gameplay timing; target32 eligible flags, defer same warning during fatal masking, bounded merge/terminal semantics, before/after model/browser evidence. No universal visibility guarantee or native claim. Independent recheck not yet authorized; VST-01 #7748362892 unchanged. No ROM/build/emulator, HEALTH XVIII/RD XIII or later phase; owner forwards order.
+
+---
+
 ## CURRENT — MAIN XI — independent glide audit accepted bounded; P2-01 warning design open (2026-12-15)
 
 **Phase:** INDEPENDENT_GRAPH_AND_MODEL_TRANSITIONS_ACCEPTED / RAW_RESULTS_REPRODUCED_BOUNDED / RETAIN_EXPLORE75_PROVISIONAL / P2_01_WARNING_EXPOSURE_BLOCKS_FINAL_WARNING_DESIGN / OWNER_ARBITRATION_DECISION_PENDING / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
