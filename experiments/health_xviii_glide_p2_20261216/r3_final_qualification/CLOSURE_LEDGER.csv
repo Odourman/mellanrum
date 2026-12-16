@@ -1,0 +1,20 @@
+requirement,status,actual_scope,evidence
+identity and double build,PASS_BOUNDED,2 stored exact builds; current SHA rechecked,SOURCE_FINAL.zip
+approved kit smoke,PASS_BOUNDED,actual smoke in current session,IDLE_CHECKPOINT.zip: work/smoke_retry.log
+red raster repair / bank cap / M2,PASS_BOUNDED_MAIN_REVIEWED,"0/5608, +133/136, M2 unchanged",2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1
+room loads / passwords / budget integer edges,PASS_BOUNDED,"15/15, 14 actual, directed RAM and machine code",prior R3 + suffix + STATIC.zip
+fullbudget/last-glide/fatal expels,PASS_BOUNDED,30/30 native controller routes,prior ROUTE_EVIDENCE.zip
+legacy overlaps/06 and 10B rem31,PASS_BOUNDED,9/9; 32 eligible per witness,prior ROUTE_EVIDENCE.zip
+32 offsets + original directed matrix,PASS_BOUNDED,"205/205 unique selected RAM checks, not all bus",prior R3 + 0470a09496e88d0b58f6dc6edc6cedf2f498e59a
+idle all 15 x 360000,PARTIAL_PASS_BOUNDED,"831000/5400000; 4569000 remain, 0 rooms complete",IDLE_CHECKPOINT.zip
+ordinary exact-R3 artwork/audio and VST01,PASS_BOUNDED,25953 same-input pixel/PCM; 38 occurrence windows,prior R3 raster/route evidence
+actual four-phase FIRE mute/release,PASS_BOUNDED,4/4; 156 pixels; 54496 interior samples zero,AUDIO_*.zip
+complete special cases: reset/death/event/phase/hazard/audio/readability,PARTIAL,"existing bounded directed and route tests, complete matrix not closed","prior R3, suffix, AUDIO_*.zip"
+natural05 exact resumed FIRE witness,NOT_RUN_THIS_CHECKPOINT,no new exact R3 natural05 claim,open
+alias ownership/index liveness,CONDITIONAL_PASS,1860289 abstract states; no wrong ownership; full inductive proof open,STATIC.zip
+stack,CONDITIONAL_AND_SAMPLED_PASS,depth2 SP FB; min observed 01FC; no exhaustive physical claim,"STATIC.zip, AUDIO_*.zip"
+F6 and dummy bus,CONDITIONAL_AND_SAMPLED_PASS,1572 sampled intended reads; declared address domains safe; exhaustive silicon open,"STATIC.zip, AUDIO_*.zip"
+VBLANK/top/overscan WCET,CONDITIONAL_PASS,"1744/1792,395/448,1710/1728; all-state proof open",STATIC.zip
+visible line bounds,CONDITIONAL_PASS,31 conditional paths <=76; full physical timing open,prior R3 and STATIC.zip
+subjective/independent/physical,NOT_RUN,separate gates,open
+full combined qualification,OPEN,no final technical PASS,all evidence

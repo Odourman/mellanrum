@@ -1,0 +1,44 @@
+{
+  "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+  "files": [
+    {
+      "file": "MELLANRUM_R3_QUAL_IDLE_CHECKPOINT.zip",
+      "bytes": 5719458,
+      "sha256": "45fb4bbe4bbbae59d7d755c9b8d80ec225dc356feaed65b56bf6967f638761fb",
+      "manifest_entries": 231
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_STATIC.zip",
+      "bytes": 311604,
+      "sha256": "022906221d70e91c98950360ba4bb98122e91fdb4aebe8aa85df0a2cab4bb697",
+      "manifest_entries": 72
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_AUDIO_1.zip",
+      "bytes": 10933343,
+      "sha256": "52d8d50bf199b607fa44cf6648b187c8274fd7cdcf2d5adf312e951ff10c9908",
+      "manifest_entries": 28
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_AUDIO_2.zip",
+      "bytes": 16338896,
+      "sha256": "94ca8b0f0c2facc83bed259da33ee01392af521de5123cddd521b9ce7e1295c7",
+      "manifest_entries": 35
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_REPORT.md",
+      "bytes": 6720,
+      "sha256": "6bf1153bfd984422431b0077d5dbefaa000c4e73180feb5f57047ec231edc2c8"
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_LEDGER.csv",
+      "bytes": 2296,
+      "sha256": "b232a4915f8183b10fb5a7f8cda64e8e80120a2f9d258184fcdb8a6a5d2e8fad"
+    },
+    {
+      "file": "MELLANRUM_R3_QUAL_SUMMARY.json",
+      "bytes": 11116,
+      "sha256": "da11047c03e61f907e4140a8fcdd30d7ca5fa1c3f14dacb55e3cda0e244f306c"
+    }
+  ]
+}

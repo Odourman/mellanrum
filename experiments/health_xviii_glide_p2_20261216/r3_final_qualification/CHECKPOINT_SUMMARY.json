@@ -1,0 +1,413 @@
+{
+  "status": "R3_RETAINED / DIRECTED_SUFFIX_PASS_BOUNDED / CONDITIONAL_WCET_AND_ALIAS_PASS / NATIVE_FOUR_PHASE_RELEASE_PASS_BOUNDED / IDLE_PARTIAL / FULL_QUALIFICATION_OPEN",
+  "source_commit": "2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1",
+  "suffix_commit": "0470a09496e88d0b58f6dc6edc6cedf2f498e59a",
+  "binding": "7774833984",
+  "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+  "idle": {
+    "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+    "core_sha256": "82a500026eb13e0c8e5df989b7aaf4b3d252a9b0ccb1bb4b587aa597488d9f9c",
+    "room_count": 15,
+    "segments_verified": 49,
+    "idle_frames": 831000,
+    "target": 5400000,
+    "remaining": 4569000,
+    "rooms": [
+      {
+        "room": 1,
+        "idle_frames": 57000,
+        "complete_raster_frames_including_boot": 57033,
+        "startup_partial": 1,
+        "segments": 4,
+        "remaining": 303000,
+        "last_state_sha256": "e2881c65a16c322b9765b40f1225cc6f841ed44f97c55c7df34e77f75f508c27",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 2,
+        "idle_frames": 57000,
+        "complete_raster_frames_including_boot": 57060,
+        "startup_partial": 1,
+        "segments": 4,
+        "remaining": 303000,
+        "last_state_sha256": "a68ede70df83a09e17b209d9411427a8151b6ab1c41d4437a55a93de5fc3d133",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 3,
+        "idle_frames": 57000,
+        "complete_raster_frames_including_boot": 57069,
+        "startup_partial": 1,
+        "segments": 4,
+        "remaining": 303000,
+        "last_state_sha256": "761ec28ebc2e3ac8aefbd89e3eb2c0b4ffeb3ca0abbe15157bb4de50521979b7",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 4,
+        "idle_frames": 78000,
+        "complete_raster_frames_including_boot": 78069,
+        "startup_partial": 1,
+        "segments": 4,
+        "remaining": 282000,
+        "last_state_sha256": "58c30ebaf2a66f3e119f75da1e721878685337087ccc6678940b92d167599ec2",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 5,
+        "idle_frames": 51000,
+        "complete_raster_frames_including_boot": 51066,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 309000,
+        "last_state_sha256": "b4436c781229e8bec1f30cf351c67f612bd6ac9f006ea3aa63ab466aac435b94",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 6,
+        "idle_frames": 51000,
+        "complete_raster_frames_including_boot": 51060,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 309000,
+        "last_state_sha256": "0b41001fb31754f646ed8ed286b61ea64e46c37aa3df92344b4bc3ce20e1d70f",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 7,
+        "idle_frames": 51000,
+        "complete_raster_frames_including_boot": 51066,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 309000,
+        "last_state_sha256": "9e56e7f6e4603c987901013dc1f5f0543d12b8e7b520f6f32b31f02c59ec1031",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 8,
+        "idle_frames": 51000,
+        "complete_raster_frames_including_boot": 51060,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 309000,
+        "last_state_sha256": "1323d32cc61388d8605984aa9e147fe838dee9a7e65341203dad99f9141180ae",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 9,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54066,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "5a5ea60b3a755e90230d3a35d151d23a94c4d0384e48eab2d950fb4a11ac088f",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 10,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54063,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "e0de9e6f429f29020e1da5570161e66d5f0ca2ea70b57447c606a03e8528060f",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 11,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54069,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "3733a3552030de7e60bb48e4ccd8946a766b978725bdf3d97b6b1623ce0e1541",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 12,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54063,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "2e0937172aad07fde0c14a4a122321e7291d2266fb3bda7cf8630c929d07566e",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 13,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54063,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "9b708be8cc682f34e5ffe3730dfa33fd57ba85f342dad228671bdac0b80b8678",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 14,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54066,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "db3801fe0185ac261085af89668d768869c66a9d2c7436e67d96959227a38c2b",
+        "status": "PARTIAL_PASS_BOUNDED"
+      },
+      {
+        "room": 15,
+        "idle_frames": 54000,
+        "complete_raster_frames_including_boot": 54069,
+        "startup_partial": 1,
+        "segments": 3,
+        "remaining": 306000,
+        "last_state_sha256": "51e2c988f46a413223b9e190484ccfb73b93976b42d264f470364abef04ee0d1",
+        "status": "PARTIAL_PASS_BOUNDED"
+      }
+    ],
+    "split_pilot_callbacks": 300,
+    "split_pilot_sha256": "fe96275ed08c373022a5e7415046b00e0f0edcb6a31685e35d584ecb9d220594",
+    "status": "PARTIAL_PASS_BOUNDED",
+    "scope": "rechecked every complete record, tape and state hashes, exact all-zero idle input, expected game fields, raster and callback/video flags; segmented resume via qualified pilot, not uninterrupted power-on, not full pixel/PCM or stack proof; aborted segments excluded"
+  },
+  "wcet": {
+    "status": "CONDITIONAL_ONLY",
+    "vblank": [
+      1744,
+      1792
+    ],
+    "top": [
+      395,
+      448
+    ],
+    "overscan": [
+      1710,
+      1728
+    ]
+  },
+  "alias": {
+    "states": 1860289,
+    "wrong_owner": 0,
+    "status": "CONDITIONAL_DIRECT_OWNERSHIP_PASS"
+  },
+  "stack": {
+    "cfg_depth": 2,
+    "conditional_min_sp": 251,
+    "observed_lowest_write": 508,
+    "observed_writes": 5774
+  },
+  "bus": {
+    "frames": 262,
+    "intended_hotspot_reads": 1572,
+    "scope": "sampled observer, not exhaustive silicon"
+  },
+  "audio": {
+    "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+    "cases": [
+      {
+        "release_frame": 1699,
+        "phase": "0x52",
+        "held_frames": 5,
+        "music_pause_checks": 5,
+        "volume_zero_writes": 10,
+        "interior_channel_samples": 4192,
+        "nonzero_interior_samples": 0,
+        "expected_channel1": [
+          [
+            24,
+            23
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "actual_channel1": [
+          [
+            24,
+            23
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "release_music_before_after": [
+          [
+            33,
+            8
+          ],
+          [
+            33,
+            7
+          ]
+        ],
+        "pixels_match_control": 39,
+        "selected_ram_differences": [],
+        "complete_raster_frames": 1731
+      },
+      {
+        "release_frame": 1702,
+        "phase": "0xb3",
+        "held_frames": 8,
+        "music_pause_checks": 8,
+        "volume_zero_writes": 16,
+        "interior_channel_samples": 7336,
+        "nonzero_interior_samples": 0,
+        "expected_channel1": [
+          [
+            24,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "actual_channel1": [
+          [
+            24,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "release_music_before_after": [
+          [
+            33,
+            8
+          ],
+          [
+            33,
+            7
+          ]
+        ],
+        "pixels_match_control": 39,
+        "selected_ram_differences": [],
+        "complete_raster_frames": 1731
+      },
+      {
+        "release_frame": 1710,
+        "phase": "0xfb",
+        "held_frames": 16,
+        "music_pause_checks": 16,
+        "volume_zero_writes": 32,
+        "interior_channel_samples": 15720,
+        "nonzero_interior_samples": 0,
+        "expected_channel1": [
+          [
+            24,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "actual_channel1": [
+          [
+            24,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "release_music_before_after": [
+          [
+            33,
+            8
+          ],
+          [
+            33,
+            7
+          ]
+        ],
+        "pixels_match_control": 39,
+        "selected_ram_differences": [],
+        "complete_raster_frames": 1731
+      },
+      {
+        "release_frame": 1721,
+        "phase": "0x69",
+        "held_frames": 27,
+        "music_pause_checks": 27,
+        "volume_zero_writes": 54,
+        "interior_channel_samples": 27248,
+        "nonzero_interior_samples": 0,
+        "expected_channel1": [
+          [
+            24,
+            27
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "actual_channel1": [
+          [
+            24,
+            27
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "release_music_before_after": [
+          [
+            33,
+            8
+          ],
+          [
+            33,
+            7
+          ]
+        ],
+        "pixels_match_control": 39,
+        "selected_ram_differences": [],
+        "complete_raster_frames": 1731
+      }
+    ],
+    "neutral_complete_raster_frames": 1731,
+    "scope": "cold room01 actual controller input, exact first cue at remaining32, four nonzero BreathCode phases; same-input prefixes, neutral comparison after hold starts; no general PCM or perceptual/hardware proof"
+  },
+  "full_qualification": "OPEN",
+  "product_changes": false,
+  "optimization_implemented": false
+}
