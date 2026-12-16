@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — audio investigation closed bounded; owner tradeoff pending (2026-12-16)
+
+**Phase:** AUDIO_CAUSE_REPRODUCED_MAIN_REVIEWED / C_MAIN_WITNESS_EXACT_BOUNDED / C_MIXED_HISTORY_PCM_REGRESSION_CONFIRMED / TARGETED_AUDIO_INVESTIGATION_CLOSED_BOUNDED / RECOMMEND_RETAIN_SMALLER_FUNCTIONAL_BASE_FOR_COMBINED_EXPERIMENT_ONLY / OWNER_AUDIO_TRADEOFF_PENDING / NO_COMBINED_PIN / EXACT_GWS5_RETAINED / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757596531); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757452462). Immutable640378538cd81e5c185924b289701862e4ffdd20, C SHA256430a49550853f9941f4d713968d81448bdbc2136beaec1a0c6d3af9cd46b18da. MAIN source/ROM/JSON raw equality, two actual ZIPs CRC/508 manifest payloads, other six archive metadata only; three stored build pairs and own WAV and fallback-hash reductions. Frozen neutral/FIRE462/597 exact, C597/597; frozen post93/112 differences→C0/112. Mixed fallback43/64 PCM differences with exact RAM/pixels; broader C vs frozen PCM13874/25953 callback matches, not all differences regressions. C extra45B yields illustrative combined tail shortfall50B vs5B for functional. No actual combined fit proof. Recommend exact functional11afc15... for isolated experiment only, owner explicit tradeoff and MAIN pin pending. No new MAIN native/build/smoke or subjective listening. Existing HEALTH XVIII #7753885555 held, no new assignments, no later phase. DF/red B3ELF/A/B/C/GWS5/PR82/88 protected.
+
+---
+
 ## CURRENT — MAIN XI — VST-01 functional repair reviewed; audio closure and combined pin pending (2026-12-16)
 
 **Phase:** VST01_FUNCTIONAL_REPAIR_NATIVE_PASS_BOUNDED_MAIN_REVIEWED / AUDIO_CLOCK_PCM_NOT_EQUIVALENT_CONFIRMED / POST_RELEASE_PCM_DIVERGENCE_CONFIRMED / TARGETED_AUDIO_CLOSURE_REQUIRED / COMBINED_BASE_PIN_WITHHELD / EXACT_GWS5_RETAINED / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
