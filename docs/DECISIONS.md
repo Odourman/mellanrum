@@ -1,3 +1,9 @@
+## MAIN XII – R3 behålls; riktad raster- och resursreparation mottagen (2026-12-16)
+
+[MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7774833984) av HEALTH XVIII [#7764957550](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7764957550). R3 SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc, source/evidence 2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1. Riktad raster- och resursreparation accepterad inom testad domän: 0/5608 fel, 5562 tidigare korrekta pixelhashar oförändrade, bank1 +133B mot cap136B, slutgap89B, M2 byteidentisk. +43c top-prep innebär fortsatt kandidatspecifik timingkvalificering, inte ny resursallokering. R3 behålls oförändrad för återstående kvalificering; ny 37-punktskomplettering rapporterad men ännu ej publicerad/verifierad av MAIN. Ingen ytterligare fas, produktintegration eller designändring. Vid ny konkret blockerare rapport till MAIN.
+
+---
+
 ## MAIN XII – M2 FIRE-mute mottagen; riktad FRY-raster- och resursreparation (2026-12-16)
 
 [MAIN XII mottagningsgranskning och bindande fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7758717145) av HEALTH XVIII #7758547082 inom befintligt mandat #7757918231/#7757747638/#7753885555. M2 behålls inom testad omfattning, ingen global ljud-/WCET-kvalificering. Kombinerad riktig FRY har 46/5608 felaktiga fullframes (263 scanlines) med exakt samma felindex före/efter mute; palette-only diagnostik är inte konstnärlig ersättning. Reparera konkret renderingsfel och resursplacering i isolerat experiment; bank1 cap136B kvarstår, nu +183B, 47B överskridande, 39B fysiskt slutgap. Vid behov av materiell kompromiss åter till MAIN/ägare. Ingen ny designändring, produktintegration eller senare fas.
