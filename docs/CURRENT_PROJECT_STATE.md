@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — GWS5 conditional timing accepted; isolated component work closed, combined gate blocked (2026-12-16)
+
+**Phase:** GWS5_OVERSCAN_STATIC_BOUND_PASS_CONDITIONAL_MAIN_REVIEWED / EXACT_GWS5_RETAINED / ISOLATED_COMPONENT_WORK_CLOSED_BOUNDED / FULL_HARDWARE_QUALIFICATION_OPEN / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
+
+[MAIN intake](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756206386); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756068711). Immutable2a93c10c01e7f55e330b518c74fb451643894c22. GWS5 SHA25683d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933. MAIN actual GitHub/Drive ZIP equality, CRC21/21, manifest20/20, nested input hash and stored ROM hashes; reran supplier refine.py and witness_audit.py with archived geometry results, outputs semantically identical. Conditional1711/1728 +17, not unconditional timing or new independent/native proof. Prior route/regression/idle partial duration and resource limits retained. No further isolated assignment absent concrete failure. Separate HEALTH XVII #7748362892 next dependency; no reviewed corrected base pin yet. Original combined scope #7753885555 held, not cancelled. No product integration/RD XIII/later phase. DF/B3ELF/PR82/88 protected.
+
+---
+
 ## CURRENT — MAIN XI — GWS5 retained; bounded timing closure, combined gate blocked (2026-12-16)
 
 **Phase:** GWS5_COMPONENT_RESOURCE_TARGET_MET_BOUNDED_MAIN_REVIEWED / FULL_BUDGET_ROUTES_30_PASS_BOUNDED / LEGACY_OVERLAP_9_PASS_BOUNDED / LONG_IDLE_PASS_SAMPLED_PARTIAL_DURATION / STATIC_OVERSCAN_BOUND_OPEN / HOLD_EXACT_GWS5 / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
