@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — exact combined experiment base pinned (2026-12-16)
+
+**Phase:** OWNER_TEMPORARY_EXPERIMENT_PCM_TRADEOFF_ACCEPTED / EXACT_FUNCTIONAL_VST01_BASE_PINNED / HEALTH_XVIII_COMBINED_FEASIBILITY_CONTINUATION_AUTHORIZED / RETAIN_EXACT_GWS5_AND_EXPLORE75 / NO_LATER_PHASE.
+
+[Binding continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757747638); existing #7753885555, previous MAIN intake #7757596531. Exact functional source/evidence93ad8bd0d4f836c56a22fe1f69204db22d7db1ab, ROM SHA25611afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0. GWS5 SHA25683d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933 retained. MAIN XII live GitHub and Drive ROM size/SHA metadata checked, no new build/native/smoke or subjective listening. Owner tolerates documented PCM deviation only during experiment; C retained as reference. Combined fit and timing not proven; illustrative136 vs141B, pre-align12B shortfall, conditional17c not transferable. Existing HEALTH XVIII continues only within combined isolated feasibility scope; owner forwards order. No RD XIII, VST/Verification/Pachinko, product edits, merge or release. DF/red B3ELF/A/B/C/VST-01/GWS5/PR82/88 protected.
+
+---
+
 ## CURRENT — MAIN XI — audio investigation closed bounded; owner tradeoff pending (2026-12-16)
 
 **Phase:** AUDIO_CAUSE_REPRODUCED_MAIN_REVIEWED / C_MAIN_WITNESS_EXACT_BOUNDED / C_MIXED_HISTORY_PCM_REGRESSION_CONFIRMED / TARGETED_AUDIO_INVESTIGATION_CLOSED_BOUNDED / RECOMMEND_RETAIN_SMALLER_FUNCTIONAL_BASE_FOR_COMBINED_EXPERIMENT_ONLY / OWNER_AUDIO_TRADEOFF_PENDING / NO_COMBINED_PIN / EXACT_GWS5_RETAINED / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
