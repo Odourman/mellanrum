@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — held FIRE mute and music skip selected (2026-12-16)
+
+**Phase:** OWNER_FIRE_MUTE_AND_MUSIC_PAUSE_SELECTED / RESOURCE_SAVING_IMPLEMENTATION_EXPERIMENT_AUTHORIZED / EXACT_FUNCTIONAL_VST01_BASE_PINNED / HEALTH_XVIII_COMBINED_FEASIBILITY_ONLY / NO_LATER_PHASE.
+
+[Binding addendum](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757918231) supersedes no-silence/no-pause during sampled held FIRE gameplay only; existing combined order #7757747638 and #7753885555 otherwise unchanged. Both TIA channels may be intentionally silent including P2, skip music progression while held, resume on release; preserve all nonaudio timing/state and modal denial. Exact VST-01/GWS5 bases unchanged. Quantify net ROM per bank, RAM and cycles including neutral/worst-case, validate actual TIA silence/restore and native regression; no presumed savings or global PCM closure. MAIN did not implement/build/test. No product integration or later phase.
+
+---
+
 ## CURRENT — MAIN XII — exact combined experiment base pinned (2026-12-16)
 
 **Phase:** OWNER_TEMPORARY_EXPERIMENT_PCM_TRADEOFF_ACCEPTED / EXACT_FUNCTIONAL_VST01_BASE_PINNED / HEALTH_XVIII_COMBINED_FEASIBILITY_CONTINUATION_AUTHORIZED / RETAIN_EXACT_GWS5_AND_EXPLORE75 / NO_LATER_PHASE.
