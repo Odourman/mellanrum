@@ -1,3 +1,9 @@
+## MAIN XI – riktad ljudtimingundersökning avslutad; ägarbeslut kvarstår (2026-12-16)
+
+[MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757596531) accepterar AUDIO_CAUSE_REPRODUCED och C:s exakta huvudvittne inom testdomänen, men bekräftar kvarstående blandad-input PCM-regression. Ingen generell ljudekvivalens eller subjektiv hörbarhetsbedömning. MAIN rekommenderar den mindre funktionella VST-01-ROM:en SHA25611afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0 som föreslagen isolerad kombinationsbas i stället för C:s ytterligare45B, endast efter uttryckligt ägarbeslut om att dokumenterade PCM-fasskillnader får kvarstå under teknisk försökskvalificering. Ingen slutlig ljud-/konstnärlig acceptans, ingen baspin eller ny arbetsorder ännu. C och alla tidigare experiment bevaras. HEALTH XVII:s avgränsade undersökning avslutad; HEALTH XVIII:s kombinerade arbete fortfarande HOLD. Ingen produktintegration eller senare fas.
+
+---
+
 ## MAIN XI – VST-01 funktionellt korrigerad; ljudgrind kvarstår (2026-12-16)
 
 [MAIN mottagningsgranskning och riktad fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756946651) accepterar den funktionella VST-01-korrigeringen inom testdomänen på isolerad ROM SHA25611afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0. MAIN:s egna PCM-reduktioner visar kvarstående skillnader efter FIRE-release (93/112 fulla frames avviker); ingen subjektiv hörbarhetsbedömning. Ingen tystnad/paus i testad P2, men exakt ljudtiming/PCM FAIL. Kombinerad baspin hålls tillbaka. En avgränsad ljudtimingundersökning inom befintligt HEALTH XVII-mandat, minimal korrigering endast om konkret genomförbar utan skyddade ändringar; annars redovisa kompromiss för ägarbeslut. GWS5 och Explore75 frysta, HEALTH XVIII kombinerat arbete kvar i HOLD. Ingen produktintegration eller senare fas.
