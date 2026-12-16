@@ -1,0 +1,58 @@
+{
+  "MELLANRUM_HEALTH_XVII_AUDIO_SOURCE.zip": {
+    "bytes": 560000,
+    "sha256": "fce0c66db12a2034b395c1440d70cc15d245ea9349414e7791dd82e94ad2668c",
+    "entries": 86
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_EVIDENCE.zip": {
+    "bytes": 16630906,
+    "sha256": "90c798e9ef3ee954b40169a088f0bccb75dc2cdfe9800ceb3d33cfea070f2843",
+    "entries": 422
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_CAMPAIGN.zip": {
+    "bytes": 7713313,
+    "sha256": "134ea817cddbb3d9fc89e5820be91b53e74b286fa37b4766e8426eac38dc247b",
+    "entries": 24
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_TRACE_FROZEN.zip": {
+    "bytes": 60345402,
+    "sha256": "f48b22c3b6ce349adce7dd459e763ed13804f03cdc8b670d743c83b9fb077b4f",
+    "entries": 4
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_TRACE_C.zip": {
+    "bytes": 60355685,
+    "sha256": "08377dfb8dd8db54515d19bea984ddda5daec2bdd2e41ce3288c69685aa20409",
+    "entries": 4
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_TRACE_SHORT_A.zip": {
+    "bytes": 22722769,
+    "sha256": "f956947452e9d92c95574bbdca38edf5374c090891a9e8c4fe446066e2c63192",
+    "entries": 4
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_TRACE_SHORT_B.zip": {
+    "bytes": 22723013,
+    "sha256": "ba50ce9dd2a30c3d01bcd6f04d66d4e9fa4fe5ea3af5691195e7f670b12199ff",
+    "entries": 4
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_TRACE_SHORT_C.zip": {
+    "bytes": 22722073,
+    "sha256": "fd6c9eba14520f751890926b404efeadffb9f7556d82f1a55436fe5c3b542c77",
+    "entries": 4
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_C.bin": {
+    "bytes": 16384,
+    "sha256": "430a49550853f9941f4d713968d81448bdbc2136beaec1a0c6d3af9cd46b18da"
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_REPORT.md": {
+    "bytes": 6284,
+    "sha256": "ff5b8917fca82a4a3954e96f39f4a9eec7674a77c3450c5f3f434c647a5cdf23"
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_SUMMARY.json": {
+    "bytes": 27110,
+    "sha256": "eb92aec17224a6280707216f007a7c2a873bd508f63500f2be44cbf85c74acee"
+  },
+  "MELLANRUM_HEALTH_XVII_AUDIO_FALLBACK_MATRIX.csv": {
+    "bytes": 360,
+    "sha256": "5aa9b1c3f00c1087a0a798f0860fa2525ba8c597fe0a671c17374d1ee488ef1e"
+  }
+}

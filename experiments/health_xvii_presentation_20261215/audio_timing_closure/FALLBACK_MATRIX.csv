@@ -1,0 +1,5 @@
+case,mode,input,callbacks,RAM_exact,pixels_exact,PCM_exact,audio_writes,audio_values_order_exact,clock_delta
+fallback_badcode_61,4,1,64,64,64,64,16,16,"{""7"": 16}"
+fallback_chaos_222,0,0,64,64,64,64,24,24,"{""0"": 18, ""20"": 6}"
+fallback_held_206,0,128,64,64,64,64,24,24,"{""0"": 18, ""13"": 6}"
+fallback_held_327,0,129,64,64,64,21,24,24,"{""14"": 24}"
