@@ -1,3 +1,9 @@
+## MAIN XI – GWS5 komponentkandidat fryst; riktad timingkontroll kvarstår (2026-12-16)
+
+[MAIN mottagningsgranskning och avgränsad fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7755474167) accepterar GWS5 inom isolerad komponentdomän. Exakt Explore75 och tidigare varningskontrakt behålls. Bank1-tail141B uppfyller preliminärt156B mål, netto tail+gap minskar endast5B; hypotetisk kombinationsplacering har12B underskott. Fullbudgetrutter30/30, P2-överlappningar9/9, idle15×24000f samplat (inte15×360000). WCET1985/1728 INCONCLUSIVE. Frys exakt GWS5 och genomför endast avgränsad tillståndsmedveten timinganalys inom redan auktoriserat HEALTH XVIII; inga nya ROM-varianter utan konkret fel och MAIN-granskning. Kombinerad prototyp fortsatt blockerad av separat VST-01 och uttrycklig korrigerad baspin. Ingen produktintegration eller senare fas.
+
+---
+
 ## MAIN XI – HEALTH XVIII komponentkontroll mottagen; riktad fortsättning (2026-12-16)
 
 [MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7754817019) accepterar DF-komponentarbetet avgränsat. GWS3 har konkret starvation-FAIL i13/14B/15B; GWS4_SHARED delad diagnostisk presentation riktat PASS, ej konstnärlig eller full native-acceptans. Behåll exakt Explore75 och tidigare varningskontrakt. Inom redan auktoriserat HEALTH XVIII fortsätter isolerad resursoptimering och saknade komponentprov; preliminärt bank1-tailmål156B, ej permanent allokering. Kombinerad FRY-prototyp fortsatt blockerad tills MAIN uttryckligen bundit granskad VST-01-korrigerad bas. Ingen produktintegration eller senare fas.
