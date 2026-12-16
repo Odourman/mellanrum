@@ -1,3 +1,9 @@
+## MAIN XII – R3 oförändrad; kvalificering fortsätter, LockTick-optimering avstår (2026-12-16)
+
+[MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778886921) av [HEALTH XVIII #7778787702](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778787702). R3 bibehålls exakt SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc. 205/205 riktade Gopher-kontrollpunkter mottagna bounded; 831000/5400000 idle, 49 segment, 15/15 partiella, 0/15 fullständiga. Villkorad WCET1744/1792,395/448,1710/1728; fyra ljudfaser bounded. Ingen konstaterad ny produktblockerare. LockTick förslag15B/6–18c förblir SOURCE_ONLY, ingen R4 eller spekulativ ändring. Slutför befintlig kvalificering, prioritera större säkra fortsättningsbatcher och slutförda rum, separat redovisning av modellantaganden/fysisk kvalificering. Ingen senare fas eller produktintegration.
+
+---
+
 ## MAIN XII – R3 behålls; riktad raster- och resursreparation mottagen (2026-12-16)
 
 [MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7774833984) av HEALTH XVIII [#7764957550](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7764957550). R3 SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc, source/evidence 2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1. Riktad raster- och resursreparation accepterad inom testad domän: 0/5608 fel, 5562 tidigare korrekta pixelhashar oförändrade, bank1 +133B mot cap136B, slutgap89B, M2 byteidentisk. +43c top-prep innebär fortsatt kandidatspecifik timingkvalificering, inte ny resursallokering. R3 behålls oförändrad för återstående kvalificering; ny 37-punktskomplettering rapporterad men ännu ej publicerad/verifierad av MAIN. Ingen ytterligare fas, produktintegration eller designändring. Vid ny konkret blockerare rapport till MAIN.
