@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — R3 checkpoint reviewed; final qualification remains open (2026-12-16)
+
+**Phase:** R3_RETAINED / DIRECTED_SUFFIX_PASS_BOUNDED_MAIN_REVIEWED / IDLE_831000_PARTIAL_MAIN_REVIEWED / CONDITIONAL_WCET_REVIEWED / FOUR_PHASE_AUDIO_PASS_BOUNDED_MAIN_REVIEWED / FULL_QUALIFICATION_OPEN / NO_LATER_PHASE.
+
+[Binding MAIN continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778886921) · [supplier #7778787702](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778787702). Exact R3 ROM SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc; original source/evidence2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1, suffix0470a09496e88d0b58f6dc6edc6cedf2f498e59a, checkpoint02b2e57ce1c0176e8c7f6008e62f9ca122608c8f. MAIN actual403/403 ZIP manifest entries, exact ROM rehash, raw idle831000 full262 in49 completed segments,15/15 partial and0/15 full;4569000 remain. Saved-state continuation not physical uninterrupted proof. Suffix raw41/41 selected/guard matches incl4 repeats,205 unique overall,3538 full262 archived, no timer samples. Actual audio54496 zero channel samples,56 music-pause checks,112 zero-volume writes,156 equal recorded pixels and four release register tuples. Conditional WCET1744/1792,395/448,1710/1728; static calculations reviewed but not fully rerun by MAIN. Alias/stack/bus conditional/sampled; full proof open. LockTick15B/6–18c proposal NOT implemented or credited, defer. Finish idle, natural05 resumed FIRE and remaining special cases, assumptions/stack/bus and closure ledger within existing HEALTH XVIII scope. No new MAIN native build/smoke or independent/physical/human qualification. PR82/88 unchanged draft/unmerged; no RD XIII/product integration, VST/Verification/Pachinko activation, merge/release or FRI.
+
+---
+
 ## CURRENT — MAIN XII — R3 retained, directed repair reviewed, qualification open (2026-12-16)
 
 **Phase:** TARGETED_RASTER_RESOURCE_PASS_BOUNDED_MAIN_REVIEWED / R3_RETAINED / DIRECTED_SUFFIX_REPORTED_PASS_EVIDENCE_PENDING / FULL_QUALIFICATION_OPEN / NO_LATER_PHASE.
