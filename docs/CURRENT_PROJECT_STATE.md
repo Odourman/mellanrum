@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — M2 retained; targeted FRY raster and resource closure (2026-12-16)
+
+**Phase:** FIRE_MUTE_NATIVE_BOUNDED_PASS_MAIN_REVIEWED / M2_RETAINED / COMBINED_FRY_RASTER_FAIL_CONFIRMED / BANK1_PLAN_CAP_EXCEEDED / TARGETED_CLOSURE_REQUIRED / NO_LATER_PHASE.
+
+[Binding MAIN intake and continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7758717145) · [supplier #7758547082](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7758547082). Exact red source/evidence 6665800408376851f0b6b4a6f51836072b3e2a25, FRY_MUTE_RED SHA2569ea35e6abb4835cb95eec08336cae996d53f6c8a6b1cb557c7216bed315639d6. MAIN actual three ROM hashes and GitHub/Drive equality, 555/570 primary manifest entries plus158 overlapping compact, 8 stored build pairs; raw raster/input and WAV/bus reductions. M2 held67/71/73/77c, supplier primary120–152c saved, +6 neutral, zero bank extent growth/new permanent RAM, 25 of27 padding consumed. 46/5608 bad frames both FRY versions, 0 packed diagnostic, first bad4585, first visible interval FD21→F1C7; exact instruction cause open. Bank1 tail+183 vs136 cap, 47B excess and39B physical gap. HEALTH XVIII targeted correction then outstanding tests within existing order; no cap waiver, art downgrade or product edits. No new MAIN native build/smoke or independent qualification. DF/B3ELF/VST01/GWS5/A/B/C/red variants/PR82/88 protected. Owner forwards continuation.
+
+---
+
 ## CURRENT — MAIN XII — held FIRE mute and music skip selected (2026-12-16)
 
 **Phase:** OWNER_FIRE_MUTE_AND_MUSIC_PAUSE_SELECTED / RESOURCE_SAVING_IMPLEMENTATION_EXPERIMENT_AUTHORIZED / EXACT_FUNCTIONAL_VST01_BASE_PINNED / HEALTH_XVIII_COMBINED_FEASIBILITY_ONLY / NO_LATER_PHASE.
