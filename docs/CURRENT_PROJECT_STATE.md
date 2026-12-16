@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — HEALTH XVIII checkpoint accepted; isolated component closure continues (2026-12-16)
+
+**Phase:** DF_COMPONENT_NATIVE_PASS_BOUNDED_MAIN_REVIEWED / GWS3_LEGACY_ARBITRATION_FAIL / GWS4_SHARED_DIAGNOSTIC_FEASIBLE_BOUNDED / COMPONENT_RESOURCE_AND_REGRESSION_CLOSURE_REQUIRED / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
+
+[MAIN intake/continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7754817019); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7754662411). Evidence53c764cfef009c178e0276c17c1193ed9fa0534a; MAIN actual full/compact ZIP SHA/CRC/907 manifest, three GitHub/Drive ROM equality, six stored build-pair comparisons and raw results checked. No new MAIN emulator/build. GWS3 full-budget routes seeded endpoints only, short idle; GWS4 only three directed ambient cases. Four RAM aliases, provisional bank1 tail226 vs156 ceiling; 89B alignment zero-fill also present in red B3ELF but not qualified free capacity. Continue existing isolated DF mandate for compact derivative and missing tests. VST-01 #7748362892 separate unchanged; combined base not pinned; no product integration/RD XIII/later phase.
+
+---
+
 ## CURRENT — MAIN XI — HEALTH XVIII isolated native feasibility authorized (2026-12-16)
 
 **Phase:** MODEL_DESIGN_GATE_CLOSED_BOUNDED / RETAIN_EXACT_EXPLORE75 / VISIBLE_DEBIT_LATEST_THRESHOLD_SUPERSEDES_RETAINED / HEALTH_XVIII_ISOLATED_COMPONENT_FEASIBILITY_AUTHORIZED / COMBINED_BASE_GATE_PENDING_VST_01_REVIEW / LEGACY_NATIVE_PRESENTATION_ARBITRATION_OPEN / VST_01_BLOCKING_FAIL / CONTINUE_EXISTING_HEALTH_XVII_TARGETED_SCOPE / FREEZE_DF_PR82_PR88_B3ELF / NO_PRODUCT_INTEGRATION_OR_LATER_PHASE.
