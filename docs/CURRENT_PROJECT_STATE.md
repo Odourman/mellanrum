@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — GWS5 retained; bounded timing closure, combined gate blocked (2026-12-16)
+
+**Phase:** GWS5_COMPONENT_RESOURCE_TARGET_MET_BOUNDED_MAIN_REVIEWED / FULL_BUDGET_ROUTES_30_PASS_BOUNDED / LEGACY_OVERLAP_9_PASS_BOUNDED / LONG_IDLE_PASS_SAMPLED_PARTIAL_DURATION / STATIC_OVERSCAN_BOUND_OPEN / HOLD_EXACT_GWS5 / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
+
+[MAIN intake/continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7755474167); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7755384817). Immutable0d592d72a4e4832815c972e4fed85cf847a6aecb, GWS5 SHA25683d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933. MAIN verified actual ZIP SHA/CRC/15631 manifest, compact payload equality, ROM GitHub/Drive and stored builds, raw summary reductions. No new MAIN build/emulator. Tail141B, gaps169B, provisional15B margin, illustrative12B combined placement shortfall. 30 full routes/13408 glides, 9 overlaps, 15x24000 idle sampled partial, 322 timing cases/674 polls. Static overscan1985/1728 INCONCLUSIVE, audio clocks differ. Exact GWS5 frozen; bounded state-aware timing analysis only under existing HEALTH XVIII, defer combined-specific qualification to reviewed VST-01 corrected base. HEALTH XVII #7748362892 unchanged, DF/B3ELF/PR82/88 protected. No product integration or later phase.
+
+---
+
 ## CURRENT — MAIN XI — HEALTH XVIII checkpoint accepted; isolated component closure continues (2026-12-16)
 
 **Phase:** DF_COMPONENT_NATIVE_PASS_BOUNDED_MAIN_REVIEWED / GWS3_LEGACY_ARBITRATION_FAIL / GWS4_SHARED_DIAGNOSTIC_FEASIBLE_BOUNDED / COMPONENT_RESOURCE_AND_REGRESSION_CLOSURE_REQUIRED / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / FREEZE_DF_PR82_PR88_B3ELF / NO_LATER_PHASE.
