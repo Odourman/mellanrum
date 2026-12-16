@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — R3 retained, directed repair reviewed, qualification open (2026-12-16)
+
+**Phase:** TARGETED_RASTER_RESOURCE_PASS_BOUNDED_MAIN_REVIEWED / R3_RETAINED / DIRECTED_SUFFIX_REPORTED_PASS_EVIDENCE_PENDING / FULL_QUALIFICATION_OPEN / NO_LATER_PHASE.
+
+[MAIN intake and continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7774833984) · [supplier #7764957550](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7764957550). Exact R3 ROM SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc; evidence commit2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1. MAIN actual 487/487 final manifests, 4/4 stored build pairs, raw ROM/ZIP/JSON GitHub/Drive equality, actual red/R3 same-input5609 callbacks, 0/5608 bad and5562/5562 old good pixels, actual fast records971657 full262 (30 budget routes771496). Bank delta0/117/0/64; duplicate table64B and relocated50B confirmed; bank1 tail+133 cap136, margin3, gap89. +43c top-prep needs full timing proof. M2 bank0 unchanged. Published directed168/205; later reported205/205 and3538 full262,41/41 guards incl4 repeated setup, evidence publication pending, not MAIN-verified. Existing HEALTH XVIII continues with publication, 15x360000 idle, remaining visual/audio/edge matrix, temporal liveness/stack/hotspot/dummy bus/WCET, consolidated closure. No new MAIN native build/smoke or independent/human/physical qualification. No RD XIII, product integration, VST/Verification/Pachinko activation, merge/release or FRI. Preserve all originals and rejected variants.
+
+---
+
 ## CURRENT — MAIN XII — M2 retained; targeted FRY raster and resource closure (2026-12-16)
 
 **Phase:** FIRE_MUTE_NATIVE_BOUNDED_PASS_MAIN_REVIEWED / M2_RETAINED / COMBINED_FRY_RASTER_FAIL_CONFIRMED / BANK1_PLAN_CAP_EXCEEDED / TARGETED_CLOSURE_REQUIRED / NO_LATER_PHASE.
