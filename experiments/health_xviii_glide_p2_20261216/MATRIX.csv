@@ -1,0 +1,33 @@
+gate,status,evidence_boundary
+Authority/base,PASS,"Live order 7753885555; exact DF, no VST pin"
+Approved toolchain,SMOKE_PASS,"Fresh official X11 bootstrap, 1800 regression"
+Archive intake,PASS_BOUNDED,6 manifest archives; VST CRC only; exact hashes
+DF rebuild,BUILD_PASS,2/2 byte-identical
+GB/GWS/GWS2/GWS3/GWS4,BUILD_PASS,2 each; GWS tail308 exceeds planning
+Exact Explore75 table,PASS_BOUNDED,15 cold campaign loads and 14 password entries; sum6704
+Charge and gameplay,PASS_BOUNDED,"138 glides cold route, 156/156 checkpoints"
+Borrow and held,PASS_BOUNDED,"257,256,256,255,255"
+Blocked and mixed,PASS_BOUNDED,blocked LEFT; opposite raw $70 invalid; true orthogonal $50 no debit
+Idle,PASS_BOUNDED,15x120 frames; long idle NOT_RUN
+Fatal preservation and final win,PASS_BOUNDED,"15+15 seeded independent route end states, 48 collapse, previous room"
+Full-budget actual routes,NOT_RUN,30 full route inputs not replayed; endpoints seeded
+64 fatal natural input,PASS_BOUNDED,"seeded initial room01, actual directions, 32/16/12/4, four starts"
+33 fatal + idle,PASS_BOUNDED,"seeded initial state, 32/32"
+All interruption offsets,PASS_BOUNDED,"32/32 seeded, same identity/remaining"
+RESET,PASS_BOUNDED,7 actual panel sequences from seed
+All14 passwords,PASS_BOUNDED,"cold actual Stella input, no injection"
+Legacy explicit overlap,PARTIAL,nine actual full routes and rem31 cases NOT_RUN
+Ambient arbitration GWS3,FAIL,three late rooms 512f each no debit; 40f raw comparator
+GWS4_SHARED,PASS_BOUNDED,3x40 native frames; 32/32 exposure per room; no full matrix rerun
+GWS2 palette bug,FAIL_REPAIRED_DIAGNOSTIC,zero cue branch; preserved negative; GWS3 corrected
+Modal FIRE,NOT_RUN,DF lacks B3ELF modal; actual future combined required
+Resource fit,PARTIAL,"bank1 tail210/226 +89 alignment, early shifts; ownership not exhaustive; combined exceeds 156 ceiling"
+RAM temporal liveness,PARTIAL,B3 B6 B4 B5 mode aliases; seeded/cold tests; no full path proof
+RIOT/raster,PASS_BOUNDED,44 GWS3 cases 132 polls min422/215/420; 220+44 raster262
+Bus/stack/all TIA/WCET,INCONCLUSIVE,Guard A5 and endpoint FF only; no exhaustive actual bus/stack high water
+Protected art/music,PARTIAL,"bank0/2/3 identical, no intentional puzzle geometry change; exact art/audio all-state not run"
+New warning sound/art,NOT_RUN,Diagnostic palette only; no new warning-specific audio; EARTH/landing from B not combined
+Media,PASS_BOUNDED,"1897 recorded,1790 encoded,29.833s, audio stretched .94; raw PCM separate"
+VST/combined,BLOCKED,No reviewed exact base; B3ELF red untouched
+FRI,DEFERRED_BY_OWNER,No changes
+Independent/physical/human,NOT_RUN,"No product integration, RD XIII, merge/release"
