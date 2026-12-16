@@ -1,3 +1,9 @@
+## MAIN XII – ägarvald FIRE-tystnad och pausad musikrutin (2026-12-16)
+
+Ägaren väljer uttryckligen "Tysta ljudet och hoppa över musikrutinen medan FIRE hålls nere" och bekräftar "jag tycker att vi gör så, det var väldigt svaga nackdelar". [Bindande tillägg](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757918231) till #7757747638/#7753885555. Båda TIA-kanaler inklusive P2 får vara tysta under faktiskt hållen FIRE i gameplay; musikförlopp pausas och återupptas vid normal ljuduppdatering efter släpp. Detta ersätter tidigare krav på oavbrutet ljud endast inom denna avgränsning. P2:s logiska/visuella faser, glidbudget, input, modal denial/rearm, övrig spelmekanik och skyddad titel/coda bevaras. HEALTH XVIII får implementera och mäta minimal lösning i isolerad kombinerad prototyp. Ingen påstådd besparing före mätning, ingen automatisk slutacceptans, ingen senare fas.
+
+---
+
 ## MAIN XII – experimentell PCM-kompromiss godkänd; kombinerad bas låst (2026-12-16)
 
 Ägarens "ja fortsätt" efter MAIN XII:s uttryckliga rekommendation godkänner att dokumenterad PCM-fasavvikelse tillfälligt kvarstår under isolerad kombinerad feasibility, inte slutlig ljudacceptans. [Bindande fortsättning och exakt baspin](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757747638) inom tidigare #7753885555. Exakt funktionell VST-01, source/evidence 93ad8bd0d4f836c56a22fe1f69204db22d7db1ab, ROM SHA256 11afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0, 16384B F6. Exakt GWS5 och Explore75 + VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES behålls. C teknisk referens, inte bas. HEALTH XVIII får fortsätta isolerad kombinerad native feasibility; resursplacering, RAM, timing, P2/FIRE-arbitrering och ljud återkvalificeras för faktisk kombination. Ingen produktintegration eller senare fas, inget godkännande av hörbar försämring. DF/red B3ELF/A/B/C/VST-01/GWS5/PR82/88 bevaras.
