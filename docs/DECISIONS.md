@@ -1,3 +1,9 @@
+## MAIN XI – VST-01 funktionellt korrigerad; ljudgrind kvarstår (2026-12-16)
+
+[MAIN mottagningsgranskning och riktad fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756946651) accepterar den funktionella VST-01-korrigeringen inom testdomänen på isolerad ROM SHA25611afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0. MAIN:s egna PCM-reduktioner visar kvarstående skillnader efter FIRE-release (93/112 fulla frames avviker); ingen subjektiv hörbarhetsbedömning. Ingen tystnad/paus i testad P2, men exakt ljudtiming/PCM FAIL. Kombinerad baspin hålls tillbaka. En avgränsad ljudtimingundersökning inom befintligt HEALTH XVII-mandat, minimal korrigering endast om konkret genomförbar utan skyddade ändringar; annars redovisa kompromiss för ägarbeslut. GWS5 och Explore75 frysta, HEALTH XVIII kombinerat arbete kvar i HOLD. Ingen produktintegration eller senare fas.
+
+---
+
 ## MAIN XI – GWS5 villkorad timinggräns accepterad; isolerat komponentarbete avslutat (2026-12-16)
 
 [MAIN mottagningsgranskning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756206386) accepterar den tillståndsvillkorade SOURCE_ONLY-gränsen1711/1728 (+17 cykler) för exakt GWS5. Ingen påvisad nåbar timingdefekt; ingen ny ROM eller fortsatt spekulativ komponentoptimering. Exakt Explore75 och tidigare varningskontrakt behålls. Full induktiv legal-state/liveness, buss, stack, PCM och kombinerad timing/placering förblir öppna. HEALTH XVIII:s isolerade del avslutad avgränsat; kombinerat arbete enligt tidigare mandat förblir blockerat tills MAIN granskat separat VST-01-korrigering och uttryckligen bundit exakt källa/ROM-SHA. Ingen produktintegration eller senare fas.
