@@ -1,3 +1,9 @@
+## MAIN XII – M2 FIRE-mute mottagen; riktad FRY-raster- och resursreparation (2026-12-16)
+
+[MAIN XII mottagningsgranskning och bindande fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7758717145) av HEALTH XVIII #7758547082 inom befintligt mandat #7757918231/#7757747638/#7753885555. M2 behålls inom testad omfattning, ingen global ljud-/WCET-kvalificering. Kombinerad riktig FRY har 46/5608 felaktiga fullframes (263 scanlines) med exakt samma felindex före/efter mute; palette-only diagnostik är inte konstnärlig ersättning. Reparera konkret renderingsfel och resursplacering i isolerat experiment; bank1 cap136B kvarstår, nu +183B, 47B överskridande, 39B fysiskt slutgap. Vid behov av materiell kompromiss åter till MAIN/ägare. Ingen ny designändring, produktintegration eller senare fas.
+
+---
+
 ## MAIN XII – ägarvald FIRE-tystnad och pausad musikrutin (2026-12-16)
 
 Ägaren väljer uttryckligen "Tysta ljudet och hoppa över musikrutinen medan FIRE hålls nere" och bekräftar "jag tycker att vi gör så, det var väldigt svaga nackdelar". [Bindande tillägg](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7757918231) till #7757747638/#7753885555. Båda TIA-kanaler inklusive P2 får vara tysta under faktiskt hållen FIRE i gameplay; musikförlopp pausas och återupptas vid normal ljuduppdatering efter släpp. Detta ersätter tidigare krav på oavbrutet ljud endast inom denna avgränsning. P2:s logiska/visuella faser, glidbudget, input, modal denial/rearm, övrig spelmekanik och skyddad titel/coda bevaras. HEALTH XVIII får implementera och mäta minimal lösning i isolerad kombinerad prototyp. Ingen påstådd besparing före mätning, ingen automatisk slutacceptans, ingen senare fas.
