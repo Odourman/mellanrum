@@ -1,0 +1,60 @@
+{
+  "original_archives": [
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_SOURCE.zip",
+      "size": 8924965,
+      "sha256": "2fab9c73e02ad9157f1f2c54df8f1ab93ffec811df21086d6477fb7685aa028e",
+      "manifest_entries": 323
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_EVIDENCE.zip",
+      "size": 24104790,
+      "sha256": "d24e75380ff0deb068b5ee761c313c987009792dec4ea6eaf3a302b68a1b9677",
+      "manifest_entries": 223
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES.zip",
+      "size": 172038101,
+      "sha256": "1101530b72ad763349e1831c3927f46ce332917994401d8047dbb66eb4854154",
+      "manifest_entries": 24
+    }
+  ],
+  "trace_archive_replaced_on_drive_by": [
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES_01.zip",
+      "size": 34854546,
+      "sha256": "e84f83aca3a3c601da5863dbe762a3495c416ad7c3110d9a95e22d52f8bc2a15",
+      "manifest_entries": 3
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES_02.zip",
+      "size": 36176297,
+      "sha256": "2830892a600a356685355c62eea8b0dd8f409480d564ac243b34aed0a9f0bffc",
+      "manifest_entries": 4
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES_03.zip",
+      "size": 36151799,
+      "sha256": "f18bd7315804b2f145a51ebb74821a3aad290d25dfef707bdb0b006784182261",
+      "manifest_entries": 4
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES_04.zip",
+      "size": 36037523,
+      "sha256": "6e3408ac1c0965369eff69beaacab5ab01ac192d3b2b3a5f5f301fcc71ceb4f5",
+      "manifest_entries": 4
+    },
+    {
+      "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_TRACES_05.zip",
+      "size": 28818677,
+      "sha256": "81d683648e493a109286d56619071e0f435ab497eef05e894d655d5dadc5bdbb",
+      "manifest_entries": 9
+    }
+  ],
+  "compact_github_source": {
+    "name": "MELLANRUM_HEALTH_XVIII_FIRE_MUTE_GITHUB_SOURCE.zip",
+    "size": 439874,
+    "sha256": "dc72886f0f7fe730c22583c45851d1b38b3c42b5b112af6e023262dfa3ff0082",
+    "manifest_entries": 158
+  }
+}
