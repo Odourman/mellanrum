@@ -1,0 +1,6 @@
+class,logic_cycles,audio_cycles,gateway_cycles,first_poll_cycles,upper_bound,timer_budget,margin
+other,1040,355,37,4,1436,1728,292
+blocked,632,355,37,4,1028,1728,700
+normal_launch,1429,241,37,4,1711,1728,17
+fatal_launch,1215,241,37,4,1497,1728,231
+patrol_pair,1342,241,37,4,1624,1728,104

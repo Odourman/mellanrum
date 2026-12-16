@@ -1,0 +1,206 @@
+{
+  "sha256": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+  "status": "GWS5_OVERSCAN_STATIC_BOUND_PASS_CONDITIONAL",
+  "previous": {
+    "bound": 1985,
+    "budget": 1728,
+    "margin": -257
+  },
+  "intermediate": {
+    "bound": 1833,
+    "margin": -105
+  },
+  "conditional_upper": 1711,
+  "margin": 17,
+  "classes": {
+    "other": {
+      "logic": 1040,
+      "audio": 355,
+      "gateway": 37,
+      "poll": 4,
+      "total": 1436,
+      "margin": 292
+    },
+    "blocked": {
+      "logic": 632,
+      "audio": 355,
+      "gateway": 37,
+      "poll": 4,
+      "total": 1028,
+      "margin": 700
+    },
+    "normal_launch": {
+      "logic": 1429,
+      "audio": 241,
+      "gateway": 37,
+      "poll": 4,
+      "total": 1711,
+      "margin": 17
+    },
+    "fatal_launch": {
+      "logic": 1215,
+      "audio": 241,
+      "gateway": 37,
+      "poll": 4,
+      "total": 1497,
+      "margin": 231
+    },
+    "patrol_pair": {
+      "logic": 1342,
+      "audio": 241,
+      "gateway": 37,
+      "poll": 4,
+      "total": 1624,
+      "margin": 104
+    }
+  },
+  "obligations": {
+    "sha256": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+    "opcode_classes": 53,
+    "bank01_encoded_instructions_checked": 1011,
+    "direct_geometry_counts": {
+      "normal_launch": 89309,
+      "patrol_pair": 138240,
+      "fatal_launch": 5913,
+      "blocked": 43018
+    },
+    "direct_geometry_maxima": {
+      "normal_launch": 786,
+      "patrol_pair": 774,
+      "fatal_launch": 636,
+      "blocked": 124
+    },
+    "direct_geometry_matches_grouped": true,
+    "charge_cases": 5696,
+    "charge_threshold_hits": 8,
+    "charge_max_cycles_including_rts": 79,
+    "priority_cases": 65536,
+    "priority_case_counts": {
+      "game": 53248,
+      "reload": 256,
+      "expel_tick": 12032
+    },
+    "priority_max_cycles": 40,
+    "indexed_sites": 71,
+    "indexed_address_cases": 18176,
+    "indirect_sites": {
+      "164e": [
+        "f7fe",
+        "f7ff",
+        "fb7b",
+        "fb40",
+        "fa53",
+        "fa00",
+        "f963",
+        "f900",
+        "f793",
+        "f887",
+        "f800",
+        "f700",
+        "f9be",
+        "fa9e",
+        "fb00"
+      ],
+      "053a": [
+        "f900",
+        "f940",
+        "f980",
+        "f9c0",
+        "fa00",
+        "fa40",
+        "fa80",
+        "fac0",
+        "fb00",
+        "fb40",
+        "fb80",
+        "fbc0",
+        "fc00",
+        "fc40",
+        "fc80"
+      ],
+      "058d": [
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "0000",
+        "f400",
+        "0000",
+        "f412",
+        "0000",
+        "f42a",
+        "f448",
+        "f46c",
+        "f484",
+        "f4ae",
+        "f4de"
+      ]
+    },
+    "indirect_address_cases": 11520,
+    "branch_sites": 168,
+    "direct_write_sites": 249,
+    "indexed_writes": [
+      [
+        "113e",
+        "sta",
+        "editDigits,y",
+        171
+      ],
+      [
+        "1150",
+        "sta",
+        "editDigits,y",
+        171
+      ]
+    ],
+    "scope": "SOURCE_ONLY direct execution of bounded components; no actual new native run, no full all-state reachability or phantom bus proof."
+  },
+  "prior_native_readback": {
+    "cases": 322,
+    "polls": 674,
+    "raster": 3806,
+    "min": {
+      "BlankWait": 422,
+      "TopPrepWait": 139,
+      "WaitTimer": 176
+    },
+    "minimum_overscan_case": {
+      "room": "02",
+      "case": {
+        "kind": 1,
+        "state": [
+          0,
+          14,
+          2,
+          0,
+          0
+        ],
+        "direction": "RIGHT",
+        "ray": 7,
+        "budget_seed": 1,
+        "phase_seed": 7,
+        "point": "launch"
+      },
+      "poll": {
+        "phase": "WaitTimer",
+        "timer": [
+          2,
+          48,
+          false
+        ],
+        "cycles_remaining": 176,
+        "ram": "070e020c0101c6000104007000000a0001a20006980e02000e020500f77cf80b0020187870050000000800000000000000011c001e830000000711000440f908ffffff7c2000000000007c9c7c7c7c7c00f300f400f300f48afb9df101c6c69d8a109d9d9df1fbfdf1f1f1c6c630c6c6c60210fd75ffa5a5a5a5a5a5bdfc3df3",
+        "guard": true
+      },
+      "source": "closure/long_riot/1/results.json"
+    }
+  },
+  "max_witness_recounts": 12,
+  "new_native": "NOT_RUN",
+  "new_build": "NOT_RUN",
+  "new_smoke": "NOT_RUN",
+  "rom_changes": 0,
+  "combined": "BLOCKED_VST_01",
+  "full_hardware": "INCONCLUSIVE",
+  "idle_duration": "15x24000 sampled; original15x360000 target partial"
+}
