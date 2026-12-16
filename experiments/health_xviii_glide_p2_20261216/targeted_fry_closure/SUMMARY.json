@@ -1,0 +1,2770 @@
+{
+  "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+  "resource": {
+    "sha256_red": "9ea35e6abb4835cb95eec08336cae996d53f6c8a6b1cb557c7216bed315639d6",
+    "sha256_r3": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+    "changed_positions_per_bank": [
+      0,
+      117,
+      0,
+      64
+    ],
+    "bank1_tail_growth": 133,
+    "bank1_tail_cap": 136,
+    "bank1_tail_recovered": 50,
+    "bank1_tail_gap": 89,
+    "bank1_duplicate_table_removed": 64,
+    "bank1_modal_relocated": 50,
+    "bank1_internal_gap_remaining": 14,
+    "bank3_extent_growth": 0,
+    "new_ram": 0,
+    "phase_table_checks": [
+      {
+        "map": 0,
+        "old": "0xf7fe",
+        "new": "0xf7fe",
+        "legal_age_count": 1,
+        "exact": true
+      },
+      {
+        "map": 1,
+        "old": "0xf7ff",
+        "new": "0xf7ff",
+        "legal_age_count": 1,
+        "exact": true
+      },
+      {
+        "map": 2,
+        "old": "0xfb7b",
+        "new": "0xfb7b",
+        "legal_age_count": 51,
+        "exact": true
+      },
+      {
+        "map": 3,
+        "old": "0xfb40",
+        "new": "0xfb40",
+        "legal_age_count": 59,
+        "exact": true
+      },
+      {
+        "map": 4,
+        "old": "0xfa53",
+        "new": "0xfa53",
+        "legal_age_count": 75,
+        "exact": true
+      },
+      {
+        "map": 5,
+        "old": "0xfa00",
+        "new": "0xfa00",
+        "legal_age_count": 83,
+        "exact": true
+      },
+      {
+        "map": 6,
+        "old": "0xf963",
+        "new": "0xf963",
+        "legal_age_count": 91,
+        "exact": true
+      },
+      {
+        "map": 7,
+        "old": "0xf900",
+        "new": "0xf900",
+        "legal_age_count": 99,
+        "exact": true
+      },
+      {
+        "map": 8,
+        "old": "0xf793",
+        "new": "0xf793",
+        "legal_age_count": 107,
+        "exact": true
+      },
+      {
+        "map": 9,
+        "old": "0xf887",
+        "new": "0xf887",
+        "legal_age_count": 119,
+        "exact": true
+      },
+      {
+        "map": 10,
+        "old": "0xf800",
+        "new": "0xf800",
+        "legal_age_count": 135,
+        "exact": true
+      },
+      {
+        "map": 11,
+        "old": "0xf700",
+        "new": "0xf700",
+        "legal_age_count": 147,
+        "exact": true
+      },
+      {
+        "map": 12,
+        "old": "0xf9be",
+        "new": "0xf9be",
+        "legal_age_count": 64,
+        "exact": true
+      },
+      {
+        "map": 13,
+        "old": "0xfa9e",
+        "new": "0xfa9e",
+        "legal_age_count": 64,
+        "exact": true
+      },
+      {
+        "map": 14,
+        "old": "0xfb00",
+        "new": "0xf9be",
+        "legal_age_count": 64,
+        "exact": true
+      }
+    ],
+    "phase_age_values_checked": 1160,
+    "modal_symbols_before_after": {
+      "ModalNonGame": [
+        "0xff5a",
+        "0xfb00"
+      ],
+      "ModalOther": [
+        "0xff61",
+        "0xfb07"
+      ],
+      "ModalNormal": [
+        "0xff7c",
+        "0xfb22"
+      ],
+      "ModalSilentReturn": [
+        "0xff7f",
+        "0xfb25"
+      ],
+      "ModalEnd": [
+        "0xff8c",
+        "0xff5a"
+      ]
+    },
+    "bank3_symbols_before_after": {
+      "Rupture0Start": [
+        "0xfd19",
+        "0xfd19"
+      ],
+      "Rupture0StartSync": [
+        "0xfd1f",
+        "0xfd1f"
+      ],
+      "Rupture0StartLate": [
+        "0xff76",
+        "0xff76"
+      ],
+      "DataEnd": [
+        "0xff8a",
+        "0xff8a"
+      ],
+      "NextRow": [
+        "0xf1c7",
+        "0xf1c7"
+      ]
+    }
+  },
+  "witness": {
+    "callbacks": 5609,
+    "raster_a": {
+      "37": 1,
+      "262": 5562,
+      "263": 46
+    },
+    "raster_b": {
+      "37": 1,
+      "262": 5608
+    },
+    "pix_equal": 5563,
+    "pcm_equal": null,
+    "post_ram_diff": {
+      "0xfc": 5359,
+      "0xdf": 46,
+      "0xe5": 46,
+      "0xf2": 46,
+      "0xf3": 46
+    },
+    "prior_correct_pixels": 5562
+  },
+  "campaign": {
+    "callbacks": 16185,
+    "raster_a": {
+      "37": 1,
+      "262": 16184
+    },
+    "raster_b": {
+      "37": 1,
+      "262": 16184
+    },
+    "pix_equal": 16185,
+    "pcm_equal": 16185,
+    "post_ram_diff": {
+      "0xfc": 16035,
+      "0xbd": 21,
+      "0xbe": 21
+    },
+    "prior_correct_pixels": 16184
+  },
+  "fire": {
+    "callbacks": 598,
+    "raster_a": {
+      "37": 1,
+      "262": 597
+    },
+    "raster_b": {
+      "37": 1,
+      "262": 597
+    },
+    "pix_equal": 598,
+    "pcm_equal": 598,
+    "post_ram_diff": {
+      "0xfc": 582
+    },
+    "prior_correct_pixels": 597
+  },
+  "observer_on_off": {
+    "count": 598,
+    "equal_except_stack": 598
+  },
+  "fast_runs": [
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "f173a63d9242a9306420b84d620c32e3426ba44c38948588178a4de2a12079de",
+      "name": "01_fatal",
+      "frames": 3410,
+      "target": 3410,
+      "raster": {
+        "37": 1,
+        "262": 3409
+      },
+      "exit": 0,
+      "checks": 66,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 8.3,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 96,
+        "masked_active_frames": 1008,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 1053,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "c54e885bf4f448f11e13d59b74194d8996d60fc43b9b118ac616d4dd28749937",
+      "name": "01_win",
+      "frames": 3373,
+      "target": 3373,
+      "raster": {
+        "37": 1,
+        "262": 3372
+      },
+      "exit": 0,
+      "checks": 66,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 6.74,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 120,
+        "masked_active_frames": 960,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 1053,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "625e1bb683c1a6f75d6421d559aa952783d990b0141dd000b0a1d0e4eafdddb8",
+      "name": "02_fatal",
+      "frames": 36118,
+      "target": 36118,
+      "raster": {
+        "37": 1,
+        "262": 36117
+      },
+      "exit": 0,
+      "checks": 770,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 63.77,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 123,
+        "masked_active_frames": 48,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 122,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "1ee5d1383462331249f2a287af357aac7b2ebd6eabf49a375ccb9c745ac1eefd",
+      "name": "02_win",
+      "frames": 36134,
+      "target": 36134,
+      "raster": {
+        "37": 1,
+        "262": 36133
+      },
+      "exit": 0,
+      "checks": 770,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 50.13,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "a06285332d72df58af30e52d09242274c9a0944df6a6e28c192d41e3fb495e59",
+      "name": "03_fatal",
+      "frames": 5963,
+      "target": 5963,
+      "raster": {
+        "37": 1,
+        "262": 5962
+      },
+      "exit": 0,
+      "checks": 130,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 10.86,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 127,
+        "masked_active_frames": 40,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "5ed0f7ffcdd7381be5899f9fff17ed5a3701edb2fd77005cbd83e8e880d3bc1e",
+      "name": "03_win",
+      "frames": 5934,
+      "target": 5934,
+      "raster": {
+        "37": 1,
+        "262": 5933
+      },
+      "exit": 0,
+      "checks": 130,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 9.74,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "23d8fe244e1dd7e5ba8e0b94079fdaecd05d17b2f3cbcb6840de27fff4f03b92",
+      "name": "04_fatal",
+      "frames": 7665,
+      "target": 7665,
+      "raster": {
+        "37": 1,
+        "262": 7664
+      },
+      "exit": 0,
+      "checks": 170,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 11.92,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 127,
+        "masked_active_frames": 46,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "ab38f3e1d5e11dbf72937634f958a7b03db6918b776f11d928f232b947ff0ec8",
+      "name": "04_win",
+      "frames": 7717,
+      "target": 7717,
+      "raster": {
+        "37": 1,
+        "262": 7716
+      },
+      "exit": 0,
+      "checks": 170,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 15.16,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "2e05bae437ae3c212723e65c7e5d83f55c603564d236d43a395bebb8bc5af951",
+      "name": "05_fatal",
+      "frames": 7960,
+      "target": 7960,
+      "raster": {
+        "37": 1,
+        "262": 7959
+      },
+      "exit": 0,
+      "checks": 226,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 13.47,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 127,
+        "masked_active_frames": 48,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "61d3b84fdf1518267ae1c3cc1c153c0f6996fc97e2ecba56976091fdd1e1354e",
+      "name": "05_win",
+      "frames": 7936,
+      "target": 7936,
+      "raster": {
+        "37": 1,
+        "262": 7935
+      },
+      "exit": 0,
+      "checks": 226,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 17.4,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 48,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 174,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "42cc07fe6d94fbc4ac8aee8e44fd451c502a82d69a84fd17b3fb6d9247ef62de",
+      "name": "06_fatal",
+      "frames": 3756,
+      "target": 3756,
+      "raster": {
+        "37": 1,
+        "262": 3755
+      },
+      "exit": 0,
+      "checks": 98,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 8.65,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 123,
+        "masked_active_frames": 42,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 122,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "44574dd0351c8748bcb2235d5a1307fd61a41a90a04cb86ed1053df56259ab1d",
+      "name": "06_win",
+      "frames": 3672,
+      "target": 3672,
+      "raster": {
+        "37": 1,
+        "262": 3671
+      },
+      "exit": 0,
+      "checks": 98,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 8.01,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 38,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 164,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "3dfe14b0ef5d4976a5c6a5665b45f0161fc800dbcc3b8476aec1bc52dab09262",
+      "name": "07_fatal",
+      "frames": 3103,
+      "target": 3103,
+      "raster": {
+        "37": 1,
+        "262": 3102
+      },
+      "exit": 0,
+      "checks": 98,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 6.27,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "765d26391cb85a7f5b61c5384f66dc452dbba5686dacbbe705e2565752653c9c",
+      "name": "07_win",
+      "frames": 3043,
+      "target": 3043,
+      "raster": {
+        "37": 1,
+        "262": 3042
+      },
+      "exit": 0,
+      "checks": 98,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 8.3,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "f2449ce22ab115ba80652965405d19949dbcabe70f3390e778ecfb93bda16ccd",
+      "name": "08_fatal",
+      "frames": 3376,
+      "target": 3376,
+      "raster": {
+        "37": 1,
+        "262": 3375
+      },
+      "exit": 0,
+      "checks": 74,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 9.88,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "1e93559ff02e22d6293a74f1c8595c76e8a023dd6ab2ed22fc6b3bb62bb128f8",
+      "name": "08_win",
+      "frames": 3361,
+      "target": 3361,
+      "raster": {
+        "37": 1,
+        "262": 3360
+      },
+      "exit": 0,
+      "checks": 74,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 9.26,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "31b96fe2475fd8a52d183e696a56105646888ef3f58340b0f45f8eb3ea6537ae",
+      "name": "09_fatal",
+      "frames": 11689,
+      "target": 11689,
+      "raster": {
+        "37": 1,
+        "262": 11688
+      },
+      "exit": 0,
+      "checks": 306,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 25.73,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "8d9eda0634e71af91d77a7251c1e22ab237dba7d89bbead1e9314152144d5d9e",
+      "name": "09_win",
+      "frames": 11635,
+      "target": 11635,
+      "raster": {
+        "37": 1,
+        "262": 11634
+      },
+      "exit": 0,
+      "checks": 306,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 19.78,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "61d014f66f0716d2459d3b608b1f78da7c9e16f5440e0bc87e514b81b6190630",
+      "name": "10_fatal",
+      "frames": 27245,
+      "target": 27245,
+      "raster": {
+        "37": 1,
+        "262": 27244
+      },
+      "exit": 0,
+      "checks": 1178,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 46.59,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 127,
+        "masked_active_frames": 40,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 126,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "24fb25baca09d4b599f4f698fb3fc186dd1846728fc031c4c99639fc99cc5717",
+      "name": "10_win",
+      "frames": 27224,
+      "target": 27224,
+      "raster": {
+        "37": 1,
+        "262": 27223
+      },
+      "exit": 0,
+      "checks": 1178,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 48.11,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "95e99f930ec7dc967aadeabd0600b6a29b58391a66e8b86c844ca6b1f1b5a7d7",
+      "name": "11_fatal",
+      "frames": 9838,
+      "target": 9838,
+      "raster": {
+        "37": 1,
+        "262": 9837
+      },
+      "exit": 0,
+      "checks": 146,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 19.59,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "96e7d1071e56c93d67453a20e7668a60e7feef5fddc2a6304f65004053794a59",
+      "name": "11_win",
+      "frames": 9888,
+      "target": 9888,
+      "raster": {
+        "37": 1,
+        "262": 9887
+      },
+      "exit": 0,
+      "checks": 146,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 22.86,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "213705fc20809a5e42b912e36226918c412502737fb7a4bc3590fcabb4c36d03",
+      "name": "12_fatal",
+      "frames": 8383,
+      "target": 8383,
+      "raster": {
+        "37": 1,
+        "262": 8382
+      },
+      "exit": 0,
+      "checks": 130,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 13.47,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "96ce87c2bb4e444f9e9925c961acea0fa5f2b60914b96dcd9655224489bf5ad4",
+      "name": "12_win",
+      "frames": 8278,
+      "target": 8278,
+      "raster": {
+        "37": 1,
+        "262": 8277
+      },
+      "exit": 0,
+      "checks": 130,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 12.45,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "ce5381faf484d3d4d4c32263de3f1430fc91d460c9a5edacd716795d67695507",
+      "name": "13_fatal",
+      "frames": 21975,
+      "target": 21975,
+      "raster": {
+        "37": 1,
+        "262": 21974
+      },
+      "exit": 0,
+      "checks": 282,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 42.64,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "e4cd49abdc3be2a156c40a2dd60f6e3e97a4aad7838a2e1376d1a6e09cd556f3",
+      "name": "13_win",
+      "frames": 21956,
+      "target": 21956,
+      "raster": {
+        "37": 1,
+        "262": 21955
+      },
+      "exit": 0,
+      "checks": 282,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 44.34,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "483628d5bbe86bc1d17be33432da85388c6a83575dc91cd49b0c007d34bee75b",
+      "name": "14_fatal",
+      "frames": 16130,
+      "target": 16130,
+      "raster": {
+        "37": 1,
+        "262": 16129
+      },
+      "exit": 0,
+      "checks": 210,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 26.41,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "e8840a4a25ee15c7fe4a67dc673ef9ba25a49b7bb4e77f8aa33e098fe2e83299",
+      "name": "14_win",
+      "frames": 16152,
+      "target": 16152,
+      "raster": {
+        "37": 1,
+        "262": 16151
+      },
+      "exit": 0,
+      "checks": 210,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 23.13,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "57728e65048e99356fc14c15ff321c9ec9d4813d991fa5347571d19aa95b5db4",
+      "name": "15_fatal",
+      "frames": 219375,
+      "target": 219375,
+      "raster": {
+        "37": 1,
+        "262": 219374
+      },
+      "exit": 0,
+      "checks": 2850,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 445.18,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "c8289f03a8501e310aa0c4e227b78390da7ea2d7290abca5236e3d98e3913d5c",
+      "name": "15_win",
+      "frames": 219237,
+      "target": 219237,
+      "raster": {
+        "37": 1,
+        "262": 219236
+      },
+      "exit": 0,
+      "checks": 2850,
+      "errors": [],
+      "collapse_frames": 36,
+      "min_stack": 512,
+      "elapsed_s": 444.85,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 128,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "4c04e28205adfbd8e5c97e7f133baabad65e1f93cf970a52a5c968e32db38625",
+      "name": "legacy_06",
+      "frames": 2509,
+      "target": 2509,
+      "raster": {
+        "37": 1,
+        "262": 2508
+      },
+      "exit": 0,
+      "checks": 5,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 8.89,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 32,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 32,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "aac604aa20b8cc2e9b3a4722235cf876fa0bae186d9763c394dacc3bbecc228f",
+      "name": "legacy_10B",
+      "frames": 24393,
+      "target": 24393,
+      "raster": {
+        "37": 1,
+        "262": 24392
+      },
+      "exit": 0,
+      "checks": 38,
+      "errors": [],
+      "collapse_frames": 0,
+      "min_stack": 512,
+      "elapsed_s": 66.53,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 32,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 32,
+        "collapse_frames": 0
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "39fed604cd2a262d2d0446897a7e27ca007e5816a68a28bb68dc0a13b00dd54d",
+      "name": "natural_overlap_10B_13",
+      "frames": 25308,
+      "target": 25308,
+      "raster": {
+        "37": 1,
+        "262": 25307
+      },
+      "exit": 0,
+      "checks": 39,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 78.65,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 18,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 140,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "f08daa5acde9057521d4d0e0b923cbb23906a95790a81cd299f2cb761fa5a60c",
+      "name": "natural_overlap_10B_6",
+      "frames": 25449,
+      "target": 25449,
+      "raster": {
+        "37": 1,
+        "262": 25448
+      },
+      "exit": 0,
+      "checks": 39,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 88.93,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 18,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 140,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "78e5e60712d2df47996408cd87357e9e109aececdda65b04e37728285cd1e1d2",
+      "name": "natural_overlap_14B_33",
+      "frames": 5672,
+      "target": 5672,
+      "raster": {
+        "37": 1,
+        "262": 5671
+      },
+      "exit": 0,
+      "checks": 9,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 19.74,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 106,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 232,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "3df9b18c3aef54d4e1a1aaa551296d150705ae0d81159fb665fc107135eadcbe",
+      "name": "natural_overlap_14B_4",
+      "frames": 5640,
+      "target": 5640,
+      "raster": {
+        "37": 1,
+        "262": 5639
+      },
+      "exit": 0,
+      "checks": 9,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 23.08,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 106,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 228,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "65a7dbab88aecab43627f5234aefcbc0c6bd840b57b3a1d2438ef39ef5c2bcac",
+      "name": "natural_overlap_14B_45",
+      "frames": 5644,
+      "target": 5644,
+      "raster": {
+        "37": 1,
+        "262": 5643
+      },
+      "exit": 0,
+      "checks": 9,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 23.18,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 123,
+        "masked_active_frames": 98,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 170,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    },
+    {
+      "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+      "tape_sha256": "457389aaed357b2481af284a1960e14c614370198be54a1470b88790c39f1cd1",
+      "name": "natural_overlap_15B_59",
+      "frames": 105554,
+      "target": 105554,
+      "raster": {
+        "37": 1,
+        "262": 105553
+      },
+      "exit": 0,
+      "checks": 91,
+      "errors": [],
+      "collapse_frames": 48,
+      "min_stack": 512,
+      "elapsed_s": 158.6,
+      "pass": true,
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 36,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 158,
+        "collapse_frames": 48
+      },
+      "stack_note": "512 is disabled tracing sentinel; not evidence"
+    }
+  ],
+  "natural_native": {
+    "run_raster3b": {
+      "summary": {
+        "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+        "room": 13,
+        "mode": "natural_overlap_14B_26",
+        "frames": 5609,
+        "histogram": {
+          "37": 1,
+          "262": 5608
+        },
+        "samples": [
+          {
+            "label": "title",
+            "frame": 8,
+            "ram": "0004000300000000000000f0000007000300ff00b2000000040000000000000000000000f00001000000000000000000000100000000000000002b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "differences": {}
+          },
+          {
+            "label": "start",
+            "frame": 67,
+            "ram": "0a2800140d0dc400000000f00000420101a4a44ea200000a28000500fa90f96bffa03818f00000000006000000000000000101d0000000000103230700a0fc0081c30f0000000000000000000000009000f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff75c3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0032",
+            "frame": 887,
+            "ram": "252a01140d0dc400000000f002017601014c4c4ea22200252a010500fa59f85380a06838f0020000000600000000000000012ab00000000011290f040440fc0b81c30f0000000000570000000000005900f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0064",
+            "frame": 1687,
+            "ram": "252802140d0dc400000000f0020296010168684ea229022528020500fac6f75380a06818f002000000060000000000000001289000000000212d0f040440fc0081c30f000000000057000000000000c600f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0096",
+            "frame": 2487,
+            "ram": "252100140d0dc400000000f00200b601014c4c4ea220032521000500fa00f85380806828f00200000006000000000000000121700000000031310f040440fc0b81c30f0000000000570000000000c60000f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0128",
+            "frame": 3287,
+            "ram": "252a01140d0dc400000000f00201d6010168684ea22200252a010500fa90f75380a06838f0020000000600000000000000012a500000000001350f040440fc0081c30f0000000000570000000000009000f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0160",
+            "frame": 4087,
+            "ram": "252802140d0dc400000000f00202f601014c4c4ea229022528020500fa20f95380a06818f00200000006000000000000000128300000000011390f040440fc0b81c30f0000000000570000000000002000f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0192",
+            "frame": 5046,
+            "ram": "272c02140d0dc400000000f00002b501014c4c4ea62d00272c020500fa20f95380a08858f0020000000600000000000000012c101f810000241606040440fc0d81c30f0000000000570000000000002000f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0208",
+            "frame": 5609,
+            "ram": "0c17031c0c0cc400000001f00103e8000100ff48a219030c17030500fa00f96bff401828f00300000006000000000000000011180000010030002b070400fc0081c30f0000000000000000009000000000f300f400f300f492fba1f102c4c419a192a1a1a1fdf1fbf1f1f130c4c4c4c4c40019fd74c3000000000000d5fc16f2",
+            "differences": {}
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 48,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 170,
+        "collapse_frames": 48
+      }
+    },
+    "qualification/overlap13": {
+      "summary": {
+        "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+        "room": 12,
+        "mode": "natural_overlap_13_27",
+        "frames": 9519,
+        "histogram": {
+          "37": 1,
+          "262": 9518
+        },
+        "samples": [
+          {
+            "label": "title",
+            "frame": 8,
+            "ram": "0004000300000000000000f0000007000300ff00b2000000040000000000000000000000f00001000000000000000000000100000000000000002b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "differences": {}
+          },
+          {
+            "label": "start",
+            "frame": 64,
+            "ram": "0c17031c0c0cc400000000f000003f0101575748a200000c17030500fa00f94d20405888f000000000060000000000000001011800000100010226070050fc0b0f33ff000057000000000000c60000003af320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3a33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0032",
+            "frame": 1264,
+            "ram": "2c23031c0c0cc400000000f00203ef000100ff48a22b012c23030557fa00f94da0805848f00200000006000000000000000123f800000000193826040400fc02ffffff0000000000005700000000c6003af320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3aff000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0064",
+            "frame": 2292,
+            "ram": "2b13031c0c0cc400000000f00203f30101646448a21b032b13030520fa00f94da0404848f00200000006000000000000000113d8000000002d390a040400fc030f33ff000000000000200000c600000000f300f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3b33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0096",
+            "frame": 3324,
+            "ram": "2b03031c0c0cc400000000f00203fb0101575748a20b032b03030520f700f94da0004848f00200000006000000000000000103b800000000023a1c040400fc0c0f33ff00000000000020c600000000003af320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3a33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0128",
+            "frame": 4356,
+            "ram": "2b13011c0c0cc400000000f00201030101a5a548a20b012b13010500fa00f965ff404848f002000000060000000000000001139800000000173b2e040400fc0a0f33ff0000000000000000009000000000f300f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3b33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0160",
+            "frame": 5388,
+            "ram": "2b23011c0c0cc400000000f002010b0101d3d348a21b012b23010559f900f765a0ff4848f0020000000600000000000000012378000000002b3c0e040400fc0a0f33ff0000000000005900000000000000f320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3a33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0192",
+            "frame": 6416,
+            "ram": "2c23031c0c0cc400000000f002030f0101d3d348a22b012c23030559f900f865a0ff5848f002000000060000000000000001235800000000003c24040400fc0b0f33ff0000000000005900000000000000f320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3a33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0224",
+            "frame": 7444,
+            "ram": "2b13031c0c0cc400000000f00203130101616148a21b032b13030520fa00f84da0404848f002000000060000000000000001133800000000143d08040400fc020f33ff0000000000002000002000000000f300f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3b33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0256",
+            "frame": 8487,
+            "ram": "192d021c0c0cc400000000f00102260101575748a22e02192d020500fa20f94d60a02868f0020000000600000000000000012d180000000029220f040400fc110f33ff000000005700000000000000203af320f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3b33000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0280",
+            "frame": 9519,
+            "ram": "1a00011e0b0bc400000001f003022e000100ff42a22c011a00010500fa90f965ffa07848f0030000000600000000000000002b80000000003e00210704c0fb070f33ff0000000000000000000000009000f300f400f300f492fba1f103c4c4a1a1a17ea1a1f1f1f1fdf1f1c4c4c430c4c4037efd3433000000000000d5fc16f2",
+            "differences": {}
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 42,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 164,
+        "collapse_frames": 48
+      }
+    },
+    "qualification/overlap14B56": {
+      "summary": {
+        "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+        "room": 13,
+        "mode": "natural_overlap_14B_56",
+        "frames": 5692,
+        "histogram": {
+          "37": 1,
+          "262": 5691
+        },
+        "samples": [
+          {
+            "label": "title",
+            "frame": 8,
+            "ram": "0004000300000000000000f0000007000300ff00b2000000040000000000000000000000f00001000000000000000000000100000000000000002b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "differences": {}
+          },
+          {
+            "label": "start",
+            "frame": 67,
+            "ram": "0a2800140d0dc400000000f00000420101a4a44ea200000a28000500fa90f96bffa03818f00000000006000000000000000101d0000000000103230700a0fc0081c30f0000000000000000000000009000f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff75c3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0032",
+            "frame": 887,
+            "ram": "252a01140d0dc400000000f002017601014c4c4ea22200252a010500fa59f85380a06838f0020000000600000000000000012ab00000000011290f040440fc0b81c30f0000000000570000000000005900f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0064",
+            "frame": 1687,
+            "ram": "252802140d0dc400000000f0020296010168684ea229022528020500fac6f75380a06818f002000000060000000000000001289000000000212d0f040440fc0081c30f000000000057000000000000c600f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0096",
+            "frame": 2487,
+            "ram": "252100140d0dc400000000f00200b601014c4c4ea220032521000500fa00f85380806828f00200000006000000000000000121700000000031310f040440fc0b81c30f0000000000570000000000c60000f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0128",
+            "frame": 3287,
+            "ram": "252a01140d0dc400000000f00201d6010168684ea22200252a010500fa90f75380a06838f0020000000600000000000000012a500000000001350f040440fc0081c30f0000000000570000000000009000f300f400f300f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0160",
+            "frame": 4087,
+            "ram": "252802140d0dc400000000f00202f601014c4c4ea229022528020500fa20f95380a06818f00200000006000000000000000128300000000011390f040440fc0b81c30f0000000000570000000000002000f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0192",
+            "frame": 5124,
+            "ram": "0f2c00140d0dc400000000f003000301014c4c4ea62b000f2c000500fa57f75320a08858f0020000000600000000000000012c101f81000026111c040440fc0a81c30f0000200000000000000000005700f300f400f360f492fba1f102c4c476a192a1a1a1fff1fbf1f1f130c4c4c4c4c40076ff7bc3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0208",
+            "frame": 5692,
+            "ram": "0c17031c0c0cc400000001f003013b000100ff48a21f010c17030500f700f96bff806888f00300000006000000000000000027180000010031000a070400fc0081c30f0000000000000000000000900000f300f400f300f492fba1f102c4c419a192a1a1a1fdf1fbf1f1f130c4c4c4c4c40019fd7ac3000000000000d5fc16f2",
+            "differences": {}
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      "arbitration": {
+        "eligible_frames": 128,
+        "masked_active_frames": 146,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 274,
+        "collapse_frames": 48
+      }
+    },
+    "qualification/legacy12": {
+      "summary": {
+        "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+        "room": 11,
+        "mode": "legacy_12",
+        "frames": 3415,
+        "histogram": {
+          "37": 1,
+          "262": 3414
+        },
+        "samples": [
+          {
+            "label": "title",
+            "frame": 8,
+            "ram": "0004000300000000000000f0000007000300ff00b2000000040000000000000000000000f00001000000000000000000000100000000000000002b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "differences": {}
+          },
+          {
+            "label": "start",
+            "frame": 64,
+            "ram": "1a00011e0b0bc400000000f000003f0101474742a200001a00010500fa00f84760003818f000000000060000000000000001018000000000010226070040fb0df3c3ff000000005700005900000000003af300f400f300f4c2fba1f10306c4a1a1a1c276a1f1f1f1fbfff1c4c4c40630c40476ff1ac3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0032",
+            "frame": 1122,
+            "ram": "1810011e0b0bc400000000f0020161000100ff42a208011810010500fa00f84760401818f00200000006000000000002000110600000000016081e0404c0fb04ffffff000000002000000000590000003af300f400f300f4c2fba1f10306c4a1a1a1c276a1f1f1f1fbfff1c4c4c40630c40476ff15ff000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0064",
+            "frame": 2189,
+            "ram": "1c08011e0b0bc400000000f000018c0101a3a342a200011c08010500f700f947ff205818f0020000000600000000000100010840000000002b030d0404c0fb01f3c3ff0000000000000000900000000000f300f400f300f4c2fba1f10306c4a1a1a1c276a1f1f1f1fbfff1c4c4c40630c40476ff1ac3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0096",
+            "frame": 3279,
+            "ram": "2a20011e0b0bc400000000f00201ce0101474742a018012a20010557fa00f747a0803818f00000000006000000000104000120201f8000000112170b0440fb0df3c3ff000000000000570000000090003af300f400f300f4c2fba1f10306c4a1a1a1c276a1f1f1f1fbfff1c4c4c40630c40476ff14c3000000000000d5fc2bf1",
+            "differences": {}
+          },
+          {
+            "label": "move0097",
+            "frame": 3415,
+            "ram": "2f28011e0b0bc400000000f00001560101a3a342a220012f28010500fa90f947ffa08818f000000000060000000001040001281f000000000423250404a0fb0af3c3ff0000000000000000000000009000f300f400f300f4c2fba1f10306c4a1a1a1c276a1f1f1f1fbfff1c4c4c40630c40476ff1bc3000000000000d5fc2bf1",
+            "differences": {}
+          }
+        ],
+        "errors": [],
+        "pass": true
+      },
+      "arbitration": {
+        "eligible_frames": 32,
+        "masked_active_frames": 0,
+        "forbidden_visible": [],
+        "nonterminal_debit_mismatch": [],
+        "debit_transition_count": 32,
+        "collapse_frames": 0
+      }
+    }
+  },
+  "target_bus": {
+    "held_cycles": [
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67,
+      67
+    ],
+    "all_held_volume_zero": true,
+    "volumes": [
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ],
+      [
+        [
+          25,
+          0
+        ],
+        [
+          26,
+          0
+        ]
+      ]
+    ],
+    "first_poll_margin_estimate": {
+      "0xf0d5": {
+        "min": 570,
+        "max": 570,
+        "samples": 67
+      },
+      "0xf12c": {
+        "min": 84,
+        "max": 170,
+        "samples": 67
+      },
+      "0xff80": {
+        "min": 1093,
+        "max": 1319,
+        "samples": 67
+      }
+    },
+    "trace_records": 1682050
+  },
+  "gopher": {
+    "timer_count": 36,
+    "underflows": 0,
+    "guards": 36,
+    "raster": {
+      "262": 504
+    },
+    "minima": [
+      574,
+      176,
+      469
+    ],
+    "tia_writes": 1008,
+    "stack_endpoint_min": 255
+  },
+  "visible": {
+    "paths": 31,
+    "errors": [],
+    "max_cycles": 76,
+    "page_safe": {
+      "SidePF": true,
+      "BorderPF0": true,
+      "BorderPF1": true,
+      "BorderPF2": true,
+      "BottomPF0": true,
+      "BottomPF1": true,
+      "BottomPF2": true,
+      "PFLeft1Lo": true,
+      "PFLeft2Lo": true,
+      "PFRight1Lo": true,
+      "PFRight2Lo": true,
+      "BandTable": true,
+      "CursorBand": true,
+      "LabelL0": true,
+      "LabelL1": true,
+      "LabelL2": true,
+      "LabelR0": true,
+      "LabelR1": true,
+      "LabelR2": true,
+      "LibSkyColor": true,
+      "LibOwl": true,
+      "LibLandPF0": true,
+      "LibLandPF1": true,
+      "LibLandPF2": true,
+      "LibLandRight1": true,
+      "LibLandRight2": true,
+      "BottomPF1-1": true
+    }
+  },
+  "remaining": [
+    "15x360000 idle NOT_RUN",
+    "37 remaining directed script samples NOT_RUN",
+    "complete reset/death/event/phase and hazard/audio matrix PARTIAL",
+    "all-path WCET, full temporal liveness, complete stack/bus/dummy-cycle proof INCONCLUSIVE",
+    "independent, physical, human NOT_RUN"
+  ],
+  "directed": {
+    "ambient_shared": {
+      "status": "PASS_BOUNDED",
+      "actual_samples": 120,
+      "reference_samples": 120,
+      "selected_addresses": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85",
+        "0x87",
+        "0x88",
+        "0x89",
+        "0x8a",
+        "0x8b",
+        "0x8c",
+        "0x8d",
+        "0x8e",
+        "0x95",
+        "0x96",
+        "0x97",
+        "0x98",
+        "0x99",
+        "0xa4",
+        "0xa5",
+        "0xa6",
+        "0xa7",
+        "0xa8",
+        "0xab",
+        "0xac",
+        "0xad",
+        "0xae",
+        "0xaf",
+        "0xb0",
+        "0xb1",
+        "0xb2",
+        "0xb3",
+        "0xb4",
+        "0xb5",
+        "0xb6",
+        "0xb7",
+        "0xb8",
+        "0xb9",
+        "0xba",
+        "0xbb",
+        "0xbc"
+      ],
+      "selected_differences": [],
+      "all_ram_diff_counts": {
+        "0x8f": 72,
+        "0x91": 120,
+        "0x92": 120,
+        "0x94": 120,
+        "0x9c": 95,
+        "0x9e": 97,
+        "0xc0": 70,
+        "0xc1": 70,
+        "0xd0": 39,
+        "0xd8": 119,
+        "0xda": 119,
+        "0xdf": 119,
+        "0xe0": 119,
+        "0xe1": 119,
+        "0xe2": 119,
+        "0xe3": 119,
+        "0xe4": 119,
+        "0xf2": 119,
+        "0xf5": 70,
+        "0xfc": 119,
+        "0xc5": 54,
+        "0x9f": 45,
+        "0xa0": 45,
+        "0xcc": 31,
+        "0xd2": 23,
+        "0x9d": 63,
+        "0xc3": 24,
+        "0xca": 24,
+        "0xcb": 24,
+        "0xcd": 24,
+        "0xce": 24,
+        "0xcf": 63,
+        "0xd6": 38,
+        "0xe5": 7,
+        "0xf3": 7,
+        "0xc2": 47,
+        "0xc7": 27
+      },
+      "raster_trace": {
+        "262": 120
+      },
+      "guards": 120,
+      "first32_offset_cases_complete": null,
+      "scope": "existing component Gopher script with directed RAM seeds, no assertion of identical presentation/audio to GWS5; reset uses console panel; selected fields only"
+    },
+    "interrupt_borrow_idle_overlap": {
+      "status": "PARTIAL_TIMEOUT",
+      "actual_samples": 168,
+      "reference_samples": 205,
+      "selected_addresses": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85",
+        "0x87",
+        "0x88",
+        "0x89",
+        "0x8a",
+        "0x8b",
+        "0x8c",
+        "0x8d",
+        "0x8e",
+        "0x95",
+        "0x96",
+        "0x97",
+        "0x98",
+        "0x99",
+        "0xa4",
+        "0xa5",
+        "0xa6",
+        "0xa7",
+        "0xa8",
+        "0xab",
+        "0xac",
+        "0xad",
+        "0xae",
+        "0xaf",
+        "0xb0",
+        "0xb1",
+        "0xb2",
+        "0xb3",
+        "0xb4",
+        "0xb5",
+        "0xb6",
+        "0xb7",
+        "0xb8",
+        "0xb9",
+        "0xba",
+        "0xbb",
+        "0xbc"
+      ],
+      "selected_differences": [],
+      "all_ram_diff_counts": {
+        "0x8f": 63,
+        "0x91": 63,
+        "0x92": 168,
+        "0x9c": 167,
+        "0x9e": 167,
+        "0xca": 167,
+        "0xd8": 167,
+        "0xda": 167,
+        "0xdf": 167,
+        "0xe0": 167,
+        "0xe1": 167,
+        "0xe2": 167,
+        "0xe3": 167,
+        "0xe4": 167,
+        "0xf2": 167,
+        "0xfc": 167,
+        "0x9b": 33,
+        "0xc4": 51,
+        "0xc5": 33,
+        "0xc6": 33,
+        "0xc7": 33,
+        "0xc8": 33,
+        "0xc9": 33,
+        "0x9d": 36,
+        "0xc3": 36,
+        "0xcb": 36,
+        "0xcc": 36,
+        "0xcd": 36,
+        "0xce": 36,
+        "0xcf": 36,
+        "0xa1": 8,
+        "0xa0": 8
+      },
+      "raster_trace": {
+        "262": 2741
+      },
+      "guards": 168,
+      "first32_offset_cases_complete": 32,
+      "scope": "existing component Gopher script with directed RAM seeds, no assertion of identical presentation/audio to GWS5; reset uses console panel; selected fields only"
+    },
+    "orthogonal_mixed": {
+      "status": "PASS_BOUNDED",
+      "actual_samples": 4,
+      "reference_samples": 4,
+      "selected_addresses": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85",
+        "0x87",
+        "0x88",
+        "0x89",
+        "0x8a",
+        "0x8b",
+        "0x8c",
+        "0x8d",
+        "0x8e",
+        "0x95",
+        "0x96",
+        "0x97",
+        "0x98",
+        "0x99",
+        "0xa4",
+        "0xa5",
+        "0xa6",
+        "0xa7",
+        "0xa8",
+        "0xab",
+        "0xac",
+        "0xad",
+        "0xae",
+        "0xaf",
+        "0xb0",
+        "0xb1",
+        "0xb2",
+        "0xb3",
+        "0xb4",
+        "0xb5",
+        "0xb6",
+        "0xb7",
+        "0xb8",
+        "0xb9",
+        "0xba",
+        "0xbb",
+        "0xbc"
+      ],
+      "selected_differences": [],
+      "all_ram_diff_counts": {
+        "0x92": 4,
+        "0x9c": 4,
+        "0x9e": 4,
+        "0xca": 4,
+        "0xd8": 4,
+        "0xda": 4,
+        "0xdf": 4,
+        "0xe0": 4,
+        "0xe1": 4,
+        "0xe2": 4,
+        "0xe3": 4,
+        "0xe4": 4,
+        "0xf2": 4,
+        "0xfc": 4,
+        "0xc4": 2
+      },
+      "raster_trace": {},
+      "guards": 4,
+      "first32_offset_cases_complete": null,
+      "scope": "existing component Gopher script with directed RAM seeds, no assertion of identical presentation/audio to GWS5; reset uses console panel; selected fields only"
+    },
+    "panel_reset": {
+      "status": "PASS_BOUNDED",
+      "actual_samples": 21,
+      "reference_samples": 21,
+      "selected_addresses": [
+        "0x80",
+        "0x81",
+        "0x82",
+        "0x83",
+        "0x84",
+        "0x85",
+        "0x87",
+        "0x88",
+        "0x89",
+        "0x8a",
+        "0x8b",
+        "0x8c",
+        "0x8d",
+        "0x8e",
+        "0x95",
+        "0x96",
+        "0x97",
+        "0x98",
+        "0x99",
+        "0xa4",
+        "0xa5",
+        "0xa6",
+        "0xa7",
+        "0xa8",
+        "0xab",
+        "0xac",
+        "0xad",
+        "0xae",
+        "0xaf",
+        "0xb0",
+        "0xb1",
+        "0xb2",
+        "0xb3",
+        "0xb4",
+        "0xb5",
+        "0xb6",
+        "0xb7",
+        "0xb8",
+        "0xb9",
+        "0xba",
+        "0xbb",
+        "0xbc"
+      ],
+      "selected_differences": [],
+      "all_ram_diff_counts": {
+        "0x8f": 2,
+        "0x91": 4,
+        "0x92": 21,
+        "0x9c": 12,
+        "0x9e": 14,
+        "0xa0": 2,
+        "0xbd": 14,
+        "0xbe": 14,
+        "0xc4": 6,
+        "0xca": 17,
+        "0xd8": 20,
+        "0xda": 20,
+        "0xdf": 20,
+        "0xe0": 20,
+        "0xe1": 20,
+        "0xe2": 20,
+        "0xe3": 20,
+        "0xe4": 20,
+        "0xf2": 20,
+        "0xfc": 20,
+        "0x9d": 8,
+        "0xc3": 8,
+        "0xcb": 8,
+        "0xcc": 8,
+        "0xcd": 8,
+        "0xce": 8,
+        "0xcf": 11,
+        "0xd0": 3,
+        "0x9b": 2,
+        "0xc5": 3,
+        "0xc6": 3,
+        "0xc7": 6,
+        "0xc8": 3,
+        "0xc9": 3,
+        "0x9f": 2,
+        "0xa1": 1,
+        "0xbf": 2,
+        "0xc0": 3,
+        "0xc1": 3,
+        "0xc2": 3,
+        "0xd6": 3,
+        "0xf5": 3,
+        "0xd4": 3
+      },
+      "raster_trace": {
+        "262": 28
+      },
+      "guards": 21,
+      "first32_offset_cases_complete": null,
+      "scope": "existing component Gopher script with directed RAM seeds, no assertion of identical presentation/audio to GWS5; reset uses console panel; selected fields only"
+    }
+  },
+  "ordinary_campaigns": {
+    "full": {
+      "callbacks": 16185,
+      "pixels_equal": 16185,
+      "pcm_equal": 16185,
+      "raster": {
+        "37": 1,
+        "262": 16184
+      }
+    },
+    "held": {
+      "callbacks": 3686,
+      "pixels_equal": 3686,
+      "pcm_equal": 3686,
+      "raster": {
+        "37": 1,
+        "262": 3685
+      }
+    },
+    "chaos": {
+      "callbacks": 4886,
+      "pixels_equal": 4886,
+      "pcm_equal": 4886,
+      "raster": {
+        "37": 1,
+        "262": 4885
+      }
+    },
+    "target_control": {
+      "callbacks": 598,
+      "pixels_equal": 598,
+      "pcm_equal": 598,
+      "raster": {
+        "37": 1,
+        "262": 597
+      }
+    },
+    "target_fire": {
+      "callbacks": 598,
+      "pixels_equal": 598,
+      "pcm_equal": 598,
+      "raster": {
+        "37": 1,
+        "262": 597
+      }
+    }
+  },
+  "status": "TARGETED_RASTER_RESOURCE_PASS_BOUNDED / R3_COMBINED_NATIVE_ROUTE_PASS_BOUNDED / FULL_QUALIFICATION_OPEN / HOLD_FOR_MAIN_REVIEW",
+  "vst01_occurrences": {
+    "total": 38,
+    "matching": 38,
+    "denied_active": 34,
+    "accepted_inactive": 4
+  }
+}

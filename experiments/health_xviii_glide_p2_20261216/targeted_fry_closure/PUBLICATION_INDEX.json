@@ -1,0 +1,44 @@
+{
+  "R3.bin": {
+    "bytes": 16384,
+    "sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc"
+  },
+  "SOURCE_FINAL.zip": {
+    "bytes": 947134,
+    "sha256": "29f290a5e180ee14dadc7d4addf2789228c3d0afc5623e22b28757c308cdd4cf",
+    "manifest_entries": 120
+  },
+  "SOURCE_INITIAL.zip": {
+    "bytes": 947144,
+    "sha256": "99e0f60cad85ccc0c22e93012c5fd809a18a0ba038ccde0b405385e9fe466619",
+    "manifest_entries": 120,
+    "status": "SUPERSEDED_DIAGNOSTIC_BUILD2_STALE_PRESERVED"
+  },
+  "RASTER_EVIDENCE.zip": {
+    "bytes": 20055536,
+    "sha256": "9b4f2f2987decf52ca9511c9425b83d714798d7e9270c0d71a035dc54e833e77",
+    "manifest_entries": 64
+  },
+  "ROUTE_EVIDENCE.zip": {
+    "bytes": 25027157,
+    "sha256": "1949d55856ca9f3f353a40fbcb7ca5346aa89801471981e15de0e89c0af199d5",
+    "manifest_entries": 274
+  },
+  "DIRECTED_EVIDENCE.zip": {
+    "bytes": 175155,
+    "sha256": "26def13da814bb4a481442782acb25ce715916d5e4befaca8397cc1c8e1411a5",
+    "manifest_entries": 29
+  },
+  "WITNESS.mp4": {
+    "bytes": 105212,
+    "sha256": "0da3040e64eabe6da4588c25dd496919846e7593c93c1fe1ac2c11bbf0c4ad7a"
+  },
+  "REPORT.md": {
+    "bytes": 10052,
+    "sha256": "ae56ac69bf54c7be36a777b604832b006c0e9b056e870a872dad17886f261a8b"
+  },
+  "SUMMARY.json": {
+    "bytes": 68988,
+    "sha256": "bdfb4b4b80726192bc8e0ad0cc3a63c981f31f6b9e4260a7eb82530abb82dceb"
+  }
+}
