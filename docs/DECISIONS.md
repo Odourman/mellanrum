@@ -1,3 +1,9 @@
+## MAIN XI – HEALTH XVIII komponentkontroll mottagen; riktad fortsättning (2026-12-16)
+
+[MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7754817019) accepterar DF-komponentarbetet avgränsat. GWS3 har konkret starvation-FAIL i13/14B/15B; GWS4_SHARED delad diagnostisk presentation riktat PASS, ej konstnärlig eller full native-acceptans. Behåll exakt Explore75 och tidigare varningskontrakt. Inom redan auktoriserat HEALTH XVIII fortsätter isolerad resursoptimering och saknade komponentprov; preliminärt bank1-tailmål156B, ej permanent allokering. Kombinerad FRY-prototyp fortsatt blockerad tills MAIN uttryckligen bundit granskad VST-01-korrigerad bas. Ingen produktintegration eller senare fas.
+
+---
+
 ## MAIN XI – HEALTH XVIII isolerad native-kvalificering auktoriserad (2026-12-16)
 
 Ägarens "ok, fortsätt" auktoriserar [HEALTH XVIII](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7753885555) för exakt Explore75 och VISIBLE_DEBIT + LATEST_THRESHOLD_SUPERSEDES. Isolerad komponentkvalificering på fryst DF tillåten; B3ELF läses som teknisk referens. Kombinerad FRACTURE+FRY-prototyp får byggas först efter att MAIN mottagningsgranskat VST-01-korrigeringen och uttryckligen bundit godkänd startkälla/ROM-SHA. HEALTH XVII:s separata korrigeringsmandat kvarstår. Ingen ny pusselrevision, permanent RAM/ROM-allokering, produktintegration, RD XIII, Verification/Pachinko/VST, merge eller release. Godkänd gemensam toolchain och faktisk SMOKE_PASS krävs.
