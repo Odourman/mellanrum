@@ -1,3 +1,11 @@
+## CURRENT — MAIN XI — VST-01 functional repair reviewed; audio closure and combined pin pending (2026-12-16)
+
+**Phase:** VST01_FUNCTIONAL_REPAIR_NATIVE_PASS_BOUNDED_MAIN_REVIEWED / AUDIO_CLOCK_PCM_NOT_EQUIVALENT_CONFIRMED / POST_RELEASE_PCM_DIVERGENCE_CONFIRMED / TARGETED_AUDIO_CLOSURE_REQUIRED / COMBINED_BASE_PIN_WITHHELD / EXACT_GWS5_RETAINED / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
+
+[MAIN intake/continuation](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756946651); [supplier](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7756658188). Immutable93ad8bd0d4f836c56a22fe1f69204db22d7db1ab; corrected ROM SHA25611afc15a3f377399e6e017225f31ed385f50cf8b07d20dd4ec9ff371c34982f0. MAIN actual ZIP SHA/CRC/417 manifest payloads, GitHub/Drive source and ROM equality, stored build pairs, actual source/bank deltas and PCM/audio trace reductions. No new MAIN native/build/smoke. Functional38/38 state-seeded correction;34 active denials+4 correctly inactive acceptances in continuous replay incl witness. Actual matched corrected WAV597 complete frames,421/421 exact before hold,22/64 during hold,19/112 after release; audibility unqualified. Prior combined tail planning156 minus20=136 provisional, GWS5 141B and earlier illustrative12B placement shortfall remain. Bounded audio continuation only under existing HEALTH XVII #7748362892; no broad redesign. Combined HEALTH XVIII #7753885555 held until explicit MAIN pin; no new later phase. DF/red B3ELF/GWS5/PR82/88 protected.
+
+---
+
 ## CURRENT — MAIN XI — GWS5 conditional timing accepted; isolated component work closed, combined gate blocked (2026-12-16)
 
 **Phase:** GWS5_OVERSCAN_STATIC_BOUND_PASS_CONDITIONAL_MAIN_REVIEWED / EXACT_GWS5_RETAINED / ISOLATED_COMPONENT_WORK_CLOSED_BOUNDED / FULL_HARDWARE_QUALIFICATION_OPEN / COMBINED_BASE_GATE_BLOCKED_VST_01 / RETAIN_EXACT_EXPLORE75 / NO_LATER_PHASE.
