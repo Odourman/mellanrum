@@ -1,0 +1,395 @@
+{
+  "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+  "routes": {
+    "pass": 30,
+    "glides": 13408,
+    "frame_commands_incl_entry": 771406,
+    "checkpoints": 486
+  },
+  "idle": {
+    "pass": 15,
+    "neutral_frames": 360000,
+    "checkpoints": 180
+  },
+  "overlap": [
+    {
+      "case": "legacy_06",
+      "glides": 65,
+      "frames": 2505,
+      "tail_samples": 1276,
+      "visible": 32,
+      "explicit_legacy_mask": 0,
+      "invalid": 0,
+      "debit_mismatches": 0,
+      "delay": 52,
+      "onset_rem": 31
+    },
+    {
+      "case": "legacy_10B",
+      "glides": 1145,
+      "frames": 24389,
+      "tail_samples": 941,
+      "visible": 32,
+      "explicit_legacy_mask": 0,
+      "invalid": 0,
+      "debit_mismatches": 0,
+      "delay": 48,
+      "onset_rem": 31
+    },
+    {
+      "case": "natural_overlap_10B_13",
+      "glides": 1176,
+      "frames": 25304,
+      "tail_samples": 1072,
+      "visible": 128,
+      "explicit_legacy_mask": 18,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_10B_6",
+      "glides": 1176,
+      "frames": 25445,
+      "tail_samples": 1213,
+      "visible": 128,
+      "explicit_legacy_mask": 18,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_13_27",
+      "glides": 280,
+      "frames": 9515,
+      "tail_samples": 1309,
+      "visible": 128,
+      "explicit_legacy_mask": 42,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_14B_26",
+      "glides": 208,
+      "frames": 5605,
+      "tail_samples": 1078,
+      "visible": 128,
+      "explicit_legacy_mask": 48,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_14B_33",
+      "glides": 208,
+      "frames": 5668,
+      "tail_samples": 1141,
+      "visible": 128,
+      "explicit_legacy_mask": 48,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_14B_4",
+      "glides": 208,
+      "frames": 5636,
+      "tail_samples": 1109,
+      "visible": 128,
+      "explicit_legacy_mask": 48,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_14B_45",
+      "glides": 208,
+      "frames": 5640,
+      "tail_samples": 1113,
+      "visible": 123,
+      "explicit_legacy_mask": 48,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_14B_56",
+      "glides": 208,
+      "frames": 5688,
+      "tail_samples": 1161,
+      "visible": 128,
+      "explicit_legacy_mask": 48,
+      "invalid": 0,
+      "debit_mismatches": 0
+    },
+    {
+      "case": "natural_overlap_15B_59",
+      "glides": 2848,
+      "frames": 105550,
+      "tail_samples": 1327,
+      "visible": 128,
+      "explicit_legacy_mask": 36,
+      "invalid": 0,
+      "debit_mismatches": 0
+    }
+  ],
+  "long_riot": {
+    "rooms": 15,
+    "cases": 322,
+    "polls": 674,
+    "raster": 3806,
+    "minimum": {
+      "BlankWait": 422,
+      "TopPrepWait": 139,
+      "WaitTimer": 176
+    }
+  },
+  "trace": {
+    "DF_GWS5_normal_writes_each": 49290,
+    "GWS4_GWS5_writes_each": 118236,
+    "GWS4_GWS5_clock_diff": 432,
+    "audio_clock_delta_color_clocks_range": [
+      -12,
+      3
+    ],
+    "values_exact": true,
+    "mapped_hotspots": 432,
+    "min_sp": 251,
+    "gap_reads": 500
+  },
+  "gap_probe": {
+    "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+    "exit": 0,
+    "gap_reads_by_range": [
+      940,
+      9,
+      168
+    ],
+    "gap_writes": 0,
+    "min_sp": 253,
+    "raster": {
+      "262": 170
+    },
+    "aliases": 854,
+    "ram": [
+      "000400030000c600000000f00000020001000000b200000004000500f700f80500001858f0000000000800000000000000010021000000000000120000000000ffffff0020000000000020000000000000f300f400f300f426fb9df100c6c6269d109d9d9dfbf1fdf1f1f1c6c630c6c6c60210fd15ffa5a5a5a5a5a5bdfc2bf0",
+      "000400030000c600000000f001003f00010000003604000004000500f73ef90500001858f0000000000800000000000000010820148000000100070608000000ffffff3e2000000000005e3e3e3e3e3e00f300f400f300f426fb9df100c6c6269d109d9d9dfbf1fdf1f1f1c6c630c6c6c60210fd1affa5a5a5a5a5a5bdfc2bf0",
+      "000400030000c600000000f00000020001000000b200000004000500f700f80500001858f0000000000800000000000000010001000000000000120000000000ffffff0020000000000020000000000000f300f400f300f426fb9df100c6c6269d109d9d9dfbf1fdf1f1f1c6c630c6c6c60210fd15ffa5a5a5a5a5a5bdfc2bf0",
+      "000400030000c600000000f001006f0001000000b204000004000500f73ef90500001858f0000000000800000000000000010840000000000200090708000000ffffff3e2000000000005e3e3e3e3e3e00f300f400f300f426fb9df100c6c6269d109d9d9dfbf1fdf1f1f1c6c630c6c6c60210fd1affa5a5a5a5a5a5bdfc2bf0"
+    ],
+    "fresh_64": true,
+    "guard": true,
+    "scope": "two seeded actual direction sequences, threshold33->32 and fatal last glide->collapse->actual fresh room init; mapped watches not exhaustive bus"
+  },
+  "regression": {
+    "panel_reset": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/panel_reset/test.script",
+      "exit": 0,
+      "ram_samples": 21,
+      "reference_samples": 21,
+      "raster_count": 28,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 28,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "ambient_shared": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS4_SHARED/ambient_shared/test.script",
+      "exit": 0,
+      "ram_samples": 120,
+      "reference_samples": 120,
+      "raster_count": 120,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 120,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "fatal33_idle": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/fatal33_idle/test.script",
+      "exit": 0,
+      "ram_samples": 1715,
+      "reference_samples": 1715,
+      "raster_count": 1716,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 1716,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "interrupt_borrow_idle_overlap": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/interrupt_borrow_idle_overlap/test.script",
+      "exit": 0,
+      "ram_samples": 205,
+      "reference_samples": 205,
+      "raster_count": 6170,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 6170,
+      "exact_selected_state_differences": [
+        {
+          "i": 199,
+          "diff": {
+            "0x94": [
+              148,
+              150
+            ],
+            "0xb4": [
+              32,
+              31
+            ],
+            "0xb5": [
+              0,
+              128
+            ]
+          }
+        },
+        {
+          "i": 200,
+          "diff": {
+            "0xb4": [
+              32,
+              0
+            ]
+          }
+        },
+        {
+          "i": 201,
+          "diff": {
+            "0x94": [
+              132,
+              134
+            ],
+            "0xb4": [
+              32,
+              31
+            ],
+            "0xb5": [
+              0,
+              128
+            ]
+          }
+        },
+        {
+          "i": 202,
+          "diff": {
+            "0xb4": [
+              32,
+              0
+            ]
+          }
+        },
+        {
+          "i": 203,
+          "diff": {
+            "0x94": [
+              148,
+              150
+            ],
+            "0xb4": [
+              32,
+              31
+            ],
+            "0xb5": [
+              0,
+              128
+            ]
+          }
+        },
+        {
+          "i": 204,
+          "diff": {
+            "0xb4": [
+              32,
+              0
+            ]
+          }
+        }
+      ],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "final_boundaries": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/final_boundaries/test.script",
+      "exit": 0,
+      "ram_samples": 135,
+      "reference_samples": 135,
+      "raster_count": 3148,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 3148,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "orthogonal_mixed": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/orthogonal_mixed/test.script",
+      "exit": 0,
+      "ram_samples": 4,
+      "reference_samples": 4,
+      "raster_count": 0,
+      "raster_values": [],
+      "reference_raster_count": 0,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "fatal64": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/fatal64/test.script",
+      "exit": 0,
+      "ram_samples": 3250,
+      "reference_samples": 3250,
+      "raster_count": 3251,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 3251,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    },
+    "riot_polls": {
+      "sha": "83d7b20f51cb04e53cb26e55ea83b396e059265d83e8b3c947b927352734d933",
+      "reference": "native/GWS3/riot_polls/test.script",
+      "exit": 0,
+      "ram_samples": 132,
+      "reference_samples": 132,
+      "raster_count": 220,
+      "raster_values": [
+        "261"
+      ],
+      "reference_raster_count": 220,
+      "exact_selected_state_differences": [],
+      "same_count": true,
+      "raster_match": true,
+      "unexpected_script_errors": []
+    }
+  },
+  "resource": {
+    "DF_pre_align_end": "F651",
+    "GWS5_pre_align_shift": 31,
+    "B3_red_pre_align_end": "F660",
+    "hypothetical_B3_additive_start": "F67F",
+    "hypothetical_B3_additive_room": 129,
+    "GWS5_pre_align_block": 141,
+    "hypothetical_B3_additive_shortfall": 12,
+    "scope": "Illustrative placement conflict, not a build or allocation."
+  }
+}

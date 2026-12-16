@@ -1,0 +1,37 @@
+gate,status,scope,raw
+DF protected identity,PASS,Other three banks byteidentical and no product ref changes,resource_audit.json
+Fresh official kit,SMOKE_PASS,Actual fresh shared helper,logs/smoke.log
+GWS5 2 builds,BUILD_PASS,16384B exact SHA and binary equality,GWS5/build_result.json
+Tail plan <=156,PASS_BOUNDED,141B not full combined placement,resource_audit.json
+Gap ownership DF,PARTIAL,Table bounds and directed reads not all dummy access,resource_audit.json;gap_probe/results.json
+Combined placement,BLOCKED,Illustrative 12B pre-align shortfall on red B3 additive layout,summary.json
+RAM aliases,PARTIAL,4 reused bytes and mode/route evidence not exhaustive,resource_audit.json
+Three-byte alternative,SOURCE_ONLY,5042 representations 81848 comparisons not native,packed_analysis.json
+Cold campaign,PASS_BOUNDED,15 rooms 138 glides 156 checks,stella/GWS5/campaign/results.json
+Passwords,PASS_BOUNDED,14 actual cold codes,cold_codes/results.json
+Full-budget win,PASS_BOUNDED,15/15 full controller routes sampled <=32 glides,full_routes
+Full-budget fatal expel,PASS_BOUNDED,15/15 full controller routes previous-room fresh budget,full_routes
+Long idle,PASS_SAMPLED,15x24000f 180 checks not continuous,full_routes
+Nine natural overlaps,PASS_BOUNDED,9 full tapes actual RAM publication last33 moves,overlap
+P2-02 onset,PASS_BOUNDED,06/10B rem31 and full32 published each,overlap
+64 fatal control,PASS_BOUNDED,Seeded initial room01 actual directions replay selected values,regression/fatal64
+33+idle,PASS_BOUNDED,Seeded actual directions and idle32,regression/fatal33_idle
+32 interruption offsets,PASS_BOUNDED,Exact GWS5 directed native replay,regression/interrupt_borrow_idle_overlap
+16bit borrow held blocked,PASS_BOUNDED,257->256->255 and held/blocked selected state,regression/interrupt_borrow_idle_overlap
+Mixed input,PASS_BOUNDED,Actual orthogonal signal verified,regression/orthogonal_mixed
+RESET,PASS_BOUNDED,7 directed modes,regression/panel_reset
+Late ambient,PASS_BOUNDED,3x40f exact GWS4 comparison,regression/ambient_shared
+Seeded final endpoints,PASS_BOUNDED,30/30 exact GWS5 replays,regression/final_boundaries
+RIOT extended,PASS_BOUNDED,322 cases674 polls no underflow minimum422/139/176, long_riot
+Raster sampled,PASS_BOUNDED,3806 contiguous intervals262 plus paired traces,long_riot;trace
+Static visible,PASS_CONDITIONAL,31 paths <=76 legal assumptions,GWS5/visible_bounds.json
+Static overscan,INCONCLUSIVE,Conservative 1985/1728 -257 not reachable witness,GWS5/wcet.json
+Paired TIA values,PASS_BOUNDED,118236 writes each GWS4/GWS5 and49290 DF/GWS5,trace
+Exact audio timing,DIFFERENT,432 writes shift -4..+1 CPU cycles not exact PCM,trace
+Stack F6 RAM,PARTIAL,SP FB and guard sampled mapping not exhaustive,trace;gap_probe
+Full dummy bus all TIA,INCONCLUSIVE,69 indirect sites open and Gopher mapped limitation,resource_audit.json
+DF-only warning presentation,DIAGNOSTIC,No final B art/audio decision; explicit masking measured,overlap
+Combined modal EARTH landing,BLOCKED,Absent on DF separate VST base gate,REPORT_TO_MAIN_XI.md
+Native exact AV,NOT_RUN,Prior GWS3 clip not GWS5,REPORT_TO_MAIN_XI.md
+Independent human physical,NOT_RUN,Separate roles and authorization,REPORT_TO_MAIN_XI.md
+FRI,DEFERRED_BY_OWNER,Not PASS,REPORT_TO_MAIN_XI.md
