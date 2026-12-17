@@ -1,0 +1,479 @@
+{
+  "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+  "observer_sha256": "82a500026eb13e0c8e5df989b7aaf4b3d252a9b0ccb1bb4b587aa597488d9f9c",
+  "natural05": {
+    "runs": [
+      "neutral",
+      "fire",
+      "rearm"
+    ],
+    "cold_controller_frames_per_run": 6944,
+    "full262_each": 6943,
+    "startup37_each": 1,
+    "movie_frames": 120,
+    "protected_ram_fields": [
+      "0x80",
+      "0x81",
+      "0x82",
+      "0x83",
+      "0x84",
+      "0x85",
+      "0x87",
+      "0x88",
+      "0x89",
+      "0xa6",
+      "0xab",
+      "0xac",
+      "0xad",
+      "0xae",
+      "0xaf",
+      "0xb0",
+      "0xb3",
+      "0xb4",
+      "0xb5",
+      "0xb6"
+    ],
+    "protected_ram_mismatches": 0,
+    "neutral_vs_fire_pixel_mismatches": 0,
+    "fatal_contact_frame": 6783,
+    "contact_timer_start": 4,
+    "death_timer_start_frame": 6787,
+    "death_timer_start_value": 36,
+    "cue_frozen_during_mask": 28,
+    "resume_frame": 6823,
+    "resume_cue": 28,
+    "resumed_info": 128,
+    "held_FIRE_start": 6800,
+    "held_FIRE_end_inclusive": 6835,
+    "release_frame": 6836,
+    "cue_on_release": 15,
+    "budget_on_release": 31,
+    "release_music_unchanged_during_hold": true,
+    "interior_zero_samples_per_channel": 17816,
+    "interior_nonzero_pcm_samples": 0,
+    "neutral_interior_nonzero": 27180,
+    "held_first_two_frames_boundary_not_guaranteed_silent": true,
+    "first_release_frame_nonzero_samples": 0,
+    "second_release_frame_nonzero_samples": 504,
+    "post_overlap_fresh_FIRE": 6876,
+    "modal_enter_at_fresh_press": 6,
+    "rearm_return_game_at": 6877,
+    "sampled_bus": {
+      "neutral_6822": {
+        "events": 100309,
+        "types": {
+          "0": 21199,
+          "1": 65028,
+          "2": 7542,
+          "3": 6540
+        },
+        "hotspot_reads": 24,
+        "stack_writes": 90,
+        "lowest_stack_write": "0x1fc",
+        "TIA_audio_writes": [
+          {
+            "cycle": 135840842,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 135840879,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf613"
+          },
+          {
+            "cycle": 135840886,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf618"
+          },
+          {
+            "cycle": 135840893,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf61d"
+          },
+          {
+            "cycle": 135860997,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 135861047,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf073"
+          },
+          {
+            "cycle": 135861054,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf078"
+          },
+          {
+            "cycle": 135861067,
+            "addr": "0x1a",
+            "val": 2,
+            "pc": "0xf084"
+          },
+          {
+            "cycle": 135880874,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 135880924,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf073"
+          },
+          {
+            "cycle": 135880931,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf078"
+          },
+          {
+            "cycle": 135880944,
+            "addr": "0x1a",
+            "val": 2,
+            "pc": "0xf084"
+          },
+          {
+            "cycle": 135900813,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 135900863,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf073"
+          },
+          {
+            "cycle": 135900870,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf078"
+          },
+          {
+            "cycle": 135900884,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf084"
+          }
+        ]
+      },
+      "neutral_6835": {
+        "events": 100382,
+        "types": {
+          "0": 21236,
+          "1": 65082,
+          "2": 7524,
+          "3": 6540
+        },
+        "hotspot_reads": 24,
+        "stack_writes": 88,
+        "lowest_stack_write": "0x1fc",
+        "TIA_audio_writes": [
+          {
+            "cycle": 136099901,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136099963,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf5fc"
+          },
+          {
+            "cycle": 136099968,
+            "addr": "0x16",
+            "val": 8,
+            "pc": "0xf600"
+          },
+          {
+            "cycle": 136099980,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf60b"
+          },
+          {
+            "cycle": 136119813,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136119877,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf613"
+          },
+          {
+            "cycle": 136119884,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf618"
+          },
+          {
+            "cycle": 136119891,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf61d"
+          },
+          {
+            "cycle": 136139725,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136139787,
+            "addr": "0x18",
+            "val": 21,
+            "pc": "0xf5fc"
+          },
+          {
+            "cycle": 136139792,
+            "addr": "0x16",
+            "val": 8,
+            "pc": "0xf600"
+          },
+          {
+            "cycle": 136139804,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf60b"
+          },
+          {
+            "cycle": 136159637,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136159701,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf613"
+          },
+          {
+            "cycle": 136159708,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf618"
+          },
+          {
+            "cycle": 136159715,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf61d"
+          }
+        ]
+      },
+      "fire_6822": {
+        "events": 100257,
+        "types": {
+          "0": 21167,
+          "1": 65065,
+          "2": 7501,
+          "3": 6524
+        },
+        "hotspot_reads": 24,
+        "stack_writes": 90,
+        "lowest_stack_write": "0x1fc",
+        "TIA_audio_writes": [
+          {
+            "cycle": 135840774,
+            "addr": "0x19",
+            "val": 0,
+            "pc": "0xf532"
+          },
+          {
+            "cycle": 135840777,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf534"
+          },
+          {
+            "cycle": 135860933,
+            "addr": "0x19",
+            "val": 0,
+            "pc": "0xf532"
+          },
+          {
+            "cycle": 135860936,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf534"
+          },
+          {
+            "cycle": 135880796,
+            "addr": "0x19",
+            "val": 0,
+            "pc": "0xf532"
+          },
+          {
+            "cycle": 135880799,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf534"
+          },
+          {
+            "cycle": 135900691,
+            "addr": "0x19",
+            "val": 0,
+            "pc": "0xf532"
+          },
+          {
+            "cycle": 135900694,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf534"
+          }
+        ]
+      },
+      "fire_6835": {
+        "events": 100349,
+        "types": {
+          "0": 21216,
+          "1": 65079,
+          "2": 7518,
+          "3": 6536
+        },
+        "hotspot_reads": 24,
+        "stack_writes": 88,
+        "lowest_stack_write": "0x1fc",
+        "TIA_audio_writes": [
+          {
+            "cycle": 136099774,
+            "addr": "0x19",
+            "val": 0,
+            "pc": "0xf532"
+          },
+          {
+            "cycle": 136099777,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf534"
+          },
+          {
+            "cycle": 136119769,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136119833,
+            "addr": "0x16",
+            "val": 0,
+            "pc": "0xf613"
+          },
+          {
+            "cycle": 136119840,
+            "addr": "0x18",
+            "val": 0,
+            "pc": "0xf618"
+          },
+          {
+            "cycle": 136119847,
+            "addr": "0x1a",
+            "val": 0,
+            "pc": "0xf61d"
+          },
+          {
+            "cycle": 136139725,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136139787,
+            "addr": "0x18",
+            "val": 21,
+            "pc": "0xf5fc"
+          },
+          {
+            "cycle": 136139792,
+            "addr": "0x16",
+            "val": 8,
+            "pc": "0xf600"
+          },
+          {
+            "cycle": 136139804,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf60b"
+          },
+          {
+            "cycle": 136159640,
+            "addr": "0x19",
+            "val": 1,
+            "pc": "0xf577"
+          },
+          {
+            "cycle": 136159704,
+            "addr": "0x16",
+            "val": 12,
+            "pc": "0xf613"
+          },
+          {
+            "cycle": 136159711,
+            "addr": "0x18",
+            "val": 23,
+            "pc": "0xf618"
+          },
+          {
+            "cycle": 136159718,
+            "addr": "0x1a",
+            "val": 1,
+            "pc": "0xf61d"
+          }
+        ]
+      }
+    }
+  },
+  "room01_modal": {
+    "frames": 3426,
+    "startup_partial": 1,
+    "full262": 3425,
+    "reveal_title6_frame": 3372,
+    "fresh_fire_next_room_frame": 3383,
+    "room_index": 1,
+    "budget": 768
+  },
+  "retained_prior": {
+    "idle_frames": 5400000,
+    "idle_rooms": 15,
+    "idle_raw_archive_sha256": "dc4398f4907a8c94a8f411833705e102fffe6c84f007ba5c6b71c6a9af6f820a",
+    "prior_fullbudget": 30,
+    "prior_natural_overlaps": 9
+  },
+  "static_reexecuted": [
+    "r3_bus_domains",
+    "r3_alias_flow",
+    "stack_cfg",
+    "r3_vblank_partition",
+    "r3_overscan",
+    "top_state_wcet",
+    "r3_scheduler",
+    "r3_geometry"
+  ],
+  "limitations": [
+    "3 native room05 runs, no independent observer-on/off full matrix",
+    "first FIRE and first release frames permit residual/recovery audio per TIA scheduling",
+    "not full audible/perceptual human signoff",
+    "14/15 held idle are already accepted not rerun",
+    "15B coda countdown not newly completed: separate fast probe timed out, partial output explicitly excluded",
+    "physical silicon all-dummy-bus/WSYNC/Overscan remains inconclusive; conditional source proofs"
+  ],
+  "status": "TARGETED_NATIVE_PASS_BOUNDED / STATIC_CONDITIONAL_PASS / FULL_TECHNICAL_QUALIFICATION_LIMITED"
+}

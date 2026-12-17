@@ -1,0 +1,32 @@
+requirement,status,new_or_retained,scope_and_evidence,limitation
+Exact R3 identity two builds,PASS_BOUNDED,new rehash,ROM SHA08416a4c and SOURCE_FINAL two equal builds,no new binary compiled
+Official kit and smoke,PASS_BOUNDED,new smoke,smoke_final.log ends SMOKE_PASS,not hardware qualification
+Bank1 cap and M2 mute,PASS_BOUNDED_MAIN_REVIEWED,retained,2bd30f and +133/136 no code change,physical fit not integration authority
+Original FRY repaired raster,PASS_BOUNDED_MAIN_REVIEWED,retained,0/5608 bad and 5562 good exact,not every visible path
+Native full idle,PASS_BOUNDED_FULL_MAIN_REVIEWED,retained,15x360000 frames 243 segments SHA dc4398...,segmented observer not power-on hardware
+All 15 rooms/14 codes,PASS_BOUNDED,retained,15/15 native controller/cold passwords,not human graphics review
+Fullbudget and terminal routes,PASS_BOUNDED,retained,30/30 15 win and 15 expel,not full factorial hazard matrix
+Nine overlaps and onset rem31,PASS_BOUNDED,retained,9/9 natural; 06/10B 32 eligible,art approval open
+Gopher directed and reset matrix,PASS_BOUNDED,retained,205/205 selected; 7 reset cases,seeded and selected fields only
+Natural05 resumed FIRE/P2 warning,PASS_BOUNDED,new,neutral fire rearm each6944 native callbacks 0 matched pixel/RAM defect,PCM intentionally different
+Masked warning debit during actual fatal,PASS_BOUNDED,new,6783 contact 6787 death 6823 return cue28 survives,one controlled natural route not full all-room matrix
+Held FIRE audiosilence,PASS_BOUNDED,new,6802-6835 17816 zero PCM samples per channel,first two hold frames residual excluded
+Current P2 FIRE release,PASS_BOUNDED,new,6836 cue15 phase52 first release PCM zero next frame audible504 samples,one-frame reentry and subjective listening open
+Fresh FIRE rearm after P2,PASS_BOUNDED,new,6876 title6 next6877 gameplay budget31,one room/phase only
+Natural01 win modal next room,PASS_BOUNDED,new,01_win+suffix 3426 frames next slot1 full768,other title/menu modes not exhaustive
+Title/Fri/coda,PASS_BOUNDED_PARTIAL,retained+attempt,15B win coda onset accepted/15B full countdown NOT_RUN,FRI deferred and 220550 probe timed out
+Four prior audio release phases,PASS_BOUNDED,retained,52/B3/FB/69 54496 zero PCM interior; TIA tuple comparisons,not exhaustive music identity
+R3 RAM alias ownership,CONDITIONAL_PASS,reexecuted,1860289 abstract CFG states no wrong-owner assumptions stated,no inductive event coupled proof
+Register index/effective dummy domain,CONDITIONAL_PASS,reexecuted,39168 absolute 3205160 indirect 68 sites no hotspots in declared domains,no exhaustive silicon dummy trace
+Native F6 hotspot/trampolines,PASS_BOUNDED_SAMPLED,new,4x4 trace windows 96 intentional reads zero unexpected,not exhaustive physical read coverage
+Stack,CONDITIONAL_PASS_SAMPLED,new+reexecuted,2 JSR depth min SP FB new lowest write 01FC,not full physical high water
+VBLANK WCET,CONDITIONAL_PASS,reexecuted,1744/1792 +48 cycles,upstream legal state reachability assumption
+Top prep WCET,CONDITIONAL_PASS,reexecuted,395/448 +53 incl +43 pointer,nominal timer and all-state constraint
+Overscan WCET,CONDITIONAL_PASS,reexecuted,1710/1728 +18 cycles,critical tight margin not physical timing proof
+Visible kernel 76-cycles,CONDITIONAL_PASS,retained+sampled,31 conditional visible paths and native 262 raster,not all TIA cycles and HMOVE
+Protected art and hazard legibility,PARTIAL,retained+new,neutral and fire real BGRA 6944 hashes equal no palette downgrade,subjective human visual acceptance NOT_RUN
+Complete RESET/death/event/phase hazard factorial,PARTIAL,retained+new,seeded Gopher7 resets and native natural05 contact,uncovered combinations remain
+Full audio PCM musical/perceptual equivalence,INCONCLUSIVE,retained+new,intentional M2 held mute sampled; current phase release verified,native speaker/human assessment NOT_RUN
+Independent Verification Pachinko,NOT_RUN,separate roles,none authorized here,owner authorization required
+Physical unmodified NTSC Atari 2600,NOT_RUN,separate roles,emulator is not silicon,owner authorization required
+Product integration and release,NOT_AUTHORIZED,none,R3 retained experimental only,not an implementation task

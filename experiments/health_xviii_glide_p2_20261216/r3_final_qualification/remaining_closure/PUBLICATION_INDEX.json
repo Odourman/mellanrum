@@ -1,0 +1,61 @@
+{
+  "binding": "https://github.com/Odourman/mellanrum/issues/87#issuecomment-7816917096",
+  "rom_sha256": "08416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc",
+  "source_commit": "2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1",
+  "retained_full_idle_sha256": "dc4398f4907a8c94a8f411833705e102fffe6c84f007ba5c6b71c6a9af6f820a",
+  "files": {
+    "SOURCE.zip": {
+      "bytes": 1809897,
+      "sha256": "966178ad17b038f421f1c3b70e6b89b952c1991e5ce3c4538c4d5949bae87efa",
+      "manifest_entries": 22,
+      "path": "/mnt/data/MELLANRUM_R3_FINAL_CLOSURE_SOURCE.zip"
+    },
+    "NATIVE.zip": {
+      "bytes": 1722576,
+      "sha256": "4634275e9b791c5d8dc4480e7fb83ba6e443e7f390c8dd47c7c06533874eabe5",
+      "manifest_entries": 21,
+      "path": "/mnt/data/MELLANRUM_R3_FINAL_CLOSURE_NATIVE.zip"
+    },
+    "BUS.zip": {
+      "bytes": 1958111,
+      "sha256": "b411b320d9f6d06fde86111c12c3d87c231ccacc133ce61b7201265f20be89df",
+      "manifest_entries": 8,
+      "path": "/mnt/data/MELLANRUM_R3_FINAL_CLOSURE_BUS.zip"
+    },
+    "STATIC.zip": {
+      "bytes": 64750,
+      "sha256": "9fd646d6c6ce34b958ca8bc03b77250f43fcfe79ffbdd491201fc2675290a4bc",
+      "manifest_entries": 29,
+      "path": "/mnt/data/MELLANRUM_R3_FINAL_CLOSURE_STATIC.zip"
+    },
+    "VIDEO.mp4": {
+      "bytes": 112790,
+      "sha256": "8e6c78869c9d7bde51b02d6bd87589d3c1c0ecaba1b430ec6638b53a7d85b518"
+    },
+    "REPORT_TO_MAIN_XII.md": {
+      "bytes": 10462,
+      "sha256": "4ff8a1414d8cbdcca29912faeef70a3300f15c07761461a7a702ee9f4c7989f2"
+    },
+    "CLOSURE_LEDGER.csv": {
+      "bytes": 4130,
+      "sha256": "160ec53f99c5f34d8dfc93925d7c60a48464a1c9070f0c38c4738c9ad727ff44"
+    },
+    "ANALYSIS.json": {
+      "bytes": 11370,
+      "sha256": "5f0c331e00867c16402f47cd10f62d71b254db23882631bdacfc41d8b68676ec"
+    }
+  },
+  "not_run": [
+    "15B coda final countdown",
+    "independent Verification",
+    "Pachinko",
+    "physical hardware",
+    "full factorial acoustic/visual human approval"
+  ],
+  "none_of": [
+    "R4",
+    "LockTick optimization",
+    "product integration",
+    "later phase"
+  ]
+}
