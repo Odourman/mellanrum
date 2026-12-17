@@ -58,7 +58,22 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p build
-          dasm rom/src/main.asm -f3 -obuild/mellanrum_ntsc.bin -lbuild/mellanrum.lst -sbuild/mellanrum.sym
+          for n in 1 2; do
+            mkdir -p build/clean$n
+            cp rom/src/*.asm rom/src/*.inc build/clean$n/
+            (cd build/clean$n; dasm main.asm -f3 -or3.bin -lr3.lst -sr3.sym | tee build.log)
+            test "$(wc -c < build/clean$n/r3.bin)" = 16384
+            echo "a9ec383118fb2e178417de5a9e95f2ab68d9f4453f397c3f675f0e475e6b4284  build/clean$n/r3.bin" | sha256sum -c -
+          done
+          cmp build/clean1/r3.bin build/clean2/r3.bin
+          cmp build/clean1/r3.sym build/clean2/r3.sym
+          cmp build/clean1/r3.lst build/clean2/r3.lst
+          cp build/clean1/r3.bin build/mellanrum_ntsc.bin
+          cp build/clean1/r3.lst build/mellanrum.lst
+          cp build/clean1/r3.sym build/mellanrum.sym
+          (cd rom/src; sha256sum *.asm *.inc) > build/source.SHA256SUMS
+          sha256sum "$(command -v dasm)" > build/ci-dasm.SHA256
+          echo "CI package DASM byte-equivalent to official exact DF output only; official SMOKE_PASS separate." >> "$GITHUB_STEP_SUMMARY"
           python3 scripts/check_rom.py build/mellanrum_ntsc.bin
           (cd build && sha256sum mellanrum_ntsc.bin > SHA256SUMS)
           echo "BUILD_ARTIFACT_CHECK_PASS; emulator, TIA and gameplay NOT_RUN." >> "$GITHUB_STEP_SUMMARY"
