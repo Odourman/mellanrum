@@ -1,3 +1,9 @@
+## MAIN XII – R3 full idle-grind stängd, kvarvarande kvalificering begränsad (2026-12-17)
+
+[Bindande MAIN-mottagning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7816917096) av [HEALTH XVIII idle-rapport #7816863926](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7816863926). Exakt R3 ROM SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc förblir fryst. Full idle-grind 15×360000=5400000 bildrutor/243 segment, PASS_BOUNDED_FULL som segmenterat emulatorprov; MAIN kontrollerade bas- och deltaskhash, 601/601 manifest, alla 15 rumsjournaler och kontinuitet, ej nya egna native körningar/oberoende fysisk kvalificering. Ingen ny produktdefekt. Återstående specialfall, natural05 FIRE råvittne, villkorad RAM/stack/bus/WCET och slutledger inom befintligt HEALTH XVIII-mandat. Ingen R4/LockTick, senare utvecklingsfas, produktintegration eller release.
+
+---
+
 ## MAIN XII – R3 oförändrad; kvalificering fortsätter, LockTick-optimering avstår (2026-12-16)
 
 [MAIN mottagningsgranskning och fortsättning](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778886921) av [HEALTH XVIII #7778787702](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7778787702). R3 bibehålls exakt SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc. 205/205 riktade Gopher-kontrollpunkter mottagna bounded; 831000/5400000 idle, 49 segment, 15/15 partiella, 0/15 fullständiga. Villkorad WCET1744/1792,395/448,1710/1728; fyra ljudfaser bounded. Ingen konstaterad ny produktblockerare. LockTick förslag15B/6–18c förblir SOURCE_ONLY, ingen R4 eller spekulativ ändring. Slutför befintlig kvalificering, prioritera större säkra fortsättningsbatcher och slutförda rum, separat redovisning av modellantaganden/fysisk kvalificering. Ingen senare fas eller produktintegration.
