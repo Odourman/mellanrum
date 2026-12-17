@@ -1,3 +1,11 @@
+## CURRENT — MAIN XII — R3 full idle pass bounded; remaining qualification open (2026-12-17)
+
+**Phase:** R3_RETAINED / IDLE_PASS_BOUNDED_FULL_MAIN_REVIEWED / RASTER_RESOURCE_PASS_BOUNDED / REMAINING_SPECIAL_CASE_MATRIX_OPEN / CONDITIONAL_WCET_RAM_STACK_BUS / FULL_QUALIFICATION_OPEN / NO_LATER_PHASE.
+
+[MAIN order](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7816917096) · [supplier #7816863926](https://github.com/Odourman/mellanrum/issues/87#issuecomment-7816863926). R3 16384B SHA25608416a4c062f251bf9d220c52cc8e8390ac1a7c2310af82ffab4c39cf26641dc unchanged, evidence source2bd30f1fa5cd3d7c565cda1110c89bf33737b6b1. Complete idle delta Drive 16543118B SHA256dc4398f4907a8c94a8f411833705e102fffe6c84f007ba5c6b71c6a9af6f820a, base SHA25645fb4bbe4bbbae59d7d755c9b8d80ec225dc356feaed65b56bf6967f638761fb, MAIN actual SHA readback + ZIP CRC +601/601 manifest +243 segment ledger continuity +194 predecessor state links +15×360000, no ledger invariant/callback error. Supplier claims full raw raster/input/invariant PASS; MAIN did not rerun 5.4M native frames or independent silicon. Idle PASS_BOUNDED_FULL means segmented observer scope, not physical continuous proof. Other retained gates raster0/5608 bank1+133/136 cap, M2,30/30 fullbudget,9/9 overlaps,205/205 selected Gopher, conditional WCET1744/1792,395/448,1710/1728 and abstract/sampled RAM/stack/F6. HEALTH XVIII target original natural05 FIRE raw witness, actual missing special cases, precise conditional boundary and consolidated honest ledger; no redundant idle/raster or speculative LockTick/R4, no RD XIII/product/independent phases/merge/release.
+
+---
+
 ## CURRENT — MAIN XII — R3 checkpoint reviewed; final qualification remains open (2026-12-16)
 
 **Phase:** R3_RETAINED / DIRECTED_SUFFIX_PASS_BOUNDED_MAIN_REVIEWED / IDLE_831000_PARTIAL_MAIN_REVIEWED / CONDITIONAL_WCET_REVIEWED / FOUR_PHASE_AUDIO_PASS_BOUNDED_MAIN_REVIEWED / FULL_QUALIFICATION_OPEN / NO_LATER_PHASE.
