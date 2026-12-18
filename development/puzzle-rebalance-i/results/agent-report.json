@@ -1,0 +1,4308 @@
+[
+  {
+    "id": "01",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": -10.271334,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.91895,
+          "anti_repeat": 0.89062,
+          "local": 0.99902,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": -4.729704,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.43848,
+          "anti_repeat": 0.42188,
+          "local": 0.91992,
+          "planner3": 1.0
+        }
+      }
+    ],
+    "chosen_screen_rank": 2,
+    "baseline_budget": 64,
+    "new_budget": 40,
+    "baseline_model": {
+      "L": 1,
+      "state_count": 1,
+      "max_recovery": 1,
+      "p90_recovery": 1.0,
+      "path": "E",
+      "decision_points": 0,
+      "deflections": 0,
+      "p1_stops": 1,
+      "cells": 3,
+      "initial_safe": 1,
+      "initial_fatal": 1,
+      "first_branch_lengths": [
+        1
+      ]
+    },
+    "selected_model": {
+      "L": 3,
+      "state_count": 998,
+      "max_recovery": 16,
+      "p90_recovery": 8.0,
+      "path": "SNW",
+      "decision_points": 3,
+      "deflections": 0,
+      "p1_stops": 1,
+      "cells": 11,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        3,
+        7,
+        5
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          2,
+          4
+        ],
+        "glides_cap": 64
+      },
+      "anti_repeat": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          2,
+          3
+        ],
+        "glides_cap": 64
+      },
+      "local": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          1,
+          1
+        ],
+        "glides_cap": 64
+      },
+      "goal_chasing": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          1,
+          1
+        ],
+        "glides_cap": 64
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          1,
+          1
+        ],
+        "glides_cap": 64
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          1,
+          1
+        ],
+        "glides_cap": 64
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 454,
+        "trials": 1024,
+        "rate": 0.44336,
+        "winner_glides_q50_q90": [
+          14,
+          34
+        ],
+        "glides_cap": 40
+      },
+      "anti_repeat": {
+        "won": 401,
+        "trials": 1024,
+        "rate": 0.3916,
+        "winner_glides_q50_q90": [
+          14,
+          35
+        ],
+        "glides_cap": 40
+      },
+      "local": {
+        "won": 953,
+        "trials": 1024,
+        "rate": 0.93066,
+        "winner_glides_q50_q90": [
+          13,
+          27
+        ],
+        "glides_cap": 40
+      },
+      "goal_chasing": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 40
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          3,
+          3
+        ],
+        "glides_cap": 40
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          3,
+          3
+        ],
+        "glides_cap": 40
+      }
+    }
+  },
+  {
+    "id": "02",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 5.291405333333333,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.06641,
+          "anti_repeat": 0.07422,
+          "local": 0.24219,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 3.0815973333333333,
+        "budget": 53,
+        "screen_agents": {
+          "uniform": 0.03613,
+          "anti_repeat": 0.04102,
+          "local": 0.03418,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": -1.7999333333333336,
+        "budget": 53,
+        "screen_agents": {
+          "uniform": 0.10254,
+          "anti_repeat": 0.12598,
+          "local": 0.06934,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": -3.2882453333333332,
+        "budget": 69,
+        "screen_agents": {
+          "uniform": 0.02539,
+          "anti_repeat": 0.02637,
+          "local": 0.02441,
+          "planner3": 0.0
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 1.6400693333333338,
+        "budget": 67,
+        "screen_agents": {
+          "uniform": 0.0918,
+          "anti_repeat": 0.0752,
+          "local": 0.34082,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": -1.7660319999999996,
+        "budget": 52,
+        "screen_agents": {
+          "uniform": 0.05078,
+          "anti_repeat": 0.05566,
+          "local": 0.19531,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": -0.9058213333333329,
+        "budget": 68,
+        "screen_agents": {
+          "uniform": 0.07031,
+          "anti_repeat": 0.00098,
+          "local": 0.08984,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": -3.404130666666666,
+        "budget": 64,
+        "screen_agents": {
+          "uniform": 0.04883,
+          "anti_repeat": 0.03906,
+          "local": 0.35547,
+          "planner3": 0.0
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": -6.2996506666666665,
+        "budget": 70,
+        "screen_agents": {
+          "uniform": 0.02344,
+          "anti_repeat": 0.01855,
+          "local": 0.02441,
+          "planner3": 0.00488
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": -5.109058666666667,
+        "budget": 67,
+        "screen_agents": {
+          "uniform": 0.03125,
+          "anti_repeat": 0.02832,
+          "local": 0.18066,
+          "planner3": 0.0
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": -6.479621333333333,
+        "budget": 55,
+        "screen_agents": {
+          "uniform": 0.01562,
+          "anti_repeat": 0.00977,
+          "local": 0.10742,
+          "planner3": 0.03906
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": -7.182645333333333,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.1748,
+          "anti_repeat": 0.2168,
+          "local": 0.25781,
+          "planner3": 1.0
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 768,
+    "new_budget": 49,
+    "baseline_model": {
+      "L": 2,
+      "state_count": 891,
+      "max_recovery": 26,
+      "p90_recovery": 22.0,
+      "path": "SE",
+      "decision_points": 2,
+      "deflections": 0,
+      "p1_stops": 1,
+      "cells": 5,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        14,
+        2
+      ]
+    },
+    "selected_model": {
+      "L": 4,
+      "state_count": 956,
+      "max_recovery": 26,
+      "p90_recovery": 18.0,
+      "path": "SESN",
+      "decision_points": 4,
+      "deflections": 0,
+      "p1_stops": 1,
+      "cells": 11,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        26,
+        4,
+        12
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 441,
+        "trials": 1024,
+        "rate": 0.43066,
+        "winner_glides_q50_q90": [
+          2,
+          281
+        ],
+        "glides_cap": 768
+      },
+      "anti_repeat": {
+        "won": 474,
+        "trials": 1024,
+        "rate": 0.46289,
+        "winner_glides_q50_q90": [
+          2,
+          311
+        ],
+        "glides_cap": 768
+      },
+      "local": {
+        "won": 613,
+        "trials": 1024,
+        "rate": 0.59863,
+        "winner_glides_q50_q90": [
+          2,
+          18
+        ],
+        "glides_cap": 768
+      },
+      "goal_chasing": {
+        "won": 506,
+        "trials": 1024,
+        "rate": 0.49414,
+        "winner_glides_q50_q90": [
+          2,
+          2
+        ],
+        "glides_cap": 768
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          2,
+          2
+        ],
+        "glides_cap": 768
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          2,
+          2
+        ],
+        "glides_cap": 768
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 80,
+        "trials": 1024,
+        "rate": 0.07812,
+        "winner_glides_q50_q90": [
+          8,
+          36
+        ],
+        "glides_cap": 49
+      },
+      "anti_repeat": {
+        "won": 61,
+        "trials": 1024,
+        "rate": 0.05957,
+        "winner_glides_q50_q90": [
+          11,
+          22
+        ],
+        "glides_cap": 49
+      },
+      "local": {
+        "won": 241,
+        "trials": 1024,
+        "rate": 0.23535,
+        "winner_glides_q50_q90": [
+          4,
+          24
+        ],
+        "glides_cap": 49
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 49
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          4,
+          4
+        ],
+        "glides_cap": 49
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          4,
+          4
+        ],
+        "glides_cap": 49
+      }
+    }
+  },
+  {
+    "id": "03",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 7.446428666666666,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.22949,
+          "anti_repeat": 0.23145,
+          "local": 0.85059,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 8.55712,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.16797,
+          "anti_repeat": 0.17676,
+          "local": 0.75195,
+          "planner3": 0.6416
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 9.482085999999999,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.3291,
+          "anti_repeat": 0.31641,
+          "local": 0.85352,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 8.233128666666666,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.42188,
+          "anti_repeat": 0.34668,
+          "local": 0.74707,
+          "planner3": 0.86426
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 8.679464666666668,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.125,
+          "anti_repeat": 0.11523,
+          "local": 0.6416,
+          "planner3": 0.85938
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 8.990776666666667,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.22949,
+          "anti_repeat": 0.16992,
+          "local": 0.7627,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 8.545881999999999,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.24512,
+          "anti_repeat": 0.22363,
+          "local": 0.7002,
+          "planner3": 0.96777
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 8.294186,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.21484,
+          "anti_repeat": 0.21191,
+          "local": 0.80762,
+          "planner3": 0.8457
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 8.350435333333333,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.28418,
+          "anti_repeat": 0.23828,
+          "local": 0.71289,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 8.384438666666666,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.20898,
+          "anti_repeat": 0.20117,
+          "local": 0.66895,
+          "planner3": 0.98242
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 8.447776666666666,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.19629,
+          "anti_repeat": 0.18359,
+          "local": 0.66895,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 7.354960666666667,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.2168,
+          "anti_repeat": 0.19629,
+          "local": 0.73438,
+          "planner3": 0.7041
+        }
+      }
+    ],
+    "chosen_screen_rank": 3,
+    "baseline_budget": 128,
+    "new_budget": 41,
+    "baseline_model": {
+      "L": 4,
+      "state_count": 826,
+      "max_recovery": 14,
+      "p90_recovery": 11.0,
+      "path": "ENSW",
+      "decision_points": 4,
+      "deflections": 0,
+      "p1_stops": 1,
+      "cells": 6,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        4,
+        4,
+        4
+      ]
+    },
+    "selected_model": {
+      "L": 5,
+      "state_count": 645,
+      "max_recovery": 14,
+      "p90_recovery": 11.0,
+      "path": "NSSSW",
+      "decision_points": 4,
+      "deflections": 1,
+      "p1_stops": 3,
+      "cells": 6,
+      "initial_safe": 1,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        5
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 538,
+        "trials": 1024,
+        "rate": 0.52539,
+        "winner_glides_q50_q90": [
+          49,
+          108
+        ],
+        "glides_cap": 128
+      },
+      "anti_repeat": {
+        "won": 505,
+        "trials": 1024,
+        "rate": 0.49316,
+        "winner_glides_q50_q90": [
+          50,
+          112
+        ],
+        "glides_cap": 128
+      },
+      "local": {
+        "won": 978,
+        "trials": 1024,
+        "rate": 0.95508,
+        "winner_glides_q50_q90": [
+          28,
+          82
+        ],
+        "glides_cap": 128
+      },
+      "goal_chasing": {
+        "won": 334,
+        "trials": 1024,
+        "rate": 0.32617,
+        "winner_glides_q50_q90": [
+          4,
+          4
+        ],
+        "glides_cap": 128
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          4,
+          4
+        ],
+        "glides_cap": 128
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          4,
+          4
+        ],
+        "glides_cap": 128
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 359,
+        "trials": 1024,
+        "rate": 0.35059,
+        "winner_glides_q50_q90": [
+          7,
+          33
+        ],
+        "glides_cap": 41
+      },
+      "anti_repeat": {
+        "won": 296,
+        "trials": 1024,
+        "rate": 0.28906,
+        "winner_glides_q50_q90": [
+          7,
+          37
+        ],
+        "glides_cap": 41
+      },
+      "local": {
+        "won": 887,
+        "trials": 1024,
+        "rate": 0.86621,
+        "winner_glides_q50_q90": [
+          7,
+          29
+        ],
+        "glides_cap": 41
+      },
+      "goal_chasing": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 41
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 41
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 41
+      }
+    }
+  },
+  {
+    "id": "04",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 9.058436,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.51758,
+          "anti_repeat": 0.51855,
+          "local": 0.99902,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 8.189126,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.51465,
+          "anti_repeat": 0.51953,
+          "local": 0.99902,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 8.256136000000001,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.47266,
+          "anti_repeat": 0.47949,
+          "local": 0.99512,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 7.9026299999999985,
+        "budget": 34,
+        "screen_agents": {
+          "uniform": 0.46777,
+          "anti_repeat": 0.48926,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 7.691736,
+        "budget": 50,
+        "screen_agents": {
+          "uniform": 0.16309,
+          "anti_repeat": 0.18164,
+          "local": 0.58887,
+          "planner3": 0.75195
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 7.704962,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.46973,
+          "anti_repeat": 0.44238,
+          "local": 0.97754,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 7.314236,
+        "budget": 51,
+        "screen_agents": {
+          "uniform": 0.15723,
+          "anti_repeat": 0.13379,
+          "local": 0.54102,
+          "planner3": 0.70605
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 7.021019999999999,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.52148,
+          "anti_repeat": 0.54199,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 5.257924,
+        "budget": 55,
+        "screen_agents": {
+          "uniform": 0.10352,
+          "anti_repeat": 0.10547,
+          "local": 0.58887,
+          "planner3": 0.14648
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 8.047968000000001,
+        "budget": 50,
+        "screen_agents": {
+          "uniform": 0.18652,
+          "anti_repeat": 0.22754,
+          "local": 0.93066,
+          "planner3": 0.90625
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 6.9632060000000005,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.47461,
+          "anti_repeat": 0.45508,
+          "local": 0.99512,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 7.93361,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.10156,
+          "anti_repeat": 0.12109,
+          "local": 0.62695,
+          "planner3": 1.0
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 168,
+    "new_budget": 35,
+    "baseline_model": {
+      "L": 5,
+      "state_count": 937,
+      "max_recovery": 25,
+      "p90_recovery": 20.0,
+      "path": "ENESW",
+      "decision_points": 5,
+      "deflections": 2,
+      "p1_stops": 2,
+      "cells": 17,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        5,
+        10
+      ]
+    },
+    "selected_model": {
+      "L": 6,
+      "state_count": 901,
+      "max_recovery": 8,
+      "p90_recovery": 6.0,
+      "path": "ENWWWS",
+      "decision_points": 6,
+      "deflections": 2,
+      "p1_stops": 2,
+      "cells": 17,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        6,
+        7
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 303,
+        "trials": 1024,
+        "rate": 0.2959,
+        "winner_glides_q50_q90": [
+          54,
+          138
+        ],
+        "glides_cap": 168
+      },
+      "anti_repeat": {
+        "won": 344,
+        "trials": 1024,
+        "rate": 0.33594,
+        "winner_glides_q50_q90": [
+          55,
+          148
+        ],
+        "glides_cap": 168
+      },
+      "local": {
+        "won": 933,
+        "trials": 1024,
+        "rate": 0.91113,
+        "winner_glides_q50_q90": [
+          26,
+          113
+        ],
+        "glides_cap": 168
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 168
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 168
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          5,
+          5
+        ],
+        "glides_cap": 168
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 522,
+        "trials": 1024,
+        "rate": 0.50977,
+        "winner_glides_q50_q90": [
+          19,
+          31
+        ],
+        "glides_cap": 35
+      },
+      "anti_repeat": {
+        "won": 515,
+        "trials": 1024,
+        "rate": 0.50293,
+        "winner_glides_q50_q90": [
+          19,
+          31
+        ],
+        "glides_cap": 35
+      },
+      "local": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          8,
+          19
+        ],
+        "glides_cap": 35
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 35
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          6,
+          6
+        ],
+        "glides_cap": 35
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          6,
+          6
+        ],
+        "glides_cap": 35
+      }
+    }
+  },
+  {
+    "id": "05",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 8.498831333333333,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.25488,
+          "anti_repeat": 0.2627,
+          "local": 0.98047,
+          "planner3": 0.99902
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 8.516041333333334,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.19922,
+          "anti_repeat": 0.23145,
+          "local": 0.90137,
+          "planner3": 0.99902
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 7.828919333333333,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.30371,
+          "anti_repeat": 0.29883,
+          "local": 0.98047,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 8.124238666666667,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.21973,
+          "anti_repeat": 0.18066,
+          "local": 0.96875,
+          "planner3": 0.96387
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 8.047768000000001,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.06543,
+          "anti_repeat": 0.07422,
+          "local": 0.71387,
+          "planner3": 0.99707
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 7.676931333333333,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.25391,
+          "anti_repeat": 0.2334,
+          "local": 0.97266,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 7.645200000000001,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.23242,
+          "anti_repeat": 0.23828,
+          "local": 0.9375,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 7.744035333333333,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.21289,
+          "anti_repeat": 0.18262,
+          "local": 0.9668,
+          "planner3": 0.99707
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 6.379865333333334,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.04492,
+          "anti_repeat": 0.06055,
+          "local": 0.43555,
+          "planner3": 0.71777
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 7.325744666666666,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.05957,
+          "anti_repeat": 0.0752,
+          "local": 0.64648,
+          "planner3": 0.91504
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 7.378384666666667,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.22559,
+          "anti_repeat": 0.23438,
+          "local": 0.94336,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 7.273844666666667,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.09375,
+          "anti_repeat": 0.08008,
+          "local": 0.61426,
+          "planner3": 0.95605
+        }
+      }
+    ],
+    "chosen_screen_rank": 2,
+    "baseline_budget": 224,
+    "new_budget": 36,
+    "baseline_model": {
+      "L": 6,
+      "state_count": 1201,
+      "max_recovery": 18,
+      "p90_recovery": 14.0,
+      "path": "NSWNEN",
+      "decision_points": 6,
+      "deflections": 1,
+      "p1_stops": 1,
+      "cells": 14,
+      "initial_safe": 4,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        11,
+        12,
+        16,
+        6
+      ]
+    },
+    "selected_model": {
+      "L": 7,
+      "state_count": 1073,
+      "max_recovery": 10,
+      "p90_recovery": 8.0,
+      "path": "SESWNEN",
+      "decision_points": 7,
+      "deflections": 1,
+      "p1_stops": 0,
+      "cells": 11,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        9,
+        7
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 203,
+        "trials": 1024,
+        "rate": 0.19824,
+        "winner_glides_q50_q90": [
+          107,
+          196
+        ],
+        "glides_cap": 224
+      },
+      "anti_repeat": {
+        "won": 229,
+        "trials": 1024,
+        "rate": 0.22363,
+        "winner_glides_q50_q90": [
+          108,
+          196
+        ],
+        "glides_cap": 224
+      },
+      "local": {
+        "won": 937,
+        "trials": 1024,
+        "rate": 0.91504,
+        "winner_glides_q50_q90": [
+          56,
+          148
+        ],
+        "glides_cap": 224
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 224
+      },
+      "planner3": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          31,
+          97
+        ],
+        "glides_cap": 224
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          6,
+          6
+        ],
+        "glides_cap": 224
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 220,
+        "trials": 1024,
+        "rate": 0.21484,
+        "winner_glides_q50_q90": [
+          22,
+          33
+        ],
+        "glides_cap": 36
+      },
+      "anti_repeat": {
+        "won": 222,
+        "trials": 1024,
+        "rate": 0.2168,
+        "winner_glides_q50_q90": [
+          23,
+          33
+        ],
+        "glides_cap": 36
+      },
+      "local": {
+        "won": 925,
+        "trials": 1024,
+        "rate": 0.90332,
+        "winner_glides_q50_q90": [
+          18,
+          31
+        ],
+        "glides_cap": 36
+      },
+      "goal_chasing": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          9,
+          16
+        ],
+        "glides_cap": 36
+      },
+      "planner3": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          15,
+          26
+        ],
+        "glides_cap": 36
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          7,
+          7
+        ],
+        "glides_cap": 36
+      }
+    }
+  },
+  {
+    "id": "06",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 9.481882,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.10254,
+          "anti_repeat": 0.07227,
+          "local": 0.72559,
+          "planner3": 0.93555
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 8.761296666666667,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.13184,
+          "anti_repeat": 0.10938,
+          "local": 0.71875,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 4.814699999999999,
+        "budget": 48,
+        "screen_agents": {
+          "uniform": 0.02637,
+          "anti_repeat": 0.0,
+          "local": 0.13086,
+          "planner3": 0.10352
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 4.332704666666667,
+        "budget": 44,
+        "screen_agents": {
+          "uniform": 0.07715,
+          "anti_repeat": 0.07422,
+          "local": 0.25391,
+          "planner3": 0.0127
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 4.720364666666667,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.10059,
+          "anti_repeat": 0.10352,
+          "local": 0.56055,
+          "planner3": 0.03613
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 6.821321999999999,
+        "budget": 44,
+        "screen_agents": {
+          "uniform": 0.13184,
+          "anti_repeat": 0.09082,
+          "local": 0.28125,
+          "planner3": 0.87012
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 3.300724,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.00391,
+          "anti_repeat": 0.00098,
+          "local": 0.04102,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 4.282302666666666,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.10059,
+          "anti_repeat": 0.10742,
+          "local": 0.58008,
+          "planner3": 0.18457
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 4.244245333333334,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.1123,
+          "anti_repeat": 0.08691,
+          "local": 0.61328,
+          "planner3": 0.17188
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 3.795526666666667,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.10156,
+          "anti_repeat": 0.08398,
+          "local": 0.60938,
+          "planner3": 0.03906
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 3.4170773333333333,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.0166,
+          "anti_repeat": 0.01074,
+          "local": 0.05078,
+          "planner3": 0.20605
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 2.5493133333333335,
+        "budget": 45,
+        "screen_agents": {
+          "uniform": 0.00977,
+          "anti_repeat": 0.00293,
+          "local": 0.06738,
+          "planner3": 0.00586
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 96,
+    "new_budget": 40,
+    "baseline_model": {
+      "L": 7,
+      "state_count": 677,
+      "max_recovery": 22,
+      "p90_recovery": 18.0,
+      "path": "SENENNW",
+      "decision_points": 7,
+      "deflections": 2,
+      "p1_stops": 2,
+      "cells": 10,
+      "initial_safe": 4,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        11,
+        7,
+        11,
+        13
+      ]
+    },
+    "selected_model": {
+      "L": 8,
+      "state_count": 142,
+      "max_recovery": 16,
+      "p90_recovery": 13.0,
+      "path": "NSENENNW",
+      "decision_points": 8,
+      "deflections": 2,
+      "p1_stops": 2,
+      "cells": 13,
+      "initial_safe": 4,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        12,
+        14,
+        10,
+        8
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 264,
+        "trials": 1024,
+        "rate": 0.25781,
+        "winner_glides_q50_q90": [
+          43,
+          83
+        ],
+        "glides_cap": 96
+      },
+      "anti_repeat": {
+        "won": 206,
+        "trials": 1024,
+        "rate": 0.20117,
+        "winner_glides_q50_q90": [
+          43,
+          85
+        ],
+        "glides_cap": 96
+      },
+      "local": {
+        "won": 770,
+        "trials": 1024,
+        "rate": 0.75195,
+        "winner_glides_q50_q90": [
+          17,
+          61
+        ],
+        "glides_cap": 96
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 96
+      },
+      "planner3": {
+        "won": 70,
+        "trials": 1024,
+        "rate": 0.06836,
+        "winner_glides_q50_q90": [
+          41,
+          65
+        ],
+        "glides_cap": 96
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          7,
+          7
+        ],
+        "glides_cap": 96
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 99,
+        "trials": 1024,
+        "rate": 0.09668,
+        "winner_glides_q50_q90": [
+          26,
+          38
+        ],
+        "glides_cap": 40
+      },
+      "anti_repeat": {
+        "won": 72,
+        "trials": 1024,
+        "rate": 0.07031,
+        "winner_glides_q50_q90": [
+          28,
+          38
+        ],
+        "glides_cap": 40
+      },
+      "local": {
+        "won": 744,
+        "trials": 1024,
+        "rate": 0.72656,
+        "winner_glides_q50_q90": [
+          16,
+          34
+        ],
+        "glides_cap": 40
+      },
+      "goal_chasing": {
+        "won": 974,
+        "trials": 1024,
+        "rate": 0.95117,
+        "winner_glides_q50_q90": [
+          18,
+          30
+        ],
+        "glides_cap": 40
+      },
+      "planner3": {
+        "won": 970,
+        "trials": 1024,
+        "rate": 0.94727,
+        "winner_glides_q50_q90": [
+          32,
+          34
+        ],
+        "glides_cap": 40
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          8,
+          8
+        ],
+        "glides_cap": 40
+      }
+    }
+  },
+  {
+    "id": "07B",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 5.814366000000001,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.24219,
+          "anti_repeat": 0.20215,
+          "local": 0.22363,
+          "planner3": 0.43457
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 6.422473999999999,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.19043,
+          "anti_repeat": 0.12402,
+          "local": 0.4873,
+          "planner3": 0.74219
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 6.166272,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.27637,
+          "anti_repeat": 0.22168,
+          "local": 0.41211,
+          "planner3": 0.71484
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 7.678476,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.18359,
+          "anti_repeat": 0.11035,
+          "local": 0.51172,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 3.939096,
+        "budget": 46,
+        "screen_agents": {
+          "uniform": 0.18555,
+          "anti_repeat": 0.10742,
+          "local": 0.50879,
+          "planner3": 0.08594
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 5.548212,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.15918,
+          "anti_repeat": 0.10059,
+          "local": 0.46973,
+          "planner3": 0.55078
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 4.496628,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.42969,
+          "anti_repeat": 0.38672,
+          "local": 0.49707,
+          "planner3": 0.71387
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 4.850172000000001,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.26758,
+          "anti_repeat": 0.23438,
+          "local": 0.30078,
+          "planner3": 0.65918
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 2.615316,
+        "budget": 44,
+        "screen_agents": {
+          "uniform": 0.32031,
+          "anti_repeat": 0.24121,
+          "local": 0.24512,
+          "planner3": 0.17285
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 4.239138,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.38184,
+          "anti_repeat": 0.35156,
+          "local": 0.48145,
+          "planner3": 0.75098
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 3.4698420000000003,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.21777,
+          "anti_repeat": 0.18945,
+          "local": 0.32715,
+          "planner3": 0.39062
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 3.567948,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.32324,
+          "anti_repeat": 0.32129,
+          "local": 0.45117,
+          "planner3": 0.55762
+        }
+      }
+    ],
+    "chosen_screen_rank": 4,
+    "baseline_budget": 96,
+    "new_budget": 40,
+    "baseline_model": {
+      "L": 10,
+      "state_count": 662,
+      "max_recovery": 18,
+      "p90_recovery": 14.0,
+      "path": "WNEESSSSSE",
+      "decision_points": 10,
+      "deflections": 2,
+      "p1_stops": 6,
+      "cells": 12,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        16,
+        16,
+        10
+      ]
+    },
+    "selected_model": {
+      "L": 9,
+      "state_count": 384,
+      "max_recovery": 18,
+      "p90_recovery": 14.0,
+      "path": "SWEWESESE",
+      "decision_points": 9,
+      "deflections": 1,
+      "p1_stops": 2,
+      "cells": 18,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        9,
+        9
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 458,
+        "trials": 1024,
+        "rate": 0.44727,
+        "winner_glides_q50_q90": [
+          44,
+          86
+        ],
+        "glides_cap": 96
+      },
+      "anti_repeat": {
+        "won": 371,
+        "trials": 1024,
+        "rate": 0.3623,
+        "winner_glides_q50_q90": [
+          45,
+          86
+        ],
+        "glides_cap": 96
+      },
+      "local": {
+        "won": 504,
+        "trials": 1024,
+        "rate": 0.49219,
+        "winner_glides_q50_q90": [
+          48,
+          86
+        ],
+        "glides_cap": 96
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 96
+      },
+      "planner3": {
+        "won": 675,
+        "trials": 1024,
+        "rate": 0.65918,
+        "winner_glides_q50_q90": [
+          34,
+          84
+        ],
+        "glides_cap": 96
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          10,
+          10
+        ],
+        "glides_cap": 96
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 154,
+        "trials": 1024,
+        "rate": 0.15039,
+        "winner_glides_q50_q90": [
+          25,
+          37
+        ],
+        "glides_cap": 40
+      },
+      "anti_repeat": {
+        "won": 84,
+        "trials": 1024,
+        "rate": 0.08203,
+        "winner_glides_q50_q90": [
+          27,
+          37
+        ],
+        "glides_cap": 40
+      },
+      "local": {
+        "won": 519,
+        "trials": 1024,
+        "rate": 0.50684,
+        "winner_glides_q50_q90": [
+          13,
+          33
+        ],
+        "glides_cap": 40
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 40
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          9,
+          9
+        ],
+        "glides_cap": 40
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          9,
+          9
+        ],
+        "glides_cap": 40
+      }
+    }
+  },
+  {
+    "id": "08",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 10.213068666666667,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.24121,
+          "anti_repeat": 0.26367,
+          "local": 0.96289,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 8.915047333333334,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.32812,
+          "anti_repeat": 0.32227,
+          "local": 0.90527,
+          "planner3": 0.95898
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 8.609232,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.27051,
+          "anti_repeat": 0.31152,
+          "local": 0.93262,
+          "planner3": 0.91406
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 8.46046,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.3457,
+          "anti_repeat": 0.37598,
+          "local": 0.9707,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 8.392000000000001,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.31934,
+          "anti_repeat": 0.32422,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 8.435606,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.27344,
+          "anti_repeat": 0.24805,
+          "local": 0.86523,
+          "planner3": 0.98047
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 7.8314,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.38672,
+          "anti_repeat": 0.40234,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 7.204066666666667,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.42676,
+          "anti_repeat": 0.4209,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 6.091499999999999,
+        "budget": 33,
+        "screen_agents": {
+          "uniform": 0.53613,
+          "anti_repeat": 0.55566,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 6.475663333333333,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.27246,
+          "anti_repeat": 0.25391,
+          "local": 0.92383,
+          "planner3": 0.98926
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 6.205881333333333,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.17383,
+          "anti_repeat": 0.21289,
+          "local": 0.80664,
+          "planner3": 0.97461
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 3.3208666666666673,
+        "budget": 33,
+        "screen_agents": {
+          "uniform": 0.6543,
+          "anti_repeat": 0.7168,
+          "local": 1.0,
+          "planner3": 1.0
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 72,
+    "new_budget": 36,
+    "baseline_model": {
+      "L": 9,
+      "state_count": 342,
+      "max_recovery": 13,
+      "p90_recovery": 10.0,
+      "path": "NWESWEWWN",
+      "decision_points": 9,
+      "deflections": 1,
+      "p1_stops": 4,
+      "cells": 18,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        11,
+        9
+      ]
+    },
+    "selected_model": {
+      "L": 10,
+      "state_count": 270,
+      "max_recovery": 13,
+      "p90_recovery": 11.0,
+      "path": "EWEENWEWWN",
+      "decision_points": 10,
+      "deflections": 2,
+      "p1_stops": 4,
+      "cells": 31,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        10,
+        10
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 726,
+        "trials": 1024,
+        "rate": 0.70898,
+        "winner_glides_q50_q90": [
+          34,
+          61
+        ],
+        "glides_cap": 72
+      },
+      "anti_repeat": {
+        "won": 724,
+        "trials": 1024,
+        "rate": 0.70703,
+        "winner_glides_q50_q90": [
+          38,
+          65
+        ],
+        "glides_cap": 72
+      },
+      "local": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          11,
+          15
+        ],
+        "glides_cap": 72
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 72
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          9,
+          9
+        ],
+        "glides_cap": 72
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          9,
+          9
+        ],
+        "glides_cap": 72
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 230,
+        "trials": 1024,
+        "rate": 0.22461,
+        "winner_glides_q50_q90": [
+          20,
+          34
+        ],
+        "glides_cap": 36
+      },
+      "anti_repeat": {
+        "won": 271,
+        "trials": 1024,
+        "rate": 0.26465,
+        "winner_glides_q50_q90": [
+          20,
+          34
+        ],
+        "glides_cap": 36
+      },
+      "local": {
+        "won": 992,
+        "trials": 1024,
+        "rate": 0.96875,
+        "winner_glides_q50_q90": [
+          22,
+          26
+        ],
+        "glides_cap": 36
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 36
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          10,
+          24
+        ],
+        "glides_cap": 36
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          10,
+          10
+        ],
+        "glides_cap": 36
+      }
+    }
+  },
+  {
+    "id": "09",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 10.386249333333332,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.07617,
+          "anti_repeat": 0.07129,
+          "local": 0.40234,
+          "planner3": 0.78809
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 9.283598000000001,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.13379,
+          "anti_repeat": 0.11719,
+          "local": 0.53711,
+          "planner3": 0.67285
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 9.082086666666667,
+        "budget": 34,
+        "screen_agents": {
+          "uniform": 0.05859,
+          "anti_repeat": 0.05957,
+          "local": 0.37598,
+          "planner3": 0.78516
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 8.020601333333333,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.12988,
+          "anti_repeat": 0.0918,
+          "local": 0.50586,
+          "planner3": 0.5918
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 9.106498666666665,
+        "budget": 34,
+        "screen_agents": {
+          "uniform": 0.05371,
+          "anti_repeat": 0.0625,
+          "local": 0.42383,
+          "planner3": 0.83203
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 8.889991333333333,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.21875,
+          "anti_repeat": 0.1748,
+          "local": 0.77832,
+          "planner3": 0.99512
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 6.442746666666666,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.0293,
+          "anti_repeat": 0.03027,
+          "local": 0.11035,
+          "planner3": 0.32715
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 5.475105333333333,
+        "budget": 46,
+        "screen_agents": {
+          "uniform": 0.00293,
+          "anti_repeat": 0.00098,
+          "local": 0.00195,
+          "planner3": 0.08887
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 6.902908,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.04004,
+          "anti_repeat": 0.02344,
+          "local": 0.1875,
+          "planner3": 0.48438
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 7.323778000000001,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.04102,
+          "anti_repeat": 0.04199,
+          "local": 0.1084,
+          "planner3": 0.67773
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 5.838356666666667,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.03613,
+          "anti_repeat": 0.0127,
+          "local": 0.06152,
+          "planner3": 0.26074
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 7.746947999999999,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.02832,
+          "anti_repeat": 0.03027,
+          "local": 0.11523,
+          "planner3": 0.79199
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 304,
+    "new_budget": 35,
+    "baseline_model": {
+      "L": 10,
+      "state_count": 1102,
+      "max_recovery": 16,
+      "p90_recovery": 13.0,
+      "path": "WESWENWSEW",
+      "decision_points": 10,
+      "deflections": 0,
+      "p1_stops": 2,
+      "cells": 31,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        10,
+        10
+      ]
+    },
+    "selected_model": {
+      "L": 10,
+      "state_count": 973,
+      "max_recovery": 16,
+      "p90_recovery": 12.0,
+      "path": "WNWWSWESEE",
+      "decision_points": 10,
+      "deflections": 3,
+      "p1_stops": 4,
+      "cells": 10,
+      "initial_safe": 4,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        12,
+        12,
+        10,
+        10
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 209,
+        "trials": 1024,
+        "rate": 0.2041,
+        "winner_glides_q50_q90": [
+          151,
+          271
+        ],
+        "glides_cap": 304
+      },
+      "anti_repeat": {
+        "won": 206,
+        "trials": 1024,
+        "rate": 0.20117,
+        "winner_glides_q50_q90": [
+          142,
+          274
+        ],
+        "glides_cap": 304
+      },
+      "local": {
+        "won": 490,
+        "trials": 1024,
+        "rate": 0.47852,
+        "winner_glides_q50_q90": [
+          130,
+          260
+        ],
+        "glides_cap": 304
+      },
+      "goal_chasing": {
+        "won": 785,
+        "trials": 1024,
+        "rate": 0.7666,
+        "winner_glides_q50_q90": [
+          20,
+          78
+        ],
+        "glides_cap": 304
+      },
+      "planner3": {
+        "won": 1003,
+        "trials": 1024,
+        "rate": 0.97949,
+        "winner_glides_q50_q90": [
+          30,
+          175
+        ],
+        "glides_cap": 304
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          10,
+          10
+        ],
+        "glides_cap": 304
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 99,
+        "trials": 1024,
+        "rate": 0.09668,
+        "winner_glides_q50_q90": [
+          24,
+          34
+        ],
+        "glides_cap": 35
+      },
+      "anti_repeat": {
+        "won": 78,
+        "trials": 1024,
+        "rate": 0.07617,
+        "winner_glides_q50_q90": [
+          24,
+          32
+        ],
+        "glides_cap": 35
+      },
+      "local": {
+        "won": 426,
+        "trials": 1024,
+        "rate": 0.41602,
+        "winner_glides_q50_q90": [
+          24,
+          32
+        ],
+        "glides_cap": 35
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 35
+      },
+      "planner3": {
+        "won": 827,
+        "trials": 1024,
+        "rate": 0.80762,
+        "winner_glides_q50_q90": [
+          22,
+          32
+        ],
+        "glides_cap": 35
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          10,
+          10
+        ],
+        "glides_cap": 35
+      }
+    }
+  },
+  {
+    "id": "10B",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 3.3428960000000005,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.00586,
+          "anti_repeat": 0.00098,
+          "local": 0.03516,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 3.271913999999999,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.00879,
+          "anti_repeat": 0.00488,
+          "local": 0.00977,
+          "planner3": 0.00488
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 3.015205999999999,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.02344,
+          "anti_repeat": 0.02246,
+          "local": 0.00391,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 2.7495460000000005,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.01367,
+          "anti_repeat": 0.00781,
+          "local": 0.02637,
+          "planner3": 0.0
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 2.7642060000000006,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.00781,
+          "anti_repeat": 0.00977,
+          "local": 0.01465,
+          "planner3": 0.00391
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 3.0238779999999994,
+        "budget": 46,
+        "screen_agents": {
+          "uniform": 0.02441,
+          "anti_repeat": 0.01758,
+          "local": 0.08887,
+          "planner3": 0.04492
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 2.3571599999999995,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.01465,
+          "anti_repeat": 0.00586,
+          "local": 0.02734,
+          "planner3": 0.00293
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 2.2855859999999995,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.02539,
+          "anti_repeat": 0.02637,
+          "local": 0.04883,
+          "planner3": 0.03027
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 2.448976,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.01758,
+          "anti_repeat": 0.01465,
+          "local": 0.33496,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 4.27006,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.02148,
+          "anti_repeat": 0.01758,
+          "local": 0.09082,
+          "planner3": 0.24414
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 1.3753000000000002,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00684,
+          "local": 0.0127,
+          "planner3": 0.0
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 4.547296,
+        "budget": 44,
+        "screen_agents": {
+          "uniform": 0.0166,
+          "anti_repeat": 0.01465,
+          "local": 0.1123,
+          "planner3": 0.30371
+        }
+      }
+    ],
+    "chosen_screen_rank": 12,
+    "baseline_budget": 1176,
+    "new_budget": 44,
+    "baseline_model": {
+      "L": 12,
+      "state_count": 1093,
+      "max_recovery": 19,
+      "p90_recovery": 16.0,
+      "path": "WEWESWNWSWNE",
+      "decision_points": 12,
+      "deflections": 1,
+      "p1_stops": 2,
+      "cells": 31,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        14,
+        12
+      ]
+    },
+    "selected_model": {
+      "L": 11,
+      "state_count": 1019,
+      "max_recovery": 26,
+      "p90_recovery": 22.0,
+      "path": "SWNWEWSWSNE",
+      "decision_points": 11,
+      "deflections": 1,
+      "p1_stops": 2,
+      "cells": 34,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        11,
+        11
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 275,
+        "trials": 1024,
+        "rate": 0.26855,
+        "winner_glides_q50_q90": [
+          516,
+          1018
+        ],
+        "glides_cap": 1176
+      },
+      "anti_repeat": {
+        "won": 224,
+        "trials": 1024,
+        "rate": 0.21875,
+        "winner_glides_q50_q90": [
+          584,
+          1074
+        ],
+        "glides_cap": 1176
+      },
+      "local": {
+        "won": 1002,
+        "trials": 1024,
+        "rate": 0.97852,
+        "winner_glides_q50_q90": [
+          250,
+          652
+        ],
+        "glides_cap": 1176
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 1176
+      },
+      "planner3": {
+        "won": 889,
+        "trials": 1024,
+        "rate": 0.86816,
+        "winner_glides_q50_q90": [
+          380,
+          910
+        ],
+        "glides_cap": 1176
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          12,
+          12
+        ],
+        "glides_cap": 1176
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 19,
+        "trials": 1024,
+        "rate": 0.01855,
+        "winner_glides_q50_q90": [
+          21,
+          30
+        ],
+        "glides_cap": 44
+      },
+      "anti_repeat": {
+        "won": 17,
+        "trials": 1024,
+        "rate": 0.0166,
+        "winner_glides_q50_q90": [
+          33,
+          43
+        ],
+        "glides_cap": 44
+      },
+      "local": {
+        "won": 102,
+        "trials": 1024,
+        "rate": 0.09961,
+        "winner_glides_q50_q90": [
+          19,
+          29
+        ],
+        "glides_cap": 44
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 44
+      },
+      "planner3": {
+        "won": 354,
+        "trials": 1024,
+        "rate": 0.3457,
+        "winner_glides_q50_q90": [
+          21,
+          35
+        ],
+        "glides_cap": 44
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          11,
+          11
+        ],
+        "glides_cap": 44
+      }
+    }
+  },
+  {
+    "id": "11B",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 6.15839,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.07031,
+          "anti_repeat": 0.05176,
+          "local": 0.7041,
+          "planner3": 0.06055
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 5.730072666666665,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.06641,
+          "anti_repeat": 0.04688,
+          "local": 0.77148,
+          "planner3": 0.07227
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 7.447965333333334,
+        "budget": 34,
+        "screen_agents": {
+          "uniform": 0.0957,
+          "anti_repeat": 0.08594,
+          "local": 0.5332,
+          "planner3": 0.41992
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 5.275336666666666,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.06641,
+          "anti_repeat": 0.04688,
+          "local": 0.77148,
+          "planner3": 0.07031
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 6.222115333333333,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.03418,
+          "anti_repeat": 0.01855,
+          "local": 0.19824,
+          "planner3": 0.24805
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 3.655572666666666,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.04004,
+          "anti_repeat": 0.02246,
+          "local": 0.53125,
+          "planner3": 0.00391
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 3.074578,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.05762,
+          "anti_repeat": 0.03223,
+          "local": 0.77148,
+          "planner3": 0.04004
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 2.99494,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.0791,
+          "anti_repeat": 0.05566,
+          "local": 0.6582,
+          "planner3": 0.07715
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 3.0430873333333333,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.05566,
+          "anti_repeat": 0.03418,
+          "local": 0.71777,
+          "planner3": 0.06738
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 3.016714666666667,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.06641,
+          "anti_repeat": 0.04004,
+          "local": 0.75293,
+          "planner3": 0.08789
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 2.6098679999999996,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.06348,
+          "anti_repeat": 0.03516,
+          "local": 0.78516,
+          "planner3": 0.06445
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 4.473076666666667,
+        "budget": 34,
+        "screen_agents": {
+          "uniform": 0.09766,
+          "anti_repeat": 0.05859,
+          "local": 0.58398,
+          "planner3": 0.34961
+        }
+      }
+    ],
+    "chosen_screen_rank": 3,
+    "baseline_budget": 144,
+    "new_budget": 34,
+    "baseline_model": {
+      "L": 12,
+      "state_count": 359,
+      "max_recovery": 17,
+      "p90_recovery": 14.199999999999989,
+      "path": "NWESENWNSSEN",
+      "decision_points": 12,
+      "deflections": 2,
+      "p1_stops": 2,
+      "cells": 29,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        16,
+        16,
+        12
+      ]
+    },
+    "selected_model": {
+      "L": 12,
+      "state_count": 370,
+      "max_recovery": 14,
+      "p90_recovery": 11.0,
+      "path": "EWEWEWNSNESE",
+      "decision_points": 12,
+      "deflections": 1,
+      "p1_stops": 2,
+      "cells": 33,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        12,
+        12
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 255,
+        "trials": 1024,
+        "rate": 0.24902,
+        "winner_glides_q50_q90": [
+          77,
+          128
+        ],
+        "glides_cap": 144
+      },
+      "anti_repeat": {
+        "won": 181,
+        "trials": 1024,
+        "rate": 0.17676,
+        "winner_glides_q50_q90": [
+          80,
+          131
+        ],
+        "glides_cap": 144
+      },
+      "local": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          28,
+          64
+        ],
+        "glides_cap": 144
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 144
+      },
+      "planner3": {
+        "won": 848,
+        "trials": 1024,
+        "rate": 0.82812,
+        "winner_glides_q50_q90": [
+          96,
+          134
+        ],
+        "glides_cap": 144
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          12,
+          12
+        ],
+        "glides_cap": 144
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 114,
+        "trials": 1024,
+        "rate": 0.11133,
+        "winner_glides_q50_q90": [
+          22,
+          32
+        ],
+        "glides_cap": 34
+      },
+      "anti_repeat": {
+        "won": 95,
+        "trials": 1024,
+        "rate": 0.09277,
+        "winner_glides_q50_q90": [
+          22,
+          32
+        ],
+        "glides_cap": 34
+      },
+      "local": {
+        "won": 532,
+        "trials": 1024,
+        "rate": 0.51953,
+        "winner_glides_q50_q90": [
+          20,
+          30
+        ],
+        "glides_cap": 34
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 34
+      },
+      "planner3": {
+        "won": 418,
+        "trials": 1024,
+        "rate": 0.4082,
+        "winner_glides_q50_q90": [
+          22,
+          32
+        ],
+        "glides_cap": 34
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          12,
+          12
+        ],
+        "glides_cap": 34
+      }
+    }
+  },
+  {
+    "id": "12",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 10.447350666666667,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.0332,
+          "anti_repeat": 0.02832,
+          "local": 0.6543,
+          "planner3": 0.80664
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 10.170168,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.08203,
+          "anti_repeat": 0.10742,
+          "local": 0.57422,
+          "planner3": 0.97852
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 5.498479333333334,
+        "budget": 38,
+        "screen_agents": {
+          "uniform": 0.0332,
+          "anti_repeat": 0.04688,
+          "local": 0.11719,
+          "planner3": 0.10059
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 11.089798666666669,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.02832,
+          "anti_repeat": 0.03125,
+          "local": 0.77734,
+          "planner3": 0.99805
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 10.324984666666667,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.04688,
+          "anti_repeat": 0.03906,
+          "local": 0.72559,
+          "planner3": 0.93066
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 9.178120666666667,
+        "budget": 35,
+        "screen_agents": {
+          "uniform": 0.04688,
+          "anti_repeat": 0.06543,
+          "local": 0.43457,
+          "planner3": 0.80078
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 8.12426,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.08984,
+          "anti_repeat": 0.13477,
+          "local": 0.31934,
+          "planner3": 0.74023
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 8.733135333333333,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.03613,
+          "anti_repeat": 0.03027,
+          "local": 0.53613,
+          "planner3": 0.62988
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 8.289086,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.05957,
+          "anti_repeat": 0.06055,
+          "local": 0.50977,
+          "planner3": 0.61035
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 8.69269,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.03711,
+          "anti_repeat": 0.03906,
+          "local": 0.52051,
+          "planner3": 0.70312
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 8.638405333333333,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.02637,
+          "anti_repeat": 0.03223,
+          "local": 0.50586,
+          "planner3": 0.72559
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 6.808315999999999,
+        "budget": 36,
+        "screen_agents": {
+          "uniform": 0.08398,
+          "anti_repeat": 0.10742,
+          "local": 0.35742,
+          "planner3": 0.5166
+        }
+      }
+    ],
+    "chosen_screen_rank": 4,
+    "baseline_budget": 128,
+    "new_budget": 36,
+    "baseline_model": {
+      "L": 13,
+      "state_count": 738,
+      "max_recovery": 19,
+      "p90_recovery": 16.0,
+      "path": "WNNNEEEESWENW",
+      "decision_points": 10,
+      "deflections": 2,
+      "p1_stops": 7,
+      "cells": 24,
+      "initial_safe": 4,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        20,
+        20,
+        13,
+        20
+      ]
+    },
+    "selected_model": {
+      "L": 13,
+      "state_count": 544,
+      "max_recovery": 19,
+      "p90_recovery": 15.0,
+      "path": "ESWNEESWEWENW",
+      "decision_points": 13,
+      "deflections": 2,
+      "p1_stops": 3,
+      "cells": 39,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        13,
+        13
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 235,
+        "trials": 1024,
+        "rate": 0.22949,
+        "winner_glides_q50_q90": [
+          69,
+          113
+        ],
+        "glides_cap": 128
+      },
+      "anti_repeat": {
+        "won": 310,
+        "trials": 1024,
+        "rate": 0.30273,
+        "winner_glides_q50_q90": [
+          65,
+          111
+        ],
+        "glides_cap": 128
+      },
+      "local": {
+        "won": 884,
+        "trials": 1024,
+        "rate": 0.86328,
+        "winner_glides_q50_q90": [
+          61,
+          107
+        ],
+        "glides_cap": 128
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 128
+      },
+      "planner3": {
+        "won": 1021,
+        "trials": 1024,
+        "rate": 0.99707,
+        "winner_glides_q50_q90": [
+          37,
+          85
+        ],
+        "glides_cap": 128
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          13,
+          13
+        ],
+        "glides_cap": 128
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 41,
+        "trials": 1024,
+        "rate": 0.04004,
+        "winner_glides_q50_q90": [
+          25,
+          33
+        ],
+        "glides_cap": 36
+      },
+      "anti_repeat": {
+        "won": 33,
+        "trials": 1024,
+        "rate": 0.03223,
+        "winner_glides_q50_q90": [
+          28,
+          34
+        ],
+        "glides_cap": 36
+      },
+      "local": {
+        "won": 818,
+        "trials": 1024,
+        "rate": 0.79883,
+        "winner_glides_q50_q90": [
+          16,
+          23
+        ],
+        "glides_cap": 36
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 36
+      },
+      "planner3": {
+        "won": 1021,
+        "trials": 1024,
+        "rate": 0.99707,
+        "winner_glides_q50_q90": [
+          15,
+          15
+        ],
+        "glides_cap": 36
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          13,
+          13
+        ],
+        "glides_cap": 36
+      }
+    }
+  },
+  {
+    "id": "13",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 7.413429999999998,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00391,
+          "anti_repeat": 0.00195,
+          "local": 0.08105,
+          "planner3": 0.4209
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 6.266996,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.00684,
+          "anti_repeat": 0.01172,
+          "local": 0.08398,
+          "planner3": 0.39062
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 5.793731999999999,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.00781,
+          "anti_repeat": 0.00488,
+          "local": 0.08789,
+          "planner3": 0.33105
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 5.16681,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.01074,
+          "anti_repeat": 0.00879,
+          "local": 0.10938,
+          "planner3": 0.55566
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 6.89333,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.04688,
+          "anti_repeat": 0.05859,
+          "local": 1.0,
+          "planner3": 0.7373
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 4.611946,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00488,
+          "anti_repeat": 0.00098,
+          "local": 0.06641,
+          "planner3": 0.45703
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 4.09526,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.00684,
+          "anti_repeat": 0.01172,
+          "local": 0.13184,
+          "planner3": 0.31543
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 4.242898,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.01172,
+          "anti_repeat": 0.01562,
+          "local": 0.25879,
+          "planner3": 0.41016
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 3.594216,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00781,
+          "anti_repeat": 0.00977,
+          "local": 0.10352,
+          "planner3": 0.33105
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 4.2537139999999996,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00488,
+          "anti_repeat": 0.00684,
+          "local": 0.13281,
+          "planner3": 0.52246
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 3.295624,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00391,
+          "anti_repeat": 0.00879,
+          "local": 0.10742,
+          "planner3": 0.35938
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 4.547966000000001,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.01074,
+          "anti_repeat": 0.00977,
+          "local": 0.15918,
+          "planner3": 0.69922
+        }
+      }
+    ],
+    "chosen_screen_rank": 1,
+    "baseline_budget": 280,
+    "new_budget": 42,
+    "baseline_model": {
+      "L": 16,
+      "state_count": 1137,
+      "max_recovery": 24,
+      "p90_recovery": 18.399999999999977,
+      "path": "SENWNESSSSSWWNEW",
+      "decision_points": 16,
+      "deflections": 1,
+      "p1_stops": 8,
+      "cells": 28,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        16,
+        18
+      ]
+    },
+    "selected_model": {
+      "L": 14,
+      "state_count": 1021,
+      "max_recovery": 24,
+      "p90_recovery": 19.0,
+      "path": "SWNESWENSWWNEW",
+      "decision_points": 14,
+      "deflections": 2,
+      "p1_stops": 4,
+      "cells": 34,
+      "initial_safe": 2,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        14,
+        22
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 68,
+        "trials": 1024,
+        "rate": 0.06641,
+        "winner_glides_q50_q90": [
+          166,
+          256
+        ],
+        "glides_cap": 280
+      },
+      "anti_repeat": {
+        "won": 73,
+        "trials": 1024,
+        "rate": 0.07129,
+        "winner_glides_q50_q90": [
+          150,
+          255
+        ],
+        "glides_cap": 280
+      },
+      "local": {
+        "won": 920,
+        "trials": 1024,
+        "rate": 0.89844,
+        "winner_glides_q50_q90": [
+          116,
+          214
+        ],
+        "glides_cap": 280
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 280
+      },
+      "planner3": {
+        "won": 1023,
+        "trials": 1024,
+        "rate": 0.99902,
+        "winner_glides_q50_q90": [
+          28,
+          129
+        ],
+        "glides_cap": 280
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          16,
+          16
+        ],
+        "glides_cap": 280
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 3,
+        "trials": 1024,
+        "rate": 0.00293,
+        "winner_glides_q50_q90": [
+          28,
+          36
+        ],
+        "glides_cap": 42
+      },
+      "anti_repeat": {
+        "won": 4,
+        "trials": 1024,
+        "rate": 0.00391,
+        "winner_glides_q50_q90": [
+          29,
+          35
+        ],
+        "glides_cap": 42
+      },
+      "local": {
+        "won": 84,
+        "trials": 1024,
+        "rate": 0.08203,
+        "winner_glides_q50_q90": [
+          36,
+          40
+        ],
+        "glides_cap": 42
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 42
+      },
+      "planner3": {
+        "won": 435,
+        "trials": 1024,
+        "rate": 0.4248,
+        "winner_glides_q50_q90": [
+          34,
+          40
+        ],
+        "glides_cap": 42
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          14,
+          14
+        ],
+        "glides_cap": 42
+      }
+    }
+  },
+  {
+    "id": "14B",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 5.238277999999999,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.0332,
+          "anti_repeat": 0.0166,
+          "local": 0.10449,
+          "planner3": 0.00781
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 5.6619666666666655,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.0127,
+          "local": 0.07422,
+          "planner3": 0.08594
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 4.711099333333333,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00488,
+          "anti_repeat": 0.00195,
+          "local": 0.07031,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 7.735091333333332,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.00488,
+          "anti_repeat": 0.00195,
+          "local": 0.00977,
+          "planner3": 0.33887
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 7.396973333333333,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.00391,
+          "anti_repeat": 0.00391,
+          "local": 0.0332,
+          "planner3": 0.2627
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 4.356295333333334,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00098,
+          "local": 0.02539,
+          "planner3": 0.00195
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 7.4044566666666665,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00391,
+          "local": 0.03613,
+          "planner3": 0.31641
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 7.3636773333333325,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.00293,
+          "anti_repeat": 0.00684,
+          "local": 0.04492,
+          "planner3": 0.31348
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 4.182579999999999,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00195,
+          "local": 0.02344,
+          "planner3": 0.00293
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 4.398790666666666,
+        "budget": 43,
+        "screen_agents": {
+          "uniform": 0.00879,
+          "anti_repeat": 0.00781,
+          "local": 0.18262,
+          "planner3": 0.00488
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 3.802212666666666,
+        "budget": 39,
+        "screen_agents": {
+          "uniform": 0.00293,
+          "anti_repeat": 0.00488,
+          "local": 0.00977,
+          "planner3": 0.0293
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 3.1533066666666665,
+        "budget": 40,
+        "screen_agents": {
+          "uniform": 0.00293,
+          "anti_repeat": 0.00098,
+          "local": 0.01758,
+          "planner3": 0.08301
+        }
+      }
+    ],
+    "chosen_screen_rank": 4,
+    "baseline_budget": 208,
+    "new_budget": 47,
+    "baseline_model": {
+      "L": 15,
+      "state_count": 1130,
+      "max_recovery": 25,
+      "p90_recovery": 21.0,
+      "path": "SEWSEEENNWESWNW",
+      "decision_points": 15,
+      "deflections": 2,
+      "p1_stops": 5,
+      "cells": 33,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        15,
+        15,
+        15
+      ]
+    },
+    "selected_model": {
+      "L": 15,
+      "state_count": 1228,
+      "max_recovery": 25,
+      "p90_recovery": 21.0,
+      "path": "EWNWSEENNWESWNW",
+      "decision_points": 15,
+      "deflections": 2,
+      "p1_stops": 4,
+      "cells": 35,
+      "initial_safe": 3,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        15,
+        15,
+        15
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 39,
+        "trials": 1024,
+        "rate": 0.03809,
+        "winner_glides_q50_q90": [
+          98,
+          182
+        ],
+        "glides_cap": 208
+      },
+      "anti_repeat": {
+        "won": 43,
+        "trials": 1024,
+        "rate": 0.04199,
+        "winner_glides_q50_q90": [
+          121,
+          195
+        ],
+        "glides_cap": 208
+      },
+      "local": {
+        "won": 664,
+        "trials": 1024,
+        "rate": 0.64844,
+        "winner_glides_q50_q90": [
+          115,
+          187
+        ],
+        "glides_cap": 208
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 208
+      },
+      "planner3": {
+        "won": 742,
+        "trials": 1024,
+        "rate": 0.72461,
+        "winner_glides_q50_q90": [
+          155,
+          197
+        ],
+        "glides_cap": 208
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          15,
+          15
+        ],
+        "glides_cap": 208
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 4,
+        "trials": 1024,
+        "rate": 0.00391,
+        "winner_glides_q50_q90": [
+          37,
+          44
+        ],
+        "glides_cap": 47
+      },
+      "anti_repeat": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 47
+      },
+      "local": {
+        "won": 10,
+        "trials": 1024,
+        "rate": 0.00977,
+        "winner_glides_q50_q90": [
+          41,
+          43
+        ],
+        "glides_cap": 47
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 47
+      },
+      "planner3": {
+        "won": 322,
+        "trials": 1024,
+        "rate": 0.31445,
+        "winner_glides_q50_q90": [
+          37,
+          45
+        ],
+        "glides_cap": 47
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          15,
+          15
+        ],
+        "glides_cap": 47
+      }
+    }
+  },
+  {
+    "id": "15B",
+    "tested_finalists": [
+      {
+        "screen_rank": 1,
+        "score": 5.082316666666666,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00488,
+          "local": 0.07324,
+          "planner3": 0.00293
+        }
+      },
+      {
+        "screen_rank": 2,
+        "score": 5.056823333333333,
+        "budget": 42,
+        "screen_agents": {
+          "uniform": 0.00098,
+          "anti_repeat": 0.00098,
+          "local": 0.06543,
+          "planner3": 0.00391
+        }
+      },
+      {
+        "screen_rank": 3,
+        "score": 4.415237333333333,
+        "budget": 48,
+        "screen_agents": {
+          "uniform": 0.00098,
+          "anti_repeat": 0.00098,
+          "local": 0.00586,
+          "planner3": 0.00781
+        }
+      },
+      {
+        "screen_rank": 4,
+        "score": 4.646922,
+        "budget": 50,
+        "screen_agents": {
+          "uniform": 0.00195,
+          "anti_repeat": 0.00195,
+          "local": 0.06055,
+          "planner3": 0.06152
+        }
+      },
+      {
+        "screen_rank": 5,
+        "score": 5.929502666666667,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.00098,
+          "anti_repeat": 0.0,
+          "local": 0.02148,
+          "planner3": 0.18262
+        }
+      },
+      {
+        "screen_rank": 6,
+        "score": 7.876441333333333,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.00391,
+          "anti_repeat": 0.0,
+          "local": 0.05371,
+          "planner3": 0.5752
+        }
+      },
+      {
+        "screen_rank": 7,
+        "score": 5.272883999999999,
+        "budget": 50,
+        "screen_agents": {
+          "uniform": 0.0,
+          "anti_repeat": 0.0,
+          "local": 0.00684,
+          "planner3": 0.13867
+        }
+      },
+      {
+        "screen_rank": 8,
+        "score": 7.254848666666666,
+        "budget": 49,
+        "screen_agents": {
+          "uniform": 0.01367,
+          "anti_repeat": 0.00684,
+          "local": 0.24316,
+          "planner3": 0.58594
+        }
+      },
+      {
+        "screen_rank": 9,
+        "score": 7.408553333333333,
+        "budget": 37,
+        "screen_agents": {
+          "uniform": 0.02734,
+          "anti_repeat": 0.02637,
+          "local": 0.19727,
+          "planner3": 0.71484
+        }
+      },
+      {
+        "screen_rank": 10,
+        "score": 3.8789153333333326,
+        "budget": 52,
+        "screen_agents": {
+          "uniform": 0.00098,
+          "anti_repeat": 0.00293,
+          "local": 0.02148,
+          "planner3": 0.10938
+        }
+      },
+      {
+        "screen_rank": 11,
+        "score": 2.1565986666666666,
+        "budget": 41,
+        "screen_agents": {
+          "uniform": 0.00293,
+          "anti_repeat": 0.0,
+          "local": 0.03613,
+          "planner3": 0.00098
+        }
+      },
+      {
+        "screen_rank": 12,
+        "score": 5.20953,
+        "budget": 47,
+        "screen_agents": {
+          "uniform": 0.00684,
+          "anti_repeat": 0.00684,
+          "local": 0.17383,
+          "planner3": 0.30371
+        }
+      }
+    ],
+    "chosen_screen_rank": 6,
+    "baseline_budget": 2848,
+    "new_budget": 49,
+    "baseline_model": {
+      "L": 16,
+      "state_count": 1288,
+      "max_recovery": 27,
+      "p90_recovery": 22.0,
+      "path": "NESWNWSEWEWENENW",
+      "decision_points": 14,
+      "deflections": 3,
+      "p1_stops": 3,
+      "cells": 47,
+      "initial_safe": 3,
+      "initial_fatal": 1,
+      "first_branch_lengths": [
+        20,
+        20,
+        16
+      ]
+    },
+    "selected_model": {
+      "L": 16,
+      "state_count": 1103,
+      "max_recovery": 30,
+      "p90_recovery": 26.0,
+      "path": "NSWWEWEWENESWSWN",
+      "decision_points": 15,
+      "deflections": 3,
+      "p1_stops": 2,
+      "cells": 36,
+      "initial_safe": 1,
+      "initial_fatal": 0,
+      "first_branch_lengths": [
+        16
+      ]
+    },
+    "baseline_agents": {
+      "uniform": {
+        "won": 86,
+        "trials": 1024,
+        "rate": 0.08398,
+        "winner_glides_q50_q90": [
+          1280,
+          2540
+        ],
+        "glides_cap": 2848
+      },
+      "anti_repeat": {
+        "won": 113,
+        "trials": 1024,
+        "rate": 0.11035,
+        "winner_glides_q50_q90": [
+          1457,
+          2566
+        ],
+        "glides_cap": 2848
+      },
+      "local": {
+        "won": 906,
+        "trials": 1024,
+        "rate": 0.88477,
+        "winner_glides_q50_q90": [
+          347,
+          1843
+        ],
+        "glides_cap": 2848
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 2848
+      },
+      "planner3": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          91,
+          299
+        ],
+        "glides_cap": 2848
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          16,
+          16
+        ],
+        "glides_cap": 2848
+      }
+    },
+    "new_agents": {
+      "uniform": {
+        "won": 2,
+        "trials": 1024,
+        "rate": 0.00195,
+        "winner_glides_q50_q90": [
+          38,
+          43
+        ],
+        "glides_cap": 49
+      },
+      "anti_repeat": {
+        "won": 1,
+        "trials": 1024,
+        "rate": 0.00098,
+        "winner_glides_q50_q90": [
+          28,
+          28
+        ],
+        "glides_cap": 49
+      },
+      "local": {
+        "won": 52,
+        "trials": 1024,
+        "rate": 0.05078,
+        "winner_glides_q50_q90": [
+          44,
+          48
+        ],
+        "glides_cap": 49
+      },
+      "goal_chasing": {
+        "won": 0,
+        "trials": 1024,
+        "rate": 0.0,
+        "winner_glides_q50_q90": null,
+        "glides_cap": 49
+      },
+      "planner3": {
+        "won": 575,
+        "trials": 1024,
+        "rate": 0.56152,
+        "winner_glides_q50_q90": [
+          42,
+          47
+        ],
+        "glides_cap": 49
+      },
+      "optimal": {
+        "won": 1024,
+        "trials": 1024,
+        "rate": 1.0,
+        "winner_glides_q50_q90": [
+          16,
+          16
+        ],
+        "glides_cap": 49
+      }
+    }
+  }
+]

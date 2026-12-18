@@ -1033,8 +1033,8 @@ BudgetThresholdHit:
  sta cueInfo
  rts
 
-BudgetLoTable: byte 64,0,128,168,224,96,96,72,48,152,144,128,24,208,32
-BudgetHiTable: byte 0,3,0,0,0,0,0,0,1,4,0,0,1,0,11
+BudgetLoTable: byte $28,$31,$29,$23,$24,$28,$28,$24,$23,$2c,$22,$24,$2a,$2f,$31
+BudgetHiTable: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
 BudgetPriority:
  lda cueState
  cmp #$40
