@@ -1,0 +1,536 @@
+{
+  "rom_sha256": "539c70493385bbf00a5282860c4cd5fa7369a907d03b6e9cdb0ea99897cdf26f",
+  "stella": {
+    "rom_sha256": "539c70493385bbf00a5282860c4cd5fa7369a907d03b6e9cdb0ea99897cdf26f",
+    "tape_sha256": "1dac5e365361902006d643732df6619ce38d4af8a7eb79fe4c0a12cc7216adab",
+    "rooms": [
+      {
+        "room": 1,
+        "start_frame": 31,
+        "win_frame": 192,
+        "directions": "SNW",
+        "remaining": 37
+      },
+      {
+        "room": 2,
+        "start_frame": 216,
+        "win_frame": 404,
+        "directions": "SESN",
+        "remaining": 45
+      },
+      {
+        "room": 3,
+        "start_frame": 428,
+        "win_frame": 599,
+        "directions": "NSSSW",
+        "remaining": 36
+      },
+      {
+        "room": 4,
+        "start_frame": 623,
+        "win_frame": 861,
+        "directions": "ENWWWS",
+        "remaining": 29
+      },
+      {
+        "room": 5,
+        "start_frame": 885,
+        "win_frame": 1122,
+        "directions": "SESWNEN",
+        "remaining": 29
+      },
+      {
+        "room": 6,
+        "start_frame": 1146,
+        "win_frame": 1414,
+        "directions": "NSENENNW",
+        "remaining": 32
+      },
+      {
+        "room": 7,
+        "start_frame": 1438,
+        "win_frame": 1725,
+        "directions": "SWEWESESE",
+        "remaining": 31
+      },
+      {
+        "room": 8,
+        "start_frame": 1749,
+        "win_frame": 2107,
+        "directions": "EWEENWEWWN",
+        "remaining": 26
+      },
+      {
+        "room": 9,
+        "start_frame": 2131,
+        "win_frame": 2405,
+        "directions": "WNWWSWESEE",
+        "remaining": 25
+      },
+      {
+        "room": 10,
+        "start_frame": 2429,
+        "win_frame": 2870,
+        "directions": "SWNWEWSWSNE",
+        "remaining": 33
+      },
+      {
+        "room": 11,
+        "start_frame": 2894,
+        "win_frame": 3372,
+        "directions": "EWEWEWNSNESE",
+        "remaining": 22
+      },
+      {
+        "room": 12,
+        "start_frame": 3396,
+        "win_frame": 3909,
+        "directions": "ESWNEESWEWENW",
+        "remaining": 23
+      },
+      {
+        "room": 13,
+        "start_frame": 3933,
+        "win_frame": 4479,
+        "directions": "SWNESWENSWWNEW",
+        "remaining": 28
+      },
+      {
+        "room": 14,
+        "start_frame": 4503,
+        "win_frame": 5050,
+        "directions": "EWNWSEENNWESWNW",
+        "remaining": 32
+      },
+      {
+        "room": 15,
+        "start_frame": 5074,
+        "win_frame": 5632,
+        "directions": "NSWWEWEWENESWSWN",
+        "remaining": 33
+      }
+    ],
+    "frames": 6933,
+    "raster": {
+      "37": 1,
+      "262": 6932
+    },
+    "modes": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        8,
+        3,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        157,
+        5,
+        0
+      ],
+      [
+        187,
+        6,
+        0
+      ],
+      [
+        196,
+        0,
+        1
+      ],
+      [
+        369,
+        5,
+        1
+      ],
+      [
+        399,
+        6,
+        1
+      ],
+      [
+        408,
+        0,
+        2
+      ],
+      [
+        564,
+        5,
+        2
+      ],
+      [
+        594,
+        6,
+        2
+      ],
+      [
+        603,
+        0,
+        3
+      ],
+      [
+        826,
+        5,
+        3
+      ],
+      [
+        856,
+        6,
+        3
+      ],
+      [
+        865,
+        0,
+        4
+      ],
+      [
+        1087,
+        5,
+        4
+      ],
+      [
+        1117,
+        6,
+        4
+      ],
+      [
+        1126,
+        0,
+        5
+      ],
+      [
+        1379,
+        5,
+        5
+      ],
+      [
+        1409,
+        6,
+        5
+      ],
+      [
+        1418,
+        0,
+        6
+      ],
+      [
+        1690,
+        5,
+        6
+      ],
+      [
+        1720,
+        6,
+        6
+      ],
+      [
+        1729,
+        0,
+        7
+      ],
+      [
+        2072,
+        5,
+        7
+      ],
+      [
+        2102,
+        6,
+        7
+      ],
+      [
+        2111,
+        0,
+        8
+      ],
+      [
+        2370,
+        5,
+        8
+      ],
+      [
+        2400,
+        6,
+        8
+      ],
+      [
+        2409,
+        0,
+        9
+      ],
+      [
+        2835,
+        5,
+        9
+      ],
+      [
+        2865,
+        6,
+        9
+      ],
+      [
+        2874,
+        0,
+        10
+      ],
+      [
+        3337,
+        5,
+        10
+      ],
+      [
+        3367,
+        6,
+        10
+      ],
+      [
+        3376,
+        0,
+        11
+      ],
+      [
+        3874,
+        5,
+        11
+      ],
+      [
+        3904,
+        6,
+        11
+      ],
+      [
+        3913,
+        0,
+        12
+      ],
+      [
+        4444,
+        5,
+        12
+      ],
+      [
+        4474,
+        6,
+        12
+      ],
+      [
+        4483,
+        0,
+        13
+      ],
+      [
+        5015,
+        5,
+        13
+      ],
+      [
+        5045,
+        6,
+        13
+      ],
+      [
+        5054,
+        0,
+        14
+      ],
+      [
+        5597,
+        2,
+        14
+      ],
+      [
+        6797,
+        1,
+        14
+      ]
+    ],
+    "pcm_sample_pairs": 3632368
+  },
+  "gopher_matching": {
+    "whole_frames": 6932,
+    "coda_frames": 1200
+  },
+  "passwords": 14,
+  "cold_cases": {
+    "fatal": 15,
+    "blocked": 15,
+    "budget": 15,
+    "password": 15
+  },
+  "P2_visible_frames_each_threshold": {
+    "1": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "2": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "3": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "4": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "5": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "6": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "7": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "8": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "9": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "10": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "11": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "12": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "13": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "14": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "15": [
+      32,
+      32,
+      32,
+      32
+    ]
+  },
+  "fri": [
+    {
+      "environment": 13,
+      "cold_frames": 783,
+      "actual_pcm_pairs": 409768,
+      "bus_windows": 3
+    },
+    {
+      "environment": 10,
+      "cold_frames": 784,
+      "actual_pcm_pairs": 410292,
+      "bus_windows": 3
+    },
+    {
+      "environment": 11,
+      "cold_frames": 785,
+      "actual_pcm_pairs": 410816,
+      "bus_windows": 3
+    },
+    {
+      "environment": 12,
+      "cold_frames": 786,
+      "actual_pcm_pairs": 411340,
+      "bus_windows": 3
+    }
+  ],
+  "FIRE": [
+    {
+      "room": 3,
+      "start": 362,
+      "hold_frames": 18,
+      "interior_zero_pairs": 8384
+    },
+    {
+      "room": 5,
+      "start": 282,
+      "hold_frames": 18,
+      "interior_zero_pairs": 8384
+    },
+    {
+      "room": 11,
+      "start": 221,
+      "hold_frames": 18,
+      "interior_zero_pairs": 8384
+    }
+  ],
+  "RESET": {
+    "fri-0": {
+      "frame": 150,
+      "result": "title out of FRI"
+    },
+    "fri-1": {
+      "frame": 150,
+      "result": "title out of FRI"
+    },
+    "fri-2": {
+      "frame": 150,
+      "result": "title out of FRI"
+    },
+    "fri-3": {
+      "frame": 150,
+      "result": "title out of FRI"
+    },
+    "room-01": {
+      "frame": 32,
+      "result": "title then new room 01"
+    },
+    "room-08": {
+      "frame": 1750,
+      "result": "title then new room 01"
+    },
+    "room-15": {
+      "frame": 5075,
+      "result": "title then new room 01"
+    }
+  }
+}

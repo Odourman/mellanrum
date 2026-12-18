@@ -19,6 +19,7 @@ def acquire(k,d):
  old_log=(d/'native.log').read_text() if (d/'native.log').exists() else ''
  already=raw.exists() and raw.stat().st_size==136*len(expected) and t.exists() and t.read_bytes()==expected and f'tape={len(expected)} bad=0' in old_log
  if not already:
+  if os.environ.get('MELL_IDLE_REDUCE_ONLY')=='1':return None
   t.write_bytes(expected)
   with (d/'native.log').open('w') as f:S.run([exe.resolve(),obs,rom,t,raw],stdout=f,stderr=S.STDOUT,check=True)
  a=np.memmap(raw,dtype='u1',mode='r').reshape(-1,136)
@@ -31,5 +32,6 @@ def acquire(k,d):
  log.write_text(json.dumps(r,indent=2)+'\n');raw.unlink()
  print(json.dumps(r),flush=True);return r
 with C.ThreadPoolExecutor(max_workers=int(os.environ.get('MELL_IDLE_WORKERS','8'))) as pool:r=list(pool.map(room,range(15)))
-assert sum(x['idle'] for x in r)==5400000
+r=[x for x in r if x is not None]
+if os.environ.get('MELL_IDLE_REDUCE_ONLY')!='1':assert sum(x['idle'] for x in r)==5400000
 (out/'idle-index.json').write_text(json.dumps(r,indent=2)+'\n')

@@ -1,0 +1,4 @@
+# MELLANRUM • separat överlämning till PACHINKO
+Testmålet är ROM SHA-256 539c70493385bbf00a5282860c4cd5fa7369a907d03b6e9cdb0ea99897cdf26f (NTSC F6, 16 384 byte); bygg-/källidentitet anges i leveransindexet. Oberoende adversarialt arbete, inte revising av pusslen.
+ 
+Välj egna fasta och reproducerbara frön. Undersök lång idle, hållna och alternerade reglage, snabba omstarter, passerad sten kontra verklig landning, P1-skydd och avledning, fatal kontakt vid aktiv P2 och sista budgetglidet. Variera ogiltiga/legitima lösenord, sista rum/coda, återinträde i titel/FRI och överlappande kontroller. Se efter rasteravbrott, låsta tillstånd, RAM-/stacktramp, oförväntade bankbyten och oavsiktliga vinster. Rapportera faktiska fel med ROM-SHA, emulator, frö, rått controllerband, första avvikande bildruta och minimalt återspel. Ingen egen produktändring, release eller signoff för annan roll.

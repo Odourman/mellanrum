@@ -1,0 +1,7 @@
+# MELLANRUM • separat överlämning till VERIFICATION
+Du ska självständigt kvalificera den frysta NTSC F6-ROM:en på 16 384 byte, SHA-256 539c70493385bbf00a5282860c4cd5fa7369a907d03b6e9cdb0ea99897cdf26f. Exakt källcommit finns i leveransindexet och Issue #87. Detta är inte ett uppdrag till samma utvecklare att godkänna sin egen leverans.
+ 
+1. Återskapa två rena DASM-byggen; verifiera den gemensamma toolchainens manifest och faktisk SMOKE_PASS. Rekonstruera de tillåtna tabelländringarna och kontrollera att oförändrade delar, områden och F6-hotspots verkligen är byteidentiska mot bdb2815763295a46c2459c43e4e605f6de803c78ebf2bddd31cfd35f94672a7b.
+2. Kör verkliga kontroller i båda emulatorerna; inkludera minst alla 15 banor, 14 lösenord, coda, fyra FRI-varianter, P2-trösklar, 48-fallback, FIRE, RESET, flera motprov, indataavbrott och stack/bank/raster. Välj egna extra sekvenser; utvecklingens inspelade band är reproduktionshjälp, inte oberoende bevis.
+3. Granska den historiska grafens likhet på fryst bas och kvalificera matematiska antaganden separat från emulatortester. Försök hitta säkert nåbara tillstånd som inte kan lösas utan död/omstart (bortse från glidbudget här). Kontrollera ingen idle-vinst, att budgeten aldrig omöjliggör kortaste lösningen från start och att ingen visuell hinderbild motsäger kollisionsytan.
+4. Rapportera PASS/FAIL/INCONCLUSIVE/NOT_RUN med egna råresultat och exakta versions-ID. Fysisk hårdvara, om den testas, redovisas separat. Ingen merge, release, ändring av test-ROM eller produktpromotion.

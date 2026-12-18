@@ -1,0 +1,842 @@
+[
+  {
+    "safe_states": 998,
+    "tested_edges": 3992,
+    "optimal_alternatives": 1,
+    "safe_first_moves": [
+      [
+        "S",
+        3
+      ],
+      [
+        "W",
+        7
+      ],
+      [
+        "N",
+        5
+      ]
+    ],
+    "shortest": 3,
+    "recovery_p90": 8.0,
+    "worst_recovery": 16,
+    "shortest_without_hazard": 3,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 108,
+    "blocked_edges": 1473,
+    "room": "01",
+    "prior": {
+      "safe_states": 1,
+      "tested_edges": 4,
+      "optimal_alternatives": 1,
+      "safe_first_moves": [
+        [
+          "E",
+          1
+        ]
+      ],
+      "shortest": 1,
+      "recovery_p90": 1.0,
+      "worst_recovery": 1,
+      "shortest_without_hazard": 1,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 1,
+      "blocked_edges": 2
+    },
+    "native_seconds": 2.683333333333333,
+    "illustrative_seconds": [
+      15,
+      27
+    ]
+  },
+  {
+    "safe_states": 956,
+    "tested_edges": 3824,
+    "optimal_alternatives": 2,
+    "safe_first_moves": [
+      [
+        "E",
+        26
+      ],
+      [
+        "S",
+        4
+      ],
+      [
+        "W",
+        12
+      ]
+    ],
+    "shortest": 4,
+    "recovery_p90": 18.0,
+    "worst_recovery": 26,
+    "shortest_without_hazard": 4,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 79,
+    "blocked_edges": 1409,
+    "room": "02",
+    "prior": {
+      "safe_states": 891,
+      "tested_edges": 3564,
+      "optimal_alternatives": 1,
+      "safe_first_moves": [
+        [
+          "E",
+          14
+        ],
+        [
+          "S",
+          2
+        ]
+      ],
+      "shortest": 2,
+      "recovery_p90": 22.0,
+      "worst_recovery": 26,
+      "shortest_without_hazard": 2,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 42,
+      "blocked_edges": 1477
+    },
+    "native_seconds": 3.1333333333333333,
+    "illustrative_seconds": [
+      19,
+      35
+    ]
+  },
+  {
+    "safe_states": 645,
+    "tested_edges": 2580,
+    "optimal_alternatives": 2,
+    "safe_first_moves": [
+      [
+        "N",
+        5
+      ]
+    ],
+    "shortest": 5,
+    "recovery_p90": 11.0,
+    "worst_recovery": 14,
+    "shortest_without_hazard": 5,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 67,
+    "blocked_edges": 1010,
+    "room": "03",
+    "prior": {
+      "safe_states": 826,
+      "tested_edges": 3304,
+      "optimal_alternatives": 4,
+      "safe_first_moves": [
+        [
+          "E",
+          4
+        ],
+        [
+          "W",
+          4
+        ],
+        [
+          "N",
+          4
+        ]
+      ],
+      "shortest": 4,
+      "recovery_p90": 11.0,
+      "worst_recovery": 14,
+      "shortest_without_hazard": 4,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 72,
+      "blocked_edges": 1218
+    },
+    "native_seconds": 2.85,
+    "illustrative_seconds": [
+      23,
+      43
+    ]
+  },
+  {
+    "safe_states": 901,
+    "tested_edges": 3604,
+    "optimal_alternatives": 1,
+    "safe_first_moves": [
+      [
+        "E",
+        6
+      ],
+      [
+        "N",
+        7
+      ]
+    ],
+    "shortest": 6,
+    "recovery_p90": 6.0,
+    "worst_recovery": 8,
+    "shortest_without_hazard": 6,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 48,
+    "blocked_edges": 1386,
+    "room": "04",
+    "prior": {
+      "safe_states": 937,
+      "tested_edges": 3748,
+      "optimal_alternatives": 1,
+      "safe_first_moves": [
+        [
+          "E",
+          5
+        ],
+        [
+          "N",
+          10
+        ]
+      ],
+      "shortest": 5,
+      "recovery_p90": 20.0,
+      "worst_recovery": 25,
+      "shortest_without_hazard": 5,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 18,
+      "blocked_edges": 1423
+    },
+    "native_seconds": 3.966666666666667,
+    "illustrative_seconds": [
+      28,
+      52
+    ]
+  },
+  {
+    "safe_states": 1073,
+    "tested_edges": 4292,
+    "optimal_alternatives": 1,
+    "safe_first_moves": [
+      [
+        "E",
+        9
+      ],
+      [
+        "S",
+        7
+      ]
+    ],
+    "shortest": 7,
+    "recovery_p90": 8.0,
+    "worst_recovery": 10,
+    "shortest_without_hazard": 7,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 73,
+    "blocked_edges": 1570,
+    "room": "05",
+    "prior": {
+      "safe_states": 1201,
+      "tested_edges": 4804,
+      "optimal_alternatives": 1,
+      "safe_first_moves": [
+        [
+          "E",
+          11
+        ],
+        [
+          "S",
+          12
+        ],
+        [
+          "W",
+          16
+        ],
+        [
+          "N",
+          6
+        ]
+      ],
+      "shortest": 6,
+      "recovery_p90": 14.0,
+      "worst_recovery": 18,
+      "shortest_without_hazard": 6,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 111,
+      "blocked_edges": 1805
+    },
+    "native_seconds": 3.95,
+    "illustrative_seconds": [
+      32,
+      60
+    ]
+  },
+  {
+    "safe_states": 142,
+    "tested_edges": 568,
+    "optimal_alternatives": 1,
+    "safe_first_moves": [
+      [
+        "E",
+        12
+      ],
+      [
+        "S",
+        14
+      ],
+      [
+        "W",
+        10
+      ],
+      [
+        "N",
+        8
+      ]
+    ],
+    "shortest": 8,
+    "recovery_p90": 13.0,
+    "worst_recovery": 16,
+    "shortest_without_hazard": 8,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 12,
+    "blocked_edges": 265,
+    "room": "06",
+    "prior": {
+      "safe_states": 677,
+      "tested_edges": 2708,
+      "optimal_alternatives": 1,
+      "safe_first_moves": [
+        [
+          "E",
+          11
+        ],
+        [
+          "S",
+          7
+        ],
+        [
+          "W",
+          11
+        ],
+        [
+          "N",
+          13
+        ]
+      ],
+      "shortest": 7,
+      "recovery_p90": 18.0,
+      "worst_recovery": 22,
+      "shortest_without_hazard": 7,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 38,
+      "blocked_edges": 1150
+    },
+    "native_seconds": 4.466666666666667,
+    "illustrative_seconds": [
+      52,
+      100
+    ]
+  },
+  {
+    "safe_states": 384,
+    "tested_edges": 1536,
+    "optimal_alternatives": 17,
+    "safe_first_moves": [
+      [
+        "S",
+        9
+      ],
+      [
+        "N",
+        9
+      ]
+    ],
+    "shortest": 9,
+    "recovery_p90": 14.0,
+    "worst_recovery": 18,
+    "shortest_without_hazard": 9,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 8,
+    "blocked_edges": 796,
+    "room": "07B",
+    "prior": {
+      "safe_states": 662,
+      "tested_edges": 2648,
+      "optimal_alternatives": 23,
+      "safe_first_moves": [
+        [
+          "E",
+          16
+        ],
+        [
+          "S",
+          16
+        ],
+        [
+          "W",
+          10
+        ]
+      ],
+      "shortest": 10,
+      "recovery_p90": 14.0,
+      "worst_recovery": 18,
+      "shortest_without_hazard": 10,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 10,
+      "blocked_edges": 1157
+    },
+    "native_seconds": 4.783333333333333,
+    "illustrative_seconds": [
+      59,
+      113
+    ]
+  },
+  {
+    "safe_states": 270,
+    "tested_edges": 1080,
+    "optimal_alternatives": 51,
+    "safe_first_moves": [
+      [
+        "E",
+        10
+      ],
+      [
+        "W",
+        10
+      ]
+    ],
+    "shortest": 10,
+    "recovery_p90": 11.0,
+    "worst_recovery": 13,
+    "shortest_without_hazard": 10,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 10,
+    "blocked_edges": 457,
+    "room": "08",
+    "prior": {
+      "safe_states": 342,
+      "tested_edges": 1368,
+      "optimal_alternatives": 21,
+      "safe_first_moves": [
+        [
+          "W",
+          11
+        ],
+        [
+          "N",
+          9
+        ]
+      ],
+      "shortest": 9,
+      "recovery_p90": 10.0,
+      "worst_recovery": 13,
+      "shortest_without_hazard": 9,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 13,
+      "blocked_edges": 550
+    },
+    "native_seconds": 5.966666666666667,
+    "illustrative_seconds": [
+      66,
+      126
+    ]
+  },
+  {
+    "safe_states": 973,
+    "tested_edges": 3892,
+    "optimal_alternatives": 6,
+    "safe_first_moves": [
+      [
+        "E",
+        12
+      ],
+      [
+        "S",
+        12
+      ],
+      [
+        "W",
+        10
+      ],
+      [
+        "N",
+        10
+      ]
+    ],
+    "shortest": 10,
+    "recovery_p90": 12.0,
+    "worst_recovery": 16,
+    "shortest_without_hazard": 10,
+    "event_bypass_edges": null,
+    "safe_dead_ends": 0,
+    "fatal_edges": 57,
+    "blocked_edges": 1398,
+    "room": "09",
+    "prior": {
+      "safe_states": 1102,
+      "tested_edges": 4408,
+      "optimal_alternatives": 71,
+      "safe_first_moves": [
+        [
+          "W",
+          10
+        ],
+        [
+          "N",
+          10
+        ]
+      ],
+      "shortest": 10,
+      "recovery_p90": 13.0,
+      "worst_recovery": 16,
+      "shortest_without_hazard": 10,
+      "event_bypass_edges": null,
+      "safe_dead_ends": 0,
+      "fatal_edges": 61,
+      "blocked_edges": 1543
+    },
+    "native_seconds": 4.566666666666666,
+    "illustrative_seconds": [
+      65,
+      125
+    ]
+  },
+  {
+    "safe_states": 1019,
+    "tested_edges": 4076,
+    "optimal_alternatives": 9,
+    "safe_first_moves": [
+      [
+        "S",
+        11
+      ],
+      [
+        "W",
+        11
+      ]
+    ],
+    "shortest": 11,
+    "recovery_p90": 22.0,
+    "worst_recovery": 26,
+    "shortest_without_hazard": 11,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 33,
+    "blocked_edges": 1662,
+    "room": "10B",
+    "prior": {
+      "safe_states": 1093,
+      "tested_edges": 4372,
+      "optimal_alternatives": 28,
+      "safe_first_moves": [
+        [
+          "E",
+          14
+        ],
+        [
+          "W",
+          12
+        ]
+      ],
+      "shortest": 12,
+      "recovery_p90": 16.0,
+      "worst_recovery": 19,
+      "shortest_without_hazard": 12,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 34,
+      "blocked_edges": 1757
+    },
+    "native_seconds": 7.35,
+    "illustrative_seconds": [
+      73,
+      139
+    ]
+  },
+  {
+    "safe_states": 370,
+    "tested_edges": 1480,
+    "optimal_alternatives": 128,
+    "safe_first_moves": [
+      [
+        "E",
+        12
+      ],
+      [
+        "N",
+        12
+      ]
+    ],
+    "shortest": 12,
+    "recovery_p90": 11.0,
+    "worst_recovery": 14,
+    "shortest_without_hazard": 12,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 16,
+    "blocked_edges": 626,
+    "room": "11B",
+    "prior": {
+      "safe_states": 359,
+      "tested_edges": 1436,
+      "optimal_alternatives": 8,
+      "safe_first_moves": [
+        [
+          "E",
+          16
+        ],
+        [
+          "S",
+          16
+        ],
+        [
+          "N",
+          12
+        ]
+      ],
+      "shortest": 12,
+      "recovery_p90": 14.199999999999989,
+      "worst_recovery": 17,
+      "shortest_without_hazard": 12,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 17,
+      "blocked_edges": 612
+    },
+    "native_seconds": 7.966666666666667,
+    "illustrative_seconds": [
+      104,
+      200
+    ]
+  },
+  {
+    "safe_states": 544,
+    "tested_edges": 2176,
+    "optimal_alternatives": 14,
+    "safe_first_moves": [
+      [
+        "E",
+        13
+      ],
+      [
+        "W",
+        13
+      ]
+    ],
+    "shortest": 13,
+    "recovery_p90": 15.0,
+    "worst_recovery": 19,
+    "shortest_without_hazard": 13,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 61,
+    "blocked_edges": 889,
+    "room": "12",
+    "prior": {
+      "safe_states": 738,
+      "tested_edges": 2952,
+      "optimal_alternatives": 3,
+      "safe_first_moves": [
+        [
+          "E",
+          20
+        ],
+        [
+          "S",
+          20
+        ],
+        [
+          "W",
+          13
+        ],
+        [
+          "N",
+          20
+        ]
+      ],
+      "shortest": 13,
+      "recovery_p90": 16.0,
+      "worst_recovery": 19,
+      "shortest_without_hazard": 13,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 121,
+      "blocked_edges": 1126
+    },
+    "native_seconds": 8.55,
+    "illustrative_seconds": [
+      113,
+      217
+    ]
+  },
+  {
+    "safe_states": 1021,
+    "tested_edges": 4084,
+    "optimal_alternatives": 2,
+    "safe_first_moves": [
+      [
+        "S",
+        14
+      ],
+      [
+        "W",
+        22
+      ]
+    ],
+    "shortest": 14,
+    "recovery_p90": 19.0,
+    "worst_recovery": 24,
+    "shortest_without_hazard": 8,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 151,
+    "blocked_edges": 1737,
+    "room": "13",
+    "prior": {
+      "safe_states": 1137,
+      "tested_edges": 4548,
+      "optimal_alternatives": 172,
+      "safe_first_moves": [
+        [
+          "S",
+          16
+        ],
+        [
+          "W",
+          18
+        ]
+      ],
+      "shortest": 16,
+      "recovery_p90": 18.399999999999977,
+      "worst_recovery": 24,
+      "shortest_without_hazard": 14,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 172,
+      "blocked_edges": 1949
+    },
+    "native_seconds": 9.1,
+    "illustrative_seconds": [
+      121,
+      233
+    ]
+  },
+  {
+    "safe_states": 1228,
+    "tested_edges": 4912,
+    "optimal_alternatives": 32,
+    "safe_first_moves": [
+      [
+        "E",
+        15
+      ],
+      [
+        "S",
+        15
+      ],
+      [
+        "N",
+        15
+      ]
+    ],
+    "shortest": 15,
+    "recovery_p90": 21.0,
+    "worst_recovery": 25,
+    "shortest_without_hazard": 15,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 266,
+    "blocked_edges": 1704,
+    "room": "14B",
+    "prior": {
+      "safe_states": 1130,
+      "tested_edges": 4520,
+      "optimal_alternatives": 32,
+      "safe_first_moves": [
+        [
+          "S",
+          15
+        ],
+        [
+          "W",
+          15
+        ],
+        [
+          "N",
+          15
+        ]
+      ],
+      "shortest": 15,
+      "recovery_p90": 21.0,
+      "worst_recovery": 25,
+      "shortest_without_hazard": 15,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 246,
+      "blocked_edges": 1611
+    },
+    "native_seconds": 9.116666666666667,
+    "illustrative_seconds": [
+      129,
+      249
+    ]
+  },
+  {
+    "safe_states": 1103,
+    "tested_edges": 4412,
+    "optimal_alternatives": 15,
+    "safe_first_moves": [
+      [
+        "N",
+        16
+      ]
+    ],
+    "shortest": 16,
+    "recovery_p90": 26.0,
+    "worst_recovery": 30,
+    "shortest_without_hazard": 9,
+    "event_bypass_edges": 0,
+    "safe_dead_ends": 0,
+    "fatal_edges": 123,
+    "blocked_edges": 1781,
+    "room": "15B",
+    "prior": {
+      "safe_states": 1288,
+      "tested_edges": 5152,
+      "optimal_alternatives": 3,
+      "safe_first_moves": [
+        [
+          "E",
+          20
+        ],
+        [
+          "S",
+          20
+        ],
+        [
+          "N",
+          16
+        ]
+      ],
+      "shortest": 16,
+      "recovery_p90": 22.0,
+      "worst_recovery": 27,
+      "shortest_without_hazard": 16,
+      "event_bypass_edges": 0,
+      "safe_dead_ends": 0,
+      "fatal_edges": 141,
+      "blocked_edges": 1974
+    },
+    "native_seconds": 9.3,
+    "illustrative_seconds": [
+      137,
+      265
+    ]
+  }
+]
