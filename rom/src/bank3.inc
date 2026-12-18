@@ -600,6 +600,9 @@ DataEnd:
  org $3fc6
  rorg $ffc6
  bit $fff6
+ org $3fcc
+ rorg $ffcc
+ jmp FrameStart
  org $3fd3
  rorg $ffd3
  jmp WaitTimer

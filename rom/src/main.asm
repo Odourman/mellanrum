@@ -166,15 +166,29 @@ BottomRMask=$c2
 
 ; audio clock/sfx live across bank switches; renderer scratch is mode-dependent
 
+ include "fri_ram.inc"
+ include "fri_live.inc"
 ; bank 0 reserved, all banks share reset gateway
  org $0000
  rorg $f000
  jmp MusicFrame
  include "music_original.inc"
 MusicEnd:
+ include "fri_frame.inc"
+ include "fri_audio.inc"
+ if * > $ffb0
+  err
+ endif
  org $0fb0
  rorg $ffb0
  jmp $f000
+ org $0fb9
+ rorg $ffb9
+ jmp Fri_Enter
+Fri_Direction: byte 7,0,8,9
+ org $0fc5
+ rorg $ffc5
+ jmp Fri_Overscan
  org $0fc9
  rorg $ffc9
  jmp $f000
@@ -182,10 +196,18 @@ MusicEnd:
  rorg $ffd0
  bit $fff9
  jmp $f003
+ org $0fd6
+ rorg $ffd6
+ bit $fff8
+ bit $fff7
  org $0fe0
  rorg $ffe0
  bit $fff9
  jmp $f000
+ org $0fe6
+ rorg $ffe6
+Fri_TiaF: byte 23,26,18,17,15,6,23,19,8,14
+Fri_Root: byte 5,0,3,4
  org $0ffc
  rorg $fffc
  word $ffe0,$ffe0
@@ -431,11 +453,8 @@ FreshNonGame:
  beq FinalFire
  jmp ReturnRender
 OpenMenu:
- lda #3
- sta title
- lda #0
- sta menuChoice
- jmp Disarm
+ jmp Fri_SelectGame
+ ds 8,$ff
 MenuFire:
  lda menuChoice
  beq NewGame
@@ -1395,16 +1414,71 @@ ModalStay:
 ModalBusy:
  jmp Tick
 ModalEnd:
+Fri_SelectGame:
+ lda SWCHB
+ and #$40
+ bne Fri_TitleBridge
+ lda #3
+ sta title
+ lda #0
+ sta menuChoice
+ jmp Disarm
+ if * > $ffb3
+  err
+ endif
+Fri_BackTitle:
+ ldx #$ff
+ txs
+ lda #0
+ ldx #127
+Fri_RstRAM:
+ sta $80,x
+ dex
+ bpl Fri_RstRAM
+ ldx #$2c
+Fri_RstTIA:
+ sta 0,x
+ dex
+ cpx #3
+ bne Fri_RstTIA
+ lda #1
+ sta title
+ lda #4
+ sta shade
+ sta renderShade
+ lda #3
+ sta stone
+ lda #$f0
+ sta joyprev
+Fri_RstWait:
+ lda INTIM
+ bne Fri_RstWait
+ sta WSYNC
+ sta WSYNC
+ jmp $ffc9
+ if * > $ffb3
+  err
+ endif
  org $1fb3
  rorg $ffb3
  jmp $f000
+ org $1fb6
+ rorg $ffb6
+Fri_TitleBridge:
+ bit $fff6
  org $1fc0
  rorg $ffc0
  bit $fff9
  jmp $f003
+ org $1fc9
+ rorg $ffc9
+ bit $fff9
  org $1fd0
  rorg $ffd0
  bit $fff9
+ org $1fdc
+ rorg $ffdc
+ jmp Fri_BackTitle
  org $1fe0
  rorg $ffe0
  bit $fff9
@@ -1473,6 +1547,20 @@ ModalCodeIndex:
 ModalCodeDirect:
  jmp CodeIndexReady
 PrepEnd:
+ include "fri_place_tail.inc"
+ if * > $fd41
+  err
+ endif
+ org $2d41
+ rorg $fd41
+ include "fri_kernel.inc"
+ if * > $ff93
+  err
+ endif
+ include "fri_cursor_tail.inc"
+ if * > $ff93
+  err
+ endif
  org $2f93
  rorg $ff93
  jmp $f000
@@ -1482,10 +1570,31 @@ PrepEnd:
  org $2fb0
  rorg $ffb0
  bit $fff7
+ org $2fb3
+ rorg $ffb3
+ include "fri_prepare.inc"
+
+ if * > $ffc2
+  err
+ endif
+ org $2fc2
+ rorg $ffc2
+ bit $fff6
+ include "fri_prep_shadow.inc"
+ if * > $ffd9
+  err
+ endif
+ org $2fd9
+ rorg $ffd9
+ jmp Fri_Prep
  org $2fe0
  rorg $ffe0
  bit $fff9
  jmp $f000
+ org $2fe6
+ rorg $ffe6
+Fri_CursorDeltaX: byte 1,0,$ff,0
+Fri_CursorDeltaY: byte 0,1,0,$ff
  org $2ffc
  rorg $fffc
  word $ffe0,$ffe0

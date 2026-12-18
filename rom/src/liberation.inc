@@ -188,6 +188,14 @@ LibGroundColor:
  jmp LibLandLine
  ; Asymmetric reflected PF; five data values per four scanlines.
  ; left writes finish by cycle21, right PF2/PF1 by 48/55.
+ include "fri_place.inc"
+ if * > $f900
+  err
+ endif
+ include "fri_wing_data.inc"
+ if * > $f900
+  err
+ endif
  align 128
 LibLandLine:
  sta WSYNC
@@ -233,6 +241,18 @@ LibFinish:
  sta TIM64T
  jmp $ffb0
 LibWingOffset: byte 0,30,60,30
+ include "fri_helpers.inc"
+ if * > $fa00
+  err
+ endif
+ include "fri_cursor.inc"
+ if * > $fa00
+  err
+ endif
+ include "fri_prep_end.inc"
+ if * > $fa00
+  err
+ endif
  align 256
 LibSkyColor:
  byte $82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82,$82
@@ -252,6 +272,10 @@ LibOwl:
  byte $ff,$bd,$bd,$24,$24,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
  byte $00,$00,$00,$18,$18,$7e,$7e,$db,$db,$f7,$f7,$f7,$f7,$ff,$ff,$ff
  byte $ff,$24,$24,$00,$00,$00,$00,$00,$00,$00
+ include "fri_prep_visible.inc"
+ if * > $fb00
+  err
+ endif
  align 256
 LibLandPF0:
  byte $00,$00,$00,$00,$c0,$e0,$e0,$e0,$f0,$f0,$f0,$f0,$f0,$f0,$f0,$f0

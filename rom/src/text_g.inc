@@ -117,6 +117,13 @@ TextWait:
 DigitIndex: byte 0,5,10,15,20,25,30,35,40,45
 CursorBand: byte 40,45,50,55
  include "password_ui.inc"
+ include "fri_prep_palette.inc"
+Fri_RenderLead:
+ nop
+ jmp Fri_RenderPlay
+ if * > $f300
+  err
+ endif
  align 256
 TextStaticLine:
  sta WSYNC
@@ -189,6 +196,21 @@ NumericSetup:
  sta WSYNC
  ldy #4
  jmp TextNumericCenterLine
+ include "fri_shadow.inc"
+ include "fri_prep_wing.inc"
+ include "fri_prep_glyph.inc"
+Fri_Background:
+ lda Fri_soundStep
+ lsr
+ lsr
+ lsr
+ and #6
+ ora #2
+ sta COLUBK
+ rts
+ if * > $f400
+  err
+ endif
  align 256
 TextNumericCenterLine:
  ; Right PF0 bridges center; five-digit scores do not split at middle.
