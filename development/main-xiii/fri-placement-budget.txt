@@ -1,0 +1,4 @@
+ScorePair0/1 each only indexed by 15 x 64 ordinary score grid; actual fetched byte domain [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41] max 41
+Index-restricted tails: [072a,0800) and [082a,0900); 428 potential bytes. Excludes low valid slots; prove no other bus reads before allocation.
+Renderer fragment spans in physical ROM [('0x2381', '0x23fb', 122), ('0x254a', '0x25fa', 176), ('0x2951', '0x2990', 63), ('0x2d41', '0x2f71', 560)]
+Structural region bytes 921 actual changed by bank [0, 0, 846, 0]
