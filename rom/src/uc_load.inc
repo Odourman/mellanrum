@@ -7,7 +7,7 @@ UC_LoadBank2:
  eor #$ff
  sta ucRNGH
  lda frame
- and #7
+ and #1
  ora #8
  sta ucMode
  tax
@@ -26,7 +26,7 @@ UC_ReloadBank2:
  lda UCOcc-8,x
  sta occIndex
  jmp $ffd3
-UCOwl: byte $2e,$2c,$06,$07,$0e,$08,$28,$2a
-UCShade: byte $02,$0c,$22,$04,$2b,$0e,$26,$0a
-UCHeading: byte $01,$03,$03,$00,$01,$02,$03,$03
+UCOwl: byte $03,$0f,$0e,$00,$2f,$04,$07,$00
+UCShade: byte $13,$00,$1e,$06,$27,$03,$29,$2a
+UCHeading: byte $00,$00,$01,$02,$02,$01,$03,$03
 UCOcc: byte $5a,$60,$66,$6c,$72,$78,$7e,$84

@@ -595,20 +595,20 @@ DataEnd:
  bit $fff8
  org $3f93
  rorg $ff93
-UCRows147: byte $03,$5a,$03,$00,$0b,$5a
+UCRows147: byte $10,$2e,$03,$00,$0b,$01
  org $3f99
  rorg $ff99
  jmp VBlankContinue
  org $3f9c
  rorg $ff9c
-UCRows156: byte $04,$0a,$0a,$00,$24,$35,$04,$55,$0b,$00,$03,$5b,$04,$55,$5b,$00,$04,$1a
+UCRows156: byte $12,$35,$0e,$00,$12,$0e,$4f,$35,$24,$00,$0b,$04,$5a,$5a,$0b,$00,$12,$56
  org $3fb0
  rorg $ffb0
  bit $fff7
  jmp $f000
  org $3fb6
  rorg $ffb6
-UCRows182: byte $04,$10,$24,$00,$0b,$0b,$12,$04,$0a,$00,$04,$5c
+UCRows182: byte $0c,$04,$5a,$00,$0b,$04,$17,$40,$04,$00,$0a,$35
  org $3fc3
  rorg $ffc3
  jmp $f003
@@ -630,7 +630,7 @@ UCPFOffsets: byte $93,$9c,$a2,$a8,$b6,$bc,$e6,$ec
  jmp $f000
  org $3fe6
  rorg $ffe6
-UCRows230: byte $56,$24,$04,$00,$5d,$04,$12,$0a,$12,$00,$04,$5e
+UCRows230: byte $04,$21,$0a,$00,$12,$12,$0e,$5b,$03,$00,$24,$5c
  org $3ffc
  rorg $fffc
  word $ffe0,$ffe0

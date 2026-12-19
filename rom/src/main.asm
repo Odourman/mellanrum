@@ -467,7 +467,7 @@ FreshNonGame:
  jmp ReturnRender
 OpenMenu:
  jmp UC_Enter
-UCBudget: byte $30,$30,$30,$30,$30,$39,$3c,$3f
+UCBudget: byte $2a,$2c,$31,$32,$3d,$3d,$51,$53
 MenuFire:
  lda menuChoice
  beq NewGame

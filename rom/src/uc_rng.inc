@@ -1,20 +1,43 @@
-; Exclusive UNCLASSIC state. Right-shift 16-bit Galois LFSR (period 65535).
-; Physical FIRE-press frame seeds initial variant and stream. Reject delta 0 so
-; the same index (one per family) can never repeat. No RNG on retry/reset.
+; Step the original generator once per real score bump. With two families
+; per band the only legal same-band choice is the other family.
 UC_Next:
  lsr ucRNGH
  ror ucRNGL
- bcc UC_Draw
+ bcc UC_Tier
  lda ucRNGH
  eor #$b4
  sta ucRNGH
-UC_Draw:
+UC_Tier:
+ ldy #14
+ lda ucScore2
+ ora ucScore1
+ bne UC_TierReady
+ lda ucScore0
+ cmp #$20
+ bcs UC_TierReady
+ dey
+ dey
+ cmp #$10
+ bcs UC_TierReady
+ dey
+ dey
+ cmp #$05
+ bcs UC_TierReady
+ dey
+ dey
+UC_TierReady:
+ tya
+ eor ucMode
+ and #$fe
+ bne UC_TierChanged
+ lda ucMode
+ eor #1
+ sta ucMode
+ rts
+UC_TierChanged:
  lda ucRNGL
- and #7
- beq UC_Next
- clc
- adc ucMode
- and #7
- ora #8
+ lsr
+ tya
+ adc #0
  sta ucMode
  rts
