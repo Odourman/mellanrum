@@ -96,6 +96,14 @@ for j in (3,5,11):
   u,v=bytes.fromhex(x[2]),bytes.fromhex(y[2])
   assert all(u[k]==v[k] for k in (*range(8),0x26,0x33,0x34,0x35,0x36))
  res['fire'][j]=k-i
+res['collapse_controls']={}
+for j in (3,11,14,15):
+ d=W/'side/critical'; x=J(d/f'{j:02}.json');q=x['start'];e=x['hold_end_exclusive'];want=x['expected_budget']
+ a,b=[gopher(d/f'{j:02}-{v}.tsv',d/f'{j:02}-{v}.tape') for v in ('control','held')]
+ assert len(a)==len(b)>e and any(t[0x34]>=64 for t in b[q:e])
+ assert all(all(u[f]==v[f] for f in (5,0x26,0x33,0x36)) for u,v in zip(a,b))
+ assert (b[-1][5],b[-1][0x33],b[-1][0x26])==(j-1,want,0)
+ res['collapse_controls'][j]={'hold_frames':e-q,'frames':len(b),'result':'FIRE+SELECT+right: same slot and fresh budget'}
 res['reset']=[]
 for p in sorted((W/'stress').glob('reset-*.tape')):
  a=gopher(p.with_suffix('.tsv'),p);i=next(i for i,k in enumerate(p.read_bytes()) if k&4)

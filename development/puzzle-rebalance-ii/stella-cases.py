@@ -117,9 +117,15 @@ if mode in ('last_win','last_fatal','alternate'):
   assert states==list(range(111,63,-1)),(r,states)
   assert_room(r);assert budget()==m['budget']
  report.update(route=''.join(q.DIR[d] for d in route),debit_at_test_end=remaining,edge_kind=final)
-elif mode in ('p2','p2_zero'):
+elif mode in ('p2','p2_zero','p2_zero_diagnostic'):
  assert m['kind']
- with_zero=mode=='p2_zero'
+ with_zero=mode in ('p2_zero','p2_zero_diagnostic')
+ if mode=='p2_zero_diagnostic':
+  assert r==11 and m['threshold']==4 and block[0x33]==69 and block[0x36]==0
+  # Explicit test-only deposit: force a normally unreachable combination. Do not count as natural coverage.
+  C.c_uint8.from_address(ram+0x33).value=4
+  remaining=4
+  report['diagnostic_ram_deposit']={'offset':51,'old':69,'forced':4,'after_frame':i}
  ea=[(k,d) for k in range(len(st)) for d in range(4) if K[k,d]==1 and row[k][d][5]]
  poss=[{k for k,d in ea}]
  possmax=remaining if with_zero else min(remaining,30)
