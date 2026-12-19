@@ -1,0 +1,105 @@
+{
+  "status": "static_host_only",
+  "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+  "size": 16384,
+  "mapped_base": "0xfb80",
+  "table_sha": "1496f1af0e6b3a10d01c1f8d2d40f37deb2b76acd0169ed614eb9b9b4a90e491",
+  "retro_pair_order_sha": "33a020db28856061b65c7e9403de3eecda27f9465e810c37804cfc3b87b83832",
+  "unique_pair_indices": 17,
+  "paired_slots": 64,
+  "frames_per_musical_loop": 1600,
+  "loop_samples_examined": 3200,
+  "timer_and_hold_witnesses": 22400,
+  "channels": [
+    {
+      "ch": 0,
+      "forward_segments": 6,
+      "literal_silent_slots": 0,
+      "silent_ticks": 0,
+      "properties_hist": {
+        "(1, 23, 1)": 400,
+        "(6, 13, 1)": 400,
+        "(1, 17, 1)": 400,
+        "(1, 31, 1)": 400
+      }
+    },
+    {
+      "ch": 1,
+      "forward_segments": 12,
+      "literal_silent_slots": 9,
+      "silent_ticks": 225,
+      "properties_hist": {
+        "(1, 20, 1)": 400,
+        "(12, 29, 1)": 625,
+        "(0, 0, 0)": 225,
+        "(12, 26, 1)": 200,
+        "(12, 15, 1)": 150
+      }
+    }
+  ],
+  "coda_tail_proof": [
+    {
+      "channel": 0,
+      "entries": 55,
+      "frames": 1200,
+      "any_final_inc_sets_zero": false
+    },
+    {
+      "channel": 1,
+      "entries": 68,
+      "frames": 1200,
+      "any_final_inc_sets_zero": false
+    }
+  ],
+  "frozen_slots": [
+    {
+      "name": "dispatch stub before first atlas table",
+      "start": "f624",
+      "stop_inclusive": "f63e",
+      "bytes": 27,
+      "frozen_fill": "00"
+    },
+    {
+      "name": "retro index tail after first atlas table",
+      "start": "f6e0",
+      "stop_inclusive": "f6f3",
+      "bytes": 20,
+      "frozen_fill": "00"
+    },
+    {
+      "name": "fallback reverse pair order",
+      "start": "f6c0",
+      "stop_inclusive": "f6ff",
+      "bytes": 64,
+      "frozen_fill": "00"
+    },
+    {
+      "name": "fallback atlas row relocation",
+      "start": "f8e0",
+      "stop_inclusive": "f8ff",
+      "bytes": 32,
+      "frozen_fill": "00"
+    }
+  ],
+  "classic_common_cycle_counts": {
+    "Classic_PLAY_to_NewScore": 19,
+    "Legacy_to_LegacyCampaignAudio": 17,
+    "Coda_to_CodaAudio": 13
+  },
+  "proposed_classic_cycle_counts": {
+    "Classic_PLAY_to_NewScore": 19,
+    "Legacy_to_LegacyCampaignAudio": 17,
+    "Coda_to_CodaAudio": 13
+  },
+  "original_uc_cycles_to_pair_load": [
+    59,
+    60
+  ],
+  "proposed_uc_unmuted_cycles_to_pair_load": [
+    59,
+    60
+  ],
+  "proposed_uc_held_fire_extra_cycles_to_shared_routine": 1,
+  "score_lo_address": "0xfd96",
+  "score_hi_address": "0xfda6"
+}
