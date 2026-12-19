@@ -1,0 +1,722 @@
+{
+  "Stella": {
+    "classic": {
+      "frames": 9908,
+      "absolute_bus": 58592,
+      "all_ram_exact": true,
+      "pcm_pairs_bit_exact": 5191268,
+      "pixel_hashes_equal": 9908
+    },
+    "neutral": {
+      "frozen": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 4025,
+        "breath_overlay": 1459,
+        "loops": 2,
+        "whole_loop_start": 1602,
+        "eligible_frames": 5487,
+        "unique_source_slots": 64
+      },
+      "isolated": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 4025,
+        "breath_overlay": 1459,
+        "loops": 2,
+        "whole_loop_start": 1602,
+        "eligible_frames": 5487,
+        "unique_source_slots": 64
+      }
+    },
+    "fire": {
+      "frozen": {
+        "breath_overlay": 116,
+        "both_score_channels_exact": 331
+      },
+      "isolated": {
+        "breath_overlay": 116,
+        "both_score_channels_exact": 331
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 191,
+          "spans": [
+            [
+              12,
+              40
+            ],
+            [
+              93,
+              97
+            ],
+            [
+              132,
+              181
+            ],
+            [
+              240,
+              290
+            ],
+            [
+              377,
+              393
+            ],
+            [
+              480,
+              510
+            ],
+            [
+              599,
+              606
+            ]
+          ],
+          "natural_resumes": 7,
+          "active_held": {}
+        },
+        "isolated": {
+          "held": 191,
+          "spans": [
+            [
+              12,
+              40
+            ],
+            [
+              93,
+              97
+            ],
+            [
+              132,
+              181
+            ],
+            [
+              240,
+              290
+            ],
+            [
+              377,
+              393
+            ],
+            [
+              480,
+              510
+            ],
+            [
+              599,
+              606
+            ]
+          ],
+          "natural_resumes": 7,
+          "active_held": {}
+        }
+      }
+    },
+    "fire_boundaries": {
+      "frozen": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 1258,
+        "breath_overlay": 455
+      },
+      "isolated": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 1258,
+        "breath_overlay": 455
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 192,
+          "spans": [
+            [
+              12,
+              12
+            ],
+            [
+              52,
+              54
+            ],
+            [
+              104,
+              128
+            ],
+            [
+              155,
+              203
+            ],
+            [
+              253,
+              303
+            ],
+            [
+              330,
+              392
+            ]
+          ],
+          "natural_resumes": 6,
+          "active_held": {}
+        },
+        "isolated": {
+          "held": 192,
+          "spans": [
+            [
+              12,
+              12
+            ],
+            [
+              52,
+              54
+            ],
+            [
+              104,
+              128
+            ],
+            [
+              155,
+              203
+            ],
+            [
+              253,
+              303
+            ],
+            [
+              330,
+              392
+            ]
+          ],
+          "natural_resumes": 6,
+          "active_held": {}
+        }
+      }
+    },
+    "until_first_p2": {
+      "frozen": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 91,
+        "breath_overlay": 27,
+        "p2_event_profile": 8
+      },
+      "isolated": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 91,
+        "breath_overlay": 27,
+        "p2_event_profile": 8
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 93,
+        "P2_RAM_active_frames": 36
+      }
+    },
+    "until_first_fatal": {
+      "frozen": {
+        "cue_or_death_overlay": 57,
+        "both_score_channels_exact": 125,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 57,
+        "both_score_channels_exact": 125,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 165,
+        "P2_RAM_active_frames": 5,
+        "contact_RAM_active_frames": 4,
+        "death_RAM_active_frames": 36
+      }
+    },
+    "safe_budget_collapse": {
+      "frozen": {
+        "cue_or_death_overlay": 619,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 192
+      },
+      "isolated": {
+        "cue_or_death_overlay": 619,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 192
+      }
+    },
+    "last_glide_win_allowing_fatal": {
+      "frozen": {
+        "cue_or_death_overlay": 614,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 176,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 614,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 176,
+        "p2_event_profile": 1
+      }
+    },
+    "fire_over_p2": {
+      "frozen": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 85,
+        "breath_overlay": 27,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 85,
+        "breath_overlay": 27,
+        "p2_event_profile": 1
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 14,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              129,
+              141
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "P2": 13
+          }
+        },
+        "isolated": {
+          "held": 14,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              129,
+              141
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "P2": 13
+          }
+        }
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 72,
+        "P2_RAM_active_frames": 36
+      }
+    },
+    "fire_over_death": {
+      "frozen": {
+        "cue_or_death_overlay": 47,
+        "both_score_channels_exact": 111,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 47,
+        "both_score_channels_exact": 111,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 25,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              154,
+              177
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "death": 24
+          }
+        },
+        "isolated": {
+          "held": 25,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              154,
+              177
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "death": 24
+          }
+        }
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 135,
+        "P2_RAM_active_frames": 5,
+        "contact_RAM_active_frames": 4,
+        "death_RAM_active_frames": 36
+      }
+    }
+  },
+  "Gopher2600": {
+    "classic": {
+      "frames": 9908,
+      "absolute_bus": 58598,
+      "all_ram_exact": true
+    },
+    "neutral": {
+      "frozen": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 4025,
+        "breath_overlay": 1459,
+        "loops": 2,
+        "whole_loop_start": 1602,
+        "eligible_frames": 5487,
+        "unique_source_slots": 64
+      },
+      "isolated": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 4025,
+        "breath_overlay": 1459,
+        "loops": 2,
+        "whole_loop_start": 1602,
+        "eligible_frames": 5487,
+        "unique_source_slots": 64
+      }
+    },
+    "fire": {
+      "frozen": {
+        "breath_overlay": 116,
+        "both_score_channels_exact": 331
+      },
+      "isolated": {
+        "breath_overlay": 116,
+        "both_score_channels_exact": 331
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 191,
+          "spans": [
+            [
+              12,
+              40
+            ],
+            [
+              93,
+              97
+            ],
+            [
+              132,
+              181
+            ],
+            [
+              240,
+              290
+            ],
+            [
+              377,
+              393
+            ],
+            [
+              480,
+              510
+            ],
+            [
+              599,
+              606
+            ]
+          ],
+          "natural_resumes": 7,
+          "active_held": {}
+        },
+        "isolated": {
+          "held": 191,
+          "spans": [
+            [
+              12,
+              40
+            ],
+            [
+              93,
+              97
+            ],
+            [
+              132,
+              181
+            ],
+            [
+              240,
+              290
+            ],
+            [
+              377,
+              393
+            ],
+            [
+              480,
+              510
+            ],
+            [
+              599,
+              606
+            ]
+          ],
+          "natural_resumes": 7,
+          "active_held": {}
+        }
+      }
+    },
+    "fire_boundaries": {
+      "frozen": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 1258,
+        "breath_overlay": 455
+      },
+      "isolated": {
+        "cue_or_death_overlay": 3,
+        "both_score_channels_exact": 1258,
+        "breath_overlay": 455
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 192,
+          "spans": [
+            [
+              12,
+              12
+            ],
+            [
+              52,
+              54
+            ],
+            [
+              104,
+              128
+            ],
+            [
+              155,
+              203
+            ],
+            [
+              253,
+              303
+            ],
+            [
+              330,
+              392
+            ]
+          ],
+          "natural_resumes": 6,
+          "active_held": {}
+        },
+        "isolated": {
+          "held": 192,
+          "spans": [
+            [
+              12,
+              12
+            ],
+            [
+              52,
+              54
+            ],
+            [
+              104,
+              128
+            ],
+            [
+              155,
+              203
+            ],
+            [
+              253,
+              303
+            ],
+            [
+              330,
+              392
+            ]
+          ],
+          "natural_resumes": 6,
+          "active_held": {}
+        }
+      }
+    },
+    "until_first_p2": {
+      "frozen": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 91,
+        "breath_overlay": 27,
+        "p2_event_profile": 8
+      },
+      "isolated": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 91,
+        "breath_overlay": 27,
+        "p2_event_profile": 8
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 93,
+        "P2_RAM_active_frames": 36
+      }
+    },
+    "until_first_fatal": {
+      "frozen": {
+        "cue_or_death_overlay": 57,
+        "both_score_channels_exact": 125,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 57,
+        "both_score_channels_exact": 125,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 165,
+        "P2_RAM_active_frames": 5,
+        "contact_RAM_active_frames": 4,
+        "death_RAM_active_frames": 36
+      }
+    },
+    "safe_budget_collapse": {
+      "frozen": {
+        "cue_or_death_overlay": 619,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 192
+      },
+      "isolated": {
+        "cue_or_death_overlay": 619,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 192
+      }
+    },
+    "last_glide_win_allowing_fatal": {
+      "frozen": {
+        "cue_or_death_overlay": 614,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 176,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 614,
+        "both_score_channels_exact": 478,
+        "breath_overlay": 176,
+        "p2_event_profile": 1
+      }
+    },
+    "fire_over_p2": {
+      "frozen": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 85,
+        "breath_overlay": 27,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 26,
+        "both_score_channels_exact": 85,
+        "breath_overlay": 27,
+        "p2_event_profile": 1
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 14,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              129,
+              141
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "P2": 13
+          }
+        },
+        "isolated": {
+          "held": 14,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              129,
+              141
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "P2": 13
+          }
+        }
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 72,
+        "P2_RAM_active_frames": 36
+      }
+    },
+    "fire_over_death": {
+      "frozen": {
+        "cue_or_death_overlay": 47,
+        "both_score_channels_exact": 111,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "isolated": {
+        "cue_or_death_overlay": 47,
+        "both_score_channels_exact": 111,
+        "breath_overlay": 31,
+        "p2_event_profile": 1
+      },
+      "FIRE": {
+        "frozen": {
+          "held": 25,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              154,
+              177
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "death": 24
+          }
+        },
+        "isolated": {
+          "held": 25,
+          "spans": [
+            [
+              16,
+              16
+            ],
+            [
+              154,
+              177
+            ]
+          ],
+          "natural_resumes": 2,
+          "active_held": {
+            "death": 24
+          }
+        }
+      },
+      "priority": {
+        "identical_native_priority_register_writes": 135,
+        "P2_RAM_active_frames": 5,
+        "contact_RAM_active_frames": 4,
+        "death_RAM_active_frames": 36
+      }
+    }
+  }
+}

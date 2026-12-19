@@ -6,15 +6,18 @@ MusicFrame:
  lda #50
  sta musicRem
 BeatReady:
- ldx musicPage
  lda title
+ beq PlayBridge
  cmp #2
- bne CampaignAudio
+ beq CodaBridge
+ bne LegacyEntry
+CodaBridge:
  jmp CodaAudio
-CampaignAudio:
- lda title
- bne LegacyCampaignAudio
- jmp NewScore
+PlayBridge:
+ jmp PlayRoute
+LegacyEntry:
+ ldx musicPage
+ nop
 LegacyCampaignAudio:
  lda BassC,x
  sta AUDC0
@@ -129,7 +132,7 @@ Coda1Ready:
  bne CodaAudioEnd
  inc eventCount
 CodaAudioEnd:
- jmp ClockNext
+ bne ClockNext ; legal coda indexes do not wrap
 BassC:
  byte 1,1,1,1,6,6,1,6,1,1,1,1,6,1,6,6
  byte 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
@@ -241,6 +244,7 @@ NewScore:
  ; Read physical FIRE: fireprev may be synthetic (Disarm).
  bit INPT4
  bmi ScoreUnmuted
+MuteEntry:
  ; MusicFrame only normalizes 0->50 at entry. Legal frame-boundary
  ; rem is 0..49. Undo this normalization so pause is bit-exact.
  ldy musicRem
@@ -270,6 +274,7 @@ ScoreUnmuted:
  ora #1
 ScoreStepReady:
  tay
+PairLoad:
  lda (numLo),y
  tax
  lda ScorePair1,x
@@ -380,7 +385,41 @@ ScoreWriteMelody:
  sta AUDV1
  jmp ClockNext
 
- if * > $f700
+ if * != $f624
+  err
+ endif
+PlayRoute:
+ ldx map
+ cpx #15
+ beq UCCheck
+ jmp NewScore
+UCCheck:
+ bit INPT4
+ bmi UCReady
+ jmp MuteEntry
+UCReady:
+ lda #<RoomScore10
+ sta numLo
+ lda #>RoomScore10
+ sta numHi
+ jmp PhaseRead
+ if * != $f63f
+  err
+ endif
+ ds $f6e0-*,0
+PhaseRead:
+ lda musicPage
+ and #31
+ asl
+ ldy.w musicRem
+ cpy #26
+ bcs UCPairHalf
+ ora #1
+UCPairHalf:
+ eor #$3f
+ tay
+ jmp PairLoad
+ if * != $f6f4
   err
  endif
  align 256
