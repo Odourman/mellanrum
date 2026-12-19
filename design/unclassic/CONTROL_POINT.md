@@ -1,0 +1,3 @@
+# UNCLASSIC — modellkontrollpunkt
+
+SOURCE_ONLY. Fryst Puzzle Rebalance II `1e6fadc0a379f5c2f52b0c08e6b1d1b5d5ed9e81` och SHA-256 `d9f851101a209e43ee71cb5c898920d5eca860219b013eed75a95f787077c925` oförändrade. Första kompletta modellomgången: 128 verifierade kartor och 294 912 agentförsök; utvärderingen av mer varierade P1-beroenden fortsätter inom modellmandatet. [Verifierad kontrollpunkt på Drive](https://drive.google.com/file/d/1Fgho20Y-Is6CQqeP5Ey2sboSFGLd_iIf/view), SHA-256 `a14d02e58c11042f1868ca05cb79c433c30e5eb6054845211a7ecee84698bff3`. Ingen utvecklings-ROM, native-fas, merge eller release.
