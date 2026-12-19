@@ -1,0 +1,56 @@
+{
+  "choice_trials": 1048576,
+  "same_map": 0,
+  "same_family": 0,
+  "fresh_seed_count": 256,
+  "period_raw": 65535,
+  "raw_lfsr_steps_per_draw": 7,
+  "max_draws_proven": 5,
+  "draws": {
+    "1": 1016074,
+    "2": 31508,
+    "3": 946,
+    "4": 48
+  },
+  "bands": [
+    {
+      "tier": 1,
+      "probes": 1024,
+      "min_map": 15,
+      "max_map": 49,
+      "all_maps": 32,
+      "observed_internal_pairs": 611,
+      "entropy": 4.91698604314107
+    },
+    {
+      "tier": 2,
+      "probes": 1280,
+      "min_map": 35,
+      "max_map": 44,
+      "all_maps": 32,
+      "observed_internal_pairs": 682,
+      "entropy": 4.99792366477718
+    },
+    {
+      "tier": 3,
+      "probes": 2560,
+      "min_map": 74,
+      "max_map": 84,
+      "all_maps": 32,
+      "observed_internal_pairs": 873,
+      "entropy": 4.999340099943293
+    },
+    {
+      "tier": 4,
+      "probes": 1043712,
+      "min_map": 32310,
+      "max_map": 33139,
+      "all_maps": 32,
+      "observed_internal_pairs": 992,
+      "entropy": 4.999982904314902
+    }
+  ],
+  "repeat_min": 2,
+  "repeat_average": 31.756459637762166,
+  "repeat_max": 354
+}

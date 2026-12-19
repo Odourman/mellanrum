@@ -1,0 +1,28 @@
+# Atari 2600 – kontrollerad dataplacering och föreslagen native-grind
+
+**SOURCE_ONLY / dataplacering visad / körtidsintegration ännu inte visad.** Basen är exakt Prototype II, 16 384 byte NTSC F6, ROM SHA-256 5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2, källcommit 724e7eac5a38e02dc34312fffcb7fe87ba797116. De redan arkiverade två DASM-byggena matchar. Verktyg: gemensamma godkända ATARI2600 TOOLCHAIN (DASM 2.20.14.1-paket, Stella 6.7.1, Gopher2600 v0.55.0). Faktisk SMOKE_PASS är **den frysta prototypens historiska körning**, inte ett nytt native prov. Ingen assembler körd för ny produkt-ROM. Puzzle Rebalance II och Prototype II är orörda.
+
+## Dataplacering: rymmer 128 utan funk­tionsbytesfusk
+
+Hålet och Bristningen kodas inte per karta. Det finns 33 fria trädbitar efter förbudet i målrad 3, alla åtta närmaste celler samt Bristningen. Teoretisk liten post: 33 trädbitar + två 6-bitars startceller + två riktningsbitar + åtta budgetbitar = 55 bitar, 7 byte, totalt 896 byte. Föreslagen snabbare layout: fem hela rörelsemasker för raderna 0,1,2,4,5, två packade startbyte och ett budgetbyte, **8 byte per karta, 1024 byte totalt**. Den lämnar full frihet i de 33 tillåtna cellerna och kräver ingen REU, SARA, Superchip eller annan hårdvara. Bitbevarad återkodning av alla 128 poster kontrolleras av placement.py. Filen ATLAS-DATA.hex är datatabeller, inte en ROM.
+
+| Bank, nollbaserad | Intervall | Innehåll |
+|---|---|---|
+| 0 | F640–F6DF | 32 × 5 radmasker, poäng 0–4 |
+| 0 | F740–F7DF | 32 × 5 radmasker, poäng 5–9 |
+| 0 | F840–F8DF | 32 × 5 radmasker, poäng 10–19 |
+| 0 | FF00–FF9F | 32 × 5 radmasker, poäng 20+ |
+| 2 | FD99–FE18 | 128 byte: uggla och P1:s två lägsta bitar |
+| 2 | FE19–FE98 | 128 byte: P1:s fyra övriga bitar och två rikt­ningsbitar |
+| 2 | FE99–FF18 | 128 individuella budgetbyte |
+
+Adresserna är verifierat tom bytefyllnad i den exakta ROM:en och markerade fria intervall i listningen; detta är en statisk placeringsplan, inte att gamla opkoder får ersättas. Geometry index 5×(ID & 31)+rad når högst 159 utan sidkorsning. Metadata kan korsa sida med +1 cykel i rumsinläsningen, inte i synligt raster. Bank 2 har 122 byte kvar i FD99–FF92 efter tabellerna plus det separata FCF5–FD40 (76 byte). Listningen visar explicit utfyllnad + otilldelad fyllnad B0 650+237, B1 21+30, B2 369+655, B3 110+9 byte; spridda luckor är **inte** ett sammanlagt fritt kodutrymme. F6-hotspots och reset-/bankbytesgateways får inte räknas som fria. Aktiv kart-ID 0–127, en unik familj per karta, familj härleds direkt ur ID.
+
+## Förslag till minimalt isolerat native-steg
+
+1. **Rums­laddning, inte per glid.** En avgränsad B1→B2→B0→B1-väg hämtar metadata och fem radmasker när rummet startas. D8–DC är kandidat för fem beständiga UNCLASSIC-masker om separat väg inte skriver CLASSIC:s StoneK/RowKernel/StoneRow där. UC_SCORE och hållen FIRE-panel har textarray CF–D3 före och DE–E2 efter denna zon (X 0–4) i fryst prototyp. Detta är statisk liveness, ännu inte bevis vid verklig körning. Vid vanlig död återladda samma karta utan att fylla budget; vid budgetkollaps full budget på samma karta. Endast en bekräftad seger väljer ny karta. SELECT lämnas oförändrat.
+2. **Render cache, oförändrade former.** Föreslagen UNCLASSIC-specifik buffert DD–F0 för 20 låga PF-pekare; målrad 3 har fast stenkernel och behöver inte data. Rad 1 behåller Bristningen och sin färgfas; övriga rader originalträd. Bevara F1–F5 för Bristningen och FC–FF för den tidigare observerade stacken. B2 räknar pointer-offset från fyrbita masknibblar; 16-bytelookups mappar vanlig [0,1D,3A,57] respektive speglad [0,20,40,60]. Första grova uppskattning fem × 49 = 245 CPU-cykler plus väg in/ut; inte native mätning. Synliga PF/GRP-skrivningar ska ligga vid samma klockor; ladda pekare före radens kritiska WSYNC.
+3. **Kartval, inte ny mekanik.** Ersätt 8-kartorsindex med sju bitar, t.ex. bit 7 för aktiv kod i FA, och behåll F9/FB som spel-RNG samt BCD F6–F8. Bandgränser i BCD 05, 10, 20. Föreslaget steg sju 16-bitsuppdateringar per dragning från samma etablerade spel-LFSR (steget delar ingen faktor med 65535); lägsta fem bitar styr index. Högst fem dragningar verifierade över hela periodens tillstånd, alltså 35 enkla registersteg i värsta fall, inte en uppmätt 6507-budget. Fördela vid behov mellan redan befintliga poängbildrutor, utan att förlänga dem eller påverka FIRE. Välj inte vid död/omstart. Mättnadspoäng fortsätter välja från band 4.
+4. **Gate-granskning före uppskalning.** Ny separat auktorisation behövs. Börja med data/cache och rasterkärna för högst åtta representanter (alla fyra tabellbaser, alla PF-par, alla P2-/Bristningsfaser och högsta budget). Kontrollera actual native 262, RIOT, stack i FC–FF och max före Gopher/Stella, hotspottar, CLASSIC bildhash och TIA/PCM, FIRE/poäng/död/omstart, budget och ny kartordning. Därefter 32 och 128 endast efter MAIN-grind; mät särskilt semantisk och visuell överensstämmelse för alla kartor i den verkliga ROM:en. CLASSIC:s motor kan inte ersättas eller få nya timingavvikelser som dispens. Fysisk hårdvarutestning separat.
+
+Prototype II:s uppmätta första-pollmarginaler för UNCLASSIC var 418 CPU-cykler i huvud-VBLANK, 63 i top-prep, 200 i sammanlagt observerad overscan; vinnande score-vägar minst 1 123 före eventuell ny selector-belastning. Detta är gamla representativa mätningar, inte bevis om den föreslagna implementationens WCET. Data i 1024 byte passar utan kompression av spelgrafik. Full körtidsgenomförbarhet är **villkorad av native-grinden**, särskilt liveness för den nya UC-kärnan och maxcykler vid dataladdning. Ingen produktintegration, merge eller release.

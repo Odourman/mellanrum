@@ -1,0 +1,1858 @@
+Warning: truncated output (original token count: 10232)
+Total output lines: 2374
+
+[
+  {
+    "tag": "EX-T1-F001",
+    "tier": 1,
+    "shortest": 26,
+    "budget": 50,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 38,
+    "tradeoff": [
+      [
+        26,
+        1
+      ],
+      [
+        38,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F002",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 35,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        35,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F003",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 33,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        33,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F004",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F005-R3",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 42,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 33,
+    "tradeoff": [
+      [
+        27,
+        6
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        33,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F006",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F007",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 7,
+    "min_reversals_within_actual_budget": 5,
+    "shortest_winning_length_allowing_min_reversals": 33,
+    "tradeoff": [
+      [
+        27,
+        7
+      ],
+      [
+        29,
+        6
+      ],
+      [
+        33,
+        5
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F008",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F009",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F010",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 29,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        29,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F011",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 34,
+    "tradeoff": [
+      [
+        27,
+        3
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        34,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F012",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 33,
+    "tradeoff": [
+      [
+        27,
+        4
+      ],
+      [
+        29,
+        1
+      ],
+      [
+        33,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F013",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        27,
+        2
+      ],
+      [
+        31,
+        1
+      ],
+      [
+        39,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F014",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F015",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F016",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 29,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        29,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F017",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 31,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        31,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F018",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 35,
+    "tradeoff": [
+      [
+        27,
+        5
+      ],
+      [
+        29,
+        4
+      ],
+      [
+        31,
+        3
+      ],
+      [
+        35,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F019",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 27,
+    "tradeoff": [
+      [
+        27,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F020",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 31,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        31,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F021",
+    "tier": 1,
+    "shortest": 27,
+    "budget": 52,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 31,
+    "tradeoff": [
+      [
+        27,
+        1
+      ],
+      [
+        31,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F022",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 30,
+    "tradeoff": [
+      [
+        28,
+        3
+      ],
+      [
+        30,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F023",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 28,
+    "tradeoff": [
+      [
+        28,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F024",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 30,
+    "tradeoff": [
+      [
+        28,
+        2
+      ],
+      [
+        30,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F025",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 38,
+    "tradeoff": [
+      [
+        28,
+        3
+      ],
+      [
+        38,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F026",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 34,
+    "tradeoff": [
+      [
+        28,
+        1
+      ],
+      [
+        34,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F027",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 40,
+    "tradeoff": [
+      [
+        28,
+        2
+      ],
+      [
+        40,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F028",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 32,
+    "tradeoff": [
+      [
+        28,
+        6
+      ],
+      [
+        30,
+        4
+      ],
+      [
+        32,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F029",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 36,
+    "tradeoff": [
+      [
+        28,
+        2
+      ],
+      [
+        36,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F030",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 28,
+    "tradeoff": [
+      [
+        28,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F031",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 32,
+    "tradeoff": [
+      [
+        28,
+        2
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        32,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T1-F032",
+    "tier": 1,
+    "shortest": 28,
+    "budget": 53,
+    "reversals_on_shortest": 11,
+    "min_reversals_within_actual_budget": 5,
+    "shortest_winning_length_allowing_min_reversals": 38,
+    "tradeoff": [
+      [
+        28,
+        11
+      ],
+      [
+        30,
+        9
+      ],
+      [
+        36,
+        7
+      ],
+      [
+        38,
+        5
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F033",
+    "tier": 2,
+    "shortest": 31,
+    "budget": 58,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 6,
+    "shortest_winning_length_allowing_min_reversals": 31,
+    "tradeoff": [
+      [
+        31,
+        6
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F034",
+    "tier": 2,
+    "shortest": 31,
+    "budget": 58,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 41,
+    "tradeoff": [
+      [
+        31,
+        5
+      ],
+      [
+        41,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F035",
+    "tier": 2,
+    "shortest": 31,
+    "budget": 58,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 35,
+    "tradeoff": [
+      [
+        31,
+        3
+      ],
+      [
+        35,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F036",
+    "tier": 2,
+    "shortest": 31,
+    "budget": 58,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 37,
+    "tradeoff": [
+      [
+        31,
+        3
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        37,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F037",
+    "tier": 2,
+    "shortest": 31,
+    "budget": 58,
+    "reversals_on_shortest": 10,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 35,
+    "tradeoff": [
+      [
+        31,
+        10
+      ],
+      [
+        35,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F038",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 32,
+    "tradeoff": [
+      [
+        32,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F039",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 7,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 38,
+    "tradeoff": [
+      [
+        32,
+        7
+      ],
+      [
+        34,
+        5
+      ],
+      [
+        38,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F040",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 36,
+    "tradeoff": [
+      [
+        32,
+        5
+      ],
+      [
+        36,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F041",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 49,
+    "tradeoff": [
+      [
+        32,
+        5
+      ],
+      [
+        34,
+        4
+      ],
+      [
+        36,
+        3
+      ],
+      [
+        49,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F042",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 5,
+    "shortest_winning_length_allowing_min_reversals": 42,
+    "tradeoff": [
+      [
+        32,
+        12
+      ],
+      [
+        36,
+        6
+      ],
+      [
+        42,
+        5
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F043-R5",
+    "tier": 2,
+    "shortest": 33,
+    "budget": 52,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 33,
+    "tradeoff": [
+      [
+        33,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F044-R6",
+    "tier": 2,
+    "shortest": 33,
+    "budget": 52,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 35,
+    "tradeoff": [
+      [
+        33,
+        6
+      ],
+      [
+        35,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F045",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 11,
+    "min_reversals_within_actual_budget": 11,
+    "shortest_winning_length_allowing_min_reversals": 32,
+    "tradeoff": [
+      [
+        32,
+        11
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F046",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 40,
+    "tradeoff": [
+      [
+        32,
+        2
+      ],
+      [
+        40,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F047",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 8,
+    "min_reversals_within_actual_budget": 8,
+    "shortest_winning_length_allowing_min_reversals": 32,
+    "tradeoff": [
+      [
+        32,
+        8
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F048",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 44,
+    "tradeoff": [
+      [
+        32,
+        5
+      ],
+      [
+        44,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F049",
+    "tier": 2,
+    "shortest": 32,
+    "budget": 60,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 38,
+    "tradeoff": [
+      [
+        32,
+        3
+      ],
+      [
+        38,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T2-F050",
+    "tier": 2,
+    "shortest": 32,
+    "budget…2232 tokens truncated…  39,
+        16
+      ],
+      [
+        41,
+        14
+      ],
+      [
+        43,
+        10
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F078-R6",
+    "tier": 3,
+    "shortest": 44,
+    "budget": 69,
+    "reversals_on_shortest": 11,
+    "min_reversals_within_actual_budget": 8,
+    "shortest_winning_length_allowing_min_reversals": 64,
+    "tradeoff": [
+      [
+        44,
+        11
+      ],
+      [
+        52,
+        10
+      ],
+      [
+        54,
+        9
+      ],
+      [
+        64,
+        8
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F079",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        39,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F080",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 9,
+    "min_reversals_within_actual_budget": 9,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        39,
+        9
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F081",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 41,
+    "tradeoff": [
+      [
+        39,
+        3
+      ],
+      [
+        41,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F082",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 11,
+    "min_reversals_within_actual_budget": 10,
+    "shortest_winning_length_allowing_min_reversals": 43,
+    "tradeoff": [
+      [
+        39,
+        11
+      ],
+      [
+        43,
+        10
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F083",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 43,
+    "tradeoff": [
+      [
+        39,
+        5
+      ],
+      [
+        41,
+        2
+      ],
+      [
+        43,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F084",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        39,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F085",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 41,
+    "tradeoff": [
+      [
+        39,
+        3
+      ],
+      [
+        41,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F086",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 13,
+    "min_reversals_within_actual_budget": 13,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        39,
+        13
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F087",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 10,
+    "min_reversals_within_actual_budget": 5,
+    "shortest_winning_length_allowing_min_reversals": 45,
+    "tradeoff": [
+      [
+        39,
+        10
+      ],
+      [
+        41,
+        9
+      ],
+      [
+        42,
+        7
+      ],
+      [
+        45,
+        5
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F088",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 7,
+    "shortest_winning_length_allowing_min_reversals": 51,
+    "tradeoff": [
+      [
+        39,
+        12
+      ],
+      [
+        41,
+        9
+      ],
+      [
+        51,
+        7
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F089",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 5,
+    "min_reversals_within_actual_budget": 4,
+    "shortest_winning_length_allowing_min_reversals": 49,
+    "tradeoff": [
+      [
+        39,
+        5
+      ],
+      [
+        49,
+        4
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F090",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 39,
+    "tradeoff": [
+      [
+        39,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F091",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 2,
+    "min_reversals_within_actual_budget": 1,
+    "shortest_winning_length_allowing_min_reversals": 41,
+    "tradeoff": [
+      [
+        39,
+        2
+      ],
+      [
+        41,
+        1
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F092",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 41,
+    "tradeoff": [
+      [
+        39,
+        4
+      ],
+      [
+        41,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F093",
+    "tier": 3,
+    "shortest": 39,
+    "budget": 71,
+    "reversals_on_shortest": 10,
+    "min_reversals_within_actual_budget": 9,
+    "shortest_winning_length_allowing_min_reversals": 45,
+    "tradeoff": [
+      [
+        39,
+        10
+      ],
+      [
+        45,
+        9
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F094",
+    "tier": 3,
+    "shortest": 40,
+    "budget": 72,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 6,
+    "shortest_winning_length_allowing_min_reversals": 40,
+    "tradeoff": [
+      [
+        40,
+        6
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F095",
+    "tier": 3,
+    "shortest": 40,
+    "budget": 72,
+    "reversals_on_shortest": 10,
+    "min_reversals_within_actual_budget": 10,
+    "shortest_winning_length_allowing_min_reversals": 40,
+    "tradeoff": [
+      [
+        40,
+        10
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T3-F096",
+    "tier": 3,
+    "shortest": 40,
+    "budget": 72,
+    "reversals_on_shortest": 8,
+    "min_reversals_within_actual_budget": 7,
+    "shortest_winning_length_allowing_min_reversals": 42,
+    "tradeoff": [
+      [
+        40,
+        8
+      ],
+      [
+        42,
+        7
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F097",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 12,
+    "shortest_winning_length_allowing_min_reversals": 51,
+    "tradeoff": [
+      [
+        51,
+        12
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F098",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 21,
+    "min_reversals_within_actual_budget": 18,
+    "shortest_winning_length_allowing_min_reversals": 53,
+    "tradeoff": [
+      [
+        51,
+        21
+      ],
+      [
+        53,
+        18
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F099-A1",
+    "tier": 4,
+    "shortest": 45,
+    "budget": 70,
+    "reversals_on_shortest": 10,
+    "min_reversals_within_actual_budget": 9,
+    "shortest_winning_length_allowing_min_reversals": 47,
+    "tradeoff": [
+      [
+        45,
+        10
+      ],
+      [
+        47,
+        9
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F100",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 2,
+    "shortest_winning_length_allowing_min_reversals": 53,
+    "tradeoff": [
+      [
+        51,
+        3
+      ],
+      [
+        53,
+        2
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F101",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 25,
+    "min_reversals_within_actual_budget": 25,
+    "shortest_winning_length_allowing_min_reversals": 51,
+    "tradeoff": [
+      [
+        51,
+        25
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F102",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 38,
+    "min_reversals_within_actual_budget": 38,
+    "shortest_winning_length_allowing_min_reversals": 51,
+    "tradeoff": [
+      [
+        51,
+        38
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F103",
+    "tier": 4,
+    "shortest": 51,
+    "budget": 90,
+    "reversals_on_shortest": 16,
+    "min_reversals_within_actual_budget": 16,
+    "shortest_winning_length_allowing_min_reversals": 51,
+    "tradeoff": [
+      [
+        51,
+        16
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F104",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 15,
+    "min_reversals_within_actual_budget": 13,
+    "shortest_winning_length_allowing_min_reversals": 54,
+    "tradeoff": [
+      [
+        52,
+        15
+      ],
+      [
+        54,
+        13
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F105",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 66,
+    "tradeoff": [
+      [
+        52,
+        4
+      ],
+      [
+        66,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F106",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 54,
+    "tradeoff": [
+      [
+        52,
+        4
+      ],
+      [
+        54,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F107",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 66,
+    "tradeoff": [
+      [
+        52,
+        3
+      ],
+      [
+        54,
+        1
+      ],
+      [
+        66,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F108",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 20,
+    "min_reversals_within_actual_budget": 20,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        20
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F109",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 1,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 76,
+    "tradeoff": [
+      [
+        52,
+        1
+      ],
+      [
+        76,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F110",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 28,
+    "min_reversals_within_actual_budget": 28,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        28
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F111",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 19,
+    "min_reversals_within_actual_budget": 19,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        19
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F112-R1",
+    "tier": 4,
+    "shortest": 45,
+    "budget": 70,
+    "reversals_on_shortest": 6,
+    "min_reversals_within_actual_budget": 6,
+    "shortest_winning_length_allowing_min_reversals": 45,
+    "tradeoff": [
+      [
+        45,
+        6
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F113-R1",
+    "tier": 4,
+    "shortest": 48,
+    "budget": 75,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 48,
+    "tradeoff": [
+      [
+        48,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F114-R1",
+    "tier": 4,
+    "shortest": 46,
+    "budget": 72,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 12,
+    "shortest_winning_length_allowing_min_reversals": 46,
+    "tradeoff": [
+      [
+        46,
+        12
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F115",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 16,
+    "min_reversals_within_actual_budget": 16,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        16
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F116",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 10,
+    "shortest_winning_length_allowing_min_reversals": 54,
+    "tradeoff": [
+      [
+        52,
+        12
+      ],
+      [
+        54,
+        10
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F117-A1",
+    "tier": 4,
+    "shortest": 45,
+    "budget": 70,
+    "reversals_on_shortest": 3,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 45,
+    "tradeoff": [
+      [
+        45,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F118",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 17,
+    "min_reversals_within_actual_budget": 17,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        17
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F119-A1",
+    "tier": 4,
+    "shortest": 47,
+    "budget": 73,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 11,
+    "shortest_winning_length_allowing_min_reversals": 49,
+    "tradeoff": [
+      [
+        47,
+        12
+      ],
+      [
+        49,
+        11
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F120-R1",
+    "tier": 4,
+    "shortest": 45,
+    "budget": 70,
+    "reversals_on_shortest": 7,
+    "min_reversals_within_actual_budget": 7,
+    "shortest_winning_length_allowing_min_reversals": 45,
+    "tradeoff": [
+      [
+        45,
+        7
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F121",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 12,
+    "min_reversals_within_actual_budget": 11,
+    "shortest_winning_length_allowing_min_reversals": 80,
+    "tradeoff": [
+      [
+        52,
+        12
+      ],
+      [
+        80,
+        11
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F122",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 18,
+    "min_reversals_within_actual_budget": 18,
+    "shortest_winning_length_allowing_min_reversals": 52,
+    "tradeoff": [
+      [
+        52,
+        18
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F123",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 14,
+    "min_reversals_within_actual_budget": 13,
+    "shortest_winning_length_allowing_min_reversals": 54,
+    "tradeoff": [
+      [
+        52,
+        14
+      ],
+      [
+        54,
+        13
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F124",
+    "tier": 4,
+    "shortest": 52,
+    "budget": 92,
+    "reversals_on_shortest": 15,
+    "min_reversals_within_actual_budget": 13,
+    "shortest_winning_length_allowing_min_reversals": 54,
+    "tradeoff": [
+      [
+        52,
+        15
+      ],
+      [
+        54,
+        13
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F125",
+    "tier": 4,
+    "shortest": 53,
+    "budget": 93,
+    "reversals_on_shortest": 17,
+    "min_reversals_within_actual_budget": 17,
+    "shortest_winning_length_allowing_min_reversals": 53,
+    "tradeoff": [
+      [
+        53,
+        17
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F126",
+    "tier": 4,
+    "shortest": 53,
+    "budget": 93,
+    "reversals_on_shortest": 0,
+    "min_reversals_within_actual_budget": 0,
+    "shortest_winning_length_allowing_min_reversals": 53,
+    "tradeoff": [
+      [
+        53,
+        0
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F127",
+    "tier": 4,
+    "shortest": 53,
+    "budget": 93,
+    "reversals_on_shortest": 4,
+    "min_reversals_within_actual_budget": 3,
+    "shortest_winning_length_allowing_min_reversals": 55,
+    "tradeoff": [
+      [
+        53,
+        4
+      ],
+      [
+        55,
+        3
+      ]
+    ]
+  },
+  {
+    "tag": "EX-T4-F128",
+    "tier": 4,
+    "shortest": 53,
+    "budget": 93,
+    "reversals_on_shortest": 13,
+    "min_reversals_within_actual_budget": 13,
+    "shortest_winning_length_allowing_min_reversals": 53,
+    "tradeoff": [
+      [
+        53,
+        13
+      ]
+    ]
+  }
+]

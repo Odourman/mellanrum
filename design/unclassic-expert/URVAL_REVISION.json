@@ -1,0 +1,107 @@
+{
+  "revisions": [
+    {
+      "from_tag": "EX-T1-F005",
+      "to_tag": "EX-T1-F005-R3",
+      "id": 4,
+      "tier": 1
+    },
+    {
+      "from_tag": "EX-T2-F043",
+      "to_tag": "EX-T2-F043-R5",
+      "id": 42,
+      "tier": 2
+    },
+    {
+      "from_tag": "EX-T2-F044",
+      "to_tag": "EX-T2-F044-R6",
+      "id": 43,
+      "tier": 2
+    },
+    {
+      "from_tag": "EX-T2-F055",
+      "to_tag": "EX-T2-F055-R5",
+      "id": 54,
+      "tier": 2
+    },
+    {
+      "from_tag": "EX-T2-F059",
+      "to_tag": "EX-T2-F059-R3",
+      "id": 58,
+      "tier": 2
+    },
+    {
+      "from_tag": "EX-T3-F078",
+      "to_tag": "EX-T3-F078-R6",
+      "id": 77,
+      "tier": 3
+    },
+    {
+      "from_tag": "EX-T4-F099",
+      "to_tag": "EX-T4-F099-A1",
+      "id": 98,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F112",
+      "to_tag": "EX-T4-F112-R1",
+      "id": 111,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F113",
+      "to_tag": "EX-T4-F113-R1",
+      "id": 112,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F114",
+      "to_tag": "EX-T4-F114-R1",
+      "id": 113,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F117",
+      "to_tag": "EX-T4-F117-A1",
+      "id": 116,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F119",
+      "to_tag": "EX-T4-F119-A1",
+      "id": 118,
+      "tier": 4
+    },
+    {
+      "from_tag": "EX-T4-F120",
+      "to_tag": "EX-T4-F120-R1",
+      "id": 119,
+      "tier": 4
+    }
+  ],
+  "min_tree_hamming": 7,
+  "avg_tree_hamming": 13.275836614173228,
+  "tree_hamming_hist": {
+    "18": 310,
+    "13": 1137,
+    "15": 897,
+    "17": 458,
+    "12": 994,
+    "9": 392,
+    "16": 688,
+    "10": 601,
+    "14": 1091,
+    "11": 793,
+    "19": 184,
+    "20": 84,
+    "21": 32,
+    "8": 282,
+    "7": 158,
+    "22": 14,
+    "24": 2,
+    "23": 6,
+    "26": 2,
+    "25": 2,
+    "27": 1
+  }
+}
