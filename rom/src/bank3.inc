@@ -151,7 +151,7 @@ BlankWait:
  lda #7
  sta TIM64T
  ldx map
- lda MapPF,x
+ jsr UC_PFBase
  sta pfindex
  lda StoneRowsG1,x
  sta StoneRow
@@ -159,7 +159,6 @@ BlankWait:
  sta StoneK
  lda StoneKernelHi,x
  sta StoneK+1
- ldx map
  lda StoneUsesGrayX,x
  beq StoneColorGreen
  lda Gray
@@ -194,44 +193,47 @@ TopBorder:
 RowSetup:
  ; Two setup scanlines per 32-line cell, then 30 visible terrain rows.
  sta WSYNC
+ tax ; A=BorderPF1[0] & TopRMask = 0
 RowSetupBody:
+ stx row
  lda #0
  sta PF1
  sta PF2
 SetupCommon:
  sta GRP0
  sta GRP1
- inc row
- ldx row
  lda OwlRows,x
  sta optr
  lda RowKLo,x
  sta RowKernel
  lda RowKHi,x
  sta RowKernel+1
- lda RowColors,x
- sta RowXColor
 KernelSelected:
  lsr presencePhase
+ ldy pfindex
+ bpl UC_RowIndexed
+ lda $ff00,y
+ tay
+UC_RowIndexed:
  sta WSYNC
  lda #$30
  sta PF0
  lda ShadeRows,x
  sta hptr
- ldx pfindex
+ lda RowColors,x
+ tax
  bcc FryKeepRow
- ldx #112
+ ldy #112
 FryKeepRow:
- lda PFLeft1Lo,x
+ lda PFLeft1Lo,y
  sta PFLeft1Ptr
- lda PFLeft2Lo,x
+ lda PFLeft2Lo,y
  sta PFLeft2Ptr
- lda PFRight1Lo,x
+ lda PFRight1Lo,y
  sta PFRight1Ptr
- lda PFRight2Lo,x
+ lda PFRight2Lo,y
  sta PFRight2Ptr
  ldy #29
- ldx RowXColor
  jmp (RowKernel)
 KernelStart:
  lda (optr),y
@@ -257,10 +259,12 @@ Kernel:
 KernelDone:
 NextRow:
  sta WSYNC
- dec rowsLeft
+ ldx row
+ cpx #5
  beq RowsDoneAfterSync
+ inx
  inc pfindex
- bne RowSetupBody ; legal pfindex 1..113, never zero
+ jmp RowSetupBody
 RowsDoneAfterSync:
  lda title
  beq FirstFast
@@ -308,7 +312,9 @@ FirstFast:
  sty GRP0
  sty GRP1
  jmp BottomPF2Part
- align 16
+ if * < $f230
+ ds $f230-*,0
+ endif
 Position:
  sec
  sta WSYNC
@@ -325,7 +331,6 @@ Coarse:
  rts
 VTimers: byte 28,43,28,43,43,28,43,28,43
 ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,2
-ActBG: byte $b2,$72,$a2
  IF DAMAGE
 ActWarnBG: byte $44,$34,$84
  ENDIF
@@ -345,6 +350,7 @@ BottomPF2: byte $00,$00,$04,$04,$0e,$4e,$4e,$ff,$ff,$ff
 
  include "terrain_g.inc"
  include "sprites_g.inc"
+ include "uc_pfbase.inc"
 
 KernelStone2Start:
  lda (optr),y
@@ -526,10 +532,11 @@ FryAlt:
  cpx #12
  bcc UnseenNormal
  lda UnseenAltIndex-12,x
+ beq UnseenNormal
  sta pfindex
 UnseenNormal:
  clc
- bcc UnseenMasks
+ byte $24 ; BIT-zp skips the SEC byte; preserves C, no write, same 3 cycles
 UnseenProtected:
  sec
 UnseenMasks:
@@ -587,13 +594,22 @@ DataEnd:
  org $3f90
  rorg $ff90
  bit $fff8
+ org $3f93
+ rorg $ff93
+UCRows147: byte $03,$5a,$03,$00,$0b,$5a
  org $3f99
  rorg $ff99
  jmp VBlankContinue
+ org $3f9c
+ rorg $ff9c
+UCRows156: byte $04,$0a,$0a,$00,$24,$35,$04,$55,$0b,$00,$03,$5b,$04,$55,$5b,$00,$04,$1a
  org $3fb0
  rorg $ffb0
  bit $fff7
  jmp $f000
+ org $3fb6
+ rorg $ffb6
+UCRows182: byte $04,$10,$24,$00,$0b,$0b,$12,$04,$0a,$00,$04,$5c
  org $3fc3
  rorg $ffc3
  jmp $f003
@@ -606,10 +622,16 @@ DataEnd:
  org $3fd3
  rorg $ffd3
  jmp WaitTimer
+ org $3fd6
+ rorg $ffd6
+UCPFOffsets: byte $93,$9c,$a2,$a8,$b6,$bc,$e6,$ec
  org $3fe0
  rorg $ffe0
  bit $fff9
  jmp $f000
+ org $3fe6
+ rorg $ffe6
+UCRows230: byte $56,$24,$04,$00,$5d,$04,$12,$0a,$12,$00,$04,$5e
  org $3ffc
  rorg $fffc
  word $ffe0,$ffe0

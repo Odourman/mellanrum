@@ -171,6 +171,8 @@ ucScore1=$f7
 ucScore2=$f8
 ucLatch=$f9
 ucMode=$fa
+ucRNGL=ucLatch ; title latch is dead from launch until RESET
+ucRNGH=$fb   ; above text writes, below the measured four-byte stack
 UC_MAP=15
 UC_SCORE=8
 ; bank 0 reserved, all banks share reset gateway
@@ -183,6 +185,9 @@ MusicEnd:
  if * > $ffb0
   err
  endif
+ org $0ed0
+ rorg $fed0
+ include "uc_rng.inc"
  org $0fb0
  rorg $ffb0
  jmp $f000
@@ -462,7 +467,7 @@ FreshNonGame:
  jmp ReturnRender
 OpenMenu:
  jmp UC_Enter
- ds 8,$ff
+UCBudget: byte $30,$30,$30,$30,$30,$39,$3c,$3f
 MenuFire:
  lda menuChoice
  beq NewGame
@@ -924,6 +929,10 @@ rowsLeft=$aa
 LoadRoom:
  ldx slot
  stx map
+ cpx #UC_MAP
+ bne UC_LoadClassic
+ jmp $ffb9
+UC_LoadClassic:
  lda MapOwl,x
  sta owl
  sta renderOwl
@@ -937,6 +946,7 @@ LoadRoom:
  sta stone
  lda MapOcc,x
  sta occIndex
+UC_LoadDone:
  lda #0
  sta won
  sta busy
@@ -1004,16 +1014,6 @@ PresenceProtected:
  lda PresenceNormal,x
  tax
  jmp PresenceColor
-FreshBudget:
- ldx slot
- lda BudgetLoTable,x
- sta budgetLo
- lda BudgetHiTable,x
- sta budgetHi
- lda #0
- sta cueState
- sta cueInfo
- rts
 ChargeBudget:
  lda budgetLo
  bne ChargeLow
@@ -1041,7 +1041,6 @@ BudgetThresholdHit:
  rts
 
 BudgetLoTable: byte $28,$36,$36,$39,$36,$32,$2c,$28,$41,$32,$36,$45,$39,$3e,$52,48
-BudgetHiTable: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,0
 BudgetCueXor: byte $02,$04,$08,$0c
 
  align 256
@@ -1128,6 +1127,22 @@ PresenceRoom13:
  byte $02,$4c,$5e,$a4,$da,$68,$4c,$02,$02,$4c,$5e,$a4,$da,$68,$4c,$02
  byte $02,$4c,$5e,$a4,$da,$68,$4c,$02,$02,$4c,$5e,$a4,$da,$68,$4c,$02
  byte $02,$4c,$5e,$a4,$da,$68,$4c,$02,$02,$4c,$5e,$a4,$da,$68,$4c,$02
+FreshBudget:
+ ldx slot
+ cpx #UC_MAP
+ bne UC_ClassicBudget
+ ldx ucMode
+ lda UCBudget-8,x
+ bne UC_SetBudget
+UC_ClassicBudget:
+ lda BudgetLoTable,x
+UC_SetBudget:
+ sta budgetLo
+ lda #0
+ sta budgetHi
+ sta cueState
+ sta cueInfo
+ rts
  align 256
 ; Byte-identical 64-byte phase table, shared with room 13 (map index 12).
 PresenceRoom14 = PresenceRoom12
@@ -1464,6 +1479,9 @@ BudgetInvalid:
  rorg $ffb6
 Fri_TitleBridge:
  bit $fff6
+ org $1fb9
+ rorg $ffb9
+ bit $fff8
  org $1fc0
  rorg $ffc0
  bit $fff9
@@ -1474,6 +1492,9 @@ Fri_TitleBridge:
  org $1fd0
  rorg $ffd0
  bit $fff9
+ org $1fd6
+ rorg $ffd6
+ jmp UC_LoadDone
  org $1fdc
  rorg $ffdc
  jmp UC_Enter
@@ -1559,12 +1580,7 @@ PrepEnd:
  endif
  org $2d41
  rorg $fd41
-UC_AtlasStart:
- include "uc_atlas.inc"
-UC_AtlasEnd:
- if UC_AtlasEnd-UC_AtlasStart != 576
-  err
- endif
+ include "uc_load.inc"
  if * > $ff93
   err
  endif
@@ -1579,6 +1595,12 @@ UC_AtlasEnd:
  bit $fff7
  org $2fb3
  rorg $ffb3
+ org $2fbc
+ rorg $ffbc
+ jmp UC_LoadBank2
+ org $2fd3
+ rorg $ffd3
+ bit $fff7
  org $2fd9
  rorg $ffd9
  jmp PrepFrame

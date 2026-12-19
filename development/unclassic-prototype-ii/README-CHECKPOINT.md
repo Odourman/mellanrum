@@ -1,0 +1,9 @@
+# UNCLASSIC — Native Technical Prototype II
+
+**Checkpoint; ingen release eller merge.** Uppdraget från MAIN XIII 19 december 2026 kl. 18.42 CET begränsas till åtta atlasvarianter och ändrar inte frysta Prototype I eller Puzzle Rebalance II. Bas: Prototype I source 441c7036ff92fa4974d13c0106921c698166d740, evidence 1bd59471db797f43ef480a4d8c98c76216731f77.
+
+Kandidat: **6276da5f532415c4b150342a4d93c6c4dae4b11a2ea40ee4d61baf63bb387e05**, NTSC F6, 16 384 byte. Två rena DASM-byggen överensstämmer. Godkända paketets faktiska SMOKE_PASS med Stella + Gopher2600. Modell: 10 624 nåbara tillstånd och 42 496 kanter över två matchande modeller, 0 budgetoberoende säkra återvändsgränder, alla åtta säkert lösbara från start med budget. 1 048 576 modellerade kartval; inga omedelbara repetitioner. Varje familj representeras av exakt en karta. Samma karta överlever död och budgetkollaps. Vinst ökar BCD-poäng och väljer ny atlasvariant. Hålet är (3,3), Bristningen (3,1); alla åtta grannceller och hela hålraden är trädfria. Grafik använder ordinarie mönster och paletter.
+
+Två preflightbyggen identifierade WSYNC-marginalfel; nästa visade 262 men fördröjde första PF1-skrivningen på nederkanten. Den frysta kandidaten återställer den gamla cykelkostnaden vid sista radens övergång och nederkantens sidbundna BNE. Native slutprov räknas uteslutande på kandidatens SHA; inga resultat överförs från tidigare hash. Ingen oberoende verifiering eller fysisk hårdvarutestning påstås.
+
+Objekt i arbetsmiljön: `build1/`, `build2/`, `model/`, `evidence/native/`, `evidence/direct­ed/`, `evidence/classic-idle/`, `audio/`. Fortsätt från sparade loggar och undvik att starta om pågående emulatorpass. På GitHub ligger ROM-källan under `rom/src/`; med godkänd DASM kan den byggas från den katalogen med `dasm main.asm -f3 -ocandidate.bin -lcandidate.lst -scandidate.sym`. Se slutrapporten innan en ROM behandlas som kvalificerad.

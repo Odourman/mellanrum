@@ -51,4 +51,5 @@ UC_ScoreCarry:
  sta ucScore2
 UC_ScoreReady:
  cld
+ jsr UC_Next
  jmp MusicFrame

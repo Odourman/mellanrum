@@ -1,0 +1,1198 @@
+{
+  "atlas_sha256": "4c2b7e935ec85186cda10efb6c5ecc35e74c69ee90f96e4741b8022f22559ca2",
+  "scope": "stable state model, no emulator timing or visual/audio assertions",
+  "runtime_event_kind": 1,
+  "goal": 27,
+  "hazard": 11,
+  "protected_cells": [
+    18,
+    19,
+    20,
+    26,
+    27,
+    28,
+    34,
+    35,
+    36
+  ],
+  "additionally_no_trees_on_row": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "atlas_eligible_maps": 14,
+  "atlas_eligible_families": 8,
+  "model_maps": 8,
+  "charged_trials": 18432,
+  "periodic_word_trials": 2720,
+  "periodic_completion": "win, exhaustion, or inductively repeating finite state",
+  "periodic_policy_count": 340,
+  "results": [
+    {
+      "tag": "T1-F04-V1",
+      "index": 0,
+      "shortest": 8,
+      "route": "EWENWWSE",
+      "budget": 48,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 4,
+        "W": 1,
+        "N": 1
+      },
+      "budget_entries": {
+        "E": 145,
+        "W": 27,
+        "N": 32
+      },
+      "states": 1132,
+      "strict_safe_reachable": 1131,
+      "patrol_positions_headings": 98,
+      "patrol_positions_by_heading": {
+        "E": 22,
+        "S": 26,
+        "W": 28,
+        "N": 22
+      },
+      "deflecting_safe_edges": 126,
+      "edge_classes": {
+        "blocked": 1844,
+        "safe": 2645,
+        "fatal": 33,
+        "win": 6
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 22,
+      "first_safe_arrival_budget_deficits": 0,
+      "max_first_safe_arrival_deficit": 0,
+      "budget_states": 28566,
+      "budget_states_needing_local_restart": 9669,
+      "budget_last_glide_wins": 6,
+      "ordinary_fatal_edges": 953,
+      "last_glide_fatal_edges": 33,
+      "collapse_edges": 2197,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 1,
+      "periodic_win_witnesses": [
+        {
+          "word": "NWSE",
+          "commands": 12,
+          "charged": 10,
+          "fatal": 0
+        }
+      ],
+      "periodic_proven_blocked_cycles": 182,
+      "periodic_max_commands": 98,
+      "uniform_win_probability_exact": 0.06356787926350468,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0703125,
+          "wilson95": [
+            0.044936,
+            0.108394
+          ],
+          "mean_glides": 45.7421875,
+          "fatal": 57
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.01953125,
+          "wilson95": [
+            0.008371,
+            0.044898
+          ],
+          "mean_glides": 47.6015625,
+          "fatal": 104
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 0
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.11328125,
+          "wilson95": [
+            0.080041,
+            0.157956
+          ],
+          "mean_glides": 44.1484375,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.1171875,
+          "wilson95": [
+            0.083331,
+            0.162363
+          ],
+          "mean_glides": 44.015625,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.5703125,
+          "wilson95": [
+            0.509074,
+            0.629472
+          ],
+          "mean_glides": 28.9453125,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 8.5,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 35.2421875,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 8.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T2-F04-V0",
+      "index": 1,
+      "shortest": 11,
+      "route": "EWENSNWSENW",
+      "budget": 48,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 1,
+        "W": 9
+      },
+      "budget_entries": {
+        "E": 29,
+        "W": 260
+      },
+      "states": 1428,
+      "strict_safe_reachable": 1426,
+      "patrol_positions_headings": 120,
+      "patrol_positions_by_heading": {
+        "E": 32,
+        "S": 33,
+        "W": 23,
+        "N": 32
+      },
+      "deflecting_safe_edges": 147,
+      "edge_classes": {
+        "blocked": 1937,
+        "safe": 3732,
+        "fatal": 33,
+        "win": 10
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 15,
+      "first_safe_arrival_budget_deficits": 1,
+      "max_first_safe_arrival_deficit": 1,
+      "budget_states": 42248,
+      "budget_states_needing_local_restart": 12027,
+      "budget_last_glide_wins": 10,
+      "ordinary_fatal_edges": 931,
+      "last_glide_fatal_edges": 33,
+      "collapse_edges": 3732,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 3,
+      "periodic_win_witnesses": [
+        {
+          "word": "ENWS",
+          "commands": 19,
+          "charged": 19,
+          "fatal": 0
+        },
+        {
+          "word": "SENW",
+          "commands": 20,
+          "charged": 19,
+          "fatal": 0
+        },
+        {
+          "word": "WSEN",
+          "commands": 33,
+          "charged": 30,
+          "fatal": 1
+        }
+      ],
+      "periodic_proven_blocked_cycles": 109,
+      "periodic_max_commands": 97,
+      "uniform_win_probability_exact": 0.03278197300849556,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0546875,
+          "wilson95": [
+            0.032852,
+            0.08969
+          ],
+          "mean_glides": 46.7421875,
+          "fatal": 77
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.03125,
+          "wilson95": [
+            0.015918,
+            0.060442
+          ],
+          "mean_glides": 47.5,
+          "fatal": 97
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 0
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.15625,
+          "wilson95": [
+            0.116892,
+            0.205771
+          ],
+          "mean_glides": 44.7890625,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.18359375,
+          "wilson95": [
+            0.140966,
+            0.235577
+          ],
+          "mean_glides": 44.03515625,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.9296875,
+          "wilson95": [
+            0.891606,
+            0.955064
+          ],
+          "mean_glides": 23.5078125,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 17.484375,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 25.2421875,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 11.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T2-F08-V0",
+      "index": 2,
+      "shortest": 12,
+      "route": "SWENWESWNWEW",
+      "budget": 48,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 7,
+        "W": 1
+      },
+      "budget_entries": {
+        "E": 164,
+        "W": 33
+      },
+      "states": 1526,
+      "strict_safe_reachable": 1526,
+      "patrol_positions_headings": 123,
+      "patrol_positions_by_heading": {
+        "E": 31,
+        "S": 29,
+        "W": 32,
+        "N": 31
+      },
+      "deflecting_safe_edges": 130,
+      "edge_classes": {
+        "blocked": 2200,
+        "safe": 3823,
+        "fatal": 73,
+        "win": 8
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 17,
+      "first_safe_arrival_budget_deficits": 0,
+      "max_first_safe_arrival_deficit": 0,
+      "budget_states": 42267,
+      "budget_states_needing_local_restart": 12807,
+      "budget_last_glide_wins": 8,
+      "ordinary_fatal_edges": 1914,
+      "last_glide_fatal_edges": 73,
+      "collapse_edges": 3896,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 1,
+      "periodic_win_witnesses": [
+        {
+          "word": "WNES",
+          "commands": 39,
+          "charged": 38,
+          "fatal": 0
+        }
+      ],
+      "periodic_proven_blocked_cycles": 120,
+      "periodic_max_commands": 97,
+      "uniform_win_probability_exact": 0.1147531385659833,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.08984375,
+          "wilson95": [
+            0.060613,
+            0.131202
+          ],
+          "mean_glides": 46.984375,
+          "fatal": 69
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.0859375,
+          "wilson95": [
+            0.057436,
+            0.126682
+          ],
+          "mean_glides": 46.6796875,
+          "fatal": 107
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 512
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.6171875,
+          "wilson95": [
+            0.556329,
+            0.674581
+          ],
+          "mean_glides": 38.21875,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.6328125,
+          "wilson95": [
+            0.572206,
+            0.689492
+          ],
+          "mean_glides": 37.7890625,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.74609375,
+          "wilson95": [
+            0.68941,
+            0.795501
+          ],
+          "mean_glides": 33.1796875,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.9296875,
+          "wilson95": [
+            0.891606,
+            0.955064
+          ],
+          "mean_glides": 24.2890625,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 43.328125,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 12.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T3-F01-V1",
+      "index": 3,
+      "shortest": 16,
+      "route": "WESWEWNWESWEWSWN",
+      "budget": 48,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 3,
+        "W": 2,
+        "N": 2
+      },
+      "budget_entries": {
+        "E": 93,
+        "W": 46,
+        "N": 62
+      },
+      "states": 1344,
+      "strict_safe_reachable": 1344,
+      "patrol_positions_headings": 114,
+      "patrol_positions_by_heading": {
+        "E": 27,
+        "S": 29,
+        "W": 28,
+        "N": 30
+      },
+      "deflecting_safe_edges": 105,
+      "edge_classes": {
+        "blocked": 1974,
+        "safe": 3316,
+        "fatal": 79,
+        "win": 7
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 27,
+      "first_safe_arrival_budget_deficits": 14,
+      "max_first_safe_arrival_deficit": 2,
+      "budget_states": 40934,
+      "budget_states_needing_local_restart": 15661,
+      "budget_last_glide_wins": 7,
+      "ordinary_fatal_edges": 2441,
+      "last_glide_fatal_edges": 79,
+      "collapse_edges": 3395,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 0,
+      "periodic_win_witnesses": [],
+      "periodic_proven_blocked_cycles": 178,
+      "periodic_max_commands": 99,
+      "uniform_win_probability_exact": 0.010368479539941813,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 265
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 356
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 1536
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.1015625,
+          "wilson95": [
+            0.070255,
+            0.144651
+          ],
+          "mean_glides": 46.546875,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.58984375,
+          "wilson95": [
+            0.528696,
+            0.648335
+          ],
+          "mean_glides": 36.9765625,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 0.39453125,
+          "wilson95": [
+            0.336643,
+            0.455537
+          ],
+          "mean_glides": 155.234375,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 16.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T3-F05-V3",
+      "index": 4,
+      "shortest": 16,
+      "route": "ESWEWEWEWEWNEWEW",
+      "budget": 48,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "W": 4
+      },
+      "budget_entries": {
+        "W": 113
+      },
+      "states": 1291,
+      "strict_safe_reachable": 1273,
+      "patrol_positions_headings": 121,
+      "patrol_positions_by_heading": {
+        "E": 29,
+        "S": 29,
+        "W": 33,
+        "N": 30
+      },
+      "deflecting_safe_edges": 113,
+      "edge_classes": {
+        "blocked": 1829,
+        "safe": 3249,
+        "fatal": 82,
+        "win": 4
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 22,
+      "first_safe_arrival_budget_deficits": 8,
+      "max_first_safe_arrival_deficit": 2,
+      "budget_states": 35813,
+      "budget_states_needing_local_restart": 15941,
+      "budget_last_glide_wins": 4,
+      "ordinary_fatal_edges": 2370,
+      "last_glide_fatal_edges": 82,
+      "collapse_edges": 3331,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 0,
+      "periodic_win_witnesses": [],
+      "periodic_proven_blocked_cycles": 78,
+      "periodic_max_commands": 192,
+      "uniform_win_probability_exact": 0.0020158531650872435,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 344
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 321
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 48.0,
+          "fatal": 0
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.17578125,
+          "wilson95": [
+            0.134046,
+            0.227103
+          ],
+          "mean_glides": 45.1875,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.1640625,
+          "wilson95": [
+            0.123728,
+            0.21433
+          ],
+          "mean_glides": 45.109375,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.015625,
+          "wilson95": [
+            0.006093,
+            0.039479
+          ],
+          "mean_glides": 47.6875,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.2265625,
+          "wilson95": [
+            0.179547,
+            0.281663
+          ],
+          "mean_glides": 43.703125,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 0.19140625,
+          "wilson95": [
+            0.147917,
+            0.24402
+          ],
+          "mean_glides": 178.0078125,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 16.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T4-F01-V3",
+      "index": 5,
+      "shortest": 19,
+      "route": "SESWNESEWNEWWSEWNWE",
+      "budget": 57,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 2
+      },
+      "budget_entries": {
+        "E": 74
+      },
+      "states": 1439,
+      "strict_safe_reachable": 1433,
+      "patrol_positions_headings": 130,
+      "patrol_positions_by_heading": {
+        "E": 34,
+        "S": 32,
+        "W": 31,
+        "N": 33
+      },
+      "deflecting_safe_edges": 131,
+      "edge_classes": {
+        "blocked": 2166,
+        "safe": 3447,
+        "fatal": 141,
+        "win": 2
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 20,
+      "first_safe_arrival_budget_deficits": 0,
+      "max_first_safe_arrival_deficit": 0,
+      "budget_states": 57058,
+      "budget_states_needing_local_restart": 16821,
+      "budget_last_glide_wins": 2,
+      "ordinary_fatal_edges": 5571,
+      "last_glide_fatal_edges": 141,
+      "collapse_edges": 3588,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 0,
+      "periodic_win_witnesses": [],
+      "periodic_proven_blocked_cycles": 144,
+      "periodic_max_commands": 228,
+      "uniform_win_probability_exact": 0.0004896257436263363,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 57.0,
+          "fatal": 1021
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 57.0,
+          "fatal": 933
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 57.0,
+          "fatal": 1024
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.9921875,
+          "wilson95": [
+            0.971967,
+            0.997855
+          ],
+          "mean_glides": 26.984375,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.984375,
+          "wilson95": [
+            0.960521,
+            0.993907
+          ],
+          "mean_glides": 27.46875,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.15234375,
+          "wilson95": [
+            0.113489,
+            0.201478
+          ],
+          "mean_glides": 54.953125,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.609375,
+          "wilson95": [
+            0.548414,
+            0.667102
+          ],
+          "mean_glides": 44.75,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 0.66796875,
+          "wilson95": [
+            0.60817,
+            0.722801
+          ],
+          "mean_glides": 154.546875,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 19.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T4-F05-V0",
+      "index": 6,
+      "shortest": 20,
+      "route": "EWEWEWEWEWEWNNEWENSW",
+      "budget": 60,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "W": 6
+      },
+      "budget_entries": {
+        "W": 160
+      },
+      "states": 1042,
+      "strict_safe_reachable": 1039,
+      "patrol_positions_headings": 101,
+      "patrol_positions_by_heading": {
+        "E": 33,
+        "S": 25,
+        "W": 16,
+        "N": 27
+      },
+      "deflecting_safe_edges": 96,
+      "edge_classes": {
+        "blocked": 1730,
+        "safe": 2404,
+        "fatal": 28,
+        "win": 6
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 23,
+      "first_safe_arrival_budget_deficits": 0,
+      "max_first_safe_arrival_deficit": 0,
+      "budget_states": 29880,
+      "budget_states_needing_local_restart": 12390,
+      "budget_last_glide_wins": 6,
+      "ordinary_fatal_edges": 734,
+      "last_glide_fatal_edges": 28,
+      "collapse_edges": 2432,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 0,
+      "periodic_win_witnesses": [],
+      "periodic_proven_blocked_cycles": 133,
+      "periodic_max_commands": 123,
+      "uniform_win_probability_exact": 0.032767568861980984,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.04296875,
+          "wilson95": [
+            0.02416,
+            0.075291
+          ],
+          "mean_glides": 58.921875,
+          "fatal": 115
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.04296875,
+          "wilson95": [
+            0.02416,
+            0.075291
+          ],
+          "mean_glides": 58.9765625,
+          "fatal": 129
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 60.0,
+          "fatal": 256
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 60.0,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.0078125,
+          "wilson95": [
+            0.002145,
+            0.028033
+          ],
+          "mean_glides": 59.6875,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.7734375,
+          "wilson95": [
+            0.718337,
+            0.820453
+          ],
+          "mean_glides": 36.328125,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.99609375,
+          "wilson95": [
+            0.978209,
+            0.99931
+          ],
+          "mean_glides": 21.08203125,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 45.7734375,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 20.0,
+          "fatal": 0
+        }
+      }
+    },
+    {
+      "tag": "T4-F07-V1",
+      "index": 7,
+      "shortest": 21,
+      "route": "EWEWEWNWSENSSEENSWENW",
+      "budget": 63,
+      "min_chebyshev_tree_distance": 2,
+      "goal_row_tree_free": true,
+      "entries": {
+        "E": 1,
+        "W": 2,
+        "N": 2
+      },
+      "budget_entries": {
+        "E": 42,
+        "W": 84,
+        "N": 84
+      },
+      "states": 1422,
+      "strict_safe_reachable": 1419,
+      "patrol_positions_headings": 131,
+      "patrol_positions_by_heading": {
+        "E": 35,
+        "S": 32,
+        "W": 31,
+        "N": 33
+      },
+      "deflecting_safe_edges": 102,
+      "edge_classes": {
+        "blocked": 2117,
+        "safe": 3489,
+        "fatal": 77,
+        "win": 5
+      },
+      "unbounded_safe_traps": 0,
+      "worst_safe_recovery": 23,
+      "first_safe_arrival_budget_deficits": 0,
+      "max_first_safe_arrival_deficit": 0,
+      "budget_states": 68662,
+      "budget_states_needing_local_restart": 19718,
+      "budget_last_glide_wins": 5,
+      "ordinary_fatal_edges": 3713,
+      "last_glide_fatal_edges": 77,
+      "collapse_edges": 3566,
+      "independent_graph_edge_match": true,
+      "periodic_wins": 0,
+      "periodic_win_witnesses": [],
+      "periodic_proven_blocked_cycles": 109,
+      "periodic_max_commands": 128,
+      "uniform_win_probability_exact": 0.0008292624539999842,
+      "agents": {
+        "uniform": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 273
+        },
+        "anti_repeat": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 402
+        },
+        "wall_clockwise": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 256
+        },
+        "nearest": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 0
+        },
+        "plan1": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 0
+        },
+        "plan3": {
+          "trials": 256,
+          "win": 0.0,
+          "wilson95": [
+            0.0,
+            0.014784
+          ],
+          "mean_glides": 63.0,
+          "fatal": 0
+        },
+        "plan5": {
+          "trials": 256,
+          "win": 0.01171875,
+          "wilson95": [
+            0.003993,
+            0.033882
+          ],
+          "mean_glides": 62.671875,
+          "fatal": 0
+        },
+        "learn4": {
+          "trials": 256,
+          "win": 0.1484375,
+          "wilson95": [
+            0.110095,
+            0.197175
+          ],
+          "mean_glides": 240.37109375,
+          "fatal": 0
+        },
+        "optimal": {
+          "trials": 256,
+          "win": 1.0,
+          "wilson95": [
+            0.985216,
+            1.0
+          ],
+          "mean_glides": 21.0,
+          "fatal": 0
+        }
+      }
+    }
+  ]
+}
