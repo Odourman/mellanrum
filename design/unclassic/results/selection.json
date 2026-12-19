@@ -1,0 +1,24 @@
+{
+  "width": 8,
+  "height": 6,
+  "goal": 27,
+  "hazard": 11,
+  "search_seeds": {
+    "uniform64": "0x9fe7867da3be711d",
+    "mutation_selection": 660276
+  },
+  "historic_reference": "5f34151",
+  "atlas_bytes": 448,
+  "atlas_sha": "807ee1a82f0fb983ae81d0eb577c3bb207eea472f3ceebc1571d783422c789b2",
+  "screened": 26082,
+  "safe_candidate_count": 3020,
+  "variants_attempted": 543,
+  "budget_table_sha": "99dfea89115aa6f5e4daed6fc8d1ef8cd6ec4734dbca832a0b7ed63a79a1e35a",
+  "source_bands": {
+    "early_1_2": "mixed-iteration2",
+    "late_3_4": "steady-iteration1"
+  },
+  "minimum_cross_family_tree_hamming": 5,
+  "variants_attempted_total": 1210,
+  "reason": "Preserve early P1 diversity and avoid the second deck\u2019s deeper planner difficulty cliff."
+}

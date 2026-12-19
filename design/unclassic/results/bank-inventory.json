@@ -1,0 +1,273 @@
+[
+  {
+    "bank": 0,
+    "listing_bytes": 4066,
+    "explicit_padding": 14,
+    "unattributed": 30,
+    "nonzero_unattributed": 30,
+    "fri_includes": 967,
+    "fri_ranges": [
+      [
+        "$F622",
+        "$F6FF",
+        222
+      ],
+      [
+        "$F72A",
+        "$F7FE",
+        213
+      ],
+      [
+        "$F82A",
+        "$F8F4",
+        203
+      ],
+      [
+        "$FE65",
+        "$FFAD",
+        329
+      ]
+    ],
+    "unattributed_ranges": [
+      [
+        "$FFAE",
+        "$FFAF",
+        2
+      ],
+      [
+        "$FFB3",
+        "$FFB8",
+        6
+      ],
+      [
+        "$FFC0",
+        "$FFC4",
+        5
+      ],
+      [
+        "$FFC8",
+        "$FFC8",
+        1
+      ],
+      [
+        "$FFCC",
+        "$FFCF",
+        4
+      ],
+      [
+        "$FFDC",
+        "$FFDF",
+        4
+      ],
+      [
+        "$FFF4",
+        "$FFFB",
+        8
+      ]
+    ]
+  },
+  {
+    "bank": 1,
+    "listing_bytes": 4030,
+    "explicit_padding": 24,
+    "unattributed": 66,
+    "nonzero_unattributed": 66,
+    "fri_includes": 0,
+    "fri_ranges": [],
+    "unattributed_ranges": [
+      [
+        "$FF9F",
+        "$FFB2",
+        20
+      ],
+      [
+        "$FFB9",
+        "$FFBF",
+        7
+      ],
+      [
+        "$FFC6",
+        "$FFC8",
+        3
+      ],
+      [
+        "$FFCC",
+        "$FFCF",
+        4
+      ],
+      [
+        "$FFD3",
+        "$FFDB",
+        9
+      ],
+      [
+        "$FFDF",
+        "$FFDF",
+        1
+      ],
+      [
+        "$FFE6",
+        "$FFFB",
+        22
+      ]
+    ]
+  },
+  {
+    "bank": 2,
+    "listing_bytes": 4030,
+    "explicit_padding": 17,
+    "unattributed": 66,
+    "nonzero_unattributed": 66,
+    "fri_includes": 1268,
+    "fri_ranges": [
+      [
+        "$F2E5",
+        "$F2F9",
+        21
+      ],
+      [
+        "$F381",
+        "$F3F1",
+        113
+      ],
+      [
+        "$F54A",
+        "$F5F9",
+        176
+      ],
+      [
+        "$F6F0",
+        "$F6FE",
+        15
+      ],
+      [
+        "$F8B6",
+        "$F8FF",
+        74
+      ],
+      [
+        "$F951",
+        "$F9FC",
+        172
+      ],
+      [
+        "$FAEE",
+        "$FAFE",
+        17
+      ],
+      [
+        "$FCF5",
+        "$FD32",
+        62
+      ],
+      [
+        "$FD41",
+        "$FF8B",
+        587
+      ],
+      [
+        "$FFB3",
+        "$FFC0",
+        14
+      ],
+      [
+        "$FFC5",
+        "$FFD5",
+        17
+      ]
+    ],
+    "unattributed_ranges": [
+      [
+        "$FD33",
+        "$FD40",
+        14
+      ],
+      [
+        "$FF8C",
+        "$FF92",
+        7
+      ],
+      [
+        "$FF99",
+        "$FFAF",
+        23
+      ],
+      [
+        "$FFC1",
+        "$FFC1",
+        1
+      ],
+      [
+        "$FFD6",
+        "$FFD8",
+        3
+      ],
+      [
+        "$FFDC",
+        "$FFDF",
+        4
+      ],
+      [
+        "$FFEE",
+        "$FFFB",
+        14
+      ]
+    ]
+  },
+  {
+    "bank": 3,
+    "listing_bytes": 4010,
+    "explicit_padding": 115,
+    "unattributed": 86,
+    "nonzero_unattributed": 86,
+    "fri_includes": 0,
+    "fri_ranges": [],
+    "unattributed_ranges": [
+      [
+        "$FF5F",
+        "$FF60",
+        2
+      ],
+      [
+        "$FF8A",
+        "$FF8F",
+        6
+      ],
+      [
+        "$FF93",
+        "$FF98",
+        6
+      ],
+      [
+        "$FF9C",
+        "$FFAF",
+        20
+      ],
+      [
+        "$FFB6",
+        "$FFC2",
+        13
+      ],
+      [
+        "$FFC9",
+        "$FFCB",
+        3
+      ],
+      [
+        "$FFCF",
+        "$FFD2",
+        4
+      ],
+      [
+        "$FFD6",
+        "$FFDF",
+        10
+      ],
+      [
+        "$FFE6",
+        "$FFFB",
+        22
+      ]
+    ]
+  }
+]
