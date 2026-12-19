@@ -192,16 +192,17 @@ TopBorder:
  bpl TopBorder
 RowSetup:
  ; Two setup scanlines per 32-line cell, then 30 visible terrain rows.
+ ldx #$ff
  sta WSYNC
- tax ; A=BorderPF1[0] & TopRMask = 0
 RowSetupBody:
- stx row
  lda #0
  sta PF1
  sta PF2
 SetupCommon:
  sta GRP0
  sta GRP1
+ inx
+ stx row
  lda OwlRows,x
  sta optr
  lda RowKLo,x
@@ -262,9 +263,8 @@ NextRow:
  ldx row
  cpx #5
  beq RowsDoneAfterSync
- inx
  inc pfindex
- jmp RowSetupBody
+ bne RowSetupBody ; six indices, no wrap
 RowsDoneAfterSync:
  lda title
  beq FirstFast
@@ -312,9 +312,7 @@ FirstFast:
  sty GRP0
  sty GRP1
  jmp BottomPF2Part
- if * < $f230
- ds $f230-*,0
- endif
+ align 16
 Position:
  sec
  sta WSYNC
@@ -331,6 +329,7 @@ Coarse:
  rts
 VTimers: byte 28,43,28,43,43,28,43,28,43
 ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,2
+ActBG: byte $b2,$72,$a2
  IF DAMAGE
 ActWarnBG: byte $44,$34,$84
  ENDIF
