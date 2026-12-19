@@ -1,0 +1,34 @@
+{
+  "f0d5": {
+    "min_cycles_before_potential_underflow": 418,
+    "min_intim": 6,
+    "max_intim": 10,
+    "polls": 5816,
+    "worst_observed_frame": 1817,
+    "elapsed_cpu_cycles_at_minimum_margin": 1374
+  },
+  "f12a": {
+    "min_cycles_before_potential_underflow": 63,
+    "min_intim": 0,
+    "max_intim": 2,
+    "polls": 5816,
+    "worst_observed_frame": 33,
+    "elapsed_cpu_cycles_at_minimum_margin": 385
+  },
+  "f2ba": {
+    "min_cycles_before_potential_underflow": 2010,
+    "min_intim": 31,
+    "max_intim": 41,
+    "polls": 395,
+    "worst_observed_frame": 581,
+    "elapsed_cpu_cycles_at_minimum_margin": 742
+  },
+  "ff86": {
+    "min_cycles_before_potential_underflow": 200,
+    "min_intim": 3,
+    "max_intim": 33,
+    "polls": 6212,
+    "worst_observed_frame": 4288,
+    "elapsed_cpu_cycles_at_minimum_margin": 1528
+  }
+}

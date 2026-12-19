@@ -1,0 +1,57 @@
+{
+  "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+  "observed_actual_score_bumps": {
+    "580": {
+      "first_poll_cycles_before_potential_underflow": 1173,
+      "INTIM": 18
+    },
+    "1057": {
+      "first_poll_cycles_before_potential_underflow": 1172,
+      "INTIM": 18
+    },
+    "1750": {
+      "first_poll_cycles_before_potential_underflow": 1162,
+      "INTIM": 18
+    },
+    "2587": {
+      "first_poll_cycles_before_potential_underflow": 1123,
+      "INTIM": 17
+    },
+    "3064": {
+      "first_poll_cycles_before_potential_underflow": 1155,
+      "INTIM": 18
+    },
+    "3333": {
+      "first_poll_cycles_before_potential_underflow": 1173,
+      "INTIM": 18
+    },
+    "3782": {
+      "first_poll_cycles_before_potential_underflow": 1166,
+      "INTIM": 18
+    },
+    "4363": {
+      "first_poll_cycles_before_potential_underflow": 1165,
+      "INTIM": 18
+    },
+    "4632": {
+      "first_poll_cycles_before_potential_underflow": 1155,
+      "INTIM": 18
+    },
+    "5109": {
+      "first_poll_cycles_before_potential_underflow": 1172,
+      "INTIM": 18
+    },
+    "5558": {
+      "first_poll_cycles_before_potential_underflow": 1123,
+      "INTIM": 17
+    },
+    "6179": {
+      "first_poll_cycles_before_potential_underflow": 1172,
+      "INTIM": 18
+    }
+  },
+  "measured_min_margin": 1123,
+  "selector_full_loop_upper_bound_cycles": 415,
+  "margin_after_subtracting_full_bound_again": 708,
+  "limit": "Measured winning-path representative states + isolated theoretical selector bound; not exhaustive WCET."
+}

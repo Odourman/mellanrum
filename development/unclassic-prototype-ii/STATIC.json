@@ -1,0 +1,21 @@
+{
+  "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+  "bytes": 16384,
+  "mapper": "NTSC F6",
+  "banks": [
+    "87dec5da99f85caf40b76fb8f4dfc5612a34a0995454c849dbf7a94c717e6e33",
+    "815726dea0dbede8cb81d245caab406af99114715eb866870445cc0f73092649",
+    "23c9b0f4f1dd2a5cbd2772ce899292fedf5c4271b9a6159bcb3dcc0b838ca45e",
+    "b6efb52a5163d131bb8c9ce1511c0e12f47857441c49bc149176aa04a74eb4ed"
+  ],
+  "maps_and_geometry_checks": "PASS",
+  "mask_and_render_row_count": 48,
+  "f6_endpoints": "PASS",
+  "ram_static": {
+    "uc_rng_lo": "$f9, title latch reused",
+    "uc_rng_hi": "$fb, only new persistent byte",
+    "uc_mode": "$fa, title mode or live map",
+    "score": "$f6\u2013$f8",
+    "lowest allowed stack slot": "$fc"
+  }
+}

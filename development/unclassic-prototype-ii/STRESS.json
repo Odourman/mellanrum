@@ -1,0 +1,178 @@
+[
+  {
+    "name": "idle-0",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2073,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "22847da0d55d9876e106dd651e55ed2f1596cf1d2fcc2c70e22f2630ad66ce46",
+    "raw_sha": "cedcb9268d509da5c8c719b23cb78be2b37198b91def98dd08ed1376b7b90887"
+  },
+  {
+    "name": "idle-1",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2074,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "5f6090bb26cee6e6283969f5c0e74ba489b7bf4b4f3c72dedeed928db6350cd8",
+    "raw_sha": "125b4abdf642cd4e3fbcff0ebcd32a4a672c08b1a4e0503e2bd688ef66398b84"
+  },
+  {
+    "name": "idle-2",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2075,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "f1dd96c7c2bfac121fd6b6cec1abd82cf489882742b92047166582264bd22223",
+    "raw_sha": "fd98eaacc41ae80c48763df5056f1c74ac8ad26c5245379be0baf97f518d6d50"
+  },
+  {
+    "name": "idle-3",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2076,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "9cc52eb5a38786fd5d582aae4db571ea9db6bfd0adafd1a5da67d3f4f8cad9e0",
+    "raw_sha": "89cb6288e85177fdc86c4e94eab6d45ec26a147c6c6d196067dabed6c3626fb2"
+  },
+  {
+    "name": "idle-4",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2069,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "9ac7fbd2042cb300b2aca7ffe6893e8d368e60277df63f222d5d5a9c12acad32",
+    "raw_sha": "fa9dd5a32f2c12b7c9e3e6c3c447e0cad055853cdefba6d52d9d88119ba95ae2"
+  },
+  {
+    "name": "idle-5",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2070,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "081dbe6666d965dff8c32ffb3e39ee94663c440fe0e34ed64f5da78d3f743289",
+    "raw_sha": "982382622735b6218e72e41da32118391f9da2cba57f91a36327665c252ee9df"
+  },
+  {
+    "name": "idle-6",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2071,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "a571ed11bf992c51d4ad8e590c397ed908229adaba68d73b3fe2022688fb863e",
+    "raw_sha": "8d49b3291ab536ffaaa8d382dc03726f12ace7e34fb8272bc14d6c8ade7abaca"
+  },
+  {
+    "name": "idle-7",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 2072,
+    "after_launch": 2048,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "6e322bb598540356f1f6f7c4d38b467d7e0f3de6559625ee89bb664759a72ff8",
+    "raw_sha": "6e76196dd7e70c26a0472195aed967e37297c6f6f321c9eaeba151edb18eccbb"
+  },
+  {
+    "name": "chaos-0",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4121,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "90fc2de274bccbfeb604e2810389a3f828f05c427a4eeeca459d3384ae125136",
+    "raw_sha": "0504a4ec924a2efab5c9b5850c17069b53a4a8cd0e4f7e7f562c0add07088679"
+  },
+  {
+    "name": "chaos-1",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4122,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "5ec38a7d98a885f49bfda708a4f5514d1c3ed1fa1d2639666fa445bbd0d3d305",
+    "raw_sha": "085e37b8021bb0679625c36b95596048357563209e5bb0705551d7ae0ac173c2"
+  },
+  {
+    "name": "chaos-2",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4123,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "8083f8f0e69be8440fb6508eb0a797857c15d0b831338acdfaf700014a7a5df6",
+    "raw_sha": "b49d9b6c4e8243178100b8fec4bea8c6d3c32ef771246ec9d3e1905a3bfc8240"
+  },
+  {
+    "name": "chaos-3",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4124,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "a9d618f99013fab100d3f714f93b2a76239bb4300150ffddd7abdb36f4e2d62e",
+    "raw_sha": "4a0ee371f4b199d5e67b2a28126a32725ef54eb0e11d29a187463950225ea0a2"
+  },
+  {
+    "name": "chaos-4",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4117,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "19c1c6f20e77e5602f520ec64f681c43fd3c0a9521524a1b7bc3027a01901847",
+    "raw_sha": "8455f977f289179c4fb2f903505add4b87ccb79e0729ddac5134dfe073a47a86"
+  },
+  {
+    "name": "chaos-5",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4118,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "879b48e692a1621a185c069647f8ab43ae4300e3e3dcfb1b98d879a0fdd1435d",
+    "raw_sha": "4f65dcbd5f4ff6d8f5df0fbd071e050302516011fec6a20ae32d20094216b53a"
+  },
+  {
+    "name": "chaos-6",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4119,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "7b6d94feb51bd3650beb53ffd343237c42ae5c7991a87c5dc45e2b0309dceb44",
+    "raw_sha": "1dceb94a0fdab1b9f18f4d65392a102331ad248085bcbdfe7e2f797ecc89c39b"
+  },
+  {
+    "name": "chaos-7",
+    "rom": "5112cc17ad0ae8e32cf0eb9a85be9a540ecb7a521b163c966ad459fd3bf20de2",
+    "frames": 4120,
+    "after_launch": 4096,
+    "actual_wins": 0,
+    "map_selection_changes": 0,
+    "raster": "262 after cold",
+    "tape_sha": "bdefa99ff1998611f76f586be166aef968abcc78c8573b5e3d4f3b888402320d",
+    "raw_sha": "1bf4d33e08148976235368925394c83cf510c59a6d085da62abef12dfd15b06f"
+  }
+]

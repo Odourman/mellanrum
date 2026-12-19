@@ -1,0 +1,16 @@
+{
+  "Stella": {
+    "real_SELECT_edges": 1000,
+    "simultaneous_held_SELECT_FIRE_never_started": true,
+    "fresh_FIRE_starts_UNCLASSIC": true,
+    "RESET_returns_to_CLASSIC": true,
+    "frames": 2245
+  },
+  "Gopher2600": {
+    "real_SELECT_edges": 1000,
+    "simultaneous_held_SELECT_FIRE_never_started": true,
+    "fresh_FIRE_starts_UNCLASSIC": true,
+    "RESET_returns_to_CLASSIC": true,
+    "frames": 2245
+  }
+}

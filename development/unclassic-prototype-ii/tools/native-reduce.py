@@ -6,7 +6,7 @@ def stats(files,strict):
  C,P,R=collections.Counter(),collections.Counter(),collections.Counter()
  result=[]
  for f in files:
-  t=f.with_suffix('.tape').read_bytes(); r=list(csv.DictReader(f.open()))
+  t=f.with_suffix('.tape').read_bytes(); r=list(csv.DictReader(x for x in f.read_text().splitlines() if x != 'File open/read error'))
   if strict:assert len(r)==250,(f,len(r))
   state=last=None; prev=0
   for i,q in enumerate(r,1):
@@ -29,7 +29,7 @@ def gopher():
  r=[x.split() for x in (D/'gopher/repeat.tsv').read_text().splitlines()]
  assert len(r)==6213 and all(int(row[2])==262 for row in r[1:])
  T=[bytes.fromhex(z[4]) for z in r]
- expected=list(csv.DictReader((w/'evidence/try.csv').open()))
+ expected=list(csv.DictReader(x for x in (w/'evidence/try.csv').read_text().splitlines() if x != 'File open/read error'))
  last=0; changes=[]
  for i,s in enumerate(T):
   v=nscore(s)
