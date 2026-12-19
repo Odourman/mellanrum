@@ -1,0 +1,766 @@
+[
+  {
+    "slot": "05",
+    "selection": 791,
+    "initial": 791,
+    "reason": null,
+    "pareto_member": true,
+    "score": -9.515,
+    "options": 3,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 12,
+        "win_rate": 0.075,
+        "wilson_95": [
+          0.043421,
+          0.126508
+        ],
+        "first_wins": 12,
+        "observed_restarts": 148,
+        "censored": 0,
+        "seed": 842692,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          36.5,
+          48.0
+        ],
+        "debit_recovery_deficit_p90": 21.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 23,
+        "win_rate": 0.14375,
+        "wilson_95": [
+          0.097737,
+          0.206469
+        ],
+        "first_wins": 23,
+        "observed_restarts": 137,
+        "censored": 0,
+        "seed": 842729,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          41.0,
+          51.0
+        ],
+        "debit_recovery_deficit_p90": 17.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 125,
+        "win_rate": 0.78125,
+        "wilson_95": [
+          0.711013,
+          0.838299
+        ],
+        "first_wins": 125,
+        "observed_restarts": 35,
+        "censored": 0,
+        "seed": 842766,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          24.0,
+          43.0
+        ],
+        "debit_recovery_deficit_p90": 6.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "06",
+    "selection": 284,
+    "initial": 1847,
+    "reason": "Smoother early room; depth-five gets above its previous 14% wall.",
+    "pareto_member": true,
+    "score": -7.971250000000001,
+    "options": 6,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 852185,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 36,
+        "win_rate": 0.225,
+        "wilson_95": [
+          0.167183,
+          0.295713
+        ],
+        "first_wins": 36,
+        "observed_restarts": 124,
+        "censored": 0,
+        "seed": 852222,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          20.0,
+          22.0
+        ],
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 85,
+        "win_rate": 0.53125,
+        "wilson_95": [
+          0.454103,
+          0.606932
+        ],
+        "first_wins": 85,
+        "observed_restarts": 75,
+        "censored": 0,
+        "seed": 852259,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          42.0,
+          44.0
+        ],
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "07B",
+    "selection": 525,
+    "initial": 525,
+    "reason": null,
+    "pareto_member": true,
+    "score": -6.033065954612261,
+    "options": 11,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 862426,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 35,
+        "win_rate": 0.21875,
+        "wilson_95": [
+          0.161701,
+          0.288987
+        ],
+        "first_wins": 35,
+        "observed_restarts": 125,
+        "censored": 0,
+        "seed": 862463,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          28.0,
+          32.0
+        ],
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 83,
+        "win_rate": 0.51875,
+        "wilson_95": [
+          0.441802,
+          0.594819
+        ],
+        "first_wins": 83,
+        "observed_restarts": 77,
+        "censored": 0,
+        "seed": 862500,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          28.0,
+          32.0
+        ],
+        "debit_recovery_deficit_p90": 13.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "08",
+    "selection": 1377,
+    "initial": 1377,
+    "reason": null,
+    "pareto_member": true,
+    "score": -13.844999999999997,
+    "options": 4,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 33,
+        "win_rate": 0.20625,
+        "wilson_95": [
+          0.150801,
+          0.275474
+        ],
+        "first_wins": 33,
+        "observed_restarts": 127,
+        "censored": 0,
+        "seed": 873278,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          35.0,
+          39.0
+        ],
+        "debit_recovery_deficit_p90": 13.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 112,
+        "win_rate": 0.7,
+        "wilson_95": [
+          0.624985,
+          0.765636
+        ],
+        "first_wins": 112,
+        "observed_restarts": 48,
+        "censored": 0,
+        "seed": 873315,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          24.0,
+          36.0
+        ],
+        "debit_recovery_deficit_p90": 4.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 152,
+        "win_rate": 0.95,
+        "wilson_95": [
+          0.904449,
+          0.974449
+        ],
+        "first_wins": 152,
+        "observed_restarts": 8,
+        "censored": 0,
+        "seed": 873352,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          20.0,
+          32.0
+        ],
+        "debit_recovery_deficit_p90": 0.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "09",
+    "selection": 192,
+    "initial": 1381,
+    "reason": "Restore useful depth-three planning, without visual short-cut.",
+    "pareto_member": false,
+    "score": -1.5775000000000023,
+    "options": 12,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 882093,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 18.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 53,
+        "win_rate": 0.33125,
+        "wilson_95": [
+          0.263029,
+          0.407384
+        ],
+        "first_wins": 53,
+        "observed_restarts": 107,
+        "censored": 0,
+        "seed": 882130,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          37.0,
+          57.0
+        ],
+        "debit_recovery_deficit_p90": 20.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 81,
+        "win_rate": 0.50625,
+        "wilson_95": [
+          0.429549,
+          0.582658
+        ],
+        "first_wins": 81,
+        "observed_restarts": 79,
+        "censored": 0,
+        "seed": 882167,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          35.0,
+          55.0
+        ],
+        "debit_recovery_deficit_p90": 18.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "10B",
+    "selection": 194,
+    "initial": 194,
+    "reason": null,
+    "pareto_member": true,
+    "score": -4.496250000000001,
+    "options": 19,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 46,
+        "win_rate": 0.2875,
+        "wilson_95": [
+          0.223001,
+          0.361963
+        ],
+        "first_wins": 46,
+        "observed_restarts": 114,
+        "censored": 0,
+        "seed": 892095,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          48.0,
+          48.0
+        ],
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 42,
+        "win_rate": 0.2625,
+        "wilson_95": [
+          0.200466,
+          0.335671
+        ],
+        "first_wins": 42,
+        "observed_restarts": 118,
+        "censored": 0,
+        "seed": 892132,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          44.0,
+          48.0
+        ],
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 107,
+        "win_rate": 0.66875,
+        "wilson_95": [
+          0.592616,
+          0.736971
+        ],
+        "first_wins": 107,
+        "observed_restarts": 53,
+        "censored": 0,
+        "seed": 892169,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          32.0,
+          46.0
+        ],
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "11B",
+    "selection": 2253,
+    "initial": 2253,
+    "reason": null,
+    "pareto_member": true,
+    "score": 2.0775000000000015,
+    "options": 20,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 904154,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 17.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 23,
+        "win_rate": 0.14375,
+        "wilson_95": [
+          0.097737,
+          0.206469
+        ],
+        "first_wins": 23,
+        "observed_restarts": 137,
+        "censored": 0,
+        "seed": 904191,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          45.0,
+          48.6
+        ],
+        "debit_recovery_deficit_p90": 19.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 83,
+        "win_rate": 0.51875,
+        "wilson_95": [
+          0.441802,
+          0.594819
+        ],
+        "first_wins": 83,
+        "observed_restarts": 77,
+        "censored": 0,
+        "seed": 904228,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          43.0,
+          53.0
+        ],
+        "debit_recovery_deficit_p90": 9.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "12",
+    "selection": 1509,
+    "initial": 1505,
+    "reason": "Prefer a more learnable deeper policy and slightly shorter budget.",
+    "pareto_member": true,
+    "score": -7.867499999999997,
+    "options": 15,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 913410,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 29,
+        "win_rate": 0.18125,
+        "wilson_95": [
+          0.129266,
+          0.248181
+        ],
+        "first_wins": 29,
+        "observed_restarts": 131,
+        "censored": 0,
+        "seed": 913447,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          19.0,
+          61.4
+        ],
+        "debit_recovery_deficit_p90": 14.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 73,
+        "win_rate": 0.45625,
+        "wilson_95": [
+          0.381002,
+          0.53355
+        ],
+        "first_wins": 73,
+        "observed_restarts": 87,
+        "censored": 0,
+        "seed": 913484,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          53.0,
+          66.0
+        ],
+        "debit_recovery_deficit_p90": 18.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "13",
+    "selection": 85,
+    "initial": 85,
+    "reason": null,
+    "pareto_member": true,
+    "score": 5.85625,
+    "options": 29,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 31,
+        "win_rate": 0.19375,
+        "wilson_95": [
+          0.139987,
+          0.261874
+        ],
+        "first_wins": 31,
+        "observed_restarts": 129,
+        "censored": 0,
+        "seed": 921986,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          33.0,
+          51.0
+        ],
+        "debit_recovery_deficit_p90": 18.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 42,
+        "win_rate": 0.2625,
+        "wilson_95": [
+          0.200466,
+          0.335671
+        ],
+        "first_wins": 42,
+        "observed_restarts": 118,
+        "censored": 0,
+        "seed": 922023,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          43.0,
+          49.0
+        ],
+        "debit_recovery_deficit_p90": 21.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 97,
+        "win_rate": 0.60625,
+        "wilson_95": [
+          0.528905,
+          0.678612
+        ],
+        "first_wins": 97,
+        "observed_restarts": 63,
+        "censored": 0,
+        "seed": 922060,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          25.0,
+          55.0
+        ],
+        "debit_recovery_deficit_p90": 15.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "14B",
+    "selection": 906,
+    "initial": 906,
+    "reason": null,
+    "pareto_member": true,
+    "score": 5.281250000000003,
+    "options": 19,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 932807,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 20.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 54,
+        "win_rate": 0.3375,
+        "wilson_95": [
+          0.268805,
+          0.413815
+        ],
+        "first_wins": 54,
+        "observed_restarts": 106,
+        "censored": 0,
+        "seed": 932844,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          48.0,
+          62.0
+        ],
+        "debit_recovery_deficit_p90": 20.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 37,
+        "win_rate": 0.23125,
+        "wilson_95": [
+          0.172683,
+          0.302419
+        ],
+        "first_wins": 37,
+        "observed_restarts": 123,
+        "censored": 0,
+        "seed": 932881,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          46.0,
+          58.0
+        ],
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  },
+  {
+    "slot": "15B",
+    "selection": 306,
+    "initial": 328,
+    "reason": "Keep the coda background; emphasize a stronger shallow-to-deep contrast.",
+    "pareto_member": false,
+    "score": 6.567500000000001,
+    "options": 36,
+    "probe": {
+      "visual": {
+        "n": 160,
+        "wins": 0,
+        "win_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.023446
+        ],
+        "first_wins": 0,
+        "observed_restarts": 160,
+        "censored": 0,
+        "seed": 942207,
+        "attempt_limit": 1,
+        "debit_recovery_deficit_p90": 16.0,
+        "deaths": 0
+      },
+      "beam3": {
+        "n": 160,
+        "wins": 22,
+        "win_rate": 0.1375,
+        "wilson_95": [
+          0.092588,
+          0.199411
+        ],
+        "first_wins": 22,
+        "observed_restarts": 138,
+        "censored": 0,
+        "seed": 942244,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          78.0,
+          78.0
+        ],
+        "debit_recovery_deficit_p90": 12.0,
+        "deaths": 0
+      },
+      "beam5": {
+        "n": 160,
+        "wins": 132,
+        "win_rate": 0.825,
+        "wilson_95": [
+          0.758702,
+          0.876058
+        ],
+        "first_wins": 132,
+        "observed_restarts": 28,
+        "censored": 0,
+        "seed": 942281,
+        "attempt_limit": 1,
+        "winner_glides_p50_p90": [
+          58.0,
+          74.0
+        ],
+        "debit_recovery_deficit_p90": 12.0,
+        "deaths": 0
+      }
+    },
+    "short_period_wins": 0
+  }
+]
