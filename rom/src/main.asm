@@ -948,7 +948,7 @@ LoadRoom:
  sta contactFlag
  ENDIF
  rts
-HazardCell: byte 16,22,19,36,19,46,12,11,33,34,10,32,26,6,25
+HazardCell: byte 16,$20,$1a,$06,19,46,12,11,33,34,10,32,26,6,25
 EventKind: byte 0,0,0,0,0,1,0,2,0,1,1,2,1,1,1
 EventThreshold: byte 0,0,0,0,0,1,0,3,0,1,1,4,1,1,1
 EventFrames: byte 0,0,0,0,0,18,0,24,0,30,36,24,42,48,36
@@ -1033,7 +1033,7 @@ BudgetThresholdHit:
  sta cueInfo
  rts
 
-BudgetLoTable: byte $28,$31,$29,$23,$24,$28,$28,$24,$23,$2c,$22,$24,$2a,$2f,$31
+BudgetLoTable: byte $28,$36,$36,$39,$36,$32,$2c,$28,$41,$32,$36,$45,$39,$3e,$52
 BudgetHiTable: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
 BudgetPriority:
  lda cueState
@@ -1205,7 +1205,7 @@ BudgetThresholds: byte 32,16,8,2
 BudgetReload:
  lda slot
  beq BudgetReloadSame
- dec slot
+ bit slot ; keep the current campaign slot, same instruction length
 BudgetReloadSame:
  jmp StartRoom
 BudgetCuePalette: byte $36,$56,$96,$d6

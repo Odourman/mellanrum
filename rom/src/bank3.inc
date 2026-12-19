@@ -478,10 +478,10 @@ KernelStone6:
 GreenByProfile: byte $c6,$c6,$c4,$c6,$c6,$c4,$c4,$c2,$c2,0
 GrayByProfile: byte 8,8,6,10,10,8,14,8,2,0
 StoneRowsG1:
- byte $00,$01,$03,$01,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,$ff
-StoneKernelLo: byte <KernelStone3Start,<KernelStone4Start,<KernelStone6Start,<KernelStone3aStart,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone2Start
+ byte $00,$03,$03,$02,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,$ff
+StoneKernelLo: byte <KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone2Start
 StoneKernelHi: byte >KernelStone3Start,>KernelStone4Start,>KernelStone6Start,>KernelStone3aStart,>KernelStone2Start,>KernelStone6Start,>KernelStone6Start,>KernelStone2Start,>KernelStone3Start,>KernelStone3Start,>KernelStone3Start,>KernelStone6Start,>KernelStone4Start,>KernelStone4Start,>KernelStone3Start,>KernelStone2Start
-StoneUsesGrayX: byte 0,0,1,1,0,1,1,0,0,0,0,1,0,0,0,0
+StoneUsesGrayX: byte 0,$01,$00,$00,0,1,1,0,0,0,0,1,0,0,0,0
  include "rupture.inc"
 
 OriginalDataEnd:
@@ -497,7 +497,7 @@ DeathFragmentVanish:
  ds 28,0
 DataEndC:
 ; Low bit preserves original stone classification; 2 selects old crossed-page nonstone entry.
-HazardStone: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$02,$01,$02,$01,$00
+HazardStone: byte $00,$02,$01,$02,$00,$00,$00,$00,$00,$00,$00,$02,$01,$02,$01,$00
 TopLByEvent: byte $ff,$ff,$0f,$ff,$ff,$0f,$ff,$ff,$c3,$c3,$c3,$ff,$ff,$3c,$81
 TopRByEvent: byte $ff,$ff,$ff,$33,$ff,$ff,$ff,$33,$ff,$ff,$ff,$f3,$0f,$81,$e7
 BottomLByEvent: byte $ff,$ff,$ff,$ff,$f7,$f7,$0f,$0f,$ff,$cf,$ff,$c3,$33,$c3,$18
