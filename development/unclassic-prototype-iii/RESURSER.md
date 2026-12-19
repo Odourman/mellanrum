@@ -1,0 +1,25 @@
+# ROM, RAM och timing för Native Technical Prototype III
+
+Identitet: NTSC F6, 16 384 byte, fyra banker med 4 096 byte; SHA-256 `61dc87409bb458992f889beab01264c7293d0f6e61aeedd38f140a60093ad5c3`, källcommit `a9bf427819744f04f4e1b5eb1062040c7fd10f9e`. F6 motsvarar bankhotspots FFF6–FFF9. 128 byte RIOT-RAM, ingen kassett-RAM; 76 CPU-cykler per scanline. Första kallstartsbilden är en starttransient och räknas inte som mogen rasterbild. Release/hårdvara påstås inte.
+
+| Bank | ID och resursanvändning | Skillnad mot fryst II |
+| --- | --- | ---: |
+| 0 | Orörd data för båda musikkanalerna, 47 byte isolerad retrograd hjälpkod, poäng-/nivåväljaren FED0–FF0E (63 byte), befintliga F6-portar skyddade | 327 ändrade byte |
+| 1 | Karta 15 är samma UC-profil; glidbudget åtta byte och separata sexradersoffsetar; delad rörelse, laddning och kollisionslogik | 45 ändrade byte |
+| 2 | Befintlig mappladdare FD41–FD78, fyra åtta-bytestabeller FD79–FD98; ingen ny bankväg | 23 ändrade byte |
+| 3 | Tre nya PF-radmönster, förändrade visningsrader för exakt åtta kartor, klassiska radtabeller/regelkod orörda | 48 ändrade byte |
+
+Ändrade byte är inte liktydigt med ytterligare allokerade byte. Se STATIC.json för bytejämförelse, bankhashar och fem särskilt verifierade, ännu oanvända fönster (övrig fyllnad räknas inte som fri). Se PF.json för verklig indexordning; urvalsrapportens tre tidiga indexexempel kommer från modellens sortering, inte ROM-körningens slotordning. Fullständiga bank- och hotspotadresser finns i DASM-listning/symboler.
+
+## Ägarskap och livslängd
+- F6–F8: oförändrad sexsiffrig BCD under UC-spel och poängtavla, noll vid nytt spel. F9 är SELECT-latch enbart på titel, därefter låg generatorbyte; före första banans loader får den betraktas som död. FA är titelval före start, 8–15 efter lyckad kall laddning. FB är hög generatorbyte, ovanför textskrivarnas och spelrenderarens skrivområde; samtidig stack upptar högst de fyra byte FC–FF i observerade spår. Reset initierar om titel/val.
+- D0–F5 är fasöverlagrad visuellt: spel använder radpekare, StoneK/RowKernel och positionsförberedelser; F1–F5 lämnas till Bristningen. Titeln och poängvisningen använder egna text- och DIGIT-vägar i separata faser. Inga nya långlivade RAM-celler eller extra stack Push behövdes i III.
+- B8–BA är gemensam musik-/pausklocka och B7 FIRE-minne och BB SFX-ID; isolerade musikändringen delar tidigare pekare och återanvänder båda kanalernas data. Inget SFX-värde eller kanalkonfiguration ändrades. Vid hållen FIRE förblir sekvensklockan fryst även under P2/död.
+- UC:s kallstarts- och återladdningsväg i bank 2 är 75 respektive 53 cykler inräknat utgångens JMP men exklusive bankportarna; två BIT och mellanliggande JMP lägger till 11 cykler från ingång vid port B1:FFB9 till exekvering av nästa B1-instruktion. Fyra absoluta X-läsningar använder X=8–15 och korsar ingen sida. Inga extra stackbyte på ladduppdraget.
+- Poängväljaren stegar LFSR exakt en gång, ingen retry. Inkl. JSR/RTS är värsta statiskt räknade giltiga vägen högst 89 CPU-cykler (score=5, tagen gren `FEFD→FF06` korsar en sida, inkluderad). Vanliga lågpoängsvägen högst 86. Poängbonus och övrigt bildarbete ligger utanför dessa delkostnader. Isolerad musik: +1 räknad cykel på UC PLAY hållen FIRE, ingen ny avvikelse i CLASSIC. Se ISOLATED-STATIC.md och ljudrapporten för exakt kontrakt.
+
+Native timermarginaler kommer från Gopher2600:s verkliga buss, per polladress och över mogna bildrutor, i evidence/native/gopher/TIMERS.json. De är faktiskt uppmätta miniminivåer i dessa spår, inte en formell helbilds-WCET-garanti. Fullstora mätströmmar, stackpointer och bankgateway-frekvenser medföljer. Se native reducer och råfiler för 262-linjers grind; separat regressionsunderlag granskar CLASSIC via oförändrad full kampanj och timade TIA-skrivningar.
+
+På faktiskt native Gopher-spår med 29 749 emulerade bildrutor (23 naturliga vinster): första konservativt beräknade RIOT-pollmarginalen minst 418 / 63 / 2 010 / 201 cykler vid F0D5 / F12A / F2BA / FF86. I just överscanens 23 poänghändelser var miniminivån 1 101 cykler. Observerat SP minst FB, 4 byte stack; 24 övergångar B1:FFB9→B2 och exakt 24 tillbaka B2:FFD3→B1 (start + 23 vunna banor). VBLANK-/overscanklockor är inte ett påstående om varje möjlig inputkombination.
+
+Den nya granskningsordern nämner poängpanelens interludium uttryckligen. Native kontroll på 23 III-paneler (32 bildrutor vardera; 690 stabila innerbilder, 3 657 TIA-skrivningar) validerar oförändrade Bass/Cue-tabeller, originalets ton- och volymregler vid faktiskt observerad fas, och att retrograd indexering inte träffar panelen. Fryst II:s referens: 12 paneler/360 innerbilder. Absoluta TIA-utskrivningslägen ska inte jämställas med bitidentisk PCM mellan olika UC-vinster: vinsttid och musikfas kan skilja sig, och vissa grupper av panelens cue/volymkanter uppvisar lägesförskjutningar på några färgklockor. Se SCORE_PANEL_AUDIO.json. Klassiska hela spelrutten (inkl. titel/coda) har separat exakt timing jämfört med II.

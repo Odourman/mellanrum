@@ -1,0 +1,172 @@
+{
+  "rom": "61dc87409bb458992f889beab01264c7293d0f6e61aeedd38f140a60093ad5c3",
+  "stella": {
+    "total_natural": 1000,
+    "frames": 1929783,
+    "by_map": {
+      "0": 10,
+      "1": 10,
+      "3": 12,
+      "2": 13,
+      "5": 25,
+      "4": 25,
+      "7": 453,
+      "6": 452
+    },
+    "arcs": {
+      "0->1": 10,
+      "0->2": 2,
+      "0->3": 1,
+      "1->0": 10,
+      "1->2": 1,
+      "1->3": 1,
+      "2->3": 10,
+      "2->4": 1,
+      "2->5": 2,
+      "3->2": 10,
+      "3->4": 1,
+      "3->5": 1,
+      "4->5": 22,
+      "4->6": 1,
+      "4->7": 2,
+      "5->4": 23,
+      "5->6": 1,
+      "5->7": 1,
+      "6->7": 450,
+      "7->6": 450
+    },
+    "runs": [
+      {
+        "run": "batch-21",
+        "wins": 200,
+        "frames": 385902,
+        "tape_sha": "24348321702b473b28e8c626ffc5a47580d2f9c7a1147749148f524393b89bb5"
+      },
+      {
+        "run": "batch-24",
+        "wins": 200,
+        "frames": 385665,
+        "tape_sha": "52fbed0783c62e9ea9588c4d6c30370815b99d503f56731a646edde77b4da05c"
+      },
+      {
+        "run": "batch-245",
+        "wins": 200,
+        "frames": 386230,
+        "tape_sha": "a02ca21dd678e8a049a88c7c7f3726ba1e0e8178f567f6ccbad2a80a29267a8a"
+      },
+      {
+        "run": "batch-246",
+        "wins": 200,
+        "frames": 385991,
+        "tape_sha": "b89aa4794cc604bab878ac7294c5d56f2f6c76a55aa7579bb05ace5aa42dda8c"
+      },
+      {
+        "run": "batch-250",
+        "wins": 200,
+        "frames": 385995,
+        "tape_sha": "87acafd235989e70d0287f671b2cf757ea8afbf22b19dd71969e7a719d819991"
+      }
+    ]
+  },
+  "gopher": {
+    "total_natural": 23,
+    "frames": 29749,
+    "score_change_at": [
+      1061,
+      1862,
+      2903,
+      3704,
+      4745,
+      5750,
+      6859,
+      7864,
+      8973,
+      9978,
+      11327,
+      12760,
+      14109,
+      15542,
+      16891,
+      18324,
+      19673,
+      21106,
+      22455,
+      23888,
+      25693,
+      27910,
+      29715
+    ],
+    "all_map_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "diagnostic": {
+      "bank_switches": {
+        "0>1": 1,
+        "0>3": 29749,
+        "1>0": 56,
+        "1>2": 24,
+        "1>3": 29693,
+        "2>1": 793,
+        "2>3": 28979,
+        "3>0": 29693,
+        "3>1": 28979,
+        "3>2": 29749
+      },
+      "banks_at_instruction_boundary": {
+        "0": 2130643,
+        "1": 3966991,
+        "2": 13107659,
+        "3": 195683978
+      },
+      "frames": 29749,
+      "gateways": {
+        "0:ffd0>3": 29748,
+        "0:ffd9>1": 1,
+        "0:ffe0>3": 1,
+        "1:ffb6>0": 56,
+        "1:ffb9>2": 24,
+        "1:ffc0>3": 29693,
+        "2:ff96>3": 28979,
+        "2:ffb0>1": 769,
+        "2:ffd3>1": 24,
+        "3:ff90>2": 29749,
+        "3:ffb0>1": 28979,
+        "3:ffc6>0": 29693
+      },
+      "instructions": 214889271,
+      "maximum_stack_bytes": 4,
+      "minimum_SP": 251
+    }
+  },
+  "trials": {
+    "classic_idle": 5400000,
+    "unclassic_idle": 2880000,
+    "varied_native": 100000,
+    "periodic_native": 21504,
+    "stress_legitimate_wins": 0,
+    "directed": 48,
+    "panel": {
+      "stella": {
+        "frames": 2245,
+        "select_edges": 1000,
+        "held_no_start": true,
+        "fresh_fire_enters_unclassic": true,
+        "reset_returns_to_classic": true
+      },
+      "gopher": {
+        "frames": 2245,
+        "select_edges": 1000,
+        "held_no_start": true,
+        "fresh_fire_enters_unclassic": true,
+        "reset_returns_to_classic": true
+      }
+    }
+  }
+}
