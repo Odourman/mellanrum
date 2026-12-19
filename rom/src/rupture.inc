@@ -265,7 +265,7 @@ BorderEffects:
  lda candidate
  beq BorderEffectDone
  jmp UnseenActive
-UnseenProtectedRestoreBits: byte $80,$80,$80,$80,$80,$82,$80,$81,$80,$0a,$81,$82,$84,$06,$83,$80
+UnseenProtectedRestoreBits: byte $80,$80,$80,$80,$80,$82,$80,$81,$80,$0a,$81,$82,$84,$06,$83,$80,$80
  ; former four-byte padding consumed by reference latch stores
 CodaBorderEffect:
  lda codaStage

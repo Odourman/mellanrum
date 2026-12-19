@@ -220,7 +220,7 @@ KernelSelected:
  sta hptr
  ldx pfindex
  bcc FryKeepRow
- ldx #90
+ ldx #112
 FryKeepRow:
  lda PFLeft1Lo,x
  sta PFLeft1Ptr
@@ -323,8 +323,8 @@ Coarse:
  sta HMP0,x
  sta RESP0,x
  rts
-VTimers: byte 28,43,28,43,43,28,43,28
-ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2
+VTimers: byte 28,43,28,43,43,28,43,28,43
+ActBySlot: byte 0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,2
 ActBG: byte $b2,$72,$a2
  IF DAMAGE
 ActWarnBG: byte $44,$34,$84
@@ -478,9 +478,9 @@ KernelStone6:
 GreenByProfile: byte $c6,$c6,$c4,$c6,$c6,$c4,$c4,$c2,$c2,0
 GrayByProfile: byte 8,8,6,10,10,8,14,8,2,0
 StoneRowsG1:
- byte $00,$03,$03,$02,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,$ff
-StoneKernelLo: byte <KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone2Start
-StoneKernelHi: byte >KernelStone3Start,>KernelStone4Start,>KernelStone6Start,>KernelStone3aStart,>KernelStone2Start,>KernelStone6Start,>KernelStone6Start,>KernelStone2Start,>KernelStone3Start,>KernelStone3Start,>KernelStone3Start,>KernelStone6Start,>KernelStone4Start,>KernelStone4Start,>KernelStone3Start,>KernelStone2Start
+ byte $00,$03,$03,$02,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,3
+StoneKernelLo: byte <KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone3Start
+StoneKernelHi: byte >KernelStone3Start,>KernelStone4Start,>KernelStone6Start,>KernelStone3aStart,>KernelStone2Start,>KernelStone6Start,>KernelStone6Start,>KernelStone2Start,>KernelStone3Start,>KernelStone3Start,>KernelStone3Start,>KernelStone6Start,>KernelStone4Start,>KernelStone4Start,>KernelStone3Start,>KernelStone3Start
 StoneUsesGrayX: byte 0,$01,$00,$00,0,1,1,0,0,0,0,1,0,0,0,0
  include "rupture.inc"
 
@@ -497,11 +497,11 @@ DeathFragmentVanish:
  ds 28,0
 DataEndC:
 ; Low bit preserves original stone classification; 2 selects old crossed-page nonstone entry.
-HazardStone: byte $00,$02,$01,$02,$00,$00,$00,$00,$00,$00,$00,$02,$01,$02,$01,$00
-TopLByEvent: byte $ff,$ff,$0f,$ff,$ff,$0f,$ff,$ff,$c3,$c3,$c3,$ff,$ff,$3c,$81
-TopRByEvent: byte $ff,$ff,$ff,$33,$ff,$ff,$ff,$33,$ff,$ff,$ff,$f3,$0f,$81,$e7
-BottomLByEvent: byte $ff,$ff,$ff,$ff,$f7,$f7,$0f,$0f,$ff,$cf,$ff,$c3,$33,$c3,$18
-BottomRByEvent: byte $ff,$ff,$ff,$ff,$ff,$ff,$ff,$f3,$ff,$3f,$3c,$ff,$ff,$0f,$81
+HazardStone: byte $00,$02,$01,$02,$00,$00,$00,$00,$00,$00,$00,$02,$01,$02,$01,0
+TopLByEvent: byte $ff,$ff,$0f,$ff,$ff,$0f,$ff,$ff,$c3,$c3,$c3,$ff,$ff,$3c,$81,$ff
+TopRByEvent: byte $ff,$ff,$ff,$33,$ff,$ff,$ff,$33,$ff,$ff,$ff,$f3,$0f,$81,$e7,$ff
+BottomLByEvent: byte $ff,$ff,$ff,$ff,$f7,$f7,$0f,$0f,$ff,$cf,$ff,$c3,$33,$c3,$18,$ff
+BottomRByEvent: byte $ff,$ff,$ff,$ff,$ff,$ff,$ff,$f3,$ff,$3f,$3c,$ff,$ff,$0f,$81,$ff
 
 UnseenActive:
  ldx map

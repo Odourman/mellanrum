@@ -9,6 +9,10 @@ TextScreen:
  beq MenuUI
  cmp #4
  beq EditorUI
+ cmp #UC_SCORE
+ bne UC_NotScore
+ jmp UC_BuildScore
+UC_NotScore:
  ; CODE_SHOW: immutable packed code for next room, slot indexes destination code.
  jmp ModalCodeIndex
  nop
@@ -117,10 +121,6 @@ TextWait:
 DigitIndex: byte 0,5,10,15,20,25,30,35,40,45
 CursorBand: byte 40,45,50,55
  include "password_ui.inc"
- include "fri_prep_palette.inc"
-Fri_RenderLead:
- nop
- jmp Fri_RenderPlay
  if * > $f300
   err
  endif
@@ -175,6 +175,10 @@ TextBandTopGap:
  lda BandTable,x
  cmp #255
  beq NumericSetup
+ cmp #252
+ bne UC_NotLabel
+ jmp UC_LabelSetup
+UC_NotLabel:
  cmp #254
  bne CheckErrorBand
  ldx cursor
@@ -196,18 +200,6 @@ NumericSetup:
  sta WSYNC
  ldy #4
  jmp TextNumericCenterLine
- include "fri_shadow.inc"
- include "fri_prep_wing.inc"
- include "fri_prep_glyph.inc"
-Fri_Background:
- lda Fri_soundStep
- lsr
- lsr
- lsr
- and #6
- ora #2
- sta COLUBK
- rts
  if * > $f400
   err
  endif

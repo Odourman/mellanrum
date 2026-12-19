@@ -233,8 +233,8 @@ EventSound14:
  byte 0,0,0,0,0,0,1,1,1,1,1,1,4,4,4,4
  byte 4,4,4,4,4,4,4,4,4,4,4,4,4,4,8,8
  byte 8,8,8,8
-EventSoundLo: byte 0,0,0,0,0,<EventSound5,0,<EventSound7,0,<EventSound9,<EventSound10,<EventSound11,<EventSound12,<EventSound13,<EventSound14
-EventSoundHi: byte 0,0,0,0,0,>EventSound5,0,>EventSound7,0,>EventSound9,>EventSound10,>EventSound11,>EventSound12,>EventSound13,>EventSound14
+EventSoundLo: byte 0,0,0,0,0,<EventSound5,0,<EventSound7,0,<EventSound9,<EventSound10,<EventSound11,<EventSound12,<EventSound13,<EventSound14,<EventSound10
+EventSoundHi: byte 0,0,0,0,0,>EventSound5,0,>EventSound7,0,>EventSound9,>EventSound10,>EventSound11,>EventSound12,>EventSound13,>EventSound14,>EventSound10
 
 NewScore:
  ; Only PLAY reaches this jump; A=0 from CampaignAudio lda title.
@@ -379,14 +379,14 @@ ScoreWriteMelody:
  lda ScoreV1,x
  sta AUDV1
  jmp ClockNext
- include "fri_owl.inc"
+
  if * > $f700
   err
  endif
  align 256
 ScorePair0:
  byte $00,$00,$01,$01,$02,$02,$02,$02,$03,$03,$03,$03,$00,$00,$01,$00,$00,$02,$02,$02,$01,$01,$00,$03,$00,$00,$04,$04,$04,$04,$02,$02,$01,$01,$03,$03,$05,$05,$03,$03,$00,$00
- include "fri_forest_data.inc"
+
  if * > $f800
   err
  endif
@@ -394,8 +394,8 @@ ScorePair0:
 
 ScorePair1:
  byte $00,$01,$02,$03,$00,$01,$04,$05,$02,$03,$06,$07,$08,$09,$0a,$0b,$0c,$02,$03,$0a,$0d,$0e,$0a,$0a,$0d,$0e,$02,$03,$06,$07,$0b,$0c,$08,$09,$0f,$10,$08,$09,$00,$01,$11,$12
- include "fri_load.inc"
- include "fri_control.inc"
+
+
  if * > $f900
   err
  endif
@@ -501,8 +501,8 @@ ScoreR1:
  byte $00,$01,$00,$01,$00,$01,$00,$01,$00,$01,$00,$00,$01,$00,$01,$00
  byte $01,$00,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
  byte $00,$00,$00,$00,$00
-ScoreLo: byte <RoomScore0,<RoomScore1,<RoomScore2,<RoomScore3,<RoomScore4,<RoomScore5,<RoomScore6,<RoomScore7,<RoomScore8,<RoomScore9,<RoomScore10,<RoomScore11,<RoomScore12,<RoomScore13,<RoomScore14
-ScoreHi: byte >RoomScore0,>RoomScore1,>RoomScore2,>RoomScore3,>RoomScore4,>RoomScore5,>RoomScore6,>RoomScore7,>RoomScore8,>RoomScore9,>RoomScore10,>RoomScore11,>RoomScore12,>RoomScore13,>RoomScore14
+ScoreLo: byte <RoomScore0,<RoomScore1,<RoomScore2,<RoomScore3,<RoomScore4,<RoomScore5,<RoomScore6,<RoomScore7,<RoomScore8,<RoomScore9,<RoomScore10,<RoomScore11,<RoomScore12,<RoomScore13,<RoomScore14,<RoomScore10
+ScoreHi: byte >RoomScore0,>RoomScore1,>RoomScore2,>RoomScore3,>RoomScore4,>RoomScore5,>RoomScore6,>RoomScore7,>RoomScore8,>RoomScore9,>RoomScore10,>RoomScore11,>RoomScore12,>RoomScore13,>RoomScore14,>RoomScore10
 BreathCode:
  byte $00,$1b,$00,$17,$00,$15,$00,$00,$00,$1b,$00,$17,$00,$15,$00,$00
  byte $00,$1b,$00,$17,$00,$15,$00,$00,$00,$1b,$00,$17,$00,$15,$00,$00

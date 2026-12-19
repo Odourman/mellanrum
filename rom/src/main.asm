@@ -166,16 +166,20 @@ BottomRMask=$c2
 
 ; audio clock/sfx live across bank switches; renderer scratch is mode-dependent
 
- include "fri_ram.inc"
- include "fri_live.inc"
+ucScore0=$f6
+ucScore1=$f7
+ucScore2=$f8
+ucLatch=$f9
+ucMode=$fa
+UC_MAP=15
+UC_SCORE=8
 ; bank 0 reserved, all banks share reset gateway
  org $0000
  rorg $f000
  jmp MusicFrame
  include "music_original.inc"
 MusicEnd:
- include "fri_frame.inc"
- include "fri_audio.inc"
+ include "uc_title.inc"
  if * > $ffb0
   err
  endif
@@ -184,11 +188,10 @@ MusicEnd:
  jmp $f000
  org $0fb9
  rorg $ffb9
- jmp Fri_Enter
-Fri_Direction: byte 7,0,8,9
+ jmp UC_TitleFrame
  org $0fc5
  rorg $ffc5
- jmp Fri_Overscan
+ jmp MusicFrame
  org $0fc9
  rorg $ffc9
  jmp $f000
@@ -198,7 +201,9 @@ Fri_Direction: byte 7,0,8,9
  jmp $f003
  org $0fd6
  rorg $ffd6
- bit $fff8
+ nop
+ nop
+ nop
  bit $fff7
  org $0fe0
  rorg $ffe0
@@ -242,6 +247,9 @@ PresenceTickDone:
  lda #1
  sta title
  lda #0
+ sta ucMode
+ ldx #$80
+ stx ucLatch
  sta slot
  sta cursor
  sta errorFlag
@@ -453,7 +461,7 @@ FreshNonGame:
  beq FinalFire
  jmp ReturnRender
 OpenMenu:
- jmp Fri_SelectGame
+ jmp UC_Enter
  ds 8,$ff
 MenuFire:
  lda menuChoice
@@ -841,9 +849,8 @@ WinSettled:
  sta sfxID
  lda #14
  sta sound
- lda slot
- cmp #14
- beq BeginCoda
+ jmp UC_WinDispatch
+UC_ClassicWin:
  lda #30
  sta winView
  lda #5
@@ -948,12 +955,12 @@ LoadRoom:
  sta contactFlag
  ENDIF
  rts
-HazardCell: byte 16,$20,$1a,$06,19,46,12,11,33,34,10,32,26,6,25
-EventKind: byte 0,0,0,0,0,1,0,2,0,1,1,2,1,1,1
-EventThreshold: byte 0,0,0,0,0,1,0,3,0,1,1,4,1,1,1
-EventFrames: byte 0,0,0,0,0,18,0,24,0,30,36,24,42,48,36
-EventFlags: byte 1,1,1,1,1,1,1,1,1,1,3,3,3,3,3
-EventTail: byte 0,0,0,0,0,12,0,14,0,16,0,0,0,0,0
+HazardCell: byte 16,$20,$1a,$06,19,46,12,11,33,34,10,32,26,6,25,11
+EventKind: byte 0,0,0,0,0,1,0,2,0,1,1,2,1,1,1,1
+EventThreshold: byte 0,0,0,0,0,1,0,3,0,1,1,4,1,1,1,1
+EventFrames: byte 0,0,0,0,0,18,0,24,0,30,36,24,42,48,36,36
+EventFlags: byte 1,1,1,1,1,1,1,1,1,1,3,3,3,3,3,1
+EventTail: byte 0,0,0,0,0,12,0,14,0,16,0,0,0,0,0,12
 JoyTable: byte $70,$d0,$b0,$e0
  include "logic.inc"
 PresencePublish:
@@ -1033,36 +1040,9 @@ BudgetThresholdHit:
  sta cueInfo
  rts
 
-BudgetLoTable: byte $28,$36,$36,$39,$36,$32,$2c,$28,$41,$32,$36,$45,$39,$3e,$52
-BudgetHiTable: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
-BudgetPriority:
- lda cueState
- cmp #$40
- bcc BudgetNotExpelling
- jmp BudgetExpelling
-BudgetNotExpelling:
-
- cmp #37
- bcs BudgetInvalid
- bit cueInfo
- bpl BudgetPriorityDone
- ; previous publication has actually shown cue. Clear its one-use flag.
- cmp #0
- beq BudgetClearFlag
- cmp #33
- bcs BudgetClearFlag
- dec cueState
-BudgetClearFlag:
- lda cueInfo
- and #$7f
- sta cueInfo
-BudgetPriorityDone:
- jmp BudgetGamePriority
-BudgetInvalid:
- lda #0
- sta cueState
- sta cueInfo
- beq BudgetPriorityDone
+BudgetLoTable: byte $28,$36,$36,$39,$36,$32,$2c,$28,$41,$32,$36,$45,$39,$3e,$52,48
+BudgetHiTable: byte $00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,0
+BudgetCueXor: byte $02,$04,$08,$0c
 
  align 256
 PresenceRoom11:
@@ -1161,7 +1141,7 @@ ModalOther:
  cmp #6
  bne ModalNormal
  lda won
- bne ModalNormal
+ bne UC_ModalClassic
  dec frame
  lda fireprev
  bne ModalSilentReturn
@@ -1172,6 +1152,14 @@ ModalOther:
  sta joyprev
  jmp ReturnRender
 ModalNormal:
+ cmp #1
+ bne UC_ModalScore
+ jmp Fri_TitleBridge
+UC_ModalScore:
+ cmp #UC_SCORE
+ bne UC_ModalClassic
+ jmp UC_ScoreTick
+UC_ModalClassic:
  jmp CheckArmed
 ModalSilentReturn:
  lda #0
@@ -1195,12 +1183,12 @@ PresenceRoom2:
  byte $00,$00,$52,$b3,$fb,$69,$48,$00,$00,$00,$52,$b3,$fb,$69,$48,$00
  byte $00,$00,$52,$b3,$fb,$69,$48,$00,$00,$00,$52,$b3,$fb,$69,$48,$00
  byte $00,$00,$00
-PresenceLo: byte <PresenceRoom0,<PresenceRoom1,<PresenceRoom2,<PresenceRoom3,<PresenceRoom4,<PresenceRoom5,<PresenceRoom6,<PresenceRoom7,<PresenceRoom8,<PresenceRoom9,<PresenceRoom10,<PresenceRoom11,<PresenceRoom12,<PresenceRoom13,<PresenceRoom14
-PresenceHi: byte >PresenceRoom0,>PresenceRoom1,>PresenceRoom2,>PresenceRoom3,>PresenceRoom4,>PresenceRoom5,>PresenceRoom6,>PresenceRoom7,>PresenceRoom8,>PresenceRoom9,>PresenceRoom10,>PresenceRoom11,>PresenceRoom12,>PresenceRoom13,>PresenceRoom14
+PresenceLo: byte <PresenceRoom0,<PresenceRoom1,<PresenceRoom2,<PresenceRoom3,<PresenceRoom4,<PresenceRoom5,<PresenceRoom6,<PresenceRoom7,<PresenceRoom8,<PresenceRoom9,<PresenceRoom10,<PresenceRoom11,<PresenceRoom12,<PresenceRoom13,<PresenceRoom14,<PresenceRoom12
+PresenceHi: byte >PresenceRoom0,>PresenceRoom1,>PresenceRoom2,>PresenceRoom3,>PresenceRoom4,>PresenceRoom5,>PresenceRoom6,>PresenceRoom7,>PresenceRoom8,>PresenceRoom9,>PresenceRoom10,>PresenceRoom11,>PresenceRoom12,>PresenceRoom13,>PresenceRoom14,>PresenceRoom12
 PresenceEnd:
- byte $00,$00,$32,$3a,$4a,$52,$5a,$62,$6a,$76,$86,$92,$3f,$3f,$3f
+ byte $00,$00,$32,$3a,$4a,$52,$5a,$62,$6a,$76,$86,$92,$3f,$3f,$3f,$3f
 PresenceNormal:
- byte $00,$00,$00,$00,$00,$01,$01,$01,$01,$01,$02,$02,$02,$02,$02
+ byte $00,$00,$00,$00,$00,$01,$01,$01,$01,$01,$02,$02,$02,$02,$02,$02
 BudgetThresholds: byte 32,16,8,2
 BudgetReload:
  lda slot
@@ -1209,7 +1197,6 @@ BudgetReload:
 BudgetReloadSame:
  jmp StartRoom
 BudgetCuePalette: byte $36,$56,$96,$d6
-BudgetCueXor: byte $02,$04,$08,$0c
  align 256
 PresenceBG:
  byte $b2,$72,$a2,$00,$00,$00,$00,$00,$b2,$72,$a2,$00,$00,$00,$00,$00
@@ -1415,47 +1402,58 @@ ModalBusy:
  jmp Tick
 ModalEnd:
 Fri_SelectGame:
- lda SWCHB
- and #$40
- bne Fri_TitleBridge
- lda #3
- sta title
- lda #0
  sta menuChoice
- jmp Disarm
- if * > $ffb3
-  err
- endif
-Fri_BackTitle:
- ldx #$ff
- txs
- lda #0
- ldx #127
-Fri_RstRAM:
- sta $80,x
- dex
- bpl Fri_RstRAM
- ldx #$2c
-Fri_RstTIA:
- sta 0,x
- dex
- cpx #3
- bne Fri_RstTIA
- lda #1
- sta title
- lda #4
- sta shade
- sta renderShade
  lda #3
- sta stone
- lda #$f0
- sta joyprev
-Fri_RstWait:
- lda INTIM
- bne Fri_RstWait
- sta WSYNC
- sta WSYNC
- jmp $ffc9
+ sta title
+ jmp Disarm
+UC_Enter:
+ lda ucMode
+ beq Fri_SelectGame
+ lda #0
+ sta ucScore0
+ sta ucScore1
+ sta ucScore2
+ lda #UC_MAP
+ sta slot
+ jmp StartRoom
+UC_WinDispatch:
+ lda slot
+ cmp #14
+ bcc UC_WinClassic
+ bne UC_ScoreWin
+ jmp BeginCoda
+UC_WinClassic:
+ jmp UC_ClassicWin
+UC_ScoreWin:
+ jmp Fri_TitleBridge
+BudgetPriority:
+ lda cueState
+ cmp #$40
+ bcc BudgetNotExpelling
+ jmp BudgetExpelling
+BudgetNotExpelling:
+
+ cmp #37
+ bcs BudgetInvalid
+ bit cueInfo
+ bpl BudgetPriorityDone
+ ; previous publication has actually shown cue. Clear its one-use flag.
+ cmp #0
+ beq BudgetClearFlag
+ cmp #33
+ bcs BudgetClearFlag
+ dec cueState
+BudgetClearFlag:
+ lda cueInfo
+ and #$7f
+ sta cueInfo
+BudgetPriorityDone:
+ jmp BudgetGamePriority
+BudgetInvalid:
+ lda #0
+ sta cueState
+ sta cueInfo
+ beq BudgetPriorityDone
  if * > $ffb3
   err
  endif
@@ -1478,11 +1476,19 @@ Fri_TitleBridge:
  bit $fff9
  org $1fdc
  rorg $ffdc
- jmp Fri_BackTitle
+ jmp UC_Enter
  org $1fe0
  rorg $ffe0
  bit $fff9
  jmp $f000
+ org $1fe6
+ rorg $ffe6
+UC_ScoreTick:
+ dec winView
+ bne UC_TickReturn
+ jmp StartRoom
+UC_TickReturn:
+ jmp ReturnRender
  org $1ffc
  rorg $fffc
  word $ffe0,$ffe0
@@ -1547,17 +1553,18 @@ ModalCodeIndex:
 ModalCodeDirect:
  jmp CodeIndexReady
 PrepEnd:
- include "fri_place_tail.inc"
+
  if * > $fd41
   err
  endif
  org $2d41
  rorg $fd41
- include "fri_kernel.inc"
- if * > $ff93
+UC_AtlasStart:
+ include "uc_atlas.inc"
+UC_AtlasEnd:
+ if UC_AtlasEnd-UC_AtlasStart != 576
   err
  endif
- include "fri_cursor_tail.inc"
  if * > $ff93
   err
  endif
@@ -1572,21 +1579,9 @@ PrepEnd:
  bit $fff7
  org $2fb3
  rorg $ffb3
- include "fri_prepare.inc"
-
- if * > $ffc2
-  err
- endif
- org $2fc2
- rorg $ffc2
- bit $fff6
- include "fri_prep_shadow.inc"
- if * > $ffd9
-  err
- endif
  org $2fd9
  rorg $ffd9
- jmp Fri_Prep
+ jmp PrepFrame
  org $2fe0
  rorg $ffe0
  bit $fff9
