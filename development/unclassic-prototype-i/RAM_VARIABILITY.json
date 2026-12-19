@@ -1,0 +1,26 @@
+{
+  "frames": 2778,
+  "distinct_values_by_cell": {
+    "$DF": 3,
+    "$E0": 3,
+    "$E1": 3,
+    "$E2": 3,
+    "$E3": 2,
+    "$E4": 2,
+    "$E5": 2,
+    "$E6": 2,
+    "$E7": 2,
+    "$E8": 2,
+    "$E9": 2,
+    "$EA": 2,
+    "$EB": 2,
+    "$EC": 2,
+    "$F6": 3,
+    "$F7": 1,
+    "$F8": 1,
+    "$F9": 1,
+    "$FA": 1,
+    "$FB": 1
+  },
+  "interpretation": "Mode-specific diagnostic evidence; changing bytes in DF-EC cannot be repurposed as persistent in existing prototype renderer without a rewrite, even some constant-valued dispatch entries are live."
+}

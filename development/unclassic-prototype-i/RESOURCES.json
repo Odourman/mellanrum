@@ -1,0 +1,554 @@
+{
+  "banks": [
+    {
+      "bank": 0,
+      "emitted": 3828,
+      "explicit_padding": 650,
+      "non_ff_unattributed": 0,
+      "old": {
+        "bank": 0,
+        "emitted": 4066,
+        "explicit_padding": 14,
+        "non_ff_unattributed": 0
+      },
+      "physical": 4096,
+      "changed": 1268,
+      "sha256": "a1f0ae4bee440477f2ad00a44e1875a4cca02966f698372b9831103fb8d2e252",
+      "relative_branch": 45,
+      "branch_page_crosses": 2,
+      "old_branch_page_crosses": 3
+    },
+    {
+      "bank": 1,
+      "emitted": 4060,
+      "explicit_padding": 28,
+      "non_ff_unattributed": 0,
+      "old": {
+        "bank": 1,
+        "emitted": 4030,
+        "explicit_padding": 24,
+        "non_ff_unattributed": 0
+      },
+      "physical": 4096,
+      "changed": 1852,
+      "sha256": "a8b221e878cae70f20d6ccc239f2992321b33483f1710b890f38fec31ee8dc6c",
+      "relative_branch": 147,
+      "branch_page_crosses": 14,
+      "old_branch_page_crosses": 13
+    },
+    {
+      "bank": 2,
+      "emitted": 3923,
+      "explicit_padding": 369,
+      "non_ff_unattributed": 0,
+      "old": {
+        "bank": 2,
+        "emitted": 4030,
+        "explicit_padding": 17,
+        "non_ff_unattributed": 0
+      },
+      "physical": 4096,
+      "changed": 1690,
+      "sha256": "7ea41d19f89901e42f2ea9e27259e790527233bd11221d177e107e7c8de34500",
+      "relative_branch": 97,
+      "branch_page_crosses": 7,
+      "old_branch_page_crosses": 10
+    },
+    {
+      "bank": 3,
+      "emitted": 4015,
+      "explicit_padding": 112,
+      "non_ff_unattributed": 2,
+      "old": {
+        "bank": 3,
+        "emitted": 4010,
+        "explicit_padding": 115,
+        "non_ff_unattributed": 2
+      },
+      "physical": 4096,
+      "changed": 428,
+      "sha256": "b39bbe6286fbc8bbd0b1c3f5195f254bf205f7108f4504adc2fe3503da2394cf",
+      "relative_branch": 51,
+      "branch_page_crosses": 4,
+      "old_branch_page_crosses": 4
+    }
+  ],
+  "selected_symbols": {
+    "UC_AtlasStart": "0xfd41",
+    "UC_AtlasEnd": "0xff81",
+    "UC_TitleFrame": "0xfe67",
+    "UC_ScoreBump": "0xfe9f",
+    "UC_BuildScore": "0xf951",
+    "UC_Enter": "0xff63",
+    "UC_ScoreTick": "0xffe6",
+    "ucScore0": "0xf6",
+    "ucLatch": "0xf9",
+    "ucMode": "0xfa",
+    "PFLeft1Lo": "0xf500",
+    "PFLeft2Lo": "0xf572",
+    "PFRight1Lo": "0xf600",
+    "PFRight2Lo": "0xf672",
+    "BudgetPriority": "0xff87",
+    "WaitTimer": "0xff85"
+  },
+  "branch_page_crosses": [
+    [
+      0,
+      "0xf5e2",
+      "bcc",
+      "0xf612",
+      "ScoreWriteMelody",
+      true
+    ],
+    [
+      0,
+      "0xf5f9",
+      "beq",
+      "0xf612",
+      "ScoreWriteMelody",
+      true
+    ],
+    [
+      1,
+      "0xf0f6",
+      "beq",
+      "0xf10f",
+      "MenuDirection",
+      true
+    ],
+    [
+      1,
+      "0xf0fa",
+      "beq",
+      "0xf128",
+      "EditorDirection",
+      true
+    ],
+    [
+      1,
+      "0xf101",
+      "bne",
+      "0xf0e9",
+      "IgnoreInput",
+      true
+    ],
+    [
+      1,
+      "0xf190",
+      "beq",
+      "0xf20f",
+      "NextSlot",
+      true
+    ],
+    [
+      1,
+      "0xf194",
+      "beq",
+      "0xf200",
+      "FinalFire",
+      true
+    ],
+    [
+      1,
+      "0xf1c1",
+      "beq",
+      "0xf211",
+      "StartRoom",
+      true
+    ],
+    [
+      1,
+      "0xf2eb",
+      "beq",
+      "0xf312",
+      "SlideDone",
+      true
+    ],
+    [
+      1,
+      "0xf2f4",
+      "beq",
+      "0xf303",
+      "FatalLaunch",
+      true
+    ],
+    [
+      1,
+      "0xf3fc",
+      "beq",
+      "0xf453",
+      "WinSettled",
+      true
+    ],
+    [
+      1,
+      "0xfeba",
+      "bne",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfebe",
+      "beq",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfec9",
+      "bcs",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfed1",
+      "bne",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfedc",
+      "bcs",
+      "0xff05",
+      "BudgetShared",
+      true
+    ],
+    [
+      2,
+      "0xf0ee",
+      "bne",
+      "0xf115",
+      "ShadePosition",
+      true
+    ],
+    [
+      2,
+      "0xf0f4",
+      "beq",
+      "0xf115",
+      "ShadePosition",
+      true
+    ],
+    [
+      2,
+      "0xf1f9",
+      "beq",
+      "0xf220",
+      "TitleUI",
+      true
+    ],
+    [
+      2,
+      "0xf1fd",
+      "beq",
+      "0xf227",
+      "MenuUI",
+      true
+    ],
+    [
+      2,
+      "0xf7a6",
+      "bcc",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      2,
+      "0xf7ae",
+      "bcc",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      2,
+      "0xf7c8",
+      "bcs",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      3,
+      "0xf1d3",
+      "beq",
+      "0xf216",
+      "FirstFast",
+      true
+    ],
+    [
+      3,
+      "0xfcf6",
+      "bcs",
+      "0xfd04",
+      "RuptureNoStone",
+      true
+    ],
+    [
+      3,
+      "0xfdf8",
+      "beq",
+      "0xfe15",
+      "CodaBorderEffect",
+      true
+    ],
+    [
+      3,
+      "0xfdfb",
+      "bne",
+      "0xfe21",
+      "BorderEffectDone",
+      true
+    ]
+  ],
+  "old_branch_page_crosses": [
+    [
+      0,
+      "0xf5e0",
+      "bcc",
+      "0xf610",
+      "ScoreWriteMelody",
+      true
+    ],
+    [
+      0,
+      "0xf5f7",
+      "beq",
+      "0xf610",
+      "ScoreWriteMelody",
+      true
+    ],
+    [
+      0,
+      "0xfefc",
+      "bcs",
+      "0xff01",
+      "Fri_DontReset",
+      true
+    ],
+    [
+      1,
+      "0xf0f0",
+      "beq",
+      "0xf109",
+      "MenuDirection",
+      true
+    ],
+    [
+      1,
+      "0xf0f4",
+      "beq",
+      "0xf122",
+      "EditorDirection",
+      true
+    ],
+    [
+      1,
+      "0xf18a",
+      "beq",
+      "0xf209",
+      "NextSlot",
+      true
+    ],
+    [
+      1,
+      "0xf1bb",
+      "beq",
+      "0xf20b",
+      "StartRoom",
+      true
+    ],
+    [
+      1,
+      "0xf2e5",
+      "beq",
+      "0xf30c",
+      "SlideDone",
+      true
+    ],
+    [
+      1,
+      "0xf3f6",
+      "beq",
+      "0xf44d",
+      "WinSettled",
+      true
+    ],
+    [
+      1,
+      "0xf3fd",
+      "bne",
+      "0xf402",
+      "*+5",
+      true
+    ],
+    [
+      1,
+      "0xf6fe",
+      "beq",
+      "0xf6f5",
+      "BudgetPriorityDone",
+      true
+    ],
+    [
+      1,
+      "0xfeba",
+      "bne",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfebe",
+      "beq",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfec9",
+      "bcs",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfed1",
+      "bne",
+      "0xff12",
+      "BudgetRenderDone",
+      true
+    ],
+    [
+      1,
+      "0xfedc",
+      "bcs",
+      "0xff05",
+      "BudgetShared",
+      true
+    ],
+    [
+      2,
+      "0xf0ee",
+      "bne",
+      "0xf115",
+      "ShadePosition",
+      true
+    ],
+    [
+      2,
+      "0xf0f4",
+      "beq",
+      "0xf115",
+      "ShadePosition",
+      true
+    ],
+    [
+      2,
+      "0xf1f9",
+      "beq",
+      "0xf219",
+      "TitleUI",
+      true
+    ],
+    [
+      2,
+      "0xf1fd",
+      "beq",
+      "0xf220",
+      "MenuUI",
+      true
+    ],
+    [
+      2,
+      "0xf7a6",
+      "bcc",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      2,
+      "0xf7ae",
+      "bcc",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      2,
+      "0xf7c8",
+      "bcs",
+      "0xf800",
+      "LiberationPoint",
+      true
+    ],
+    [
+      2,
+      "0xfcfd",
+      "beq",
+      "0xfd13",
+      "Fri_MarkerStyleChosen",
+      true
+    ],
+    [
+      2,
+      "0xfdf4",
+      "bne",
+      "0xfe07",
+      "Fri_NoSymbolBOnRow",
+      true
+    ],
+    [
+      2,
+      "0xfdfa",
+      "beq",
+      "0xfe07",
+      "Fri_NoSymbolBOnRow",
+      true
+    ],
+    [
+      3,
+      "0xf1d3",
+      "beq",
+      "0xf216",
+      "FirstFast",
+      true
+    ],
+    [
+      3,
+      "0xfcf6",
+      "bcs",
+      "0xfd04",
+      "RuptureNoStone",
+      true
+    ],
+    [
+      3,
+      "0xfdf8",
+      "beq",
+      "0xfe14",
+      "CodaBorderEffect",
+      true
+    ],
+    [
+      3,
+      "0xfdfb",
+      "bne",
+      "0xfe20",
+      "BorderEffectDone",
+      true
+    ]
+  ]
+}
