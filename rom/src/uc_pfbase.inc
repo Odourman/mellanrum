@@ -5,6 +5,5 @@ UC_PFBase:
  lda UCPFOffsets-8,y
  rts
 UC_ClassicPF:
- lda MapPF,x
- rts
+ jmp ClassicPF
  ds $fb00-*,0

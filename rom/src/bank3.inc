@@ -483,10 +483,13 @@ KernelStone6:
 GreenByProfile: byte $c6,$c6,$c4,$c6,$c6,$c4,$c4,$c2,$c2,0
 GrayByProfile: byte 8,8,6,10,10,8,14,8,2,0
 StoneRowsG1:
- byte $00,$03,$03,$02,$03,$00,$05,$02,$02,$01,$03,$03,$03,$02,$03,3
-StoneKernelLo: byte <KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone3Start
-StoneKernelHi: byte >KernelStone3Start,>KernelStone4Start,>KernelStone6Start,>KernelStone3aStart,>KernelStone2Start,>KernelStone6Start,>KernelStone6Start,>KernelStone2Start,>KernelStone3Start,>KernelStone3Start,>KernelStone3Start,>KernelStone6Start,>KernelStone4Start,>KernelStone4Start,>KernelStone3Start,>KernelStone3Start
-StoneUsesGrayX: byte 0,$01,$00,$00,0,1,1,0,0,0,0,1,0,0,0,0
+ byte $00,$03,$03,$02,$03,$00,$05,$02,$02,$01,$03,$03,$04,$02,$03,$03
+StoneKernelLo:
+ byte <KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone2Start,<KernelStone6Start,<KernelStone6Start,<KernelStone2Start,<KernelStone3Start,<KernelStone3Start,<KernelStone3Start,<KernelStone6Start,<KernelStone4Start,<KernelStone4Start,<KernelStone3Start,<KernelStone3Start
+StoneKernelHi:
+ byte >KernelStone3Start,>KernelStone4Start,>KernelStone6Start,>KernelStone4Start,>KernelStone2Start,>KernelStone6Start,>KernelStone6Start,>KernelStone2Start,>KernelStone3Start,>KernelStone3Start,>KernelStone3Start,>KernelStone6Start,>KernelStone4Start,>KernelStone4Start,>KernelStone3Start,>KernelStone3Start
+StoneUsesGrayX:
+ byte 0,$01,$00,$00,$00,$01,$01,$00,$00,$00,$00,$01,$00,$00,$00,0
  include "rupture.inc"
 
 OriginalDataEnd:
@@ -502,7 +505,8 @@ DeathFragmentVanish:
  ds 28,0
 DataEndC:
 ; Low bit preserves original stone classification; 2 selects old crossed-page nonstone entry.
-HazardStone: byte $00,$02,$01,$02,$00,$00,$00,$00,$00,$00,$00,$02,$01,$02,$01,0
+HazardStone:
+ byte $00,$02,$01,$00,$00,$00,$00,$00,$00,$00,$00,$00,$01,$00,$01,0
 TopLByEvent: byte $ff,$ff,$0f,$ff,$ff,$0f,$ff,$ff,$c3,$c3,$c3,$ff,$ff,$3c,$81,$ff
 TopRByEvent: byte $ff,$ff,$ff,$33,$ff,$ff,$ff,$33,$ff,$ff,$ff,$f3,$0f,$81,$e7,$ff
 BottomLByEvent: byte $ff,$ff,$ff,$ff,$f7,$f7,$0f,$0f,$ff,$cf,$ff,$c3,$33,$c3,$18,$ff
@@ -595,20 +599,24 @@ DataEnd:
  bit $fff8
  org $3f93
  rorg $ff93
-UCRows147: byte $10,$2e,$03,$00,$0b,$01
+UCRows147:
+ byte $10,$5a,$03,$00,$0b,$01
  org $3f99
  rorg $ff99
  jmp VBlankContinue
  org $3f9c
  rorg $ff9c
-UCRows156: byte $12,$35,$0e,$00,$12,$0e,$4f,$35,$24,$00,$0b,$04,$5a,$5a,$0b,$00,$12,$56
+UCRows156:
+ byte $2f,$33,$0e,$00,$2f,$0e,$5b,$33,$13,$00,$0b,$04,$5c,$5c,$0b,$00
+ byte $2f,$5d
  org $3fb0
  rorg $ffb0
  bit $fff7
  jmp $f000
  org $3fb6
  rorg $ffb6
-UCRows182: byte $0c,$04,$5a,$00,$0b,$04,$17,$40,$04,$00,$0a,$35
+UCRows182:
+ byte $0c,$04,$5c,$00,$0b,$04,$5e,$12,$04,$00,$0a,$33
  org $3fc3
  rorg $ffc3
  jmp $f003
@@ -630,7 +638,8 @@ UCPFOffsets: byte $93,$9c,$a2,$a8,$b6,$bc,$e6,$ec
  jmp $f000
  org $3fe6
  rorg $ffe6
-UCRows230: byte $04,$21,$0a,$00,$12,$12,$0e,$5b,$03,$00,$24,$5c
+UCRows230:
+ byte $04,$5f,$0a,$00,$2f,$2f,$0e,$78,$03,$00,$13,$79
  org $3ffc
  rorg $fffc
  word $ffe0,$ffe0
