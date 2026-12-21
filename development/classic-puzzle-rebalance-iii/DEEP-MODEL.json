@@ -1,0 +1,137 @@
+[
+  {
+    "room": "01",
+    "minimum": 3,
+    "minimum_p1_stops": 1,
+    "safe_shortest_arrival_over_budget": 5,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 926,
+    "periodic_wins_at_shortest_plus_80": 967
+  },
+  {
+    "room": "02",
+    "minimum": 13,
+    "minimum_p1_stops": 2,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 6,
+    "periodic_wins_at_shortest_plus_80": 6
+  },
+  {
+    "room": "03",
+    "minimum": 14,
+    "minimum_p1_stops": 2,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "04",
+    "minimum": 16,
+    "minimum_p1_stops": 2,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "05",
+    "minimum": 18,
+    "minimum_p1_stops": 3,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "06",
+    "minimum": 19,
+    "minimum_p1_stops": 3,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "07",
+    "minimum": 20,
+    "minimum_p1_stops": 5,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "08",
+    "minimum": 21,
+    "minimum_p1_stops": 2,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "09",
+    "minimum": 23,
+    "minimum_p1_stops": 3,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "10",
+    "minimum": 24,
+    "minimum_p1_stops": 4,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "11",
+    "minimum": 25,
+    "minimum_p1_stops": 3,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "12",
+    "minimum": 27,
+    "minimum_p1_stops": 4,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "13",
+    "minimum": 28,
+    "minimum_p1_stops": 4,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "14",
+    "minimum": 30,
+    "minimum_p1_stops": 3,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  },
+  {
+    "room": "15",
+    "minimum": 32,
+    "minimum_p1_stops": 4,
+    "safe_shortest_arrival_over_budget": 0,
+    "periodic_tests_per_budget": 5460,
+    "periodic_wins_at_budget": 0,
+    "periodic_wins_at_shortest_plus_80": 0
+  }
+]

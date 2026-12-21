@@ -1,0 +1,17 @@
+{
+  "rom": "4380410822db1a790b161249edb50a00e33edf85a902a1219fc8f77ef9d3fbc0",
+  "binary_PF_rows": 122,
+  "normal_geometry_rows": 90,
+  "protected_blank_row": 112,
+  "UC_translated_rows_exact": 48,
+  "coda_original_rows_exact": 6,
+  "OLD_ROM_BANK_0_2_identical": true,
+  "changed_per_bank": [
+    0,
+    581,
+    0,
+    425
+  ],
+  "new_RAM_bytes": 0,
+  "scanline_inner_kernel_addresses_fixed": true
+}
